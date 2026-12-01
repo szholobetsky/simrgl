@@ -1,0 +1,37 @@
+script: 12 line(s) — auto-applying all
+─── Step [1] line 1 ─────────────────────
+/ctx 16384
+[ctx set to 16384 tokens]
+─── Step [2] line 2 ─────────────────────
+/param think false
+[param] think = False
+─── Step [3] line 3 ─────────────────────
+/param run_timeout 300
+[param] run_timeout = 300
+─── Step [4] line 4 ─────────────────────
+/param timeout 900
+[param] timeout = 900s
+─── Step [5] line 5 ─────────────────────
+/var set boyan_words=
+[var] boyan_words = 
+─── Step [6] line 6 ─────────────────────
+/ctx load .1bcoder/ctx/exp17_17_8513.txt
+[loaded 2 messages from .1bcoder/ctx/exp17_17_8513.txt]
+─── Step [7] line 7 ─────────────────────
+Task: On Databricks, creating pipeline views marked LIVE or STREAMING LIVE stopped working, although plain Spark still accepts them.
+
+The files above were found for this task. In which file is the logic this task is about? Name that file first (its path as shown), then explain in 3-5 sentences how that logic works and what would have to change for the task.
+─── AI ──────────────────────────────────
+**File:** `src/sqlfluff/dialects/dialect_databricks.py`
+
+**Explanation:**
+
+In `dialect_databricks.py`, around line 914–915, there's explicit handling of the `STREAMING` and `LIVE` keywords via `Ref.keyword("STREAMING", optional=True)` and `Ref.keyword("LIVE", optional=True)`, marking them as optional reserved words specific to Databricks' **pipeline views**. However, looking at `dialect_sparksql.py` (line 4 mentions Spark SQL ANSI Mode being more restrictive on keywords like `LIVE`/`STREAMING`), the issue arises because when copying the Spark dialect into the Databricks dialect using `.copy_as("databricks")`, those keyword definitions may not be properly merged or preserved — specifically, the `REF.keyword("LIVE", ...)` / `REF.keyword("STREAMING", ...)` blocks defined later in `dialect_databricks.py` (around lines 1720–1721 and 1770+ etc.) might conflict or override the Spark-specific ones, causing Spark's stricter keyword restrictions to interfere with Databricks' newer `LIVE`/`STREAMING LIVE` pipeline view syntax.
+
+To fix the issue, we need to ensure that the Databricks-specific `STREAMING` and `LIVE` keyword references are added **after** or explicitly copied over the Spark dialect's existing definitions so they aren't lost during the copy operation. For example, in `dialect_databricks.py`, the block starting at line 1720 (`Ref.keyword("STREAMING", optional=True)`) and line 1740 (`Ref.keyword("LIVE", optional=True)`) should be inserted before calling `.copy_as(...)` or duplicated appropriately, rather than relying solely on the inherited Spark keyword sets. Alternatively, the `databricks_dialect.sets("unreserved_keywords").update(...)` call could also need adjustment to preserve these new keyword declarations.
+
+Let me know if you'd like me to make the actual edits.
+─── Step [8] line 12 ────────────────────
+/save .1bcoder/exp17_17-answer.md
+saved → .1bcoder/exp17_17-answer.md
+script complete

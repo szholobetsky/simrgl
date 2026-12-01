@@ -1,0 +1,5 @@
+#POS:3
+/ctx 32768
+/param timeout 900
+/proc gate on action-required-dev
+/agent coder2 add a new lint rule to sqlfluff that reports identifiers (column, table and function names) longer than 8 characters. Find how the existing rules are written and registered, write the new rule the same way, and check it with python -m sqlfluff lint on a small SQL file.

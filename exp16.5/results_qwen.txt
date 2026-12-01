@@ -1,0 +1,13 @@
+test: the 100 latest tasks (first commit from 2026-09-09T23:44:55+00:00); cut 2dd9c7c7ef; test commits already in the cut: 1; tasks with a gold file existing at the cut: 100
+queries: paraphrased_qwen2.5_coder_3b_instruct.jsonl; words that are names of today's code (svitovyd map): task texts 0.73, queries 0.72
+
+| source | query | gold files in top 10 (sum) | tasks with >= 1 | mean recall@10 | mean recall@10, files existing at the cut |
+|---|---|---|---|---|---|
+| fused | raw | 94 | 63/100 | 0.252 | 0.407 |
+| fused | translated | 100 | 65/100 | 0.267 | 0.431 |
+| simargl | raw | 107 | 59/100 | 0.301 | 0.441 |
+| simargl | translated | 115 | 60/100 | 0.312 | 0.465 |
+| gamayun | raw | 84 | 58/100 | 0.219 | 0.375 |
+| gamayun | translated | 89 | 62/100 | 0.230 | 0.386 |
+| svitovyd | raw | 44 | 39/100 | 0.120 | 0.219 |
+| svitovyd | translated | 57 | 47/100 | 0.159 | 0.260 |

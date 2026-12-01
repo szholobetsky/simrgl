@@ -1,0 +1,32 @@
+{
+ "model": "lfm2.5:8b-16k",
+ "host": "http://192.168.0.229:11434",
+ "arm": "fixed",
+ "task": "8617",
+ "gold": [
+  "src/sqlfluff/utils/reflow/reindent.py",
+  "test/fixtures/rules/std_rule_cases/LT05.yml"
+ ],
+ "status": "done",
+ "seconds": 28,
+ "top5": [
+  "src/sqlfluff/utils/reflow/reindent.py",
+  "test/fixtures/rules/std_rule_cases/LT05.yml",
+  "src/sqlfluff/utils/reflow/sequence.py",
+  "src/sqlfluff/core/default_config.cfg",
+  "test/fixtures/rules/std_rule_cases/LT02-indent.yml"
+ ],
+ "gold_in_top5": [
+  "src/sqlfluff/utils/reflow/reindent.py",
+  "test/fixtures/rules/std_rule_cases/LT05.yml"
+ ],
+ "first_named": "src/sqlfluff/utils/reflow/reindent.py",
+ "first_is_gold": true,
+ "gold_named": [
+  "src/sqlfluff/utils/reflow/reindent.py"
+ ],
+ "changed_by_agent": [
+  "?? .1bcoder/exp17_17-answer.md"
+ ],
+ "answer": "src/sqlfluff/utils/reflow/reindent.py  \n\nThe logic resides in `src/sqlfluff/utils/reflow/reindent.py` where the function `_fix_long_line_with_comment` identifies long trailing comments and attempts to move them before the preceding code block by adjusting indent balances. It assumes that any comment at a line’s end can be safely repositioned without affecting template syntax. However, when such a comment contains Jinja template tags (e.g., `{% ... %}`), the function does not recognize or preserve those tags, causing the relocation to corrupt the source and potentially destroy the file. The fix would require adding a check for template tags within the comment and either skipping the move or escaping them before repositioning."
+}

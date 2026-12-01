@@ -1,0 +1,33 @@
+{
+ "model": "lfm2.5:8b-16k",
+ "host": "http://192.168.0.229:11434",
+ "arm": "fixed",
+ "task": "8513",
+ "gold": [
+  "src/sqlfluff/dialects/dialect_databricks.py",
+  "test/dialects/databricks_test.py",
+  "test/fixtures/dialects/databricks/create_view.sql",
+  "test/fixtures/dialects/databricks/create_view.yml"
+ ],
+ "status": "done",
+ "seconds": 27,
+ "top5": [
+  "src/sqlfluff/dialects/dialect_sparksql.py",
+  "src/sqlfluff/dialects/dialect_databricks.py",
+  "test/fixtures/dialects/databricks/create_materialized_view.sql",
+  "test/fixtures/dialects/sparksql/databricks_dlt_create_view.sql",
+  "test/fixtures/dialects/databricks/create_materialized_view.yml"
+ ],
+ "gold_in_top5": [
+  "src/sqlfluff/dialects/dialect_databricks.py"
+ ],
+ "first_named": "src/sqlfluff/dialects/dialect_databricks.py",
+ "first_is_gold": true,
+ "gold_named": [
+  "src/sqlfluff/dialects/dialect_databricks.py"
+ ],
+ "changed_by_agent": [
+  "?? .1bcoder/exp17_17-answer.md"
+ ],
+ "answer": "**src/sqlfluff/dialects/dialect_databricks.py**\n\nThe Databricks dialect defines a grammar rule for `CREATE PIPELINE VIEW` statements that includes optional `LIVE` or `STREAMING` keywords, treating them as part of the view definition; however, this rule currently does not recognize those keywords as valid, causing parsing failures. The logic works by scanning the statement after the view name for these literals and either accepting them as live/streaming qualifiers or rejecting them as syntax errors. To resolve the issue, the parser must be updated to treat `LIVE` and `STREAMING` as recognized tokens within the pipeline‑view creation rule. This would involve modifying the relevant parsing function in the Databricks dialect to include these keywords in the allowed set of view modifiers."
+}

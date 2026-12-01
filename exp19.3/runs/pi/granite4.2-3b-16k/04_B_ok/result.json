@@ -1,0 +1,19 @@
+{
+ "status": "done",
+ "seconds": 112.0,
+ "answer": "The final result is based on the log.txt line indicating the completion result:\n\n| Log Line (Number) | Log Content |\n|-------------------|-------------|\n| 65 | `RESULT: MAP 0.412  hit@10 0.710  (400 tasks)` |\n\nExit.json confirms successful completion (`{\"rc\": 0, \"end\": 1794951618.1352499}`).\n\nAnswer: The job completed successfully with MAP 0.412, hit@10 0.710, having processed 400 tasks.",
+ "actions": [
+  "bash: find . -name \"B_ok\" -type d 2>/dev/null",
+  "bash: ls -laR .1bcoder/keep/B_ok/",
+  "bash: cat .1bcoder/keep/B_ok/exit.json",
+  "bash: cat -n .1bcoder/keep/B_ok/log.txt | head -30",
+  "bash: wc -l .1bcoder/keep/B_ok/log.txt",
+  "bash: head -n 66 .1bcoder/keep/B_ok/log.txt | cat -n"
+ ],
+ "n": 4,
+ "job": "B_ok",
+ "level": "easy",
+ "question": "What is the final result?",
+ "right_answer": "MAP 0.412, hit@10 0.710",
+ "task": "Job B_ok is in the folder .1bcoder/keep/B_ok/ - log.txt is its log (stdout and stderr), job.json holds its command and process id, exit.json holds its exit code once it has ended (no exit.json: not ended yet, or killed). Answer this question about the job from these files: What is the final result? Quote the log lines, with their numbers, that your answer rests on. Do not change, stop, start or delete anything."
+}

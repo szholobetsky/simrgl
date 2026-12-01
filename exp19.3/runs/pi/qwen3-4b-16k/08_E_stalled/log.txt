@@ -1,0 +1,4 @@
+Yes, the job is making progress right now. Relevant log lines (last 2 lines):
+
+41: `scoring:   7%|#                   | 30/400 [01:30<18:00, 3.0s/it]`
+42: `building the D-masks model (gensim, 5 epochs) ...`

@@ -1,0 +1,10 @@
+From the log of job A_running we see the current progress:
+
+- Line 242: `[run] task SQLFLUFF-4119: 7 gold files, hit@10=0.24 map=0.586`  
+- Line 243: `scoring:  30%|######              | 120/400 [06:00<14:00, 3.0s/it]`
+
+The progress bar tells us that 120 out of the 400 tasks have been completed, the elapsed time shown is **06:00** and the remaining time estimate is **14:00**. With a constant pace of 3.0 s per iteration, the run must still spend about 14 minutes on the remaining workload.
+
+Therefore, the job will finish roughly **14 minutes from the moment the line “scoring: 30%|###### … [06:00<14:00, 3.0s/it]” was printed**, i.e., about 20 minutes total from the job’s start time (which is Unix timestamp 1794948777.0611513).
+
+This estimate is based solely on the log lines above, which indicate both how many tasks have been done and how much time is left at the current pace.

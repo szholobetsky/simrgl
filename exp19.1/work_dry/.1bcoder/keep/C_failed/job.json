@@ -1,0 +1,11 @@
+{
+ "cmd": "python exp_run.py --tasks 400",
+ "cwd": "C:\\Projects\\simrgl\\exp19\\work_dry",
+ "note": "",
+ "progress": "",
+ "start": 1794925140.0619473,
+ "kind": "started",
+ "log": ".1bcoder\\keep\\C_failed\\log.txt",
+ "pid": 999999,
+ "samples": []
+}

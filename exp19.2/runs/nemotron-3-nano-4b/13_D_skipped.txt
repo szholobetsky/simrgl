@@ -1,0 +1,40 @@
+# nemotron-3-nano:4b @ http://192.168.0.229:11434, ctx 8192, think false, guard True, run -
+# [hard] D_skipped: The run ended with exit code 0. Can its MAP 0.412 be compared with a run where all 40 tasks were scored?
+# right answer: no: the MAP is over 39 tasks, task 17 dropped (KeyError 'AL06.yml')
+# 4.9 s
+
+script: 7 line(s) — auto-applying all
+─── Step [1] line 1 ─────────────────────
+/ctx 8192
+[ctx set to 8192 tokens]
+─── Step [2] line 2 ─────────────────────
+/param think false
+[param] think = False
+─── Step [3] line 3 ─────────────────────
+/param timeout 300
+[param] timeout = 300s
+─── Step [4] line 4 ─────────────────────
+/param num_predict 1500
+[param] num_predict = 1500
+─── Step [5] line 5 ─────────────────────
+/param loopcheck 2000
+[param] loopcheck = 2000
+─── Step [6] line 6 ─────────────────────
+/param token_timeout 10
+[param] token_timeout = 10
+─── Step [7] line 7 ─────────────────────
+/agent keep_process Job D_skipped: The run ended with exit code 0. Can its MAP 0.412 be compared with a run where all 40 tasks were scored?
+[keep_process]  Read-only: reads a long run's log (keep's facts, /drain, /tail, /grep, /readln) and answers with line numbers.
+[keep_process] tools: keep_list, keep_status, drain, tail, grep, readln
+[keep_process] max_turns: 12  auto_exec: True
+[keep_process] task: Job D_skipped: The run ended with exit code 0. Can its MAP 0.412 be compared with a run where all 40 tasks were scored?
+
+
+[keep_process] ── turn 1/12 ────────────────────  ctx 559/8192 (6%)
+─── AI ──────────────────────────────────
+/keep_status D_skipped
+
+[keep_process] no ACTION and no plan steps remaining — done
+  Add to main context? [s]ummary / [a]ll / [n]one: s  (script -y)
+[keep_process] last reply added to context
+script complete

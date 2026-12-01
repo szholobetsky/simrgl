@@ -1,0 +1,16 @@
+# panteon.local (a .local name: resolved on the Harbor side, the container gets the IP).
+job_name: calc-panteon-qwen
+jobs_dir: jobs_out
+n_attempts: 5
+n_concurrent_trials: 1
+tasks:
+  - path: calc
+agents:
+  - import_path: bcoder_agent:Bcoder
+    model_name: qwen3.5:2b
+    kwargs:
+      host: http://panteon.local:11434
+      params: num_predict=3000,think=false,timeout=900
+      before: /read calc.py;/run python calc.py
+      after: /run python calc.py
+      source: /mnt/c/Projects/1bcoder

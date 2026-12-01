@@ -1,0 +1,12 @@
+{
+ "1.1.1": [
+  "server/add_stock.py",
+  "templates/inventory.html"
+ ],
+ "1.1.2": [
+  "templates/add_stock.html"
+ ],
+ "1.1.3": [
+  "templates/inventory.html"
+ ]
+}

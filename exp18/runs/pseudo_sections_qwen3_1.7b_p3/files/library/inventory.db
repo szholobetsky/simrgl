@@ -1,0 +1,18 @@
+## spec 1.1.1
+The SQLite database storing inventory items. It contains the INVENTORY table with columns: id, name, quantity, unit, low_threshold.
+
+CONSTANTS:
+- INVENTORY_TABLE: str
+- ITEM_ID: str
+- QUANTITY: int
+- UNIT: str
+- LOW_THRESHOLD: int
+
+FUNCTIONS:
+- create_inventory_table() -> None
+  1. Create INVENTORY table if not exists.
+  2. Set default values for columns (e.g., low_threshold = 1).
+
+CALLS:
+- library/sqlite3: connect()
+- library/sqlite3: execute('CREATE TABLE IF NOT EXISTS INVENTORY (id INTEGER PRIMARY KEY, name TEXT, quantity INTEGER, unit TEXT, low_threshold INTEGER)')

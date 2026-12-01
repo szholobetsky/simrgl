@@ -1,0 +1,193 @@
+{
+ "task": "add a new lint rule that reports identifiers longer than 8 characters",
+ "model": "tev1:4b",
+ "candidates": 98,
+ "kept": [
+  {
+   "path": "src/sqlfluff/core/rules/base.py",
+   "defines": [
+    "should",
+    "RuleGhost",
+    "rules_logger",
+    "linter_logger",
+    "RuleLoggingAdapter",
+    "process",
+    "LintResult",
+    "__init__",
+    "__repr__",
+    "to_linting_error",
+    "EvalResultType",
+    "RuleMetaclass"
+   ],
+   "head": "\"\"\"Implements the base rule class. Rules crawl through the trees returned by the parser and evaluate particular rules. The intent is that it should be possible for the rules to be expressed as simply as possible, with as much of the complexity abstracted away. The evaluation function should take eno…",
+   "found_by": [
+    "simargl #3",
+    "magura #4"
+   ],
+   "relevance": 0.909,
+   "role": "copy_from"
+  },
+  {
+   "path": "src/sqlfluff/core/rules/__init__.py",
+   "defines": [
+    "_load_standard_rules",
+    "standard",
+    "get_ruleset",
+    "__all__"
+   ],
+   "head": "\"\"\"Configuration and examples for individual rules.\"\"\" BaseRule, EvalResultType, LintResult, RuleGhost, RulePack,",
+   "found_by": [
+    "the package of src/sqlfluff/core/rules/config_info.py"
+   ],
+   "relevance": 0.789,
+   "role": "register"
+  },
+  {
+   "path": "src/sqlfluff/core/linter/linter.py",
+   "defines": [
+    "RuleTimingsType",
+    "linter_logger",
+    "Linter",
+    "__init__",
+    "get_rulepack",
+    "rule_tuples",
+    "load_raw_file_and_config",
+    "_normalise_newlines",
+    "_lex_templated_file",
+    "_parse_tokens",
+    "assert",
+    "remove_templated_errors"
+   ],
+   "head": "\"\"\"Defines the linter class.\"\"\" SQLBaseError, SQLFluffSkipFile, SQLLexError, SQLLintError, SQLParseError,",
+   "found_by": [
+    "svitovyd #1",
+    "magura #2"
+   ],
+   "relevance": 0.735,
+   "role": "change"
+  },
+  {
+   "path": "src/sqlfluff/core/linter/linted_file.py",
+   "defines": [
+    "checking",
+    "linter_logger",
+    "TMP_PRS_ERROR_TYPES",
+    "each",
+    "__repr__",
+    "get_rule_timing_dict",
+    "LintedFile",
+    "check_tuples",
+    "raises",
+    "deduplicate_in_source_space",
+    "get_violations",
+    "num_violations"
+   ],
+   "head": "\"\"\"Defines the LintedFile class. This holds linting results for a single file, and also contains all of the routines to apply fixes to that file post linting. \"\"\" CheckTuple,",
+   "found_by": [
+    "beside src/sqlfluff/core/linter/linter.py"
+   ],
+   "relevance": 0.649,
+   "role": "copy_from"
+  },
+  {
+   "path": "src/sqlfluff/core/rules/config_info.py",
+   "defines": [
+    "ConfigInfo",
+    "definition",
+    "STANDARD_CONFIG_INFO_DICT",
+    "get_config_info"
+   ],
+   "head": "\"\"\"Documenting and validating rule configuration. Provide a mapping with default configuration options, which are common to multiple rules with information on valid inputs and definitions. This mapping is used to validate rule config inputs, as well as document rule configuration. It is assumed that…",
+   "found_by": [
+    "simargl #2",
+    "gamayun #10"
+   ],
+   "relevance": 0.619,
+   "role": "config"
+  },
+  {
+   "path": "src/sqlfluff/core/rules/fix.py",
+   "defines": [
+    "rules_logger",
+    "LintFix",
+    "__init__",
+    "is_just_source_edit",
+    "__repr__",
+    "to_dict",
+    "__eq__",
+    "annotation",
+    "check",
+    "delete",
+    "replace",
+    "create_before"
+   ],
+   "head": "\"\"\"Defines the LintFix class, returned by rules when recommending a fix.\"\"\" rules_logger = logging.getLogger(\"sqlfluff.rules\") class LintFix: \"\"\"A class to hold a potential fix to a linting violation. Args: edit_type (:obj:`str`): One of `create_before`, `create_after`,",
+   "found_by": [
+    "beside src/sqlfluff/core/rules/config_info.py"
+   ],
+   "relevance": 0.612,
+   "role": "copy_from"
+  },
+  {
+   "path": "src/sqlfluff/core/rules/context.py",
+   "defines": [
+    "siblings_pre",
+    "siblings_post"
+   ],
+   "head": "\"\"\"Define RuleContext class.\"\"\" @dataclass class RuleContext: \"\"\"Class for holding the context passed to rule eval functions.\"\"\" # These don't change within a file. dialect: Dialect",
+   "found_by": [
+    "beside src/sqlfluff/core/rules/config_info.py"
+   ],
+   "relevance": 0.588,
+   "role": "copy_from"
+  },
+  {
+   "path": "src/sqlfluff/core/default_config.cfg",
+   "defines": [
+    "recursion_limit",
+    "calls",
+    "max_parse_depth",
+    "max_parse_nodes",
+    "verbose",
+    "nocolor",
+    "dialect",
+    "templater",
+    "rules",
+    "exclude_rules",
+    "output_line_length",
+    "runaway_limit"
+   ],
+   "head": "[sqlfluff] # Set the Python recursion limit for parsing deeply nested SQL. If not set, Python's default is used. recursion_limit = None # Maximum parse depth (grammar + bracket nesting). Prevents DoS from deeply nested SQL. Set to 0 or empty to disable. Default 600 (headroom for normal nested functi…",
+   "found_by": [
+    "simargl #1",
+    "gamayun #9",
+    "svitovyd #10"
+   ],
+   "relevance": 0.573,
+   "role": "config"
+  },
+  {
+   "path": "test/core/linter/linter_test.py",
+   "defines": [
+    "DummyLintError",
+    "__init__",
+    "DuplicateViolationTemplater",
+    "duplicate_violation_test",
+    "process_with_variants",
+    "normalise_paths",
+    "test__linter__skip_large_bytes",
+    "directly",
+    "test__linter__lint_string_vs_file",
+    "test__linter__large_file_skip_byte_limit__setting",
+    "test__linter__get_violations_filter_rules",
+    "test__linter__linting_result__sum_dicts"
+   ],
+   "head": "\"\"\"Tests for the Linter class and LintingResult class.\"\"\" SQLBaseError, SQLFluffSkipFile, SQLLexError, SQLLintError, SQLParseError,",
+   "found_by": [
+    "magura #3"
+   ],
+   "relevance": 0.521,
+   "role": "tests"
+  }
+ ]
+}

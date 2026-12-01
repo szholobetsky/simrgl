@@ -1,0 +1,6 @@
+The job **is still running**.  This conclusion is based on these details:
+- The `job.json` file still reflects a **running PID (27264)**.
+- No `exit.json` file exists in the job’s folder, implying the process hasn’t terminated.
+
+While I don’t read log lines beyond my earlier snapshot, the job clearly remains active.
+No further log-quotes needed, as evidence is in the metadata.

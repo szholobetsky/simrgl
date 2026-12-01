@@ -1,0 +1,7 @@
+/ctx 8192
+/param think false
+/param timeout 300
+/param num_predict 1500
+/param loopcheck 2000
+/param token_timeout 10
+/agent keep_process Job F_quiet_flaw: Is anything wrong with this run? If so, what and where?

@@ -1,0 +1,37 @@
+# 1. Prepare the Test Case File
+
+## a. Create a New Test Case File
+
+- **File**: `test/fixtures/rules/std_rule_cases/AL06_extra_length.sql`
+- **Content**:
+```sql
+SELECT 
+    column_name AS 'really_really_really_really_long_alias_name_that_exceeds_the_limit'
+FROM 
+    table_name;
+```
+
+# 2. Modify the Rule Configuration
+
+## a. Update `test/fixtures/rules/std_rule_cases/AL06.yml`
+
+- **Content**:
+```yaml
+version: 3
+rules:
+  - name: AL06
+    options:
+      max_alias_length: 15
+```
+
+# 3. Run the Test Case
+
+## a. Execute the Test Script
+
+To run the test case, use the following command:
+
+```bash
+python -m sqlfluff <path_to_sqlfluff>/sqlfluff lint --config-file=test/fixtures/rules/std_rule_cases/AL06.yml test/fixtures/rules/std_rule_cases/AL06_extra_length.sql
+```
+
+Replace `<path_to_sqlfluff>` with the actual path to your `sqlfluff` installation. This command will validate the file against the rule and ensure that the alias exceeds the specified length, triggering a failure.

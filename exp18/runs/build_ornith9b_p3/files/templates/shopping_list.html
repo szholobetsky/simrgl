@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h2>Shopping List</h2>
+<div class="items">
+    {% if items %}
+    <ul>
+        {% for item in items %}
+        <li>
+            <span>{{ item[1] }} ({{ item[2] }} {{ item[3] }})</span>
+            <a href="{{ url_for('inventory') }}">Update</a>
+        </li>
+        {% endfor %}
+    </ul>
+    {% else %}
+    <p>No items in low stock.</p>
+    {% endif %}
+</div>
+{% endblock %}

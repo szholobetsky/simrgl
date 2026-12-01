@@ -1,0 +1,40 @@
+# 1. Ensure project structure is understood.
+- /tree
+
+# 2. Identify the relevant files for the new test case.
+- /search_code AL06 sqlfluff rules aliasing max_alias_length
+
+# 3. Find the location of the existing test cases for AL06.
+- /find_file AL06.yml
+
+# 4. Read the content of the existing test cases to understand the structure.
+- /read test/fixtures/rules/std_rule_cases/AL06.yml
+
+# 5. Create a new YAML file with a unique name for the new test case in the same directory.
+- /find_file AL06_test.yml
+
+# 6. Add a new test case that checks an alias longer than 15 characters.
+```
+new_test_case:
+  description: "AL06 should fail if alias length is greater than 15"
+  rule_code: "AL06"
+  source: |
+    SELECT column_name FROM table_name AS long_alias_name_this_is_too_long
+  expected_output:
+    - code: E901
+      colno: 34
+      end_colno: 70
+      err_pos: 28
+      line_no: 1
+      message: "Alias 'long_alias_name_this_is_too_long' exceeds maximum allowed length of 15 characters"
+```
+
+# 7. Run the test case to ensure it passes.
+- /grep AL06_test.yml
+
+# Approach:
+1. Understand the project structure.
+2. Find the relevant files and existing test cases for AL06.
+3. Create a new YAML file with a unique name.
+4. Add a new test case that checks an alias longer than 15 characters.
+5. Run the test to verify the new case works as expected.

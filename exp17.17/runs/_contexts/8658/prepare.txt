@@ -1,0 +1,8 @@
+/ctx 16384
+/param think false
+/param run_timeout 300
+/param timeout 900
+/var set boyan_words=
+/run magura triangulate "SQLite lets an INSERT handle several different conflicts one after another, but the checker stops at the second one." --format paths --top-n 5 --singles 0
+/smartread $ 400 -- SQLite lets an INSERT handle several different conflicts one after another, but the checker stops at the second one.
+/ctx save exp17_17_8658

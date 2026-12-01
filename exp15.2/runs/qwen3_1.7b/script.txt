@@ -1,0 +1,13 @@
+/ctx 8192
+/param num_ctx 8192
+/param think false
+/param num_predict 2000
+/tree . -d 1 ctx
+What is this program and what does it do? Answer in 3-5 sentences.
+/save C:/Projects/simrgl/exp15.1/runs_chat/qwen3_1.7b/answer_program.md
+/read src/sqlfluff/rules/aliasing/AL06.py
+/read src/sqlfluff/rules/aliasing/__init__.py
+/read src/sqlfluff/core/default_config.cfg 423-441
+/read test/fixtures/rules/std_rule_cases/AL06.yml
+Using these files as an example: how do I add a new rule to this project that reports identifiers (the names of tables, columns, aliases and functions written in the SQL) longer than 8 characters? Write the code of the new rule file, say in which file and how to register it, what to add to the configuration, and give a test case.
+/save C:/Projects/simrgl/exp15.1/runs_chat/qwen3_1.7b/answer_rule.md

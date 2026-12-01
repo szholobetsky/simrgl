@@ -1,0 +1,2 @@
+The job must create the gold file `gold/SQLFLUFF-4057.json` before restarting. Restart should begin from task `SQLFLUFF-4057`. Supporting log line:  
+**Line 12**: `FileNotFoundError: [Errno 2] No such file or directory: 'gold/SQLFLUFF-4057.json'`.

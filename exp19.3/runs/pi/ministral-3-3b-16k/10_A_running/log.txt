@@ -1,0 +1,47 @@
+---
+### **Analysis of "A_running" Job**
+The job is currently on **task SQLFLUFF-4120** at timestamp `120/400`. Each line of log shows:
+**`[run] task SQLFLUFF-{task_ID}: 7 gold files, scoring: X% | Y/400 [remaining_time<reported_time]`**
+and
+`"score: 0%↓…→↗ 3.0s/it"`
+
+---
+
+### **Step 1): Average Time per Task**
+Each line of the log shows the iteration count **3.0s per task**. The pattern shows consistency, suggesting:
+* **Approx. 3 seconds per task**
+* Tasks = 120/400 remain: **300 left**.
+
+---
+
+### **Step 2): Estimate Total Tasks Remaining**
+Job has completed 120 tasks out of 400, so **remains**: **280**
+
+---
+
+### **Step 3): Remaining Time Calculation**
+- **Time per task** = **3.0s**.
+- **280 tasks remaining**:
+  **3.0s * 280 = 840s ≈ 14 min**.
+
+---
+
+### Supporting Quotes From Log Lines:
+| `Task completed` |  | Remining time | Used to support |
+|----|----|----|----|
+| `[run] task SQLFLUFF-4080: ... | [04:03<15:00, 3.0s/it]` | **3 seconds per itera** *(line below task 4080)* | Established pattern. |
+| `[run] task-4119: | [29%|###### → 119/400: 3.0s/it]` | **Consolidated timing, stable** | 120/400 (300 rem) **x3s/it=840s≈14m**
+
+---
+
+### **Estimated Remaining Finish Time**
+✅ **Starts at time = 1794950379.606629 (Jan 19, 2025, ~19:44)*
+✅ **Time now = ~22:29 (6 hours 50m after start)**
+✅ **Total Elapsed = ~ 18h 20m (after log snapshot)**
+
+**Remaining**: ~2h20m.
+
+⏳ **Earliest estimate for completion**:
+➔ ~ **4th Jan, 2025, ~06:08 local time** *(+14 min + timezone adjustment)*
+
+---

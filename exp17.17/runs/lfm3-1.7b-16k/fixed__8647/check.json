@@ -1,0 +1,27 @@
+{
+ "model": "lfm3:1.7b-16k",
+ "host": "http://192.168.0.229:11434",
+ "arm": "fixed",
+ "task": "8647",
+ "gold": [
+  "src/sqlfluff/rules/layout/LT09.py",
+  "test/fixtures/rules/std_rule_cases/LT09.yml"
+ ],
+ "status": "done",
+ "seconds": 11,
+ "top5": [
+  "test/fixtures/rules/std_rule_cases/LT05.yml",
+  "src/sqlfluff/utils/reflow/reindent.py",
+  "test/fixtures/rules/std_rule_cases/LT02-indent.yml",
+  "src/sqlfluff/utils/reflow/sequence.py",
+  "src/sqlfluff/core/default_config.cfg"
+ ],
+ "gold_in_top5": [],
+ "first_named": "src/sqlfluff/utils/reflow/reindent.py",
+ "first_is_gold": false,
+ "gold_named": [],
+ "changed_by_agent": [
+  "?? .1bcoder/exp17_17-answer.md"
+ ],
+ "answer": "The file where this logic resides is **`src/sqlfluff/utils/reflow/reindent.py`**.\n\n**Explanation:**\n\nIn `reindent.py`, there is a function `_revise_comment_lines` (around line 761) that handles pushing selected columns into comments when a query starts with `SELECT DISTINCT` or `TOP` followed by a comment. It iterates over `comment_line_buffer` and moves the selected column (`comment_seg`) out of the comment region onto its own line before the comment, effectively breaking the query structure. The bug described occurs because the automatic correction pushes the selected column into the comment area, corrupting the query syntax. To fix this, the logic needs to prevent moving the selected column into the comment; specifically, the condition that decides whether to revise comment lines must check whether the current line being processed actually begins with the selected column (or is part of the `DISTINCT`/`TOP` clause). Alternatively, the call site at line 1865+ passes `ignore_comment_lines` incorrectly so that the revision step treats comment lines containing the selected column as needing adjustment. Changing the condition inside `_revise_comment_lines` — such as adding a guard like `if not line.startswith(selected_column)` or checking `comment_line_idx` against the position of the SELECT keyword — would stop the unwanted push of the column into the comment.\n\nLet me know if you need more detail on the specific code sections."
+}

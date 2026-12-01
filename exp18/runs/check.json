@@ -1,0 +1,36 @@
+[
+ {
+  "variant": "build_ornith9b_p3_s112",
+  "files": [
+   "_build.json",
+   "app.py",
+   "templates\\add_stock.html",
+   "templates\\base.html",
+   "templates\\hello.html",
+   "templates\\inventory.html",
+   "templates\\shopping_list.html",
+   "templates\\use_stock.html"
+  ],
+  "parse": {
+   "app.py": "ok"
+  },
+  "smoke": {
+   "import": "ok",
+   "routes": [
+    "GET /",
+    "GET /inventory",
+    "GET /shopping_list",
+    "GET,POST /add_stock",
+    "GET,POST /use_stock"
+   ],
+   "post": [
+    "/add_stock form 200",
+    "/add_stock json 200",
+    "/use_stock form 200",
+    "/use_stock json 200"
+   ],
+   "rows": 0
+  },
+  "tests": null
+ }
+]

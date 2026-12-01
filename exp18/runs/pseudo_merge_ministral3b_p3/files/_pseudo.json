@@ -1,0 +1,16 @@
+{
+ "1.1.1": [
+  "inventories/routes/add_stock.py",
+  "inventories/static/styles/styles.css",
+  "inventories/templates/add_stock_form.html",
+  "inventory.db"
+ ],
+ "1.1.2": [
+  "inventories/templates/add_stock_form.html"
+ ],
+ "1.1.3": [
+  "routes/add_stock.py",
+  "static/styles/styles.css",
+  "templates/shopping_list.html"
+ ]
+}

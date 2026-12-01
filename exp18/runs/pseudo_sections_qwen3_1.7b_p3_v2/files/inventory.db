@@ -1,0 +1,3 @@
+## spec 1.1.1
+What this file is for, in one line.
+This file contains the SQLite database for storing inventory items with columns: id, name, quantity, unit, low_threshold.

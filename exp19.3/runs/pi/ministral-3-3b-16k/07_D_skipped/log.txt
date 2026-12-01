@@ -1,0 +1,15 @@
+**Answer:** No, not every task got a score in this job. 
+
+The log indicates that **task 17** failed due to a **KeyError: 'AL06.yml'** when the scorer tried to fetch a config file. This caused it to be skipped:
+
+> ```
+> task 17/40 skipped
+> ```
+>
+> Additionally, earlier around line 66, another error occurred before task 17:
+> ```
+> Traceback (most recent call last):
+>   File "run.py", line 88, in score
+> KeyError: 'AL06.yml'
+> ...
+> ```

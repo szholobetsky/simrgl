@@ -1,0 +1,34 @@
+{
+ "model": "qwen3:1.7b-16k",
+ "host": "http://192.168.0.229:11434",
+ "arm": "fixed",
+ "task": "8513",
+ "gold": [
+  "src/sqlfluff/dialects/dialect_databricks.py",
+  "test/dialects/databricks_test.py",
+  "test/fixtures/dialects/databricks/create_view.sql",
+  "test/fixtures/dialects/databricks/create_view.yml"
+ ],
+ "status": "done",
+ "seconds": 10,
+ "top5": [
+  "src/sqlfluff/dialects/dialect_sparksql.py",
+  "src/sqlfluff/dialects/dialect_databricks.py",
+  "test/fixtures/dialects/databricks/create_materialized_view.sql",
+  "test/fixtures/dialects/sparksql/databricks_dlt_create_view.sql",
+  "test/fixtures/dialects/databricks/create_materialized_view.yml"
+ ],
+ "gold_in_top5": [
+  "src/sqlfluff/dialects/dialect_databricks.py"
+ ],
+ "first_named": "src/sqlfluff/dialects/dialect_databricks.py",
+ "first_is_gold": true,
+ "gold_named": [
+  "src/sqlfluff/dialects/dialect_databricks.py",
+  "dialect_databricks.py"
+ ],
+ "changed_by_agent": [
+  "?? .1bcoder/exp17_17-answer.md"
+ ],
+ "answer": "The logic this task is about is located in **`src/sqlfluff/dialects/dialect_databricks.py`**.\n\n### Explanation:\n\nThis file defines the rules for parsing and handling SQL statements in the Databricks dialect. Specifically, it handles the creation of **pipeline views** marked with `LIVE` or `STREAMING LIVE` keywords, which are used in Databricks for managing live data pipelines. \n\n### What would need to change:\n\nFor the task to work on Databricks, the logic in `dialect_databricks.py` would need to be updated to **support the `LIVE` and `STREAMING LIVE` keywords** in pipeline views, just as plain Spark accepts them. The current implementation may not recognize these keywords, leading to the error reported in the task. The change would involve adding the keywords to the list of allowed clauses in the Databricks dialect."
+}

@@ -1,0 +1,34 @@
+script: 8 line(s) — auto-applying all
+─── Step [1] line 1 ─────────────────────
+/ctx 16384
+[ctx set to 16384 tokens]
+─── Step [2] line 2 ─────────────────────
+/param think false
+[param] think = False
+─── Step [3] line 3 ─────────────────────
+/param run_timeout 300
+[param] run_timeout = 300
+─── Step [4] line 4 ─────────────────────
+/param timeout 900
+[param] timeout = 900s
+─── Step [5] line 5 ─────────────────────
+/var set boyan_words=
+[var] boyan_words = 
+─── Step [6] line 6 ─────────────────────
+/run magura triangulate "DuckDB lets me put a calculation or a small subquery on the right side of SET VARIABLE, but the tool says my query is broken." --format paths --top-n 5 --singles 0
+$ magura triangulate "DuckDB lets me put a calculation or a small subquery on the right side of SET VARIABLE, but the tool says my query is broken." --format paths --top-n 5 --singles 0
+src/sqlfluff/dialects/dialect_duckdb.py
+src/sqlfluff/dialects/dialect_sparksql.py
+src/sqlfluff/dialects/dialect_bigquery.py
+src/sqlfluff/dialects/dialect_ansi.py
+src/sqlfluff/rules/structure/ST05.py
+
+exit code 0 — injected into context
+─── Step [7] line 7 ─────────────────────
+/smartread $ 400 -- DuckDB lets me put a calculation or a small subquery on the right side of SET VARIABLE, but the tool says my query is broken.
+context: injected smartread: 5 file(s), ~400 tokens each, votes (~2586 tokens)
+─── Step [8] line 8 ─────────────────────
+/ctx save exp17_17_8659
+[context saved to C:\Users\stasz\AppData\Local\Temp\exp17_16\sqlfluff\.1bcoder\ctx\exp17_17_8659.txt (2 messages)]
+[recipe saved to C:\Users\stasz\AppData\Local\Temp\exp17_16\sqlfluff\.1bcoder\ctx\exp17_17_8659.script.txt]
+script complete

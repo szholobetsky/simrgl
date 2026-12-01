@@ -1,0 +1,59 @@
+[bench] pi provider gpu model granite4.1:3b
+
+===== task 1: fix the indentation error in calc.py
+The indentation error in **calc.py** has been fixed. The file now has proper consistent indentation for the `divide` function and the surrounding `if __name__ == "__main__":` block.
+
+===== task 2: fix the ZeroDivisionError in calc.py: divide(a, b) must return None when b is 0
+The ZeroDivisionError has been fixed by ensuring that when `b` is 0 the `divide` function returns **None** instead of attempting the division:
+
+```python
+def divide(a, b):
+    if b == 0:
+        return None          # <-- fixed line
+    else:
+        return a / b
+```
+
+Now the program will safely handle division by zero without raising an exception.
+
+===== task 3: add the other arithmetic functions to calc.py: add(a, b), sub(a, b), mult(a, b)
+The other arithmetic functions have been added to **calc.py** along with the existing `divide` function. The file now includes:
+
+```python
+def divide(a, b):
+    if b == 0:
+        return None
+    else:
+        return a / b
+
+def add(a, b):
+    return a + b
+
+def sub(a, b):
+    return a - b
+
+def mult(a, b):
+    return a * b
+
+if __name__ == "__main__":
+    print(divide(10, 2))
+    print(divide(5, 0))
+    print(add(3, 4))
+    print(sub(10, 3))
+    print(mult(4, 5))
+```
+
+All functions are properly indented and the main block demonstrates usage of each operation.
+
+===== task 4: create expr.py: import add, sub, mult from calc and print sub(mult(b, b), mult(4, mult(a, c))) for a = 1, b = 5, c = 6
+expr.py has been created with the requested import and computation. The file now contains:
+
+```python
+import add, sub, mult
+
+a, b, c = 1, 5, 6
+result = sub(mult(b, b), mult(4, mult(a, c)))
+print(result)
+```
+
+You can run `python expr.py` to see the result.

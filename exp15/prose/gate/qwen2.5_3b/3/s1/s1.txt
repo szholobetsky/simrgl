@@ -1,0 +1,8 @@
+/ctx 8192
+/param num_ctx 8192
+/param think false
+/param num_predict 3000
+/proc gate on action-required-dev
+Write a short story (8-10 sentences) about a cat who ate a piece of a meteorite and became a catorite.
+/save story_raw.md
+/agent writer save this story to the file story.md

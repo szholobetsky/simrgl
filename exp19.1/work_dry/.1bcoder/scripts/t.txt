@@ -1,0 +1,5 @@
+/readln .1bcoder/keep/D_skipped/log.txt 19-24
+/grep -i skipped .1bcoder/keep/D_skipped/log.txt
+/tail .1bcoder/keep/D_skipped/log.txt 3
+/drain D_skipped
+/flow keep list

@@ -1,0 +1,125 @@
+script: 12 line(s) — auto-applying all
+─── Step [1] line 1 ─────────────────────
+/ctx 16384
+[ctx set to 16384 tokens]
+─── Step [2] line 2 ─────────────────────
+/param think false
+[param] think = False
+─── Step [3] line 3 ─────────────────────
+/param run_timeout 300
+[param] run_timeout = 300
+─── Step [4] line 4 ─────────────────────
+/param timeout 900
+[param] timeout = 900s
+─── Step [5] line 5 ─────────────────────
+/var set boyan_words=
+[var] boyan_words = 
+─── Step [6] line 6 ─────────────────────
+/ctx load .1bcoder/ctx/exp17_17_8617.txt
+[loaded 2 messages from .1bcoder/ctx/exp17_17_8617.txt]
+─── Step [7] line 7 ─────────────────────
+Task: When a long comment at the end of a line contains template tags, the fix that moves the comment destroys the file.
+
+The files above were found for this task. In which file is the logic this task is about? Name that file first (its path as shown), then explain in 3-5 sentences how that logic works and what would have to change for the task.
+─── AI ──────────────────────────────────
+The file containing the relevant logic is:
+
+**`src/sqlfluff/utils/reflow/reindent.py`**
+
+Let me look at the specific function `_fix_long_line_with_comment` mentioned in the grep results. From the snippet I saw earlier (around line 2240):
+
+```python
+def _fix_long_line_with_comment(...):
+```
+
+This function handles fixing long lines that contain trailing comments. The issue described — "When a long comment at the end of a line contains template tags, the fix that moves the comment destroys the file" — relates to how the code decides whether to move a trailing comment. Let me find the exact logic.
+
+From the grep output, there's a section starting around line 2240:
+
+```python
+def _fix_long_line_with_comment(...)
+```
+
+and later references like:
+
+```python
+test_long_jinja_comment:
+  fail_str: ...
+  ...
+test_fail_templated_comment_line:
+  # config when this query contains no comment clauses.
+```
+
+Also, in `sequence.py`, there's mention of `comment_line_buffer` handling templated comments (`{# comment #}`).
+
+Looking more closely at the grep output near line 2351+:
+
+```python
+def _fix_long_line_with_comment(
+```
+
+And further down:
+
+```python
+test_long_jinja_comment:
+  fail_str: ...
+```
+
+There's also a check for `template_seg.block_type == "block_end"` and `comment_line_buffer`.
+
+The key part seems to be around line 720:
+
+```python
+elif template_seg.block_type == "block_end":
+```
+
+from the grep output:
+
+```
+720|             elif template_seg.block_type == "block_end":
+```
+
+So let me focus on the relevant logic. The bug is likely in `_fix_long_line_with_comment` where it tries to move trailing comments. When a comment contains Jinja template tags (like `{# ... #}`), the comment spans multiple lines and the template expansion might cause issues. 
+
+Specifically, looking at the test cases:
+- `test_long_jinja_comment` (line 172): expects failure because of a long jinja comment.
+- `test_fail_templated_comment_line` (line 376): explicitly tests "config when this query contains no comment clauses" and mentions "Ignore long line in block comment".
+
+The fix should ensure that when moving a comment line, we preserve the template tags inside the comment. The problem occurs because the code treats the entire comment as plain text and splits it into separate lines, potentially breaking the template syntax.
+
+Let me identify the exact location. Looking at the grep output again:
+
+Line 2240: `def _fix_long_line_with_comment(`
+
+Lines 2370-ish: `test_long_jinja_comment`
+
+The critical logic appears to be in `_fix_long_line_with_comment` where it processes `comment_line_buffer` and extracts lines. There's a condition checking `len({lines[idx].initial_indent_balance for idx in group_lines}) == 1:` etc.
+
+Given the context, the most relevant file is **`src/sqlfluff/utils/reflow/reindent.py`** since it contains `_fix_long_line_with_comment` and related functions dealing with long lines, comments, and template blocks.
+
+Now, explaining how the logic works and what needs to change:
+
+In `reindent.py`, the function `_fix_long_line_with_comment` iterates through lines that form a comment block (tracked via `comment_line_buffer`). For each candidate line, it checks whether the line starts and ends at the same indent level (via `initial_indent_balance`) to decide if the comment can be moved up. The function also looks at `template_seg.block_type` to determine if the comment is a block-level template tag (like `{# comment #}`) and uses `comment_line_buffer` to collect lines belonging to the templated comment. The bug arises when a comment contains template tags spanning multiple lines; moving the whole comment block could shift the template tags out of their intended position, destroying the file. The fix would need to ensure that when extracting or moving a comment line, the internal template tags are preserved intact (e.g., by not splitting them across lines during the move operation). One change would be to avoid treating multi-line template comments as simple line groups unless they're truly indented consistently, or to add special handling so that template tags inside comments remain attached to their original positions after the move.
+
+Let me provide the answer:
+
+**File:** `src/sqlfluff/utils/reflow/reindent.py`
+
+**Explanation:**
+The function `_fix_long_line_with_comment` in `reindent.py` detects trailing comments on a line and attempts to move them to the beginning of the line if doing so keeps the line under the configured maximum length. It collects consecutive lines forming a comment block into `comment_line_buffer` and checks whether those lines share the same initial indent balance (so the whole block can be treated as one unit). Additionally, it inspects `template_seg.block_type` to distinguish regular comments from template-tagged ones (e.g., `{# comment #}`). For template comments, it tracks individual lines in `comment_line_buffer` and ensures the template tags stay together. The bug manifests when a comment contains Jinja template tags spread across multiple lines; moving the entire comment block shifts the template tags away from their intended nesting, effectively deleting or corrupting the markup. To fix, we'd need to modify `_fix_long_line_with_comment` so that when processing a templated comment, the extracted lines retain their internal template tags unchanged—either by preserving the raw text of the comment before splitting, or by adding a guard that prevents moving lines that contain unbalanced template tags. Specifically, the change would involve adjusting the logic around line 720 (`elif template_seg.block_type == "block_end":`) and the surrounding `comment_line_buffer` handling to keep template tags intact while moving the comment.
+
+I'll now write the final answer.
+
+**File:** `src/sqlfluff/utils/reflow/reindent.py`
+
+**How the logic works:**
+
+In `reindent.py`, the function `_fix_long_line_with_comment` finds a line that is too long due to its content, and if it ends with a trailing comment, it tries to move that comment to the front of the line (or to a preceding blank line) to shorten the main line. It builds a `comment_line_buffer` holding the indices of consecutive lines that form a comment block. Before moving them, it checks whether all those lines share the same `initial_indent_balance` (meaning the whole block sits at one indent level and can be shifted together). It also examines `template_seg.block_type` to distinguish ordinary comments from template-tagged ones such as `{# comment #}`. For template comments, it tracks individual lines in `comment_line_buffer` and preserves the template tags inside the comment. The function then emits a `SourceFix` that reorders these lines.
+
+**What would have to change for the task:**
+
+The bug occurs when a comment contains Jinja template tags spread across multiple lines. Moving the entire comment block shifts those template tags out of their intended nesting, corrupting the file. The fix requires modifying `_fix_long_line_with_comment` (around line 2240 in `reindent.py`) so that when `template_seg.block_type == "block_end"` (as seen at line 720), the extraction of `comment_line_buffer` and the subsequent line-moving logic **preserve the raw template tags inside the comment**. This means either keeping the comment text untouched when slicing lines, or adding a guard that refuses to split/template-move lines that contain unbalanced template tags. Essentially, the `comment_line_buffer` handling must treat the template-tagged comment as a single atomic unit rather than allowing per-line movement that would tear apart the template syntax.
+─── Step [8] line 12 ────────────────────
+/save .1bcoder/exp17_17-answer.md
+saved → .1bcoder/exp17_17-answer.md
+script complete

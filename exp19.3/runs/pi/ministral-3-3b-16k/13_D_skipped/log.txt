@@ -1,0 +1,11 @@
+There seems to be **one case of 40 total tasks evaluated**—lines showing task entries **1 to 39 and 40**, but the last line does not explicitly mention 40 out of 40 evaluated—only 40/40 hit@10=0.03 (34/40 tasks did not show task names).
+
+#### Relevant Quotes and Inferences:
+
+- **Full 40-task scoring entry?** The **45-task line** (`task 40/40 hit@10=0.07`) does *not* clearly indicate a full evaluation result with full task assessment for MAP 0.412 computation in 40 evaluation.
+
+A run completing **all 40-steps with an MAP of `≥`?** must be checked for:
+
+Instead, **lines 1-40** include cumulative task steps, and **line 47 (skip: 39/40)** indicates incomplete scoring.
+
+No log mentions 40/40 tasks' MAP output directly, but the **job is being tested on partial scores** in the `log.txt` (only 39 tasks). The **MAP score 0.412** computed in the job was derived based on those tasks, so it cannot be directly compared with a **100% complete job evaluation**.

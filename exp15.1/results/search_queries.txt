@@ -1,0 +1,119 @@
+== whole task: add a new lint rule to sqlfluff that reports identifiers (column, tabl…
+   -- triangulate
+      —  near rule (alias length)   src/sqlfluff/rules/aliasing/AL06.py
+      —  registration of a group    src/sqlfluff/rules/aliasing/__init__.py
+    #11  config default             src/sqlfluff/core/default_config.cfg
+      —  config description         src/sqlfluff/core/rules/config_info.py
+     #8  BaseRule                   src/sqlfluff/core/rules/base.py
+      —  near rule (identifiers)    src/sqlfluff/rules/references/RF05.py
+   -- magura
+      —  near rule (alias length)   src/sqlfluff/rules/aliasing/AL06.py
+     #9  registration of a group    src/sqlfluff/rules/aliasing/__init__.py
+      —  config default             src/sqlfluff/core/default_config.cfg
+      —  config description         src/sqlfluff/core/rules/config_info.py
+      —  BaseRule                   src/sqlfluff/core/rules/base.py
+    #13  near rule (identifiers)    src/sqlfluff/rules/references/RF05.py
+   needed files in the top 10: triangulate 1, magura 1, both lists together 2 of 6 (19 files to look at)
+
+== first sentence: add a new lint rule to sqlfluff that reports identifiers (column, tabl…
+   -- triangulate
+      —  near rule (alias length)   src/sqlfluff/rules/aliasing/AL06.py
+      —  registration of a group    src/sqlfluff/rules/aliasing/__init__.py
+     #8  config default             src/sqlfluff/core/default_config.cfg
+      —  config description         src/sqlfluff/core/rules/config_info.py
+     #7  BaseRule                   src/sqlfluff/core/rules/base.py
+      —  near rule (identifiers)    src/sqlfluff/rules/references/RF05.py
+   -- magura
+      —  near rule (alias length)   src/sqlfluff/rules/aliasing/AL06.py
+     #6  registration of a group    src/sqlfluff/rules/aliasing/__init__.py
+      —  config default             src/sqlfluff/core/default_config.cfg
+      —  config description         src/sqlfluff/core/rules/config_info.py
+      —  BaseRule                   src/sqlfluff/core/rules/base.py
+     #8  near rule (identifiers)    src/sqlfluff/rules/references/RF05.py
+   needed files in the top 10: triangulate 2, magura 2, both lists together 4 of 6 (19 files to look at)
+
+== granite4.1:3b title: Add lint rule for long identifiers in SQLFluff
+   -- triangulate
+      —  near rule (alias length)   src/sqlfluff/rules/aliasing/AL06.py
+      —  registration of a group    src/sqlfluff/rules/aliasing/__init__.py
+      —  config default             src/sqlfluff/core/default_config.cfg
+    #10  config description         src/sqlfluff/core/rules/config_info.py
+     #5  BaseRule                   src/sqlfluff/core/rules/base.py
+      —  near rule (identifiers)    src/sqlfluff/rules/references/RF05.py
+   -- magura
+      —  near rule (alias length)   src/sqlfluff/rules/aliasing/AL06.py
+     #6  registration of a group    src/sqlfluff/rules/aliasing/__init__.py
+    #15  config default             src/sqlfluff/core/default_config.cfg
+      —  config description         src/sqlfluff/core/rules/config_info.py
+     #4  BaseRule                   src/sqlfluff/core/rules/base.py
+    #10  near rule (identifiers)    src/sqlfluff/rules/references/RF05.py
+   needed files in the top 10: triangulate 2, magura 3, both lists together 4 of 6 (18 files to look at)
+
+== short, no project name: add a new lint rule that reports identifiers longer than 8 characters
+   -- triangulate
+      —  near rule (alias length)   src/sqlfluff/rules/aliasing/AL06.py
+      —  registration of a group    src/sqlfluff/rules/aliasing/__init__.py
+     #1  config default             src/sqlfluff/core/default_config.cfg
+     #5  config description         src/sqlfluff/core/rules/config_info.py
+     #7  BaseRule                   src/sqlfluff/core/rules/base.py
+    #10  near rule (identifiers)    src/sqlfluff/rules/references/RF05.py
+   -- magura
+      —  near rule (alias length)   src/sqlfluff/rules/aliasing/AL06.py
+     #5  registration of a group    src/sqlfluff/rules/aliasing/__init__.py
+    #18  config default             src/sqlfluff/core/default_config.cfg
+      —  config description         src/sqlfluff/core/rules/config_info.py
+     #4  BaseRule                   src/sqlfluff/core/rules/base.py
+    #10  near rule (identifiers)    src/sqlfluff/rules/references/RF05.py
+   needed files in the top 10: triangulate 4, magura 3, both lists together 5 of 6 (16 files to look at)
+
+== code words: rule max identifier length config alias length
+   -- triangulate
+      —  near rule (alias length)   src/sqlfluff/rules/aliasing/AL06.py
+      —  registration of a group    src/sqlfluff/rules/aliasing/__init__.py
+     #1  config default             src/sqlfluff/core/default_config.cfg
+     #4  config description         src/sqlfluff/core/rules/config_info.py
+      —  BaseRule                   src/sqlfluff/core/rules/base.py
+      —  near rule (identifiers)    src/sqlfluff/rules/references/RF05.py
+   -- magura
+      —  near rule (alias length)   src/sqlfluff/rules/aliasing/AL06.py
+     #2  registration of a group    src/sqlfluff/rules/aliasing/__init__.py
+      —  config default             src/sqlfluff/core/default_config.cfg
+      —  config description         src/sqlfluff/core/rules/config_info.py
+    #10  BaseRule                   src/sqlfluff/core/rules/base.py
+     #6  near rule (identifiers)    src/sqlfluff/rules/references/RF05.py
+   needed files in the top 10: triangulate 2, magura 3, both lists together 5 of 6 (19 files to look at)
+
+== names: add a new lint rule that reports table and column names longer than 8 …
+   -- triangulate
+      —  near rule (alias length)   src/sqlfluff/rules/aliasing/AL06.py
+      —  registration of a group    src/sqlfluff/rules/aliasing/__init__.py
+     #1  config default             src/sqlfluff/core/default_config.cfg
+    #19  config description         src/sqlfluff/core/rules/config_info.py
+     #4  BaseRule                   src/sqlfluff/core/rules/base.py
+      —  near rule (identifiers)    src/sqlfluff/rules/references/RF05.py
+   -- magura
+      —  near rule (alias length)   src/sqlfluff/rules/aliasing/AL06.py
+     #4  registration of a group    src/sqlfluff/rules/aliasing/__init__.py
+      —  config default             src/sqlfluff/core/default_config.cfg
+      —  config description         src/sqlfluff/core/rules/config_info.py
+     #7  BaseRule                   src/sqlfluff/core/rules/base.py
+      —  near rule (identifiers)    src/sqlfluff/rules/references/RF05.py
+   needed files in the top 10: triangulate 2, magura 2, both lists together 3 of 6 (17 files to look at)
+
+== names of objects: add a new lint rule that reports names of tables, columns and function…
+   -- triangulate
+      —  near rule (alias length)   src/sqlfluff/rules/aliasing/AL06.py
+      —  registration of a group    src/sqlfluff/rules/aliasing/__init__.py
+     #1  config default             src/sqlfluff/core/default_config.cfg
+    #15  config description         src/sqlfluff/core/rules/config_info.py
+     #4  BaseRule                   src/sqlfluff/core/rules/base.py
+      —  near rule (identifiers)    src/sqlfluff/rules/references/RF05.py
+   -- magura
+      —  near rule (alias length)   src/sqlfluff/rules/aliasing/AL06.py
+     #6  registration of a group    src/sqlfluff/rules/aliasing/__init__.py
+      —  config default             src/sqlfluff/core/default_config.cfg
+      —  config description         src/sqlfluff/core/rules/config_info.py
+     #9  BaseRule                   src/sqlfluff/core/rules/base.py
+      —  near rule (identifiers)    src/sqlfluff/rules/references/RF05.py
+   needed files in the top 10: triangulate 2, magura 2, both lists together 3 of 6 (15 files to look at)
+

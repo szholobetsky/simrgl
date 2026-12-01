@@ -1,0 +1,7 @@
+#POS:4
+/ctx 16384
+/param run_timeout 300
+/param timeout 900
+/flow boyan DuckDB lets me put a calculation or a small subquery on the right side of SET VARIABLE, but the tool says my query is broken.
+/ask find the files related to this task: DuckDB lets me put a calculation or a small subquery on the right side of SET VARIABLE, but the tool says my query is broken.. boyan's result above gives the project's own words for it (the path of chosen words, the files, their words) and maybe a GAP line (a file the task may create). First call /search_code with the task's words AND the boyan words you think fit the task. Read the most relevant files. Then propose the candidate files to change (and the new file of a GAP line if the task needs one), and check the logic: say for each why it is part of this change.
+/save .1bcoder/task_research-answer.md

@@ -1,0 +1,41 @@
+**Pseudocode for Add Stock Form Styling**
+
+```css
+/* Constants */
+.ERROR_MESSAGE {
+    color: red;
+    font-weight: bold;
+    margin-top: 10px;
+    text-align: center;
+}
+
+.SUCCESS_MESSAGE {
+    color: green;
+    font-weight: bold;
+    margin-top: 10px;
+    text-align: center;
+}
+
+.INPUT_FIELD {
+    padding: 8px;
+    width: 150px;
+    margin: 5px 0;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.BUTTON {
+    padding: 8px 16px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.BUTTON:hover {
+    background-color: #45a049;
+}
+```
+
+---

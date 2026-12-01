@@ -1,0 +1,1 @@
+[bench] host panteon model gpt-oss:20b-32k agent pi workspace C:\Users\stasz\AppData\Local\Temp\exp15_sqlfluff\gpt-oss_20b-32k__pi__1

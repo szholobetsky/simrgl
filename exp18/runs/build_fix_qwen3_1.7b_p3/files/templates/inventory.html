@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h2>Inventory</h2>
+
+<div class="add_stock">
+    <a href="{{ url_for('add_stock') }}">Add Stock</a>
+    <a href="{{ url_for('use_stock') }}">Use Stock</a>
+</div>
+
+<div class="items">
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Quantity</th>
+                <th>Unit</th>
+                <th>Low Threshold</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for item in items %}
+            <tr>
+                <td>{{ item.ID }}</td>
+                <td>{{ item.NAME }}</td>
+                <td>{{ item.QUANTITY }}</td>
+                <td>{{ item.UNIT }}</td>
+                <td>{{ item.LOW_THRESHOLD }}</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+</div>
+
+<a href="{{ url_for('shopping_list') }}">View Shopping List</a>
+
+{% endblock %}

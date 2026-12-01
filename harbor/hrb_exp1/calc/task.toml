@@ -1,0 +1,40 @@
+# exp15's calc in four steps (C:\Projects\simrgl\exp15\bench\bench_def.py SCRIPT):
+# each step one instruction, a fresh agent session, the files kept; each step scored.
+# The trial's reward = the last step's = exp15's points / 6.
+schema_version = "1.4"
+multi_step_reward_strategy = "final"
+
+[task]
+name = "simrgl/calc-steps"
+authors = [{ name = "Stanislav Zholobetskyi" }]
+
+[metadata]
+category = "programming"
+difficulty_explanation = "Fix two bugs in a 10-line calc.py, add three functions, use them from a second file: trivial for big models, the line small local models (1-3B) fall on."
+
+[agent]
+timeout_sec = 900.0
+
+[verifier]
+timeout_sec = 60.0
+environment_mode = "shared"      # the verifier reads the files the agent left
+
+[environment]
+build_timeout_sec = 600.0
+workdir = "/app"
+cpus = 1
+memory_mb = 1024
+network_mode = "public"          # the model is an Ollama on the network, not in the container
+
+# no min_reward: a failed step does not stop the trial (exp15 went on too)
+[[steps]]
+name = "step-1"
+
+[[steps]]
+name = "step-2"
+
+[[steps]]
+name = "step-3"
+
+[[steps]]
+name = "step-4"

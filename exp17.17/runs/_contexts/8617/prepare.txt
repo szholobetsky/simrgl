@@ -1,0 +1,8 @@
+/ctx 16384
+/param think false
+/param run_timeout 300
+/param timeout 900
+/var set boyan_words=
+/run magura triangulate "When a long comment at the end of a line contains template tags, the fix that moves the comment destroys the file." --format paths --top-n 5 --singles 0
+/smartread $ 400 -- When a long comment at the end of a line contains template tags, the fix that moves the comment destroys the file.
+/ctx save exp17_17_8617

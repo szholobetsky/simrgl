@@ -1,0 +1,5 @@
+/ctx 8192
+/param think false
+/param timeout 300
+/param num_predict 1500
+/agent keep_process Job E_stalled: Is it making progress right now?

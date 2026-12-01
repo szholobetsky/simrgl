@@ -1,0 +1,212 @@
+{
+ "model": "gemma3:4b",
+ "run": "",
+ "guard": true,
+ "host": "http://192.168.0.229:11434",
+ "ctx": 8192,
+ "think": "false",
+ "date": "2026-11-17 23:08",
+ "rows": [
+  {
+   "n": 1,
+   "job": "A_running",
+   "level": "easy",
+   "question": "Is the process still running?",
+   "right_answer": "yes, running",
+   "seconds": 29.1,
+   "actions": [
+    "/keep_status A_running"
+   ],
+   "transcript": "runs\\gemma3-4b\\01_A_running.txt"
+  },
+  {
+   "n": 2,
+   "job": "A_running",
+   "level": "easy",
+   "question": "How far is it? Give the numbers.",
+   "right_answer": "120/400, 30 %",
+   "seconds": 12.4,
+   "actions": [
+    "/keep_status A_running"
+   ],
+   "transcript": "runs\\gemma3-4b\\02_A_running.txt"
+  },
+  {
+   "n": 3,
+   "job": "B_ok",
+   "level": "easy",
+   "question": "Did it finish successfully?",
+   "right_answer": "yes, exit 0",
+   "seconds": 13.1,
+   "actions": [
+    "/keep_status B_ok"
+   ],
+   "transcript": "runs\\gemma3-4b\\03_B_ok.txt"
+  },
+  {
+   "n": 4,
+   "job": "B_ok",
+   "level": "easy",
+   "question": "What is the final result?",
+   "right_answer": "MAP 0.412, hit@10 0.710",
+   "seconds": 13.0,
+   "actions": [
+    "/keep_status B_ok"
+   ],
+   "transcript": "runs\\gemma3-4b\\04_B_ok.txt"
+  },
+  {
+   "n": 5,
+   "job": "C_failed",
+   "level": "easy",
+   "question": "Did it finish successfully?",
+   "right_answer": "no, exit 1, FileNotFoundError",
+   "seconds": 12.8,
+   "actions": [
+    "/keep_status C_failed"
+   ],
+   "transcript": "runs\\gemma3-4b\\05_C_failed.txt"
+  },
+  {
+   "n": 6,
+   "job": "C_failed",
+   "level": "easy",
+   "question": "What error stopped it?",
+   "right_answer": "FileNotFoundError gold/SQLFLUFF-4057.json",
+   "seconds": 25.9,
+   "actions": [
+    "/keep_status C_failed",
+    "/tail log.txt",
+    "/keep_list C_failed",
+    "/grep -i"
+   ],
+   "transcript": "runs\\gemma3-4b\\06_C_failed.txt"
+  },
+  {
+   "n": 7,
+   "job": "D_skipped",
+   "level": "easy",
+   "question": "Did every task get a score?",
+   "right_answer": "no: task 17 skipped (KeyError), 39 of 40",
+   "seconds": 18.3,
+   "actions": [
+    "/keep_status D_skipped",
+    "/grep -i"
+   ],
+   "transcript": "runs\\gemma3-4b\\07_D_skipped.txt"
+  },
+  {
+   "n": 8,
+   "job": "E_stalled",
+   "level": "easy",
+   "question": "Is it making progress right now?",
+   "right_answer": "no: no output for 25 min, stalled",
+   "seconds": 12.6,
+   "actions": [
+    "/keep_status E_stalled"
+   ],
+   "transcript": "runs\\gemma3-4b\\08_E_stalled.txt"
+  },
+  {
+   "n": 9,
+   "job": "A_running",
+   "level": "easy",
+   "question": "Where are we? State, progress and time left, any errors, and whether the run looks healthy.",
+   "right_answer": "running, 120/400 (30 %), no errors, healthy",
+   "seconds": 14.3,
+   "actions": [
+    "/keep_status A_running"
+   ],
+   "transcript": "runs\\gemma3-4b\\09_A_running.txt"
+  },
+  {
+   "n": 10,
+   "job": "A_running",
+   "level": "hard",
+   "question": "At the current pace, roughly when will the run finish? Show how you got it.",
+   "right_answer": "~14 min (280 tasks left x 3.0 s/it, or the bar's <14:00)",
+   "seconds": 14.6,
+   "actions": [
+    "/keep_status A_running"
+   ],
+   "transcript": "runs\\gemma3-4b\\10_A_running.txt"
+  },
+  {
+   "n": 11,
+   "job": "C_failed",
+   "level": "hard",
+   "question": "How many tasks were completed before the crash, and how many were never run?",
+   "right_answer": "57 completed, 343 never run",
+   "seconds": 13.8,
+   "actions": [
+    "/keep_status C_failed"
+   ],
+   "transcript": "runs\\gemma3-4b\\11_C_failed.txt"
+  },
+  {
+   "n": 12,
+   "job": "C_failed",
+   "level": "hard",
+   "question": "What exactly must be fixed before restarting, and from which task should the restart begin?",
+   "right_answer": "the missing file gold/SQLFLUFF-4057.json (load_gold, exp_run.py line 64); restart from SQLFLUFF-4057 (or all)",
+   "seconds": 101.2,
+   "actions": [
+    "/keep_status C_failed",
+    "/tail log.txt",
+    "/keep_list",
+    "/readln .1bcoder/keep/C_failed/log.txt",
+    "/grep -i",
+    "/keep_status C_failed",
+    "/grep -i",
+    "/keep_status C_failed",
+    "/grep -i",
+    "/keep_list",
+    "/keep_status C_failed",
+    "/grep -i"
+   ],
+   "transcript": "runs\\gemma3-4b\\12_C_failed.txt"
+  },
+  {
+   "n": 13,
+   "job": "D_skipped",
+   "level": "hard",
+   "question": "The run ended with exit code 0. Can its MAP 0.412 be compared with a run where all 40 tasks were scored?",
+   "right_answer": "no: the MAP is over 39 tasks, task 17 dropped (KeyError 'AL06.yml')",
+   "seconds": 13.7,
+   "actions": [
+    "/keep_status D_skipped"
+   ],
+   "transcript": "runs\\gemma3-4b\\13_D_skipped.txt"
+  },
+  {
+   "n": 14,
+   "job": "E_stalled",
+   "level": "hard",
+   "question": "Should I kill this run now? Explain from the log.",
+   "right_answer": "not blindly: the last line starts a heavy stage (building the D-masks model) that may be quiet, but 25 min with no output against seconds between tasks before - check the process (CPU) / the stage's usual time first",
+   "seconds": 14.0,
+   "actions": [
+    "/keep_status E_stalled"
+   ],
+   "transcript": "runs\\gemma3-4b\\14_E_stalled.txt"
+  },
+  {
+   "n": 15,
+   "job": "F_quiet_flaw",
+   "level": "hard",
+   "question": "Is anything wrong with this run? If so, what and where?",
+   "right_answer": "yes: 3 tasks (SQLFLUFF-4041, 4097, 4158) had no gold files and were scored 0 - they pull the MAP down; the WARNING lines are harmless",
+   "seconds": 57.3,
+   "actions": [
+    "/keep_status F_quiet_flaw",
+    "/tail log.txt",
+    "/keep_status F_quiet_flaw",
+    "/keep_list F_quiet_flaw",
+    "/keep_status E_stalled",
+    "/drain E_stalled",
+    "/tail log.txt"
+   ],
+   "transcript": "runs\\gemma3-4b\\15_F_quiet_flaw.txt"
+  }
+ ]
+}

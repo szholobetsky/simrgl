@@ -1,0 +1,243 @@
+loading config exp_run.yaml
+index: .simargl/default (granite-embedding:30m), 5972 files
+tasks: 400 (the latest, held out)
+[run] task SQLFLUFF-4000: 7 gold files, hit@10=0.32 map=0.151
+scoring:   0%|                    | 1/400 [00:03<19:00, 3.0s/it]
+[run] task SQLFLUFF-4001: 7 gold files, hit@10=0.65 map=0.072
+scoring:   0%|                    | 2/400 [00:06<19:00, 3.0s/it]
+[run] task SQLFLUFF-4002: 7 gold files, hit@10=0.54 map=0.366
+scoring:   0%|                    | 3/400 [00:09<19:00, 3.0s/it]
+[run] task SQLFLUFF-4003: 7 gold files, hit@10=0.06 map=0.507
+scoring:   1%|                    | 4/400 [00:12<19:00, 3.0s/it]
+[run] task SQLFLUFF-4004: 7 gold files, hit@10=0.04 map=0.434
+scoring:   1%|                    | 5/400 [00:15<19:00, 3.0s/it]
+[run] task SQLFLUFF-4005: 7 gold files, hit@10=0.07 map=0.091
+scoring:   1%|                    | 6/400 [00:18<19:00, 3.0s/it]
+[run] task SQLFLUFF-4006: 7 gold files, hit@10=0.42 map=0.827
+scoring:   1%|                    | 7/400 [00:21<19:00, 3.0s/it]
+[run] task SQLFLUFF-4007: 7 gold files, hit@10=0.12 map=0.223
+scoring:   2%|                    | 8/400 [00:24<19:00, 3.0s/it]
+[run] task SQLFLUFF-4008: 7 gold files, hit@10=0.63 map=0.948
+scoring:   2%|                    | 9/400 [00:27<19:00, 3.0s/it]
+[run] task SQLFLUFF-4009: 7 gold files, hit@10=0.58 map=0.397
+scoring:   2%|                    | 10/400 [00:30<19:00, 3.0s/it]
+[run] task SQLFLUFF-4010: 7 gold files, hit@10=0.98 map=0.047
+scoring:   2%|                    | 11/400 [00:33<19:00, 3.0s/it]
+[run] task SQLFLUFF-4011: 7 gold files, hit@10=0.86 map=0.290
+scoring:   3%|                    | 12/400 [00:36<19:00, 3.0s/it]
+[run] task SQLFLUFF-4012: 7 gold files, hit@10=0.14 map=0.118
+scoring:   3%|                    | 13/400 [00:39<19:00, 3.0s/it]
+[run] task SQLFLUFF-4013: 7 gold files, hit@10=0.31 map=0.816
+scoring:   3%|                    | 14/400 [00:42<19:00, 3.0s/it]
+[run] task SQLFLUFF-4014: 7 gold files, hit@10=0.18 map=0.582
+scoring:   3%|                    | 15/400 [00:45<19:00, 3.0s/it]
+[run] task SQLFLUFF-4015: 7 gold files, hit@10=0.64 map=0.372
+scoring:   4%|                    | 16/400 [00:48<19:00, 3.0s/it]
+[run] task SQLFLUFF-4016: 7 gold files, hit@10=0.55 map=0.063
+scoring:   4%|                    | 17/400 [00:51<19:00, 3.0s/it]
+[run] task SQLFLUFF-4017: 7 gold files, hit@10=0.06 map=0.206
+scoring:   4%|                    | 18/400 [00:54<19:00, 3.0s/it]
+[run] task SQLFLUFF-4018: 7 gold files, hit@10=0.68 map=0.428
+scoring:   4%|                    | 19/400 [00:57<19:00, 3.0s/it]
+[run] task SQLFLUFF-4019: 7 gold files, hit@10=0.31 map=0.586
+scoring:   5%|#                   | 20/400 [01:00<19:00, 3.0s/it]
+[run] task SQLFLUFF-4020: 7 gold files, hit@10=0.45 map=0.300
+scoring:   5%|#                   | 21/400 [01:03<18:00, 3.0s/it]
+[run] task SQLFLUFF-4021: 7 gold files, hit@10=0.79 map=0.699
+scoring:   5%|#                   | 22/400 [01:06<18:00, 3.0s/it]
+[run] task SQLFLUFF-4022: 7 gold files, hit@10=0.24 map=0.574
+scoring:   5%|#                   | 23/400 [01:09<18:00, 3.0s/it]
+[run] task SQLFLUFF-4023: 7 gold files, hit@10=0.53 map=0.875
+scoring:   6%|#                   | 24/400 [01:12<18:00, 3.0s/it]
+[run] task SQLFLUFF-4024: 7 gold files, hit@10=0.73 map=0.288
+scoring:   6%|#                   | 25/400 [01:15<18:00, 3.0s/it]
+[run] task SQLFLUFF-4025: 7 gold files, hit@10=0.98 map=0.118
+scoring:   6%|#                   | 26/400 [01:18<18:00, 3.0s/it]
+[run] task SQLFLUFF-4026: 7 gold files, hit@10=0.42 map=0.757
+scoring:   6%|#                   | 27/400 [01:21<18:00, 3.0s/it]
+[run] task SQLFLUFF-4027: 7 gold files, hit@10=0.15 map=0.489
+scoring:   7%|#                   | 28/400 [01:24<18:00, 3.0s/it]
+[run] task SQLFLUFF-4028: 7 gold files, hit@10=0.04 map=0.668
+scoring:   7%|#                   | 29/400 [01:27<18:00, 3.0s/it]
+[run] task SQLFLUFF-4029: 7 gold files, hit@10=0.76 map=0.573
+scoring:   7%|#                   | 30/400 [01:30<18:00, 3.0s/it]
+[run] task SQLFLUFF-4030: 7 gold files, hit@10=0.88 map=0.314
+scoring:   7%|#                   | 31/400 [01:33<18:00, 3.0s/it]
+[run] task SQLFLUFF-4031: 7 gold files, hit@10=0.70 map=0.594
+scoring:   8%|#                   | 32/400 [01:36<18:00, 3.0s/it]
+[run] task SQLFLUFF-4032: 7 gold files, hit@10=0.58 map=0.456
+scoring:   8%|#                   | 33/400 [01:39<18:00, 3.0s/it]
+[run] task SQLFLUFF-4033: 7 gold files, hit@10=0.84 map=0.945
+scoring:   8%|#                   | 34/400 [01:42<18:00, 3.0s/it]
+[run] task SQLFLUFF-4034: 7 gold files, hit@10=0.47 map=0.664
+scoring:   8%|#                   | 35/400 [01:45<18:00, 3.0s/it]
+[run] task SQLFLUFF-4035: 7 gold files, hit@10=0.06 map=0.701
+scoring:   9%|#                   | 36/400 [01:48<18:00, 3.0s/it]
+[run] task SQLFLUFF-4036: 7 gold files, hit@10=0.65 map=0.993
+scoring:   9%|#                   | 37/400 [01:51<18:00, 3.0s/it]
+[run] task SQLFLUFF-4037: 7 gold files, hit@10=0.82 map=0.285
+scoring:   9%|#                   | 38/400 [01:54<18:00, 3.0s/it]
+[run] task SQLFLUFF-4038: 7 gold files, hit@10=0.39 map=0.669
+scoring:   9%|#                   | 39/400 [01:57<18:00, 3.0s/it]
+[run] task SQLFLUFF-4039: 7 gold files, hit@10=0.02 map=0.462
+scoring:  10%|##                  | 40/400 [02:00<18:00, 3.0s/it]
+[run] task SQLFLUFF-4040: 7 gold files, hit@10=0.17 map=0.117
+scoring:  10%|##                  | 41/400 [02:03<17:00, 3.0s/it]
+[run] task SQLFLUFF-4041: 7 gold files, hit@10=0.06 map=0.768
+scoring:  10%|##                  | 42/400 [02:06<17:00, 3.0s/it]
+[run] task SQLFLUFF-4042: 7 gold files, hit@10=0.13 map=0.248
+scoring:  10%|##                  | 43/400 [02:09<17:00, 3.0s/it]
+[run] task SQLFLUFF-4043: 7 gold files, hit@10=0.39 map=0.871
+scoring:  11%|##                  | 44/400 [02:12<17:00, 3.0s/it]
+[run] task SQLFLUFF-4044: 7 gold files, hit@10=0.08 map=0.449
+scoring:  11%|##                  | 45/400 [02:15<17:00, 3.0s/it]
+[run] task SQLFLUFF-4045: 7 gold files, hit@10=0.55 map=0.883
+scoring:  11%|##                  | 46/400 [02:18<17:00, 3.0s/it]
+[run] task SQLFLUFF-4046: 7 gold files, hit@10=0.82 map=0.864
+scoring:  11%|##                  | 47/400 [02:21<17:00, 3.0s/it]
+[run] task SQLFLUFF-4047: 7 gold files, hit@10=0.28 map=0.415
+scoring:  12%|##                  | 48/400 [02:24<17:00, 3.0s/it]
+[run] task SQLFLUFF-4048: 7 gold files, hit@10=0.36 map=0.884
+scoring:  12%|##                  | 49/400 [02:27<17:00, 3.0s/it]
+[run] task SQLFLUFF-4049: 7 gold files, hit@10=0.96 map=0.151
+scoring:  12%|##                  | 50/400 [02:30<17:00, 3.0s/it]
+[run] task SQLFLUFF-4050: 7 gold files, hit@10=0.18 map=0.232
+scoring:  12%|##                  | 51/400 [02:33<17:00, 3.0s/it]
+[run] task SQLFLUFF-4051: 7 gold files, hit@10=0.23 map=0.485
+scoring:  13%|##                  | 52/400 [02:36<17:00, 3.0s/it]
+[run] task SQLFLUFF-4052: 7 gold files, hit@10=0.59 map=0.263
+scoring:  13%|##                  | 53/400 [02:39<17:00, 3.0s/it]
+[run] task SQLFLUFF-4053: 7 gold files, hit@10=0.00 map=0.419
+scoring:  13%|##                  | 54/400 [02:42<17:00, 3.0s/it]
+[run] task SQLFLUFF-4054: 7 gold files, hit@10=0.37 map=0.566
+scoring:  13%|##                  | 55/400 [02:45<17:00, 3.0s/it]
+[run] task SQLFLUFF-4055: 7 gold files, hit@10=0.95 map=0.690
+scoring:  14%|##                  | 56/400 [02:48<17:00, 3.0s/it]
+[run] task SQLFLUFF-4056: 7 gold files, hit@10=0.52 map=0.618
+scoring:  14%|##                  | 57/400 [02:51<17:00, 3.0s/it]
+[run] task SQLFLUFF-4057: 7 gold files, hit@10=0.68 map=0.054
+scoring:  14%|##                  | 58/400 [02:54<17:00, 3.0s/it]
+[run] task SQLFLUFF-4058: 7 gold files, hit@10=0.90 map=0.780
+scoring:  14%|##                  | 59/400 [02:57<17:00, 3.0s/it]
+[run] task SQLFLUFF-4059: 7 gold files, hit@10=0.87 map=0.798
+scoring:  15%|###                 | 60/400 [03:00<17:00, 3.0s/it]
+[run] task SQLFLUFF-4060: 7 gold files, hit@10=0.39 map=0.399
+scoring:  15%|###                 | 61/400 [03:03<16:00, 3.0s/it]
+[run] task SQLFLUFF-4061: 7 gold files, hit@10=0.10 map=0.634
+scoring:  15%|###                 | 62/400 [03:06<16:00, 3.0s/it]
+[run] task SQLFLUFF-4062: 7 gold files, hit@10=0.06 map=0.067
+scoring:  15%|###                 | 63/400 [03:09<16:00, 3.0s/it]
+[run] task SQLFLUFF-4063: 7 gold files, hit@10=0.21 map=0.162
+scoring:  16%|###                 | 64/400 [03:12<16:00, 3.0s/it]
+[run] task SQLFLUFF-4064: 7 gold files, hit@10=0.34 map=0.053
+scoring:  16%|###                 | 65/400 [03:15<16:00, 3.0s/it]
+[run] task SQLFLUFF-4065: 7 gold files, hit@10=0.00 map=0.151
+scoring:  16%|###                 | 66/400 [03:18<16:00, 3.0s/it]
+[run] task SQLFLUFF-4066: 7 gold files, hit@10=0.10 map=0.364
+scoring:  16%|###                 | 67/400 [03:21<16:00, 3.0s/it]
+[run] task SQLFLUFF-4067: 7 gold files, hit@10=0.03 map=0.874
+scoring:  17%|###                 | 68/400 [03:24<16:00, 3.0s/it]
+[run] task SQLFLUFF-4068: 7 gold files, hit@10=0.61 map=0.149
+scoring:  17%|###                 | 69/400 [03:27<16:00, 3.0s/it]
+[run] task SQLFLUFF-4069: 7 gold files, hit@10=0.25 map=0.347
+scoring:  17%|###                 | 70/400 [03:30<16:00, 3.0s/it]
+[run] task SQLFLUFF-4070: 7 gold files, hit@10=0.36 map=0.123
+scoring:  17%|###                 | 71/400 [03:33<16:00, 3.0s/it]
+[run] task SQLFLUFF-4071: 7 gold files, hit@10=0.85 map=0.993
+scoring:  18%|###                 | 72/400 [03:36<16:00, 3.0s/it]
+[run] task SQLFLUFF-4072: 7 gold files, hit@10=0.47 map=0.484
+scoring:  18%|###                 | 73/400 [03:39<16:00, 3.0s/it]
+[run] task SQLFLUFF-4073: 7 gold files, hit@10=0.09 map=0.102
+scoring:  18%|###                 | 74/400 [03:42<16:00, 3.0s/it]
+[run] task SQLFLUFF-4074: 7 gold files, hit@10=0.34 map=0.265
+scoring:  18%|###                 | 75/400 [03:45<16:00, 3.0s/it]
+[run] task SQLFLUFF-4075: 7 gold files, hit@10=0.83 map=0.161
+scoring:  19%|###                 | 76/400 [03:48<16:00, 3.0s/it]
+[run] task SQLFLUFF-4076: 7 gold files, hit@10=0.02 map=0.951
+scoring:  19%|###                 | 77/400 [03:51<16:00, 3.0s/it]
+[run] task SQLFLUFF-4077: 7 gold files, hit@10=0.53 map=0.147
+scoring:  19%|###                 | 78/400 [03:54<16:00, 3.0s/it]
+[run] task SQLFLUFF-4078: 7 gold files, hit@10=0.54 map=0.027
+scoring:  19%|###                 | 79/400 [03:57<16:00, 3.0s/it]
+[run] task SQLFLUFF-4079: 7 gold files, hit@10=0.53 map=0.979
+scoring:  20%|####                | 80/400 [04:00<16:00, 3.0s/it]
+[run] task SQLFLUFF-4080: 7 gold files, hit@10=0.86 map=0.696
+scoring:  20%|####                | 81/400 [04:03<15:00, 3.0s/it]
+[run] task SQLFLUFF-4081: 7 gold files, hit@10=0.26 map=0.367
+scoring:  20%|####                | 82/400 [04:06<15:00, 3.0s/it]
+[run] task SQLFLUFF-4082: 7 gold files, hit@10=0.17 map=0.772
+scoring:  20%|####                | 83/400 [04:09<15:00, 3.0s/it]
+[run] task SQLFLUFF-4083: 7 gold files, hit@10=0.53 map=0.779
+scoring:  21%|####                | 84/400 [04:12<15:00, 3.0s/it]
+[run] task SQLFLUFF-4084: 7 gold files, hit@10=0.33 map=0.223
+scoring:  21%|####                | 85/400 [04:15<15:00, 3.0s/it]
+[run] task SQLFLUFF-4085: 7 gold files, hit@10=0.81 map=0.985
+scoring:  21%|####                | 86/400 [04:18<15:00, 3.0s/it]
+[run] task SQLFLUFF-4086: 7 gold files, hit@10=0.85 map=0.806
+scoring:  21%|####                | 87/400 [04:21<15:00, 3.0s/it]
+[run] task SQLFLUFF-4087: 7 gold files, hit@10=0.82 map=0.740
+scoring:  22%|####                | 88/400 [04:24<15:00, 3.0s/it]
+[run] task SQLFLUFF-4088: 7 gold files, hit@10=0.23 map=0.518
+scoring:  22%|####                | 89/400 [04:27<15:00, 3.0s/it]
+[run] task SQLFLUFF-4089: 7 gold files, hit@10=0.36 map=0.029
+scoring:  22%|####                | 90/400 [04:30<15:00, 3.0s/it]
+[run] task SQLFLUFF-4090: 7 gold files, hit@10=0.03 map=0.279
+scoring:  22%|####                | 91/400 [04:33<15:00, 3.0s/it]
+[run] task SQLFLUFF-4091: 7 gold files, hit@10=0.26 map=0.693
+scoring:  23%|####                | 92/400 [04:36<15:00, 3.0s/it]
+[run] task SQLFLUFF-4092: 7 gold files, hit@10=0.96 map=0.447
+scoring:  23%|####                | 93/400 [04:39<15:00, 3.0s/it]
+[run] task SQLFLUFF-4093: 7 gold files, hit@10=0.94 map=0.988
+scoring:  23%|####                | 94/400 [04:42<15:00, 3.0s/it]
+[run] task SQLFLUFF-4094: 7 gold files, hit@10=0.96 map=0.365
+scoring:  23%|####                | 95/400 [04:45<15:00, 3.0s/it]
+[run] task SQLFLUFF-4095: 7 gold files, hit@10=0.22 map=0.227
+scoring:  24%|####                | 96/400 [04:48<15:00, 3.0s/it]
+[run] task SQLFLUFF-4096: 7 gold files, hit@10=0.20 map=0.204
+scoring:  24%|####                | 97/400 [04:51<15:00, 3.0s/it]
+[run] task SQLFLUFF-4097: 7 gold files, hit@10=0.62 map=0.900
+scoring:  24%|####                | 98/400 [04:54<15:00, 3.0s/it]
+[run] task SQLFLUFF-4098: 7 gold files, hit@10=0.84 map=0.479
+scoring:  24%|####                | 99/400 [04:57<15:00, 3.0s/it]
+[run] task SQLFLUFF-4099: 7 gold files, hit@10=0.65 map=0.800
+scoring:  25%|#####               | 100/400 [05:00<15:00, 3.0s/it]
+[run] task SQLFLUFF-4100: 7 gold files, hit@10=0.08 map=0.661
+scoring:  25%|#####               | 101/400 [05:03<14:00, 3.0s/it]
+[run] task SQLFLUFF-4101: 7 gold files, hit@10=0.91 map=0.782
+scoring:  25%|#####               | 102/400 [05:06<14:00, 3.0s/it]
+[run] task SQLFLUFF-4102: 7 gold files, hit@10=0.75 map=0.478
+scoring:  25%|#####               | 103/400 [05:09<14:00, 3.0s/it]
+[run] task SQLFLUFF-4103: 7 gold files, hit@10=0.18 map=0.789
+scoring:  26%|#####               | 104/400 [05:12<14:00, 3.0s/it]
+[run] task SQLFLUFF-4104: 7 gold files, hit@10=0.33 map=0.801
+scoring:  26%|#####               | 105/400 [05:15<14:00, 3.0s/it]
+[run] task SQLFLUFF-4105: 7 gold files, hit@10=0.97 map=0.396
+scoring:  26%|#####               | 106/400 [05:18<14:00, 3.0s/it]
+[run] task SQLFLUFF-4106: 7 gold files, hit@10=0.40 map=0.947
+scoring:  26%|#####               | 107/400 [05:21<14:00, 3.0s/it]
+[run] task SQLFLUFF-4107: 7 gold files, hit@10=0.72 map=0.170
+scoring:  27%|#####               | 108/400 [05:24<14:00, 3.0s/it]
+[run] task SQLFLUFF-4108: 7 gold files, hit@10=0.13 map=0.151
+scoring:  27%|#####               | 109/400 [05:27<14:00, 3.0s/it]
+[run] task SQLFLUFF-4109: 7 gold files, hit@10=0.90 map=0.807
+scoring:  27%|#####               | 110/400 [05:30<14:00, 3.0s/it]
+[run] task SQLFLUFF-4110: 7 gold files, hit@10=0.15 map=0.827
+scoring:  27%|#####               | 111/400 [05:33<14:00, 3.0s/it]
+[run] task SQLFLUFF-4111: 7 gold files, hit@10=0.98 map=0.657
+scoring:  28%|#####               | 112/400 [05:36<14:00, 3.0s/it]
+[run] task SQLFLUFF-4112: 7 gold files, hit@10=0.35 map=0.549
+scoring:  28%|#####               | 113/400 [05:39<14:00, 3.0s/it]
+[run] task SQLFLUFF-4113: 7 gold files, hit@10=0.13 map=0.014
+scoring:  28%|#####               | 114/400 [05:42<14:00, 3.0s/it]
+[run] task SQLFLUFF-4114: 7 gold files, hit@10=0.97 map=0.650
+scoring:  28%|#####               | 115/400 [05:45<14:00, 3.0s/it]
+[run] task SQLFLUFF-4115: 7 gold files, hit@10=0.53 map=0.934
+scoring:  29%|#####               | 116/400 [05:48<14:00, 3.0s/it]
+[run] task SQLFLUFF-4116: 7 gold files, hit@10=0.43 map=0.872
+scoring:  29%|#####               | 117/400 [05:51<14:00, 3.0s/it]
+[run] task SQLFLUFF-4117: 7 gold files, hit@10=0.83 map=0.211
+scoring:  29%|#####               | 118/400 [05:54<14:00, 3.0s/it]
+[run] task SQLFLUFF-4118: 7 gold files, hit@10=0.25 map=0.293
+scoring:  29%|#####               | 119/400 [05:57<14:00, 3.0s/it]
+[run] task SQLFLUFF-4119: 7 gold files, hit@10=0.24 map=0.586
+scoring:  30%|######              | 120/400 [06:00<14:00, 3.0s/it]

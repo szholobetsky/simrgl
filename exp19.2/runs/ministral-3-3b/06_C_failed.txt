@@ -1,0 +1,134 @@
+# ministral-3:3b @ http://192.168.0.229:11434, ctx 8192, think false
+# [easy] C_failed: What error stopped it?
+# right answer: FileNotFoundError gold/SQLFLUFF-4057.json
+# 35.8 s
+
+script: 4 line(s) — auto-applying all
+─── Step [1] line 1 ─────────────────────
+/ctx 8192
+[ctx set to 8192 tokens]
+─── Step [2] line 2 ─────────────────────
+/param think false
+[param] think = False
+─── Step [3] line 3 ─────────────────────
+/param timeout 1800
+[param] timeout = 1800s
+─── Step [4] line 4 ─────────────────────
+/agent keep_process Job C_failed: What error stopped it?
+[keep_process]  Read-only: reads a long run's log (keep's facts, /drain, /tail, /grep, /readln) and answers with line numbers.
+[keep_process] tools: keep_list, keep_status, drain, tail, grep, readln
+[keep_process] max_turns: 12  auto_exec: True
+[keep_process] task: Job C_failed: What error stopped it?
+
+
+[keep_process] ── turn 1/12 ────────────────────  ctx 539/8192 (6%)
+─── AI ──────────────────────────────────
+ACTION: /keep_list
+
+
+[keep_process] action: /keep_list
+─── tool ────────────────────────────────
+F_quiet_flaw         FINISHED, quiet 20 s  - python exp_run.py --tasks 400
+E_stalled            RUNNING  QUIET-TOO-LONG 30/400, quiet 25 min  - python exp_run.py --tasks 400
+D_skipped            FINISHED 40/40, quiet 20 s  - python exp_run.py --tasks 400
+C_failed             FAILED   57/400, quiet 20 s  - python exp_run.py --tasks 400
+B_ok                 FINISHED 400/400, quiet 20 s  - python exp_run.py --tasks 400
+A_running            RUNNING  120/400, quiet 20 s  - python exp_run.py --tasks 400
+
+
+[keep_process] ── turn 2/12 ────────────────────  ctx 676/8192 (8%)
+─── AI ──────────────────────────────────
+ACTION: /keep_status C_failed
+
+
+[keep_process] action: /keep_status C_failed
+─── tool ────────────────────────────────
+─── keep ────────────────────────────────
+JOB C_failed
+command: python exp_run.py --tasks 400
+folder: C:\Projects\simrgl\exp19.2\work_229
+log: .1bcoder\keep\C_failed\log.txt - 69 lines, 4 KB
+structure: 69 lines -> 11 templates:
+  T0   x1      lines 1-1  loading config exp_run.yaml
+  T1   x1      lines 2-2  index: <p> (granite-embedding:<n>m), <n> files
+  T2   x1      lines 3-3  tasks: <n> (the latest, held out)
+  T3   x57     lines 4-60  [run] task SQLFLUFF-<n>: <n> gold files, hit@<n>=<n> map=<n>
+  T4   x1      lines 61-61  scoring: <n>%|## | <n>/<n> [<n>:<n><<n>:<n>, <p>]
+  T5   x1      lines 62-62  Traceback (most recent call last):
+  T6   x3      lines 63-67  File <s>, line <n>, in {<module> x1 | main x1 | load_gold x1}
+  T7   x1      lines 64-64  main()
+  T8   x1      lines 66-66  gold = load_gold(task)
+  T9   x1      lines 68-68  with open(path) as f:
+  T10  x1      lines 69-69  FileNotFoundError: [Errno <n>] No such file or directory: <s>
+phases (a phase starts where new templates start): 4
+  lines 1-60: T3 x57, T0 x1, T1 x1, T2 x1
+  lines 61-65: T6 x2, T4 x1, T5 x1, T7 x1
+  lines 66-67: T8 x1, T6 x1
+  lines 68-69: T9 x1, T10 x1
+first lines:
+     1  loading config exp_run.yaml
+     2  index: .simargl/default (granite-embedding:30m), 5972 files
+     3  tasks: 400 (the latest, held out)
+last lines:
+    50  [run] task SQLFLUFF-4046: 7 gold files, hit@10=0.74 map=0.452
+    51  [run] task SQLFLUFF-4047: 7 gold files, hit@10=0.23 map=0.105
+    52  [run] task SQLFLUFF-4048: 7 gold files, hit@10=0.23 map=0.039
+    53  [run] task SQLFLUFF-4049: 7 gold files, hit@10=0.34 map=0.750
+    54  [run] task SQLFLUFF-4050: 7 gold files, hit@10=0.70 map=0.845
+    55  [run] task SQLFLUFF-4051: 7 gold files, hit@10=0.71 map=0.266
+    56  [run] task SQLFLUFF-4052: 7 gold files, hit@10=0.55 map=0.436
+    57  [run] task SQLFLUFF-4053: 7 gold files, hit@10=0.79 map=0.523
+    58  [run] task SQLFLUFF-4054: 7 gold files, hit@10=0.27 map=0.642
+    59  [run] task SQLFLUFF-4055: 7 gold files, hit@10=0.97 map=0.217
+    60  [run] task SQLFLUFF-4056: 7 gold files, hit@10=0.88 map=0.015
+    61  scoring:  14%|##                  | 57/400 [02:51<17:00, 3.0s/it]
+    62  Traceback (most recent call last):
+    63    File "exp_run.py", line 212, in <module>
+    64      main()
+    65    File "exp_run.py", line 188, in main
+    66      gold = load_gold(task)
+    67    File "exp_run.py", line 64, in load_gold
+    68      with open(path) as f:
+    69  FileNotFoundError: [Errno 2] No such file or directory: 'gold/SQLFLUFF-4057.json'
+PYTHON FACTS (measured by a program - exact):
+  state: FAILED - exit code 1 after 59 min, 81 s ago (at 18:15)
+  progress: 57/400 (14 %) at line 61
+  output: 69 lines, last write 18:16 (21 s ago)
+  RARE: 9 thing(s) seen once or twice:
+    line 1: a kind of line seen once: loading config exp_run.yaml
+    line 2: a kind of line seen once: index: <p> (granite-embedding:<n>m), <n> files
+    line 3: a kind of line seen once: tasks: <n> (the latest, held out)
+    line 61: a kind of line seen once: scoring: <n>%|## | <n>/<n> [<n>:<n><<n>:<n>, <p>]
+    line 62: a kind of line seen once: Traceback (most recent call last):
+    line 64: a kind of line seen once: main()
+    line 66: a kind of line seen once: gold = load_gold(task)
+    line 68: a kind of line seen once: with open(path) as f:
+    line 69: a kind of line seen once: FileNotFoundError: [Errno <n>] No such file or directory: <s>
+  the last line (69): FileNotFoundError: [Errno 2] No such file or directory: 'gold/SQLFLUFF-4057.json'
+now: 2026-11-17 18:16:59 (Tue)
+
+
+[keep_process] ── turn 3/12 ────────────────────  ctx 1587/8192 (19%)
+─── AI ──────────────────────────────────
+The failure in **C_failed** occurred because the script tried to load a gold file that does not exist:
+
+> **Line 69 (from log):**
+> `FileNotFoundError: [Errno 2] No such file or directory: 'gold/SQLFLUFF-4057.json'`
+
+The program was processing **task SQLFLUFF-4057** (as seen in the `[run]` lines up to line 60), but the expected gold file `gold/SQLFLUFF-4057.json` was missing.
+
+### What happened:
+- The script iterated through tasks **SQLFLUFF-4046** to **SQLFLUFF-4056** (7 tasks), all of which had their gold files present.
+- When it reached **SQLFLUFF-4057**, the `load_gold()` function failed because the file was not found.
+
+### Why this matters:
+- The program was at **57/400 tasks (14%)** when it failed.
+- The error was caught in `load_gold()` (line 66), which attempts to open a file with `with open(path) as f:` (line 68).
+- The log does not show whether the task was skipped or if the missing file was expected (e.g., a placeholder or a typo in the task ID).
+
+The program did not retry or log further details, so we cannot determine if this was a one-time issue or part of a larger pattern.
+
+[keep_process] no ACTION and no plan steps remaining — done
+  Add to main context? [s]ummary / [a]ll / [n]one: s  (script -y)
+[keep_process] last reply added to context
+script complete

@@ -1,0 +1,25 @@
+{
+ "model": "qwen3:4b-16k",
+ "host": "http://192.168.0.229:11434",
+ "arm": "1b",
+ "task": "8674",
+ "query": "DuckDB has a command to flush data to disk, CHECKPOINT, and the checker reports an error on it.",
+ "gold": [
+  "src/sqlfluff/dialects/dialect_duckdb.py",
+  "test/fixtures/dialects/duckdb/checkpoint.sql",
+  "test/fixtures/dialects/duckdb/checkpoint.yml"
+ ],
+ "status": "timeout",
+ "seconds": 480,
+ "changed_by_agent": [],
+ "answer": "",
+ "action_list": [
+  "/flow boyan"
+ ],
+ "named": [],
+ "gold_named": [],
+ "gold_read": [],
+ "boyan_calls": 1,
+ "magura_calls": 0,
+ "actions": 1
+}

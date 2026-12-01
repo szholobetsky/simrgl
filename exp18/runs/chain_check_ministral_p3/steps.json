@@ -1,0 +1,41 @@
+{
+ "app.py": [
+  "(1.1.1) FILE: app.py EXACT_FUNCTION = \"add_stock_route\", EXACT_TYPE = \"route handler\", EXACT_METHOD = \"POST\": EXACT_NAME = \"/add_stock\", EXACT_TYPE = \"endpoint\"",
+  "(1.1.1) FILE: app.py EXACT_FUNCTION = \"validate_form_data\", EXACT_TYPE = \"function\": Checks if item_id exists in the database and quantity is a valid integer.",
+  "(1.1.1) FILE: app.py EXACT_FUNCTION = \"update_item_quantity\", EXACT_TYPE = \"function\": Increases the quantity of the specified item_id by the submitted quantity.",
+  "(1.1.1) FILE: app.py EXACT_FUNCTION = \"redirect_to_main_page\", EXACT_TYPE = \"function\": Redirects the user to \"/\" after processing the form.",
+  "(1.1.1) FILE: app.py EXACT_FUNCTION = \"handle_invalid_input\", EXACT_TYPE = \"function\": Sets an error message for invalid inputs (e.g., non-existent item_id or invalid quantity).",
+  "(1.1.1) FILE: app.py EXACT_FUNCTION = \"render_error_page\", EXACT_TYPE = \"function\": Renders the same page with an error message if validation fails.",
+  "(1.1.1) FILE: app.py EXACT_FUNCTION = \"process_form\", EXACT_TYPE = \"route logic\": - Calls validate_form_data() with form.data. - If valid, calls update_item_quantity() and redirect_to_main_page(). - If invalid, calls handle_invalid_input() and render_error_page().",
+  "(1.1.1) FILE: sqlite3 (via app.py) EXACT_FUNCTION = \"fetch_item_by_id\", EXACT_TYPE = \"database query\": Retrieves the item with the given item_id from the items table.",
+  "(1.1.1) FILE: FlaskWTFCustomForm (via app.py) EXACT_FUNCTION = \"ADD_STOCK_FORM\", EXACT_TYPE = \"form class\": Defines the form with fields item_id and quantity.",
+  "(1.1.3) FILE: app.py EXACT_FUNCTION = \"add_stock_route\", EXACT_TYPE = \"function\", adds POST handler for /add_stock route with validation and database update logic.",
+  "(1.1.3) FILE: app.py EXACT_NAME = \"add_stock_route\", EXACT_TYPE = \"route\", maps /add_stock to the function.",
+  "(1.1.3) FILE: app.py EXACT_FUNCTION = \"validate_input\", EXACT_TYPE = \"function\", extracts item_id and quantity from POST data.",
+  "(1.1.3) FILE: app.py EXACT_FUNCTION = \"get_item\", EXACT_TYPE = \"function\", queries the items table for the item with the given item_id.",
+  "(1.1.3) FILE: app.py EXACT_FUNCTION = \"update_quantity\", EXACT_TYPE = \"function\", updates the quantity of the item by adding the provided quantity.",
+  "(1.1.3) FILE: app.py EXACT_FUNCTION = \"commit_transaction\", EXACT_TYPE = \"function\", commits the database changes.",
+  "(1.1.3) FILE: app.py EXACT_FUNCTION = \"redirect_to_main\", EXACT_TYPE = \"function\", redirects to / with HTTP 302 status.",
+  "(1.1.3) FILE: app.py EXACT_FUNCTION = \"handle_invalid_input\", EXACT_TYPE = \"function\", displays error message if validation fails (HTTP 200).",
+  "(1.1.3) FILE: app.py EXACT_FUNCTION = \"add_stock_route\", EXACT_TYPE = \"function\", includes: - EXACT_FUNCTION = \"validate_input\", EXACT_TYPE = \"call\", - EXACT_FUNCTION = \"get_item\", EXACT_TYPE = \"call\", - EXACT_FUNCTION = \"update_quantity\", EXACT_TYPE = \"call\", - EXACT_FUNCTION = \"commit_transaction\", EXACT_TYPE = \"call\", - EXACT_FUNCTION = \"redirect_to_main\", EXACT_TYPE = \"call\" if valid, - EXACT_FUNCTION",
+  "(1.1.3) EXACT_FUNCTION = \"render_template\", EXACT_TYPE = \"function\", includes index.html in the / route response.",
+  "(1.1.4) FILE: app.py EXACT_FUNCTION = \"validate_and_update_stock\" is called with item_id and quantity parameters, ensuring item_id is an integer and quantity is non-negative.",
+  "(1.1.4) FILE: app.py EXACT_FUNCTION = \"update_item_quantity\" is called with item_id, quantity to add to the existing stock.",
+  "(1.1.4) FILE: app.py EXACT_FUNCTION = \"redirect_to_main_inventory_page\" is called to redirect the user to / after successful stock update.",
+  "(1.1.4) FILE: app.py EXACT_FUNCTION = \"render_error_message\" is called with an error message if validation fails, displaying it on the same page.",
+  "(1.1.5) FILE: app.py NEW: NEW: @app.route('/add_stock', methods=['POST']) NEW: NEW: def add_stock_route(): NEW: NEW: form = ADD_STOCK_FORM(request.form) NEW: NEW: if form.validate(): NEW: NEW: item_id = form.item_id.data NEW: NEW: quantity = int(form.quantity.data) NEW: NEW: cursor.execute(\"UPDATE items SET quantity = quantity + ? WHERE item_id = ?\", (quantity, item_id)) NEW: NEW: db.commit() NEW: NEW: re"
+ ],
+ "templates/index.html": [
+  "(1.1.1) FILE: templates/index.html EXACT_NAME = \"error_message\": EXACT_TYPE = \"dynamic HTML element\": Displays error messages if validation fails.",
+  "(1.1.2) FILE: templates/index.html NEW <!DOCTYPE html> <html lang=\"en\"> <head> <meta charset=\"UTF-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"> <title>Inventory Management</title> </head> <body> <h1>Inventory Management</h1> <form method=\"POST\" action=\"/add_stock\"> <div> <label for=\"item_id\">Item ID:</label> <input type=\"text\" id=\"item_id\" name=\"item_id\" placeholder=\"Item ID\" ",
+  "(1.1.2) FILE: templates/index.html <style> .error { color: red; } .success { color: green; } </style>;",
+  "(1.1.2) FILE: templates/index.html <div id=\"error-message\" class=\"error\"></div>;",
+  "(1.1.2) FILE: templates/index.html <div id=\"success-message\" class=\"success\"></div>;",
+  "(1.1.3) FILE: templates/index.html EXACT_NAME = \"error_message\", EXACT_TYPE = \"dynamic_content\", adds error message to the page if validation fails.",
+  "(1.1.4) FILE: templates/index.html EXACT_NAME = \"error_message_div\" (NEW) is added to display error messages dynamically.",
+  "(1.1.5) FILE: templates/index.html NEW: <p id=\"success_message\" style=\"display:none;\">Stock updated successfully. Redirecting to inventory page...</p> NEW: <p id=\"error_message\" style=\"display:none;\">Error: Invalid item ID or quantity. Please try again.</p>"
+ ],
+ "inventory.db": [
+  "(1.1.3) FILE: app.py EXACT_FUNCTION = \"connect_db\", EXACT_TYPE = \"function\", creates a connection to the SQLite database (inventory.db)."
+ ]
+}

@@ -1,0 +1,18 @@
+## spec 1.1.1
+The initial HTML page served when the application starts. It renders the `hello.html` template.
+
+CONSTANTS:
+- HELLO_TEMPLATE: str
+- ITEM_ID: str
+- QUANTITY: int
+- UNIT: str
+- LOW_THRESHOLD: int
+
+FUNCTIONS:
+- render_hello() -> str
+  1. Return the HELLO_TEMPLATE rendered with default values.
+  2. Set initial inventory values (e.g., quantity = 100, unit = "unit", low_threshold = 10).
+
+CALLS:
+- library/item.py: set_initial_inventory()
+- library/html: render_template('hello.html', inventory=inventory)

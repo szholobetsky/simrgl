@@ -1,0 +1,37 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h2>Use Stock</h2>
+
+{% if error %}
+<div class="error">{{ error }}</div>
+{% endif %}
+
+<form method="POST" action="{{ url_for('use_stock') }}">
+    <div>
+        <label for="item_id">Item ID:</label>
+        <input
+            type="number"
+            id="item_id"
+            name="item_id"
+            required
+            min="1"
+            oninput="if(this.value !== '' && !/^-?\d+$/.test(this.value)) this.value = ''"
+        >
+    </div>
+    <div>
+        <label for="quantity">Quantity to Use:</label>
+        <input
+            type="number"
+            id="quantity"
+            name="quantity"
+            required
+            min="1"
+            oninput="if(this.value !== '' && (this.value < 1 || !/\d+$/.test(this.value))) this.value = ''"
+        >
+    </div>
+    <button type="submit">Use Stock</button>
+</form>
+
+{% endblock %}

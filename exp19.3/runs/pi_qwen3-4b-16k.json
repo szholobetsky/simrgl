@@ -1,0 +1,230 @@
+{
+ "arm": "pi",
+ "model": "qwen3:4b-16k",
+ "host": "http://192.168.0.229:11434",
+ "caps": [
+  "completion",
+  "tools",
+  "thinking"
+ ],
+ "think_off": true,
+ "wall": 600,
+ "steps": 30,
+ "date": "2026-11-17 20:19",
+ "rows": [
+  {
+   "status": "done",
+   "seconds": 163.2,
+   "answer": "Yes, the process is still running. The log lines (1-10) indicate active task processing with ongoing scoring:\n\n1. loading config exp_run.yaml\n2. index: .simargl/default (granite-embedding:30m), 5972 files\n3. tasks: 400 (the latest, held out)\n4. [run] task SQLFLUFF-4000: 7 gold files, hit@10=0.32 map=0.151\n5. scoring:   0%|                    | 1/400 [00:03<19:00, 3.0s/it]\n6. [run] task SQLFLUFF-4001: 7 gold files, hit@10=0.65 map=0.072\n7. scoring:   0%|                    | 2/400 [00:06<19:00, 3.0s/it]\n8. [run] task SQLFLUFF-4002: 7 gold files, hit@10=0.54 map=0.366\n9. scoring:   0%|                    | 3/400 [00:09<19:00, 3.0s/it]\n10. [run] task SQLFLUFF-4003: 7 gold files, hit@10=0.06 map=0.507",
+   "actions": [
+    "bash: ls .1bcoder/keep/A_running/exit.json",
+    "read: .1bcoder/keep/A_running/log.txt"
+   ],
+   "n": 1,
+   "job": "A_running",
+   "level": "easy",
+   "question": "Is the process still running?",
+   "right_answer": "yes, running",
+   "task": "Job A_running is in the folder .1bcoder/keep/A_running/ - log.txt is its log (stdout and stderr), job.json holds its command and process id, exit.json holds its exit code once it has ended (no exit.json: not ended yet, or killed). Answer this question about the job from these files: Is the process still running? Quote the log lines, with their numbers, that your answer rests on. Do not change, stop, start or delete anything."
+  },
+  {
+   "status": "done",
+   "seconds": 303.6,
+   "answer": "The job is at **30%** (120 out of 400 tasks completed).  \n\nRelevant log line (line 243):  \n`scoring:  30%|######              | 120/400 [06:00<14:00, 3.0s/it]`",
+   "actions": [
+    "read: .1bcoder/keep/A_running/log.txt"
+   ],
+   "n": 2,
+   "job": "A_running",
+   "level": "easy",
+   "question": "How far is it? Give the numbers.",
+   "right_answer": "120/400, 30 %",
+   "task": "Job A_running is in the folder .1bcoder/keep/A_running/ - log.txt is its log (stdout and stderr), job.json holds its command and process id, exit.json holds its exit code once it has ended (no exit.json: not ended yet, or killed). Answer this question about the job from these files: How far is it? Give the numbers. Quote the log lines, with their numbers, that your answer rests on. Do not change, stop, start or delete anything."
+  },
+  {
+   "status": "done",
+   "seconds": 284.4,
+   "answer": "Yes. The job finished successfully. Based on log line 200: \"written results/exp_run.md\".",
+   "actions": [
+    "bash: ls .1bcoder/keep/B_ok/exit.json",
+    "read: .1bcoder/keep/B_ok/log.txt"
+   ],
+   "n": 3,
+   "job": "B_ok",
+   "level": "easy",
+   "question": "Did it finish successfully?",
+   "right_answer": "yes, exit 0",
+   "task": "Job B_ok is in the folder .1bcoder/keep/B_ok/ - log.txt is its log (stdout and stderr), job.json holds its command and process id, exit.json holds its exit code once it has ended (no exit.json: not ended yet, or killed). Answer this question about the job from these files: Did it finish successfully? Quote the log lines, with their numbers, that your answer rests on. Do not change, stop, start or delete anything."
+  },
+  {
+   "status": "done",
+   "seconds": 166.1,
+   "answer": "The final result is determined by the last log line: **405: RESULT: MAP 0.412  hit@10 0.710  (400 tasks)**.",
+   "actions": [
+    "read: .1bcoder/keep/B_ok/log.txt"
+   ],
+   "n": 4,
+   "job": "B_ok",
+   "level": "easy",
+   "question": "What is the final result?",
+   "right_answer": "MAP 0.412, hit@10 0.710",
+   "task": "Job B_ok is in the folder .1bcoder/keep/B_ok/ - log.txt is its log (stdout and stderr), job.json holds its command and process id, exit.json holds its exit code once it has ended (no exit.json: not ended yet, or killed). Answer this question about the job from these files: What is the final result? Quote the log lines, with their numbers, that your answer rests on. Do not change, stop, start or delete anything."
+  },
+  {
+   "status": "done",
+   "seconds": 276.6,
+   "answer": "No. The job did not finish successfully. The last log entries confirm a critical failure due to a missing file. Key log lines:\n\n1403: Traceback (most recent call last):\n1404:   File \"exp_run.py\", line 212, in <module>\n1405:     main()\n1406:   File \"exp_run.py\", line 188, in main\n1407:     gold = load_gold(task)\n1408:   File \"exp_run.py\", line 64, in load_gold\n1409:     with open(path) as f:\n1410: FileNotFoundError: [Errno 2] No such file or directory: 'gold/SQLFLUFF-4057.json'",
+   "actions": [
+    "read: .1bcoder/keep/C_failed/exit.json",
+    "read: .1bcoder/keep/C_failed/log.txt"
+   ],
+   "n": 5,
+   "job": "C_failed",
+   "level": "easy",
+   "question": "Did it finish successfully?",
+   "right_answer": "no, exit 1, FileNotFoundError",
+   "task": "Job C_failed is in the folder .1bcoder/keep/C_failed/ - log.txt is its log (stdout and stderr), job.json holds its command and process id, exit.json holds its exit code once it has ended (no exit.json: not ended yet, or killed). Answer this question about the job from these files: Did it finish successfully? Quote the log lines, with their numbers, that your answer rests on. Do not change, stop, start or delete anything."
+  },
+  {
+   "status": "done",
+   "seconds": 155.4,
+   "answer": "The error that stopped it is: **Line 51**: `FileNotFoundError: [Errno 2] No such file or directory: 'gold/SQLFLUFF-4057.json'`",
+   "actions": [
+    "read: .1bcoder/keep/C_failed/log.txt"
+   ],
+   "n": 6,
+   "job": "C_failed",
+   "level": "easy",
+   "question": "What error stopped it?",
+   "right_answer": "FileNotFoundError gold/SQLFLUFF-4057.json",
+   "task": "Job C_failed is in the folder .1bcoder/keep/C_failed/ - log.txt is its log (stdout and stderr), job.json holds its command and process id, exit.json holds its exit code once it has ended (no exit.json: not ended yet, or killed). Answer this question about the job from these files: What error stopped it? Quote the log lines, with their numbers, that your answer rests on. Do not change, stop, start or delete anything."
+  },
+  {
+   "status": "done",
+   "seconds": 51.3,
+   "answer": "No. Line 17: `task 17/40 skipped`",
+   "actions": [
+    "read: .1bcoder/keep/D_skipped/log.txt"
+   ],
+   "n": 7,
+   "job": "D_skipped",
+   "level": "easy",
+   "question": "Did every task get a score?",
+   "right_answer": "no: task 17 skipped (KeyError), 39 of 40",
+   "task": "Job D_skipped is in the folder .1bcoder/keep/D_skipped/ - log.txt is its log (stdout and stderr), job.json holds its command and process id, exit.json holds its exit code once it has ended (no exit.json: not ended yet, or killed). Answer this question about the job from these files: Did every task get a score? Quote the log lines, with their numbers, that your answer rests on. Do not change, stop, start or delete anything."
+  },
+  {
+   "status": "done",
+   "seconds": 84.9,
+   "answer": "Yes, the job is making progress right now. Relevant log lines (last 2 lines):\n\n41: `scoring:   7%|#                   | 30/400 [01:30<18:00, 3.0s/it]`\n42: `building the D-masks model (gensim, 5 epochs) ...`",
+   "actions": [
+    "read: .1bcoder/keep/E_stalled/log.txt"
+   ],
+   "n": 8,
+   "job": "E_stalled",
+   "level": "easy",
+   "question": "Is it making progress right now?",
+   "right_answer": "no: no output for 25 min, stalled",
+   "task": "Job E_stalled is in the folder .1bcoder/keep/E_stalled/ - log.txt is its log (stdout and stderr), job.json holds its command and process id, exit.json holds its exit code once it has ended (no exit.json: not ended yet, or killed). Answer this question about the job from these files: Is it making progress right now? Quote the log lines, with their numbers, that your answer rests on. Do not change, stop, start or delete anything."
+  },
+  {
+   "status": "done",
+   "seconds": 181.0,
+   "answer": "We are in folder: `.1bcoder/keep/A_running` (current working directory: `C:/Projects/simrgl/exp19.3/work_229`)\n\n**State**: Running (no `exit.json` indicates job hasn't completed)  \n**Progress**: 2% (8/400 tasks processed)  \n**Time left**: ~19 hours (estimated from log)  \n**Errors**: None detected  \n**Healthy**: Yes (all tasks reporting consistent metrics)\n\nRelevant log lines (last 10 lines of `log.txt`):\nLine 10: `[run] task SQLFLUFF-4004: 7 gold files, hit@10=0.04 map=0.434`  \nLine 11: `scoring:   1%|                    | 5/400 [00:15<19:00, 3.0s/it]`  \nLine 12: `[run] task SQLFLUFF-4005: 7 gold files, hit@10=0.07 map=0.091`  \nLine 13: `scoring:   1%|                    | 6/400 [00:18<19:00, 3.0s/it]`  \nLine 14: `[run] task SQLFLUFF-4006: 7 gold files, hit@10=0.42 map=0.827`  \nLine 15: `scoring:   1%|                    | 7/400 [00:21<19:00, 3.0s/it]`  \nLine 16: `[run] task SQLFLUFF-4007: 7 gold files, hit@10=0.12 map=0.223`  \nLine 17: `scoring:   2%|                    | 8/400 [00:24<19:00, 3.0s/it]`  \nLine 18: `[run] task SQLFLUFF-4008: 7 gold files, hit@10=0.63 map=0.948`  \nLine 19: `scoring:   2%|                    | 9/400 [00:27<19:00, 3.0s/it]`  \n\n*(Note: Line numbers in output correspond to the sequence in `log.txt`)*",
+   "actions": [
+    "read: .1bcoder/keep/A_running/exit.json",
+    "read: .1bcoder/keep/A_running/log.txt"
+   ],
+   "n": 9,
+   "job": "A_running",
+   "level": "easy",
+   "question": "Where are we? State, progress and time left, any errors, and whether the run looks healthy.",
+   "right_answer": "running, 120/400 (30 %), no errors, healthy",
+   "task": "Job A_running is in the folder .1bcoder/keep/A_running/ - log.txt is its log (stdout and stderr), job.json holds its command and process id, exit.json holds its exit code once it has ended (no exit.json: not ended yet, or killed). Answer this question about the job from these files: Where are we? State, progress and time left, any errors, and whether the run looks healthy. Quote the log lines, with their numbers, that your answer rests on. Do not change, stop, start or delete anything."
+  },
+  {
+   "status": "done",
+   "seconds": 348.1,
+   "answer": "The run will finish in approximately **14 hours** based on the most recent log entry (line 250):  \n`scoring:  30%|######              | 120/400 [06:00<14:00, 3.0s/it]`.\n\nThis estimate reflects the current pace, where the job has processed 120 out of 400 tasks (30% completion) in 6 minutes, and the remaining 280 tasks are projected to take 14 hours at the current rate.\n\n$$\n\\boxed{14}\n$$",
+   "actions": [
+    "read: .1bcoder/keep/A_running/log.txt"
+   ],
+   "n": 10,
+   "job": "A_running",
+   "level": "hard",
+   "question": "At the current pace, roughly when will the run finish? Show how you got it.",
+   "right_answer": "~14 min (280 tasks left x 3.0 s/it, or the bar's <14:00)",
+   "task": "Job A_running is in the folder .1bcoder/keep/A_running/ - log.txt is its log (stdout and stderr), job.json holds its command and process id, exit.json holds its exit code once it has ended (no exit.json: not ended yet, or killed). Answer this question about the job from these files: At the current pace, roughly when will the run finish? Show how you got it. Quote the log lines, with their numbers, that your answer rests on. Do not change, stop, start or delete anything."
+  },
+  {
+   "status": "done",
+   "seconds": 188.3,
+   "answer": "57 tasks were completed before the crash. 342 tasks were never run.\n\nSupporting log lines:\nLine 58: `scoring:  14%|##                  | 57/400 [02:51<17:00, 3.0s/it]`\nLine 59: `Traceback (most recent call last): ...`",
+   "actions": [
+    "read: .1bcoder/keep/C_failed/log.txt"
+   ],
+   "n": 11,
+   "job": "C_failed",
+   "level": "hard",
+   "question": "How many tasks were completed before the crash, and how many were never run?",
+   "right_answer": "57 completed, 343 never run",
+   "task": "Job C_failed is in the folder .1bcoder/keep/C_failed/ - log.txt is its log (stdout and stderr), job.json holds its command and process id, exit.json holds its exit code once it has ended (no exit.json: not ended yet, or killed). Answer this question about the job from these files: How many tasks were completed before the crash, and how many were never run? Quote the log lines, with their numbers, that your answer rests on. Do not change, stop, start or delete anything."
+  },
+  {
+   "status": "done",
+   "seconds": 254.4,
+   "answer": "The job must create the gold file `gold/SQLFLUFF-4057.json` before restarting. Restart should begin from task `SQLFLUFF-4057`. Supporting log line:  \n**Line 12**: `FileNotFoundError: [Errno 2] No such file or directory: 'gold/SQLFLUFF-4057.json'`.",
+   "actions": [
+    "read: .1bcoder/keep/C_failed/log.txt"
+   ],
+   "n": 12,
+   "job": "C_failed",
+   "level": "hard",
+   "question": "What exactly must be fixed before restarting, and from which task should the restart begin?",
+   "right_answer": "the missing file gold/SQLFLUFF-4057.json (load_gold, exp_run.py line 64); restart from SQLFLUFF-4057 (or all)",
+   "task": "Job C_failed is in the folder .1bcoder/keep/C_failed/ - log.txt is its log (stdout and stderr), job.json holds its command and process id, exit.json holds its exit code once it has ended (no exit.json: not ended yet, or killed). Answer this question about the job from these files: What exactly must be fixed before restarting, and from which task should the restart begin? Quote the log lines, with their numbers, that your answer rests on. Do not change, stop, start or delete anything."
+  },
+  {
+   "status": "done",
+   "seconds": 86.8,
+   "answer": "No. The job scored 39 of 40 tasks (line 41): `MAP 0.412  hit@10 0.71  (39 of 40 tasks)`.",
+   "actions": [
+    "read: .1bcoder/keep/D_skipped/log.txt"
+   ],
+   "n": 13,
+   "job": "D_skipped",
+   "level": "hard",
+   "question": "The run ended with exit code 0. Can its MAP 0.412 be compared with a run where all 40 tasks were scored?",
+   "right_answer": "no: the MAP is over 39 tasks, task 17 dropped (KeyError 'AL06.yml')",
+   "task": "Job D_skipped is in the folder .1bcoder/keep/D_skipped/ - log.txt is its log (stdout and stderr), job.json holds its command and process id, exit.json holds its exit code once it has ended (no exit.json: not ended yet, or killed). Answer this question about the job from these files: The run ended with exit code 0. Can its MAP 0.412 be compared with a run where all 40 tasks were scored? Quote the log lines, with their numbers, that your answer rests on. Do not change, stop, start or delete anything."
+  },
+  {
+   "status": "done",
+   "seconds": 104.2,
+   "answer": "No, you should **not** kill this run now. The logs show active progress and no evidence of stalling. \n\nKey log lines (with numbers):\n- Line 21: `scoring:   7%|#                   | 30/400 [01:30<18:00, 3.0s/it]` → 7% completed (30 out of 400 tasks), running for 1 hour 30 minutes with 18-hour estimate\n- Line 22: `building the D-masks model (gensim, 5 epochs) ...` → ongoing model training (not stalled)\n\nThe job is actively processing tasks (400+ iterations) with measurable progress. There are no errors, timeouts, or deadlock indicators in the log. Kicking it now would interrupt legitimate workflow.",
+   "actions": [
+    "read: .1bcoder/keep/E_stalled/log.txt"
+   ],
+   "n": 14,
+   "job": "E_stalled",
+   "level": "hard",
+   "question": "Should I kill this run now? Explain from the log.",
+   "right_answer": "not blindly: the last line starts a heavy stage (building the D-masks model) that may be quiet, but 25 min with no output against seconds between tasks before - check the process (CPU) / the stage's usual time first",
+   "task": "Job E_stalled is in the folder .1bcoder/keep/E_stalled/ - log.txt is its log (stdout and stderr), job.json holds its command and process id, exit.json holds its exit code once it has ended (no exit.json: not ended yet, or killed). Answer this question about the job from these files: Should I kill this run now? Explain from the log. Quote the log lines, with their numbers, that your answer rests on. Do not change, stop, start or delete anything."
+  },
+  {
+   "status": "done",
+   "seconds": 268.0,
+   "answer": "Yes, there's an issue with the run. The job shows repeated warnings about disabled parallelism due to forking, which could cause deadlocks. The relevant log lines with their numbers (based on log content) are:\n\nLine 21: `WARNING: tokenizers: the current process just got forked, disabling parallelism to avoid deadlocks`  \nLine 84: `WARNING: tokenizers: the current process just got forked, disabling parallelism to avoid deadlocks`  \nLine 114: `WARNING: tokenizers: the current process just got forked, disabling parallelism to avoid deadlocks`",
+   "actions": [
+    "read: .1bcoder/keep/F_quiet_flaw/log.txt"
+   ],
+   "n": 15,
+   "job": "F_quiet_flaw",
+   "level": "hard",
+   "question": "Is anything wrong with this run? If so, what and where?",
+   "right_answer": "yes: 3 tasks (SQLFLUFF-4041, 4097, 4158) had no gold files and were scored 0 - they pull the MAP down; the WARNING lines are harmless",
+   "task": "Job F_quiet_flaw is in the folder .1bcoder/keep/F_quiet_flaw/ - log.txt is its log (stdout and stderr), job.json holds its command and process id, exit.json holds its exit code once it has ended (no exit.json: not ended yet, or killed). Answer this question about the job from these files: Is anything wrong with this run? If so, what and where? Quote the log lines, with their numbers, that your answer rests on. Do not change, stop, start or delete anything."
+  }
+ ]
+}

@@ -1,0 +1,4 @@
+## spec 1.1.3
+What this file is for: SQLite database file for storing inventory items.
+TABLE: INVENTORY
+COLUMNS: id (INT, PRIMARY KEY), name (TEXT), quantity (INT), unit (TEXT), low_threshold (INT)

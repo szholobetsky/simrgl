@@ -1,0 +1,3 @@
+- name: ollama_chat/lfm3:1.7b
+  extra_params:
+    num_ctx: 8192

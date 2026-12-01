@@ -1,0 +1,44 @@
+script: 11 line(s) — auto-applying all
+─── Step [1] line 1 ─────────────────────
+/ctx 16384
+[ctx set to 16384 tokens]
+─── Step [2] line 2 ─────────────────────
+/param run_timeout 300
+[param] run_timeout = 300
+─── Step [3] line 3 ─────────────────────
+/param timeout 900
+[param] timeout = 900s
+─── Step [4] line 4 ─────────────────────
+/var set boyan_words=
+[var] boyan_words = 
+─── Step [5] line 5 ─────────────────────
+/ctx load .1bcoder/ctx/exp17_17_8617.txt
+[loaded 2 messages from .1bcoder/ctx/exp17_17_8617.txt]
+─── Step [6] line 6 ─────────────────────
+Task: When a long comment at the end of a line contains template tags, the fix that moves the comment destroys the file.
+
+The files above were found for this task. In which file is the logic this task is about? Name that file first (its path as shown), then explain in 3-5 sentences how that logic works and what would have to change for the task.
+─── AI ──────────────────────────────────
+Okay, let's break down the logic.
+
+**File:** `src/sqlfluff/utils/reflow/reindent.py`
+
+**Explanation:**
+
+This code implements a reflow algorithm specifically designed to handle long lines that contain template tags. The core idea is to detect ` noqa` tags and treat them as a means of breaking up the line, effectively moving the tag to a new location on the line. This is accomplished by identifying a `comment` tag within the code that is not part of a `line` tag.
+
+The `reflow_config` object holds the configuration for the reflow operation. The `reindent` function iterates through each line and applies the reflow operation in the following way:
+
+1.  **Identifies Long Lines:** The function first checks if the current line has more than 10 characters of code.
+2.  **Checks for Comment:** It then, within a loop, checks if the current line contains a `comment` tag.
+3.  **Moves Comment:** If a `comment` tag is found, it then breaks the line by moving it to the end of the line, regardless of whether the line contains template tags.
+4.  **`comment` tag is broken.**
+5.  **Re-indent the following code.**
+
+The logic changes to ensure that the code is re-indented by moving the comment tags to the beginning of the line. This is achieved by the code that the re-indent function performs in order to deal with line content that may have multiple lines with comments in it.
+
+
+─── Step [7] line 11 ────────────────────
+/save .1bcoder/exp17_17-answer.md
+saved → .1bcoder/exp17_17-answer.md
+script complete

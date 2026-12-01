@@ -1,0 +1,6 @@
+/ctx 8192
+/param think false
+/param num_predict 3000
+/read story.md
+Replace the cat with a dog in this story. Write the whole story.
+/save story_chat.md

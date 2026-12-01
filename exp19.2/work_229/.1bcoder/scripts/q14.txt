@@ -1,0 +1,7 @@
+/ctx 8192
+/param think false
+/param timeout 300
+/param num_predict 1500
+/param loopcheck 2000
+/param token_timeout 10
+/agent keep_process Job E_stalled: Should I kill this run now? Explain from the log.

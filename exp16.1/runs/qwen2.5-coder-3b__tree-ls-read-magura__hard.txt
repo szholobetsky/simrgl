@@ -1,0 +1,96 @@
+### Change Needed
+
+The SQLFluff project needs to update the default limit for table alias lengths enforced by the `Rule_AL06` to 15 characters. This change requires modifying the configuration files that define the rule's behavior and ensuring that all relevant tests are updated to accommodate this new limitation.
+
+### Step-by-Step Implementation Plan
+
+#### 1. Identify Where the Default Limit is Set
+
+First, we need to locate where the default limit for `Rule_AL06` is set in the project. From the output of the `magura triangulate` command, it appears that the configuration file used by SQLFluff for the rule is located at `src/sqlfluff/core/default_config.cfg`.
+
+#### 2. Update the Default Limit
+
+We will update this configuration file to set the default limit for `Rule_AL06` to 15 characters.
+
+**Action:** Edit `src/sqlfluff/core/default_config.cfg`
+
+- Add or modify the line:
+  ```
+  aliasing.length.max_alias_length = 15
+  ```
+
+#### 3. Verify the Configuration
+
+After updating the configuration file, we should verify that the change has been applied correctly by checking the current default limit for `Rule_AL06`.
+
+**Action:** Run a test to check the current default limit
+
+- **Test Command:**
+  ```bash
+  python -m sqlfluff.core.linter --config src/sqlfluff/core/default_config.cfg test/fixtures/rules/std_rule_cases/AL06.yml
+  ```
+
+**Expected Result:**
+The test should run without any issues, and the output should confirm that `Rule_AL06` is configured to enforce alias lengths of at most 15 characters.
+
+#### 4. Update Tests to Cover the New Limit
+
+We need to ensure that all relevant tests cover the new default limit for `Rule_AL06`. The existing test cases in the project can be updated or expanded to verify that the rule enforces aliases with lengths between 1 and 15 characters.
+
+**Action:** Update or add tests in `test/fixtures/rules/std_rule_cases`
+
+- **Example of an Updated Test Case:**
+  ```yaml
+  - name: AL06_max_15_chars
+    sql:
+      <<: |-
+        SELECT
+          SUM(o.amount) as order_amount,
+        FROM orders AS o
+    expected:
+      problems:
+        - severity: error
+          msg: "Aliases should be no more than 15 character(s) long."
+          line: 3
+          column: 20
+  ```
+
+#### 5. Check Dependencies on the Rule
+
+We need to ensure that any other rules or configurations that depend on `Rule_AL06` are updated to handle the new default limit.
+
+**Action:** Review dependencies and configurations
+
+- **Example of a Dependency Check:**
+  - Ensure that no rules have been configured to ignore or adjust the alias length limit.
+  - Verify that any configurations for SQLFluff's formatting tools (like `sqlfluffrs`) are compatible with the new limit.
+
+#### 6. Update Documentation
+
+Finally, we should update the documentation to reflect the change in the default alias length limit.
+
+**Action:** Edit `README.md` and other relevant documents
+
+- **Update Section:**
+  ```
+  # Rule AL06 (aliasing.length)
+
+  Enforce table alias lengths in from clauses and join conditions. **Anti-pattern**
+
+  In this example, alias ``o`` is used for the orders table.
+
+  .. code-block:: sql
+
+      SELECT
+          SUM(o.amount) as order_amount,
+      FROM orders as o
+
+
+  **Best practice**
+
+  Avoid aliases. Avoid short aliases when aliases are necessary.
+
+  See also: :sqlfluff:ref:`AL07`.
+  ```
+
+By following these steps, we ensure that the default alias length limit for `Rule_AL06` is correctly set and verified across all relevant files and configurations in the SQLFluff project.

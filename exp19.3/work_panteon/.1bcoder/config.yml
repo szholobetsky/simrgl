@@ -1,0 +1,7 @@
+host: http://localhost:11434
+model: gemma3:1b
+ctx: 4096
+params:
+  timeout: 120
+  think: false
+  temperature: 0.3

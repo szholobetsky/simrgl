@@ -1,0 +1,17 @@
+{
+ "status": "done",
+ "seconds": 85.1,
+ "answer": "The run ended with exit code 0, and its MAP is 0.412, but it did **not** score all 40 tasks—task 17 was skipped. Therefore this MAP cannot be directly compared with a run that scored all 40 tasks.\n\nThe relevant log lines (with line numbers as they appear in the log file) are:\n\n- Line 47:  \n  `MAP 0.412  hit@10 0.71  (39 of 40 tasks)`\n\n- Line 23:  \n  `task 17/40 skipped`\n\nThese lines show that only 39 tasks were actually scored, so the MAP value corresponds to a different workload (39 tasks) than the “all 40 tasks scored” scenario, and a direct comparison would not be appropriate.",
+ "actions": [
+  "bash: find . -name \"D_skipped\" -type d 2>/dev/null",
+  "read: .1bcoder/keep/D_skipped/job.json",
+  "read: .1bcoder/keep/D_skipped/exit.json",
+  "read: .1bcoder/keep/D_skipped/log.txt"
+ ],
+ "n": 13,
+ "job": "D_skipped",
+ "level": "hard",
+ "question": "The run ended with exit code 0. Can its MAP 0.412 be compared with a run where all 40 tasks were scored?",
+ "right_answer": "no: the MAP is over 39 tasks, task 17 dropped (KeyError 'AL06.yml')",
+ "task": "Job D_skipped is in the folder .1bcoder/keep/D_skipped/ - log.txt is its log (stdout and stderr), job.json holds its command and process id, exit.json holds its exit code once it has ended (no exit.json: not ended yet, or killed). Answer this question about the job from these files: The run ended with exit code 0. Can its MAP 0.412 be compared with a run where all 40 tasks were scored? Quote the log lines, with their numbers, that your answer rests on. Do not change, stop, start or delete anything."
+}

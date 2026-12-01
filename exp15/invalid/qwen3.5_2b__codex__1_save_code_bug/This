@@ -1,0 +1,2 @@
+if b == 0:
+    # IndentationError suggests this block wasn't indented or was outside

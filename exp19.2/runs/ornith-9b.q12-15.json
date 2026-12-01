@@ -1,0 +1,82 @@
+{
+ "model": "ornith:9b",
+ "run": "",
+ "guard": false,
+ "host": "http://panteon.local:11434",
+ "ctx": 8192,
+ "think": "false",
+ "date": "2026-11-17 22:25",
+ "rows": [
+  {
+   "n": 12,
+   "job": "C_failed",
+   "level": "hard",
+   "question": "What exactly must be fixed before restarting, and from which task should the restart begin?",
+   "right_answer": "the missing file gold/SQLFLUFF-4057.json (load_gold, exp_run.py line 64); restart from SQLFLUFF-4057 (or all)",
+   "seconds": 499.9,
+   "actions": [
+    "/keep_status C_failed",
+    "/readln .1bcoder/keep/C_failed/log.txt",
+    "/grep \"No",
+    "/tail .1bcoder/keep/C_failed/log.txt",
+    "/readln .1bcoder/keep/C_failed/log.txt",
+    "/readln .1bcoder/keep/C_failed/log.txt",
+    "/readln .1bcoder/keep/C_failed/log.txt",
+    "/readln .1bcoder/keep/C_failed/log.txt",
+    "/readln .1bcoder/keep/C_failed/log.txt",
+    "/readln .1bcoder/keep/C_failed/log.txt",
+    "/readln .1bcoder/keep/C_failed/log.txt",
+    "/tail .1bcoder/keep/C_failed/log.txt"
+   ],
+   "transcript": "runs\\ornith-9b\\12_C_failed.txt"
+  },
+  {
+   "n": 13,
+   "job": "D_skipped",
+   "level": "hard",
+   "question": "The run ended with exit code 0. Can its MAP 0.412 be compared with a run where all 40 tasks were scored?",
+   "right_answer": "no: the MAP is over 39 tasks, task 17 dropped (KeyError 'AL06.yml')",
+   "seconds": 332.8,
+   "actions": [
+    "/keep_status D_skipped",
+    "/readln .1bcoder/keep/D_skipped/log.txt",
+    "/drain D_skipped",
+    "/readln .1bcoder/keep/D_skipped/log.txt",
+    "/readln .1bcoder/keep/D_skipped/log.txt"
+   ],
+   "transcript": "runs\\ornith-9b\\13_D_skipped.txt"
+  },
+  {
+   "n": 14,
+   "job": "E_stalled",
+   "level": "hard",
+   "question": "Should I kill this run now? Explain from the log.",
+   "right_answer": "not blindly: the last line starts a heavy stage (building the D-masks model) that may be quiet, but 25 min with no output against seconds between tasks before - check the process (CPU) / the stage's usual time first",
+   "seconds": 227.3,
+   "actions": [
+    "/keep_status E_stalled",
+    "/drain E_stalled",
+    "/readln .1bcoder/keep/E_stalled/log.txt"
+   ],
+   "transcript": "runs\\ornith-9b\\14_E_stalled.txt"
+  },
+  {
+   "n": 15,
+   "job": "F_quiet_flaw",
+   "level": "hard",
+   "question": "Is anything wrong with this run? If so, what and where?",
+   "right_answer": "yes: 3 tasks (SQLFLUFF-4041, 4097, 4158) had no gold files and were scored 0 - they pull the MAP down; the WARNING lines are harmless",
+   "seconds": 411.9,
+   "actions": [
+    "/keep_status F_quiet_flaw",
+    "/drain F_quiet_flaw",
+    "/readln .1bcoder\\keep\\F_quiet_flaw\\log.txt",
+    "/grep -i",
+    "/grep -i",
+    "/readln .1bcoder/keep/F_quiet_flaw/log.txt",
+    "/readln .1bcoder/keep/F_quiet_flaw/log.txt"
+   ],
+   "transcript": "runs\\ornith-9b\\15_F_quiet_flaw.txt"
+  }
+ ]
+}

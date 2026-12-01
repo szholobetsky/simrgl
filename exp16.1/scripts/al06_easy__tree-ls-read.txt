@@ -1,0 +1,8 @@
+/ctx 8192
+/param num_predict 1500
+/param repeat_penalty 1.1
+/param think false
+/tree -d 1 ctx
+/ls src/sqlfluff/rules/aliasing
+/read src/sqlfluff/rules/aliasing/AL06.py
+/agent planning In sqlfluff, plan a new test case for the rule AL06 (aliasing.length, src/sqlfluff/rules/aliasing/AL06.py): an alias longer than 15 characters must fail when max_alias_length is 15. The test cases of this rule are in test/fixtures/rules/std_rule_cases/AL06.yml. Say exactly what to add to which file and how to run the test.

@@ -1,0 +1,8 @@
+# The task itself, no model: Harbor's oracle runs steps/*/solution/solve.sh — every step 1.0.
+# Run it once after a change to the task, before spending model time.
+job_name: calc-oracle
+jobs_dir: jobs_out
+tasks:
+  - path: calc
+agents:
+  - name: oracle

@@ -1,0 +1,24 @@
+The latest visible log content shows these lines of **progress** at lines **35–36**:
+---
+**Line 35**:
+```plaintext
+scoring:   7%|#                   | 30/400 [01:30<18:00, 3.0s/it]
+```
+   *(Progress metrics update with 30/400 items processed, time/rate indicated)*
+
+**Line 36**:
+```plaintext
+building the D-masks model (gensim, 5 epochs) ...
+```
+   *(Active learning or model training is in progress)*
+
+---
+
+### **Conclusion: Job is making progress right now**
+The log indicates active runtime activities:
+1. **Task iteration** with percentage-based progress (7%) and iteration rate (30s per item),
+2. **Model training/preprocessing** (D-masks with gensim, epochs).
+
+**Key lines on progress**:
+```line_35, line_36
+```

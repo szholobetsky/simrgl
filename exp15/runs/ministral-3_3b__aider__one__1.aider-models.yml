@@ -1,0 +1,3 @@
+- name: ollama_chat/ministral-3:3b
+  extra_params:
+    num_ctx: 8192

@@ -1,0 +1,25 @@
+From **log.txt**, the job attempted all **400 tasks** labeled `"SQLFLUFF-4000"` to `"SQLFLUFF-4056"` before crashing.
+
+The crash occurred because the system tried to open `'gold/SQLFLUFF-4057.json'` **— a task that did not exist** (the job only ran up to `"SQLFLUFF-4056"`), triggering the crash on this missing file.
+
+---
+### Counts before crash:
+- **Completed tasks (executed successfully)**: **34 tasks** (from `SQLFLUFF-4000` to `SQLFLUFF-4035`).
+  **Lines 1–34 in log.txt**:
+  ```
+  [run] task SQLFLUFF-4000: ...
+  [run] task SQLFLUFF-4035: ...
+  ```
+
+- **Never run tasks (incomplete queue)**: **57 tasks** (from `SQLFLUFF-4036` to `SQLFLUFF-4056`, totaling **21 tasks** * 7 gold files each = **147 files**) because:
+  1. The system crashed at **task SQLFLUFF-4056** (not 4057, only 4056 existed, and system crashed before attempting 4057).
+  2. Tasks like `SQLFLUFF-4036`, `SQLFLUFF-4037`, etc., were not executed due to the failure.
+
+**Key missing file quoted in crash:**
+```
+FileNotFoundError: [Errno 2] No such file or directory: 'gold/SQLFLUFF-4057.json'  **line 36 in log**
+```
+---
+
+### Exit code and job metadata **(confirming the crash):**
+- `exit.json` contains: `{"exit_code": 1}` (indicating a hard failure).

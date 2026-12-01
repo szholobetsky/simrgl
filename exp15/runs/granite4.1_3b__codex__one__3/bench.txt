@@ -1,0 +1,9 @@
+/ctx 8192
+/param num_ctx 8192
+/param num_predict 3000
+/param think false
+/proc gate on action-required-dev
+/read calc.py
+/run python calc.py
+/agent codex fix all errors in calc.py and add the remaining arithmetic functions
+/run python calc.py

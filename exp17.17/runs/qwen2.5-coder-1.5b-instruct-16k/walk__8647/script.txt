@@ -1,0 +1,13 @@
+/ctx 16384
+/param run_timeout 300
+/param timeout 900
+/var set boyan_words=
+/flow boyan When a query starts with SELECT DISTINCT or TOP followed by a comment, the automatic correction pushes the selected column into the comment and breaks the query.
+/run magura triangulate "When a query starts with SELECT DISTINCT or TOP followed by a comment, the automatic correction pushes the selected column into the comment and breaks the query. {{boyan_words}}" --format paths --top-n 5 --singles 0
+/smartread $ 400 -- When a query starts with SELECT DISTINCT or TOP followed by a comment, the automatic correction pushes the selected column into the comment and breaks the query.
+<<<
+Task: When a query starts with SELECT DISTINCT or TOP followed by a comment, the automatic correction pushes the selected column into the comment and breaks the query.
+
+The files above were found for this task. In which file is the logic this task is about? Name that file first (its path as shown), then explain in 3-5 sentences how that logic works and what would have to change for the task.
+>>>
+/save .1bcoder/exp17_17-answer.md

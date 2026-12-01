@@ -1,0 +1,44 @@
+**Pseudocode for Shopping List Template**
+
+```html
+<!-- Template for displaying items with low stock quantities -->
+
+<DOCTYPE html>
+<html>
+    <head>
+        <title>Shopping List</title>
+        <link rel="stylesheet" href="{{ url_for('static_url', path='styles/styles.css') }}">
+    </head>
+    <body>
+        <h1>Low Stock Items</h1>
+        <div id="error_message" class="error_message">
+            <!-- Error message will be displayed here if any -->
+        </div>
+
+        <table id="shopping_list_table">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Name</th>
+                    <th>Quantity</th>
+                    <th>Unit</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for item in items %}
+                <tr>
+                    <td>{{ item.ID }}</td>
+                    <td>{{ item.NAME }}</td>
+                    <td>{{ item.QUANTITY }}</td>
+                    <td>{{ item.UNIT }}</td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+
+        <a href="{{ url_for('inventory_page') }}" class="button">Back to Inventory</a>
+    </body>
+</html>
+```
+
+---

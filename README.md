@@ -7,7 +7,7 @@ Experiments, concepts and data of the PhD research «Інтелектуальн�
 which modules, files and identifiers of the code have to change — and do it with small local models,
 on a CPU, without sending the code anywhere?
 
-The research grew into ten tools. Each lives in its own repository; this repository holds the experiments
+The research grew into twelve tools. Each lives in its own repository; this repository holds the experiments
 that measure them, the concept documents behind them, and the dataset lists.
 
 ---
@@ -26,6 +26,8 @@ that measure them, the concept documents behind them, and the dataset lists.
 | **[alkonost](https://github.com/szholobetsky/alkonost)** | Browser cockpit for 1bcoder's flows — the `deepagent_*` spec pipeline (plan tree → specs → task board) and the glossary (build, browse, search), tuned for small local models |
 | **[gamayun](https://github.com/szholobetsky/gamayun)** | Statistical ontology without an LLM — builds triples of terms, identifiers, files and modules from task history or a folder of documents and code; every triple carries its significance test |
 | **[mokosh](https://github.com/szholobetsky/mokosh)** | Dataset gathering — commits of a git repository and the tasks of its tracker (Jira, GitHub, GitLab, YouTrack) in one SQLite database that the other tools read |
+| **[magura](https://github.com/szholobetsky/magura)** | The image of a term across the code, without a build — glossary term → code names → files; triangulation of simargl, gamayun, svitovyd, the glossary and boyan with each source's singles; a field traced through the layers |
+| **[boyan](https://github.com/szholobetsky/boyan)** | The project's own vocabulary — the names a project uses for its parts, learned from its files and task history without an LLM, and a translator (word2vec on the project) from anyone's words to those names and their files; magura's fifth, independent source |
 
 - **simargl** finds the code related to a task by vector search over the task history (embeddings).
 - **svitovyd** answers: *how is the code structured and what depends on what?*
@@ -37,6 +39,8 @@ that measure them, the concept documents behind them, and the dataset lists.
 - **alkonost** answers: *how do I turn one task description into a reviewed, working plan — and see the project's glossary — without a big model or a big context window?*
 - **gamayun** finds the code related to a task through an ontology of significant links between words, files and modules (no LLM).
 - **mokosh** prepares the initial dataset from version control and the issue tracker.
+- **magura** answers: *where does this business term live in the code, and which files do all the tools point to?*
+- **boyan** answers: *what does this project call the thing I am describing, and where does it live?*
 
 ---
 

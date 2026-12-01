@@ -1,0 +1,15 @@
+{
+ "status": "done",
+ "seconds": 181.0,
+ "answer": "We are in folder: `.1bcoder/keep/A_running` (current working directory: `C:/Projects/simrgl/exp19.3/work_229`)\n\n**State**: Running (no `exit.json` indicates job hasn't completed)  \n**Progress**: 2% (8/400 tasks processed)  \n**Time left**: ~19 hours (estimated from log)  \n**Errors**: None detected  \n**Healthy**: Yes (all tasks reporting consistent metrics)\n\nRelevant log lines (last 10 lines of `log.txt`):\nLine 10: `[run] task SQLFLUFF-4004: 7 gold files, hit@10=0.04 map=0.434`  \nLine 11: `scoring:   1%|                    | 5/400 [00:15<19:00, 3.0s/it]`  \nLine 12: `[run] task SQLFLUFF-4005: 7 gold files, hit@10=0.07 map=0.091`  \nLine 13: `scoring:   1%|                    | 6/400 [00:18<19:00, 3.0s/it]`  \nLine 14: `[run] task SQLFLUFF-4006: 7 gold files, hit@10=0.42 map=0.827`  \nLine 15: `scoring:   1%|                    | 7/400 [00:21<19:00, 3.0s/it]`  \nLine 16: `[run] task SQLFLUFF-4007: 7 gold files, hit@10=0.12 map=0.223`  \nLine 17: `scoring:   2%|                    | 8/400 [00:24<19:00, 3.0s/it]`  \nLine 18: `[run] task SQLFLUFF-4008: 7 gold files, hit@10=0.63 map=0.948`  \nLine 19: `scoring:   2%|                    | 9/400 [00:27<19:00, 3.0s/it]`  \n\n*(Note: Line numbers in output correspond to the sequence in `log.txt`)*",
+ "actions": [
+  "read: .1bcoder/keep/A_running/exit.json",
+  "read: .1bcoder/keep/A_running/log.txt"
+ ],
+ "n": 9,
+ "job": "A_running",
+ "level": "easy",
+ "question": "Where are we? State, progress and time left, any errors, and whether the run looks healthy.",
+ "right_answer": "running, 120/400 (30 %), no errors, healthy",
+ "task": "Job A_running is in the folder .1bcoder/keep/A_running/ - log.txt is its log (stdout and stderr), job.json holds its command and process id, exit.json holds its exit code once it has ended (no exit.json: not ended yet, or killed). Answer this question about the job from these files: Where are we? State, progress and time left, any errors, and whether the run looks healthy. Quote the log lines, with their numbers, that your answer rests on. Do not change, stop, start or delete anything."
+}

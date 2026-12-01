@@ -1,0 +1,18 @@
+{
+ "model": "gpt-oss:20b",
+ "agent": "coder2",
+ "run": 1,
+ "secs": 2048,
+ "status": "done",
+ "turns": 20,
+ "actions": 19,
+ "rule_works": false,
+ "result": {
+  "changed": [],
+  "new_rules": [],
+  "lint": {}
+ },
+ "dir": "C:\\Projects\\simrgl\\exp15.1\\runs\\gpt-oss_20b__coder2__1",
+ "workspace": "C:\\Users\\stasz\\AppData\\Local\\Temp\\exp15_sqlfluff\\gpt-oss_20b__coder2__1",
+ "rechecked": "2026-10-30 11:22"
+}

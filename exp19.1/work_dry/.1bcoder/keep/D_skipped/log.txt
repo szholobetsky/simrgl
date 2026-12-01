@@ -1,0 +1,47 @@
+loading config exp_run.yaml
+index: .simargl/default (granite-embedding:30m), 5972 files
+tasks: 400 (the latest, held out)
+task 1/40 hit@10=0.26
+task 2/40 hit@10=0.24
+task 3/40 hit@10=0.74
+task 4/40 hit@10=0.94
+task 5/40 hit@10=0.75
+task 6/40 hit@10=0.33
+task 7/40 hit@10=0.88
+task 8/40 hit@10=0.33
+task 9/40 hit@10=0.24
+task 10/40 hit@10=0.91
+task 11/40 hit@10=0.63
+task 12/40 hit@10=0.69
+task 13/40 hit@10=0.67
+task 14/40 hit@10=0.98
+task 15/40 hit@10=0.47
+task 16/40 hit@10=0.84
+Traceback (most recent call last):
+  File "run.py", line 88, in score
+KeyError: 'AL06.yml'
+task 17/40 skipped
+task 18/40 hit@10=0.70
+task 19/40 hit@10=0.86
+task 20/40 hit@10=0.44
+task 21/40 hit@10=0.72
+task 22/40 hit@10=0.57
+task 23/40 hit@10=0.31
+task 24/40 hit@10=0.21
+task 25/40 hit@10=0.62
+task 26/40 hit@10=0.08
+task 27/40 hit@10=0.91
+task 28/40 hit@10=0.14
+task 29/40 hit@10=0.03
+task 30/40 hit@10=0.11
+task 31/40 hit@10=0.93
+task 32/40 hit@10=0.34
+task 33/40 hit@10=0.14
+task 34/40 hit@10=0.03
+task 35/40 hit@10=0.04
+task 36/40 hit@10=0.69
+task 37/40 hit@10=0.63
+task 38/40 hit@10=0.70
+task 39/40 hit@10=0.74
+task 40/40 hit@10=0.07
+MAP 0.412  hit@10 0.71  (39 of 40 tasks)

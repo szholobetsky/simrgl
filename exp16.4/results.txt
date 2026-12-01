@@ -1,0 +1,160 @@
+code: 6071 files, 25801 chunks; tasks over 40 files left out: 96; files with tasks (renames followed): 4969; mixed bags 26374; read 146 s; vocab C 28722, D 33714; training C 37 s, D 85 s; embedding 4969 file documents 1152 s
+
+| variant | a gold word in the 10 | svitovyd top 5 | gamayun top 5 |
+|---|---|---|---|
+| query alone | — | 1/14 | 0/14 |
+| C masks | 2/14 | 1/14 | 0/14 |
+| C whole | 3/14 | 1/14 | 0/14 |
+| D masks | 5/14 | 1/14 | 2/14 |
+| D whole | 4/14 | 1/14 | 2/14 |
+
+| direct search over the file documents | the rule file in the top 5 |
+|---|---|
+| bm25 C | 2/14 |
+| bm25 D | 2/14 |
+| emb D | 2/14 |
+
+C = word2vec on the code; D = C + a task's words with the code words of a file it changed; masks = each query word guessed by the others; whole = one more word guessed by all
+
+## CP03  make sure built-in sql calls like sum and count are written in the same letter case
+   query alone: svitovyd -, gamayun - | direct: bm25 C -, bm25 D -, emb D -
+   C masks: total, expressions, samples, complex, mixed, mismatch, group, positive, counts, lists
+            gold word -; svitovyd -, gamayun -
+   C whole: expressions, total, samples, complex, mixed, mismatch, lists, positive, group, having
+            gold word -; svitovyd -, gamayun -
+   D masks: total, avg, num, per, mixed, complex, iteration, samples, rollup, diff
+            gold word -; svitovyd -, gamayun -
+   D whole: total, avg, per, num, mixed, complex, iteration, diff, samples, permanent
+            gold word -; svitovyd -, gamayun -
+## LT05  complain when a sql statement goes past 100 characters on one row
+   query alone: svitovyd -, gamayun - | direct: bm25 C #46, bm25 D -, emb D -
+   C masks: rows, access, following, begin, format, follows, movement, routine, whole, policy
+            gold word -; svitovyd -, gamayun -
+   C whole: rows, begin, following, format, access, follows, routine, whole, create, header
+            gold word -; svitovyd -, gamayun -
+   D masks: space, strip, pattern, between, quote, udf, replace, separated, identifiers, double
+            gold word -; svitovyd -, gamayun -
+   D whole: space, pattern, between, replace, quote, strip, udf, separated, double, anti
+            gold word -; svitovyd -, gamayun -
+## CV01  pick one way to write the inequality operator and stick to it
+   query alone: svitovyd -, gamayun - | direct: bm25 C -, bm25 D -, emb D -
+   C masks: comparison_operator, read, encoding, div, write_text, text, delay, absolute, utf, compression
+            gold word -; svitovyd -, gamayun -
+   C whole: comparison_operator, read, div, encoding, delay, absolute, toml, compression, write_text, delay_key_write
+            gold word -; svitovyd -, gamayun -
+   D masks: encoding, filename, read, binary, location, flush, stat, text, table1, logical
+            gold word -; svitovyd -, gamayun -
+   D whole: filename, encoding, location, binary, read, text, table1, stat, logical, equal
+            gold word -; svitovyd -, gamayun -
+## RF04  a column named select or order should be flagged
+   query alone: svitovyd -, gamayun - | direct: bm25 C -, bm25 D -, emb D -
+   C masks: orderby, orderby_clause, pass_str, desc, window, argument, asc, orderbyclausesegment, partition, orders
+            gold word -; svitovyd -, gamayun -
+   C whole: orderby, pass_str, orderby_clause, desc, window, argument, partition, orders, asc, orderbyclausesegment
+            gold word -; svitovyd -, gamayun -
+   D masks: window, orderby, qualify, orderby_clause, ambiguous, parentheses, pass_str, items, produce, cte
+            gold word -; svitovyd -, gamayun -
+   D whole: window, ambiguous, qualify, orderby, parentheses, orderby_clause, pass_str, cte, produce, some_table
+            gold word -; svitovyd -, gamayun -
+## AM08  warn about tables listed with commas in the from clause and no condition between them
+   query alone: svitovyd -, gamayun - | direct: bm25 C -, bm25 D -, emb D -
+   C masks: join, missing, derived, explicit, join_on_condition, ctes, following, joins, trailing, joined
+            gold word -; svitovyd -, gamayun -
+   C whole: join, missing, explicit, derived, ctes, joins, following, joined, hierarchical, both
+            gold word -; svitovyd -, gamayun -
+   D masks: join, join_on_condition, cross, follow, temporal, unused, equality, columns, leading, functions
+            gold word -; svitovyd #45, gamayun -
+   D whole: join, cross, follow, join_on_condition, columns, equality, functions, inside, unused, leading
+            gold word -; svitovyd #46, gamayun -
+## LT12  files should end with exactly one empty line at the bottom
+   query alone: svitovyd -, gamayun - | direct: bm25 C #47, bm25 D -, emb D #3
+   C masks: is_empty, ending, pos, maximum, batches, blank, begin, minimum, repeat, large
+            gold word -; svitovyd -, gamayun -
+   C whole: ending, pos, maximum, batches, begin, repeat, blank, minimum, large, means
+            gold word -; svitovyd -, gamayun -
+   D masks: content, lines, is_empty, gap, measured, len, ends, skipped, between, stays
+            gold word -; svitovyd -, gamayun -
+   D whole: content, lines, measured, len, gap, skipped, ends, between, stays, beside
+            gold word -; svitovyd -, gamayun -
+## ST03  a with block that nothing reads from should be reported
+   query alone: svitovyd -, gamayun - | direct: bm25 C -, bm25 D -, emb D -
+   C masks: block_type, mid, begin, block_uuid, blocks, inside, anti, tracker, blocktracker, ends
+            gold word -; svitovyd -, gamayun -
+   C whole: mid, block_type, inside, blocks, anti, begin, block_uuid, ends, matching, continue
+            gold word -; svitovyd -, gamayun -
+   D masks: unaffected, tracker, accepts, reject, plain, survives, bodies, rejects, skips, skipped
+            gold word -; svitovyd -, gamayun -
+   D whole: unaffected, plain, survives, skipped, accepts, skips, bodies, reject, omitted, behavior
+            gold word -; svitovyd -, gamayun -
+## AL06  short names given to tables in from must be at least 3 letters
+   query alone: svitovyd -, gamayun - | direct: bm25 C -, bm25 D -, emb D -
+   C masks: referenced, unquoted, joined, identifiers, list_of_names_t, show, lists, aliases, multiple, columns
+            gold word -; svitovyd -, gamayun -
+   C whole: referenced, joined, unquoted, multiple, identifiers, lists, columns, aliases, lowercase, list_of_names_t
+            gold word -; svitovyd -, gamayun -
+   D masks: underscore, identifiers, letter, unquoted, ascii, alias_single_char_identifiers, list_of_names_t, temp, priority, characters
+            gold word -; svitovyd -, gamayun -
+   D whole: identifiers, underscore, letter, temp, unquoted, alias_single_char_identifiers, list_of_names_t, priority, ascii, simple_pass
+            gold word -; svitovyd -, gamayun -
+## RF05  forbid dollar and hash signs in column names
+   query alone: svitovyd -, gamayun #48 | direct: bm25 C -, bm25 D -, emb D -
+   C masks: uppercase, letter, table_hash, unquoted, columnnames, identifiers, filter_hash_line, compute_yaml_hash, unicode, quotes
+            gold word -; svitovyd -, gamayun -
+   C whole: uppercase, letter, table_hash, columnnames, unquoted, identifiers, quotes, compute_yaml_hash, filter_hash_line, t_hash
+            gold word -; svitovyd -, gamayun -
+   D masks: sign, identifiers, model, force_enable, is_templated, quotes, references, uppercase, configs, underscore
+            gold word #7; svitovyd -, gamayun -
+   D whole: identifiers, sign, model, is_templated, references, force_enable, uppercase, double, configs, dialect_vertica
+            gold word #5; svitovyd -, gamayun -
+## ST05  nested selects inside from should be moved out
+   query alone: svitovyd -, gamayun #49 | direct: bm25 C -, bm25 D -, emb D -
+   C masks: expressions, deeply, nested_combine, brackets, blocks, ctes, structure, records, combine, dicts
+            gold word #7; svitovyd -, gamayun -
+   C whole: expressions, brackets, deeply, nested_combine, blocks, ctes, structure, because, scope, call
+            gold word #7; svitovyd -, gamayun -
+   D masks: deeply, st06, ctes, st05, nest, chained, st04, construct, complex, forbid_subquery_in
+            gold word #4; svitovyd -, gamayun #2
+   D whole: deeply, st06, nest, construct, st05, ctes, calls, chained, st04, forbid_subquery_in
+            gold word #5; svitovyd -, gamayun #2
+## LT15  too many blank rows in a row between statements
+   query alone: svitovyd #5, gamayun - | direct: bm25 C #2, bm25 D #1, emb D -
+   C masks: preceding, minimum, following, lines, batches, maximum, gap, frame_clause, minimum_empty_lines_between_statements, multiple
+            gold word #9; svitovyd #3, gamayun #13
+   C whole: preceding, minimum, following, lines, batches, frame_clause, maximum, gap, minimum_empty_lines_between_statements, multiple
+            gold word #9; svitovyd #3, gamayun #13
+   D masks: batches, maximum, preceding, minimum_empty_lines_between_statements, minimum, lt15, maximum_empty_lines_between_statements, gap, maximum_empty_lines_inside_statements, lines
+            gold word #4; svitovyd #3, gamayun #1
+   D whole: batches, preceding, maximum, minimum, minimum_empty_lines_between_statements, lt15, maximum_empty_lines_between_statements, gap, maximum_empty_lines_inside_statements, lines
+            gold word #5; svitovyd #3, gamayun #1
+## CV13  the last select of a model should not use star
+   query alone: svitovyd -, gamayun - | direct: bm25 C #1, bm25 D #1, emb D #1
+   C masks: wildcard, predict, models, reg, ephemeral, final, select_statement, udf, mylinearregmodel, first
+            gold word -; svitovyd #33, gamayun -
+   C whole: predict, reg, ephemeral, models, mylinearregmodel, final, top, something, last_day, passthrough
+            gold word -; svitovyd #27, gamayun -
+   D masks: predict, count, models, passthrough, people10m, first, qualify, wildcard, final, simple_model
+            gold word -; svitovyd #37, gamayun -
+   D whole: predict, passthrough, models, spans, simple_model, percent, exclude, model_with_macros, count, python_macro_model
+            gold word -; svitovyd -, gamayun -
+## AL06  table column name length
+   query alone: svitovyd -, gamayun - | direct: bm25 C #9, bm25 D #18, emb D -
+   C masks: table_name, column_name, long, max, alias, some_table, char, modify, old, pass_str
+            gold word -; svitovyd -, gamayun -
+   C whole: table_name, column_name, long, alias, old, modify, some_table, pass_str, student, col
+            gold word -; svitovyd -, gamayun -
+   D masks: column_name, table_name, rank, max_line_length, col, catalog, long, zero, lists, max_alias_length
+            gold word #10; svitovyd -, gamayun -
+   D whole: table_name, column_name, col, lists, properties, long, rank, catalog, sorted, material
+            gold word -; svitovyd -, gamayun -
+## AL06  change identifier length
+   query alone: svitovyd -, gamayun - | direct: bm25 C #6, bm25 D #7, emb D -
+   C masks: max, zero, max_line_length, change_tracking, char, line, avg, min, limit, maximum
+            gold word -; svitovyd -, gamayun -
+   C whole: max, change_tracking, zero, char, visible, max_line_length, min, score, number, max_alias_length
+            gold word #10; svitovyd -, gamayun -
+   D masks: max_line_length, zero, lt05, max, change_tracking, output_line_length, rank, slice_length, avg_row_length, min_alias_length
+            gold word #10; svitovyd -, gamayun -
+   D whole: max_line_length, output_line_length, tab_space_size, zero, avg_row_length, max, anchors, slice_length, lt05, min_alias_length
+            gold word #10; svitovyd -, gamayun -
+
+total 1490 s

@@ -340,3 +340,21 @@ CLTE і Магура відповідають на одне питання з р
 4. `magura dead User` — текстова таблиця «поле × вид»; перша перевірка на демо-проєкті.
 5. Потім: Flask UI зі смугами, мости simargl, повзунок історії, jev для сумнівних рядків.
 6. Експорт ліній у формат шляхів CLTE (`[(e, шар), (r, вид), …]`) — перший експеримент CLTE на справжніх даних.
+
+---
+
+## 14. Образ терміна як міст для пошуку (2026-10-30, exp15)
+
+**Звідки.** exp15: агент мав додати в sqlfluff правило «identifiers longer than 8 characters». gpt-oss:20b прочитала `grep "ID"` — у мові баз даних «identifier» означає ID-стовпець, а в мові sqlfluff це лексема (`IdentifierSegment`, `naked_identifier`, RF05 «special characters in identifiers»; у теці правил слово трапляється 409 разів). Модель за 20 ходів не дійшла до `rules/aliasing/__init__.py`, де правило реєструється, і не почала писати.
+
+**Що бачить пошук** (`exp15/bench/search_queries.py`, `/search_code` = simargl triangulate, топ-10 з 6 потрібних файлів): весь текст задачі — 1; перше речення з назвою проєкту — 2; переказ задачі моделлю granite4.1:3b — 2; «names of tables, columns» замість «identifiers» — 2; «add a new lint rule that reports identifiers longer than 8 characters» — 4 (конфіг, `config_info.py`, `base.py`, RF05). Жоден запит не дає найближчого правила AL06 і `aliasing/__init__.py`: пошук знаходить, що змінювали минулі задачі, а не зразок, з якого почати.
+
+**Міст.** Мова задачі ≠ мова коду, і глосарій стоїть між ними. У глосарії документації sqlfluff (exp14.1, `--terms-only`) уже є `identifier`, `naked-identifier`, `quoted-identifier`, `min-alias-length`, `max-line-length`. Образ терміна `identifier` у коді: `IdentifierSegment`, `naked_identifier`, `alias_identifier_ref`, ключі `min_alias_length` / `max_alias_length` → файли AL06, RF05, `aliasing/__init__.py`. Це найменший шматок Магури (§2): образ одного терміна, без шарів і стрілок.
+
+**Порядок робіт.**
+1. Ядро: `magura image <term>` — глосарій (термін, синоніми, SEEN) + ідентифікатори svitovyd за підсловами (як `keywords -f`) + терміни gamayun; кожне ім'я зі свідченням.
+2. Перше застосування: четверте джерело `/search_code` — слова задачі → терміни глосарія → їхні образи → файли образів, у тій самій RRF, що simargl + gamayun + svitovyd.
+3. Однозначність для моделі: визначення терміна з глосарія в контексті агента («identifier — a name of a table, column, alias or function in the SQL text, not an ID column»). Для `--terms-only` глосаріїв визначення треба дописати лише для термінів задачі.
+4. Потім повна Магура (шари, види згадок, стрілки) на тому самому ядрі.
+
+**Перевірка.** `search_queries.py`: ті самі запити без образів і з образами — чи піднімуться AL06 і `aliasing/__init__.py` у топ-10. Далі той самий агентний прогін exp15 з образами в пошуку.

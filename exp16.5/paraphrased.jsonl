@@ -1,0 +1,100 @@
+{"task": "8684", "text": "Update the TLS library used by the fast native code part to its newest patch release."}
+{"task": "8665", "text": "Messages meant for debugging from the fast native reader end up mixed into the normal output; they should go to the error stream instead."}
+{"task": "8682", "text": "In MySQL stored procedures the code inside BEGIN END blocks, conditions and lists of assignments is not pushed in when the tool reformats it."}
+{"task": "8659", "text": "DuckDB lets me put a calculation or a small subquery on the right side of SET VARIABLE, but the tool says my query is broken."}
+{"task": "8683", "text": "Clicking the picture in the top bar of the documentation website should take me back to the main homepage."}
+{"task": "8672", "text": "When I write a DuckDB statement that exports a table to a CSV file with options like a separator or a header, the checker cannot read it."}
+{"task": "8674", "text": "DuckDB has a command to flush data to disk, CHECKPOINT, and the checker reports an error on it."}
+{"task": "8531", "text": "In MySQL procedures with several commands between BEGIN and END the tool silently misunderstands the block as a transaction and checks the wrong thing."}
+{"task": "8513", "text": "On Databricks, creating pipeline views marked LIVE or STREAMING LIVE stopped working, although plain Spark still accepts them."}
+{"task": "8515", "text": "Spark and Databricks scripts that run a SQL string dynamically with EXECUTE IMMEDIATE cannot be read at all."}
+{"task": "8658", "text": "SQLite lets an INSERT handle several different conflicts one after another, but the checker stops at the second one."}
+{"task": "8519", "text": "Removing a materialized view on Databricks gives an error, only removing an ordinary view works."}
+{"task": "8522", "text": "On Spark and Databricks a field inside a nested record type cannot be marked as required or given a text sorting rule without an error."}
+{"task": "8656", "text": "Add examples for Spark that create a temporary table backed by an external data source, because nothing checks that this case keeps working."}
+{"task": "8657", "text": "DuckDB accepts a size written as text like '2MB' when exporting to Parquet, but the checker only allows a plain number."}
+{"task": "8650", "text": "Make the fast native reader faster by avoiding so much memory reservation and copying while it works."}
+{"task": "8645", "text": "The fast reader rebuilds its text patterns again for every file it opens; keep them once for the whole run so it is quicker."}
+{"task": "8652", "text": "The build option that turns on extra debugging output for the native part no longer compiles, and nothing tells us when it breaks."}
+{"task": "8647", "text": "When a query starts with SELECT DISTINCT or TOP followed by a comment, the automatic correction pushes the selected column into the comment and breaks the query."}
+{"task": "8617", "text": "When a long comment at the end of a line contains template tags, the fix that moves the comment destroys the file."}
+{"task": "8577", "text": "Oracle deployment scripts that start with settings like SET DEFINE OFF are not understood, and then nothing after them gets checked."}
+{"task": "8644", "text": "Update the small shell quoting package that the documentation website depends on."}
+{"task": "8541", "text": "Oracle MERGE statements that remove matched rows or add a condition after inserting new ones cannot be read."}
+{"task": "8586", "text": "Snowflake lets me refresh an AI search service with an ALTER command, and the checker does not know that form."}
+{"task": "8591", "text": "In ClickHouse I want to replace an existing table or make a table as a copy of another one, and the checker refuses it."}
+{"task": "8604", "text": "Newer Postgres versions accept ON, OFF, 0 and 1 as yes or no answers in maintenance commands, but the checker only accepts TRUE and FALSE."}
+{"task": "8636", "text": "Remove the old documentation generator and everything tied to it now that the new documentation website is live."}
+{"task": "8521", "text": "The check about brackets around a whole statement crashes on perfectly valid SQL when there is a space or a comment on only one side inside the brackets."}
+{"task": "8473", "text": "I want a setting for the comma after the last column: required when the column list spans several lines, forbidden when it fits on one line."}
+{"task": "8633", "text": "On Redshift, leaving out columns from SELECT * with a table name before the column is valid, but the checker reports an error."}
+{"task": "8580", "text": "When a list of columns is too wide, the tool puts every item on its own line; I would like an option to fill each line with as many items as fit."}
+{"task": "8638", "text": "The fix that removes unneeded quotes also removes them from MySQL user names like 'jeffrey'@'localhost', and then the query is broken."}
+{"task": "8584", "text": "Stopping a running connection with KILL in MySQL or MariaDB is not understood by the checker."}
+{"task": "8640", "text": "Update the input validation package used by the documentation website."}
+{"task": "8639", "text": "Update the CSS processing package used by the documentation website."}
+{"task": "8630", "text": "Update the HTTP client package used by the documentation website."}
+{"task": "8517", "text": "On Spark, turning an existing catalog table into a Delta table only works when I give a folder, not the table's name."}
+{"task": "8632", "text": "Get ready for the next release: write the list of changes and a short note for users."}
+{"task": "8631", "text": "The documentation website should open on the stable version by default instead of the newest development one."}
+{"task": "8629", "text": "Old documentation links should keep working on the new site, and search engines should only see the stable pages."}
+{"task": "8618", "text": "Update the automation that puts labels on new issues on the code hosting site."}
+{"task": "8534", "text": "When the tool adds DISTINCT after a bare UNION, it also changes how I wrote UNION, for example Union becomes all capitals."}
+{"task": "8526", "text": "On Redshift, following a path into semi-structured data with a position in square brackets in the FROM part cannot be read."}
+{"task": "8621", "text": "The automatic type checking in our build pipeline fails on one annotation; make it pass again."}
+{"task": "8609", "text": "Clean up the page that lists old versions of the documentation: show only release dates, hide it from search engines, and make old architecture links work."}
+{"task": "8512", "text": "On Databricks, giving or taking away permissions on storage volumes in the catalog cannot be read."}
+{"task": "8582", "text": "MySQL commands that just evaluate an expression with DO, like DO SLEEP(1), are not understood."}
+{"task": "8576", "text": "Oracle lets me write DELETE without the word FROM, but the checker insists on it and then ignores the rest of my file."}
+{"task": "8555", "text": "Creating a StarRocks table split into partitions by a list of values fails, even with the example from their own manual."}
+{"task": "8585", "text": "ClickHouse supports projections, extra precomputed orderings of a table, in queries, table changes and permissions, and I want the checker to understand them."}
+{"task": "8575", "text": "Hive and Impala have a comparison that treats two empty values as equal, written <=>, and the checker does not know it."}
+{"task": "8475", "text": "On Trino, reading a field from a nested record column in a query on one table is wrongly reported as an unknown reference."}
+{"task": "8540", "text": "Trino commands that list or describe things, like SHOW TABLES, DESCRIBE or EXPLAIN ANALYZE, cannot be read."}
+{"task": "8472", "text": "Snowflake schemas can have a default time column setting, and Snowflake accepts an extra comma at the end of a column list; the checker rejects both."}
+{"task": "8436", "text": "Postgres lets me change the storage engine of a table or a materialized view with SET ACCESS METHOD, but the checker reports an error."}
+{"task": "8429", "text": "An ignore file in a subfolder stops working when I run the tool on a relative path, so it checks and even rewrites files I wanted skipped."}
+{"task": "8367", "text": "On Snowflake, attaching login or session rules to a user, and setting up cloud identity sign-in for a user, cannot be read."}
+{"task": "8366", "text": "Snowflake permission commands with inherited grants, permissions on semantic views, and creating database roles are not understood."}
+{"task": "8532", "text": "On Trino, writing INTERSECT DISTINCT or EXCEPT DISTINCT gives an error, while UNION DISTINCT works fine."}
+{"task": "8533", "text": "On ClickHouse, writing INTERSECT DISTINCT or EXCEPT DISTINCT gives an error, while UNION DISTINCT works fine."}
+{"task": "8529", "text": "The command that prints the list of checks always wraps at 80 characters and ignores the width I set in my settings."}
+{"task": "8566", "text": "With one style of named query variables, a colon inside a time value or a slice is wrongly treated as the start of a variable."}
+{"task": "8568", "text": "When the fix flattens nested CASE blocks, it eats the space before the outer END and glues the words together."}
+{"task": "8468", "text": "In Snowflake scripts with IF blocks, a CASE expression with its own ELSE inside the block is cut short because it is mistaken for the block's ELSE."}
+{"task": "8484", "text": "Oracle SQL*Plus commands that show errors or settings, like SHOW ERRORS, are reported as unreadable."}
+{"task": "8537", "text": "ClickHouse lets numbers contain underscores for readability and be written in hexadecimal or binary, and the checker does not accept that."}
+{"task": "8528", "text": "ClickHouse has a comparison <=> that treats two empty values as equal, and the checker does not know it."}
+{"task": "8460", "text": "On Databricks, in a pipeline flow that replaces rows, the ordering clause after the column list is not read."}
+{"task": "8493", "text": "Every command of the tool crashes with a confusing message when my Python project settings file lists the checks as a plain value instead of sections."}
+{"task": "8538", "text": "In MySQL procedures I cannot declare several variables at once or give one a default that is a calculation or NULL."}
+{"task": "8539", "text": "MySQL lets me call a stored procedure without empty brackets, like CALL p;, but the checker rejects it."}
+{"task": "8530", "text": "The help text of the native reader's main function mentions an input that it no longer takes; remove that outdated line."}
+{"task": "8511", "text": "On Databricks, creating a catalog with its own storage place is not understood."}
+{"task": "8514", "text": "On Spark and Databricks, querying the change history or the details of a table as if it were a table gives an error."}
+{"task": "8487", "text": "Creating and changing session time limit rules in Snowflake cannot be read."}
+{"task": "8497", "text": "ClickHouse lets me mark a WITH subquery so it is computed once and kept, and the checker cannot read that."}
+{"task": "8518", "text": "On Snowflake, running a script from a file with named values passed in cannot be read."}
+{"task": "8488", "text": "Options of the Postgres COPY command added in recent versions, such as skipping bad rows, are not accepted."}
+{"task": "8510", "text": "On Spark, the short form DESC for looking at a table's history or details is rejected, while the long form works."}
+{"task": "8489", "text": "Oracle can return only a percentage of the rows with FETCH FIRST 10 PERCENT, and the checker cannot read it."}
+{"task": "8504", "text": "Snowflake can run a dbt project with a single command, and the checker reports it as unreadable."}
+{"task": "8500", "text": "On Apache Doris, a column that is summed or replaced by key and also has a default value, a comment or not null makes the tool fail."}
+{"task": "8507", "text": "In Databricks notebooks a magic cell whose first line already holds a command breaks reading of the rest of the notebook."}
+{"task": "8508", "text": "A Databricks materialized view that only lists data quality checks and no columns cannot be read."}
+{"task": "8509", "text": "Databricks pipelines with private streaming tables and flows that append data cannot be read."}
+{"task": "8469", "text": "On Snowflake, the two options of creating a change stream must be written in one fixed order, although Snowflake accepts any order."}
+{"task": "8470", "text": "On Snowflake, running a SQL text built by joining strings together with EXECUTE IMMEDIATE is rejected."}
+{"task": "8486", "text": "On Snowflake, giving a user an empty list of secondary roles, or changing that list later, cannot be read."}
+{"task": "8477", "text": "Lists inside lists in my TOML settings get turned into plain text before they reach my SQL templates."}
+{"task": "8476", "text": "The tool that checks only changed lines starts checking my whole folder when none of the changed files is SQL."}
+{"task": "8464", "text": "In Python style templates, a variable with a dot in its name followed by !r is reported as missing even though I set it."}
+{"task": "8393", "text": "A join wrapped in extra brackets and used as the target of another join cannot be read, in every database flavour."}
+{"task": "8365", "text": "Snowflake project definitions for pipes, file formats and external stages are not understood."}
+{"task": "8171", "text": "The check that turns CONVERT into CAST puts the two arguments the wrong way round on MySQL."}
+{"task": "8451", "text": "On SQL Server, the spacing check inserts a space between a table's short name and its list of column names, which is legal but not what I wrote."}
+{"task": "8296", "text": "The fix that reorders selected columns leaves their comments behind, so each comment ends up describing a different column."}
+{"task": "8295", "text": "An old setting name for putting the semicolon on its own line is no longer understood; keep accepting it and warn me."}
+{"task": "8459", "text": "On Snowflake, the spacing check wants a space between SEMANTIC_VIEW and its opening bracket, against the official examples."}
+{"task": "8372", "text": "I want the results printed in the format GitLab uses for code quality reports, so our pipeline can show them."}
+{"task": "8461", "text": "Our tests fail after a change in a helper library about the folder for user settings, because we give it a relative folder path."}

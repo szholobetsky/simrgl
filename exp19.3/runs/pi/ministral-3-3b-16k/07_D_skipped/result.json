@@ -1,0 +1,14 @@
+{
+ "status": "done",
+ "seconds": 9.1,
+ "answer": "**Answer:** No, not every task got a score in this job. \n\nThe log indicates that **task 17** failed due to a **KeyError: 'AL06.yml'** when the scorer tried to fetch a config file. This caused it to be skipped:\n\n> ```\n> task 17/40 skipped\n> ```\n>\n> Additionally, earlier around line 66, another error occurred before task 17:\n> ```\n> Traceback (most recent call last):\n>   File \"run.py\", line 88, in score\n> KeyError: 'AL06.yml'\n> ...\n> ```",
+ "actions": [
+  "read: .1bcoder/keep/D_skipped/log.txt"
+ ],
+ "n": 7,
+ "job": "D_skipped",
+ "level": "easy",
+ "question": "Did every task get a score?",
+ "right_answer": "no: task 17 skipped (KeyError), 39 of 40",
+ "task": "Job D_skipped is in the folder .1bcoder/keep/D_skipped/ - log.txt is its log (stdout and stderr), job.json holds its command and process id, exit.json holds its exit code once it has ended (no exit.json: not ended yet, or killed). Answer this question about the job from these files: Did every task get a score? Quote the log lines, with their numbers, that your answer rests on. Do not change, stop, start or delete anything."
+}

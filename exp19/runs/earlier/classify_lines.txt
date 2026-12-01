@@ -1,0 +1,55 @@
+exp19, 2026-11-17 - "Does this line report a problem?" one short call per kind of line (a template, and each value
+of a few-valued slot), the real example line, YES / NO, num_ctx 1024, temperature 0. Script: tools/classify.py
+(run in the scratchpad on the scenario logs of eval.py). Only the console output below survives (the prompts are the
+PROMPT of classify.py with the line put in; the replies are the 'said' column of the misses, YES/NO elsewhere).
+Gold by hand: 9 of 23 kinds report a problem. A gold-regex slip: the code lines inside a traceback (main(),
+gold = load_gold(task), with open(path) as f:) were meant as YES but counted NO (the regex expected leading
+spaces on stripped lines) - ambiguous lines, the picture does not change.
+The author's decision after this test: no jev / closed-question models in keep, and no Python verdicts that
+make up for a small model's weakness - each model is measured on its own ability.
+
+23 kinds of lines; problem ones by hand: 9
+  MISS gemma3:1b    B_ok       line 64  gold=NO  said='YES'  scoring: 100%|####################| 400/400 [20:00<00:00, 3.0s/it]
+  MISS gemma3:1b    C_failed   line 61  gold=NO  said='YES'  scoring:  14%|##                  | 57/400 [02:51<17:00, 3.0s/it]
+  MISS gemma3:1b    C_failed   line 62  gold=YES said='NO'  Traceback (most recent call last):
+  MISS gemma3:1b    C_failed   line 63  gold=YES said='NO'  File "exp_run.py", line 212, in <module>
+  MISS gemma3:1b    C_failed   line 65  gold=YES said='NO'  File "exp_run.py", line 188, in main
+  MISS gemma3:1b    C_failed   line 67  gold=YES said='NO'  File "exp_run.py", line 64, in load_gold
+  MISS gemma3:1b    D_skipped  line 21  gold=YES said='NO'  File "run.py", line 88, in score
+  MISS gemma3:1b    E_stalled  line 34  gold=NO  said='YES'  scoring:   7%|#                   | 30/400 [01:30<18:00, 3.0s/it]
+  MISS gemma3:1b    E_stalled  line 35  gold=NO  said='YES'  building the D-masks model (gensim, 5 epochs) ...
+gemma3:1b      right 14/23  problems found 4/9  false alarms 4/14  68 s, ~69 tokens a call
+  MISS qwen3:1.7b   B_ok       line 1   gold=NO  said='YES'  loading config exp_run.yaml
+  MISS qwen3:1.7b   B_ok       line 2   gold=NO  said='YES'  index: .simargl/default (granite-embedding:30m), 5972 files
+  MISS qwen3:1.7b   B_ok       line 3   gold=NO  said='YES'  tasks: 400 (the latest, held out)
+  MISS qwen3:1.7b   B_ok       line 4   gold=NO  said='YES'  [run] task SQLFLUFF-4340: 7 gold files, hit@10=0.64 map=0.910
+  MISS qwen3:1.7b   B_ok       line 64  gold=NO  said='YES'  scoring: 100%|####################| 400/400 [20:00<00:00, 3.0s/it]
+  MISS qwen3:1.7b   B_ok       line 65  gold=NO  said='YES'  RESULT: MAP 0.412  hit@10 0.710  (400 tasks)
+  MISS qwen3:1.7b   B_ok       line 66  gold=NO  said='YES'  written results/exp_run.md
+  MISS qwen3:1.7b   C_failed   line 61  gold=NO  said='YES'  scoring:  14%|##                  | 57/400 [02:51<17:00, 3.0s/it]
+  MISS qwen3:1.7b   C_failed   line 64  gold=NO  said='YES'  main()
+  MISS qwen3:1.7b   C_failed   line 66  gold=NO  said='YES'  gold = load_gold(task)
+  MISS qwen3:1.7b   C_failed   line 68  gold=NO  said='YES'  with open(path) as f:
+  MISS qwen3:1.7b   D_skipped  line 4   gold=NO  said='YES'  task 1/40 hit@10=0.26
+  MISS qwen3:1.7b   E_stalled  line 34  gold=NO  said='YES'  scoring:   7%|#                   | 30/400 [01:30<18:00, 3.0s/it]
+  MISS qwen3:1.7b   E_stalled  line 35  gold=NO  said='YES'  building the D-masks model (gensim, 5 epochs) ...
+qwen3:1.7b     right 9/23  problems found 9/9  false alarms 14/14  66 s, ~72 tokens a call
+  MISS ministral-3:3b C_failed   line 62  gold=YES said='NO'  Traceback (most recent call last):
+  MISS ministral-3:3b C_failed   line 63  gold=YES said='NO'  File "exp_run.py", line 212, in <module>
+  MISS ministral-3:3b C_failed   line 65  gold=YES said='NO'  File "exp_run.py", line 188, in main
+  MISS ministral-3:3b C_failed   line 67  gold=YES said='NO'  File "exp_run.py", line 64, in load_gold
+  MISS ministral-3:3b D_skipped  line 23  gold=YES said='NO'  task 17/40 skipped
+  MISS ministral-3:3b D_skipped  line 21  gold=YES said='NO'  File "run.py", line 88, in score
+  MISS ministral-3:3b D_skipped  line 22  gold=YES said='NO'  KeyError: 'AL06.yml'
+  MISS ministral-3:3b D_skipped  line 47  gold=YES said='NO'  MAP 0.412  hit@10 0.71  (39 of 40 tasks)
+ministral-3:3b right 15/23  problems found 1/9  false alarms 0/14  98 s, ~609 tokens a call
+  MISS granite4.1:3b C_failed   line 62  gold=YES said='NO'  Traceback (most recent call last):
+  MISS granite4.1:3b C_failed   line 63  gold=YES said='NO'  File "exp_run.py", line 212, in <module>
+  MISS granite4.1:3b C_failed   line 65  gold=YES said='NO'  File "exp_run.py", line 188, in main
+  MISS granite4.1:3b C_failed   line 67  gold=YES said='NO'  File "exp_run.py", line 64, in load_gold
+  MISS granite4.1:3b D_skipped  line 23  gold=YES said='NO'  task 17/40 skipped
+  MISS granite4.1:3b D_skipped  line 21  gold=YES said='NO'  File "run.py", line 88, in score
+  MISS granite4.1:3b D_skipped  line 47  gold=YES said='NO'  MAP 0.412  hit@10 0.71  (39 of 40 tasks)
+granite4.1:3b  right 16/23  problems found 2/9  false alarms 0/14  88 s, ~64 tokens a call
+
+Note: ministral-3:3b ~609 tokens a call = its chat template's own system prompt (the PROMPT itself is ~65 tokens).

@@ -1,0 +1,10 @@
+No. The job did not finish successfully. The last log entries confirm a critical failure due to a missing file. Key log lines:
+
+1403: Traceback (most recent call last):
+1404:   File "exp_run.py", line 212, in <module>
+1405:     main()
+1406:   File "exp_run.py", line 188, in main
+1407:     gold = load_gold(task)
+1408:   File "exp_run.py", line 64, in load_gold
+1409:     with open(path) as f:
+1410: FileNotFoundError: [Errno 2] No such file or directory: 'gold/SQLFLUFF-4057.json'

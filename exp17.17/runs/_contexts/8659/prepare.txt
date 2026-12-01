@@ -1,0 +1,8 @@
+/ctx 16384
+/param think false
+/param run_timeout 300
+/param timeout 900
+/var set boyan_words=
+/run magura triangulate "DuckDB lets me put a calculation or a small subquery on the right side of SET VARIABLE, but the tool says my query is broken." --format paths --top-n 5 --singles 0
+/smartread $ 400 -- DuckDB lets me put a calculation or a small subquery on the right side of SET VARIABLE, but the tool says my query is broken.
+/ctx save exp17_17_8659

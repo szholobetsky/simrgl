@@ -1,0 +1,6 @@
+/ctx 16384
+/param run_timeout 300
+/param timeout 900
+/flow boyan DuckDB has a command to flush data to disk, CHECKPOINT, and the checker reports an error on it.
+/ask find the files related to this task: DuckDB has a command to flush data to disk, CHECKPOINT, and the checker reports an error on it.. boyan's result above gives the project's own words for it (the path of chosen words, the files, their words) and maybe a GAP line (a file the task may create). First call /search_code with the task's words AND the boyan words you think fit the task. Read the most relevant files. Then propose the candidate files to change (and the new file of a GAP line if the task needs one), and check the logic: say for each why it is part of this change.
+/save .1bcoder/task_research-answer.md

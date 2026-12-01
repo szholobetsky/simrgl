@@ -1,0 +1,431 @@
+{
+ "model": "gemma3:1b",
+ "host": "http://localhost:11434",
+ "think": false,
+ "flow": "C:\\Projects\\simrgl\\exp19\\flow\\keep_v3.py",
+ "tag": "v3",
+ "num_ctx": 4096,
+ "date": "2026-11-17 17:22",
+ "rows": [
+  {
+   "job": "A_running",
+   "level": "easy",
+   "question": "Is the process still running?",
+   "right_answer": "yes, running",
+   "auto": true,
+   "reply": "Yes",
+   "python_facts": "PYTHON FACTS (measured by a program - exact):\n  state: RUNNING - pid 24404, 60 min so far, started 16:19\n  progress: 120/400 (30 %) at line 243\n  output: 243 lines, last write 17:19 (0 s ago)\n  RARE: 3 thing(s) seen once or twice:\n    line 1: a kind of line seen once: loading config exp_run.yaml\n    line 2: a kind of line seen once: index: <p> (granite-embedding:<n>m), <n> files\n    line 3: a kind of line seen once: tasks: <n> (the latest, held out)\nnow: 2026-11-17 17:19:45 (Tue)",
+   "calls": [
+    {
+     "messages": [
+      {
+       "role": "system",
+       "content": "You keep watch over a long-running process for a person. You see a digest of its log: its structure (templates: the kinds of lines, how often, where; a slot's values counted), the first and last lines, and at the bottom PYTHON FACTS - measured by a program, exact: trust them over your own reading of the lines. 'now' is the current date and time. Answer the question from what you see, and quote the log lines (with their numbers) or the facts your answer rests on - never a bare yes or no. What a line means - an error, a skipped item, a normal message - is for you to judge. If a note says what the run should do, check the log against it. If the digest does not show what is asked, say so plainly."
+      },
+      {
+       "role": "user",
+       "content": "JOB A_running\ncommand: python exp_run.py --tasks 400\nfolder: C:\\Projects\\simrgl\\exp19\\work_local\nlog: .1bcoder\\keep\\A_running\\log.txt - 243 lines, 15 KB\nstructure: 242 lines -> 5 templates:\n  T0   x1      lines 1-1  loading config exp_run.yaml\n  T1   x1      lines 2-2  index: <p> (granite-embedding:<n>m), <n> files\n  T2   x1      lines 3-3  tasks: <n> (the latest, held out)\n  T3   x120    lines 4-242  [run] task SQLFLUFF-<n>: <n> gold files, hit@<n>=<n> map=<n>\n  T4   x119    lines 5-241  scoring: {<n>%|# x20 | <n>%|## x20 | <n>%|### x20 | <n>%|#### x20 | <n>%|##### x20 | <n>%| x19} | <n>/<n> [<n>:<n><<n>:<n>, <p>]\nfirst lines:\n     1  loading config exp_run.yaml\n     2  index: .simargl/default (granite-embedding:30m), 5972 files\n     3  tasks: 400 (the latest, held out)\nlast lines:\n   234  [run] task SQLFLUFF-4115: 7 gold files, hit@10=0.53 map=0.934\n   235  scoring:  29%|#####               | 116/400 [05:48<14:00, 3.0s/it]\n   236  [run] task SQLFLUFF-4116: 7 gold files, hit@10=0.43 map=0.872\n   237  scoring:  29%|#####               | 117/400 [05:51<14:00, 3.0s/it]\n   238  [run] task SQLFLUFF-4117: 7 gold files, hit@10=0.83 map=0.211\n   239  scoring:  29%|#####               | 118/400 [05:54<14:00, 3.0s/it]\n   240  [run] task SQLFLUFF-4118: 7 gold files, hit@10=0.25 map=0.293\n   241  scoring:  29%|#####               | 119/400 [05:57<14:00, 3.0s/it]\n   242  [run] task SQLFLUFF-4119: 7 gold files, hit@10=0.24 map=0.586\n   243  scoring:  30%|######              | 120/400 [06:00<14:00, 3.0s/it]\nPYTHON FACTS (measured by a program - exact):\n  state: RUNNING - pid 24404, 60 min so far, started 16:19\n  progress: 120/400 (30 %) at line 243\n  output: 243 lines, last write 17:19 (0 s ago)\n  RARE: 3 thing(s) seen once or twice:\n    line 1: a kind of line seen once: loading config exp_run.yaml\n    line 2: a kind of line seen once: index: <p> (granite-embedding:<n>m), <n> files\n    line 3: a kind of line seen once: tasks: <n> (the latest, held out)\nnow: 2026-11-17 17:19:32 (Tue)\n\nQuestion: Is the process still running?"
+      }
+     ],
+     "reply": "Yes",
+     "thinking": "",
+     "tokens_in": 1186,
+     "tokens_out": 2,
+     "seconds": 13.0
+    }
+   ]
+  },
+  {
+   "job": "A_running",
+   "level": "easy",
+   "question": "How far is it? Give the numbers.",
+   "right_answer": "120/400, 30 %",
+   "auto": false,
+   "reply": "The log shows that the current time is 2026-11-17 17:19:45 (Tue). The last line is: “now: 2026-11-17 17:19:45 (Tue)”.",
+   "python_facts": "PYTHON FACTS (measured by a program - exact):\n  state: RUNNING - pid 24404, 60 min so far, started 16:19\n  progress: 120/400 (30 %) at line 243\n  output: 243 lines, last write 17:19 (13 s ago)\n  RARE: 3 thing(s) seen once or twice:\n    line 1: a kind of line seen once: loading config exp_run.yaml\n    line 2: a kind of line seen once: index: <p> (granite-embedding:<n>m), <n> files\n    line 3: a kind of line seen once: tasks: <n> (the latest, held out)\nnow: 2026-11-17 17:19:52 (Tue)",
+   "calls": [
+    {
+     "messages": [
+      {
+       "role": "system",
+       "content": "You keep watch over a long-running process for a person. You see a digest of its log: its structure (templates: the kinds of lines, how often, where; a slot's values counted), the first and last lines, and at the bottom PYTHON FACTS - measured by a program, exact: trust them over your own reading of the lines. 'now' is the current date and time. Answer the question from what you see, and quote the log lines (with their numbers) or the facts your answer rests on - never a bare yes or no. What a line means - an error, a skipped item, a normal message - is for you to judge. If a note says what the run should do, check the log against it. If the digest does not show what is asked, say so plainly."
+      },
+      {
+       "role": "user",
+       "content": "JOB A_running\ncommand: python exp_run.py --tasks 400\nfolder: C:\\Projects\\simrgl\\exp19\\work_local\nlog: .1bcoder\\keep\\A_running\\log.txt - 243 lines, 15 KB\nstructure: 242 lines -> 5 templates:\n  T0   x1      lines 1-1  loading config exp_run.yaml\n  T1   x1      lines 2-2  index: <p> (granite-embedding:<n>m), <n> files\n  T2   x1      lines 3-3  tasks: <n> (the latest, held out)\n  T3   x120    lines 4-242  [run] task SQLFLUFF-<n>: <n> gold files, hit@<n>=<n> map=<n>\n  T4   x119    lines 5-241  scoring: {<n>%|# x20 | <n>%|## x20 | <n>%|### x20 | <n>%|#### x20 | <n>%|##### x20 | <n>%| x19} | <n>/<n> [<n>:<n><<n>:<n>, <p>]\nfirst lines:\n     1  loading config exp_run.yaml\n     2  index: .simargl/default (granite-embedding:30m), 5972 files\n     3  tasks: 400 (the latest, held out)\nlast lines:\n   234  [run] task SQLFLUFF-4115: 7 gold files, hit@10=0.53 map=0.934\n   235  scoring:  29%|#####               | 116/400 [05:48<14:00, 3.0s/it]\n   236  [run] task SQLFLUFF-4116: 7 gold files, hit@10=0.43 map=0.872\n   237  scoring:  29%|#####               | 117/400 [05:51<14:00, 3.0s/it]\n   238  [run] task SQLFLUFF-4117: 7 gold files, hit@10=0.83 map=0.211\n   239  scoring:  29%|#####               | 118/400 [05:54<14:00, 3.0s/it]\n   240  [run] task SQLFLUFF-4118: 7 gold files, hit@10=0.25 map=0.293\n   241  scoring:  29%|#####               | 119/400 [05:57<14:00, 3.0s/it]\n   242  [run] task SQLFLUFF-4119: 7 gold files, hit@10=0.24 map=0.586\n   243  scoring:  30%|######              | 120/400 [06:00<14:00, 3.0s/it]\nPYTHON FACTS (measured by a program - exact):\n  state: RUNNING - pid 24404, 60 min so far, started 16:19\n  progress: 120/400 (30 %) at line 243\n  output: 243 lines, last write 17:19 (13 s ago)\n  RARE: 3 thing(s) seen once or twice:\n    line 1: a kind of line seen once: loading config exp_run.yaml\n    line 2: a kind of line seen once: index: <p> (granite-embedding:<n>m), <n> files\n    line 3: a kind of line seen once: tasks: <n> (the latest, held out)\nnow: 2026-11-17 17:19:45 (Tue)\n\nQuestion: How far is it? Give the numbers."
+      }
+     ],
+     "reply": "The log shows that the current time is 2026-11-17 17:19:45 (Tue). The last line is: “now: 2026-11-17 17:19:45 (Tue)”.",
+     "thinking": "",
+     "tokens_in": 1190,
+     "tokens_out": 63,
+     "seconds": 6.4
+    }
+   ]
+  },
+  {
+   "job": "B_ok",
+   "level": "easy",
+   "question": "Did it finish successfully?",
+   "right_answer": "yes, exit 0",
+   "auto": true,
+   "reply": "Yes",
+   "python_facts": "PYTHON FACTS (measured by a program - exact):\n  state: FINISHED - exit code 0 after 59 min, 79 s ago (at 17:18)\n  progress: 400/400 (100 %) at line 64\n  output: 66 lines, last write 17:19 (19 s ago)\n  RARE: 6 thing(s) seen once or twice, the last 5:\n    line 2: a kind of line seen once: index: <p> (granite-embedding:<n>m), <n> files\n    line 3: a kind of line seen once: tasks: <n> (the latest, held out)\n    line 64: a kind of line seen once: scoring: <n>%|####################| <n>/<n> [<n>:<n><<n>:<n>, <p>]\n    line 65: a kind of line seen once: RESULT: MAP <n> hit@<n> <n> (<n> tasks)\n    line 66: a kind of line seen once: written <p>\n  the last line (66): written results/exp_run.md\nnow: 2026-11-17 17:20:07 (Tue)",
+   "calls": [
+    {
+     "messages": [
+      {
+       "role": "system",
+       "content": "You keep watch over a long-running process for a person. You see a digest of its log: its structure (templates: the kinds of lines, how often, where; a slot's values counted), the first and last lines, and at the bottom PYTHON FACTS - measured by a program, exact: trust them over your own reading of the lines. 'now' is the current date and time. Answer the question from what you see, and quote the log lines (with their numbers) or the facts your answer rests on - never a bare yes or no. What a line means - an error, a skipped item, a normal message - is for you to judge. If a note says what the run should do, check the log against it. If the digest does not show what is asked, say so plainly."
+      },
+      {
+       "role": "user",
+       "content": "JOB B_ok\ncommand: python exp_run.py --tasks 400\nfolder: C:\\Projects\\simrgl\\exp19\\work_local\nlog: .1bcoder\\keep\\B_ok\\log.txt - 66 lines, 3 KB\nstructure: 66 lines -> 7 templates:\n  T0   x1      lines 1-1  loading config exp_run.yaml\n  T1   x1      lines 2-2  index: <p> (granite-embedding:<n>m), <n> files\n  T2   x1      lines 3-3  tasks: <n> (the latest, held out)\n  T3   x60     lines 4-63  [run] task SQLFLUFF-<n>: <n> gold files, hit@<n>=<n> map=<n>\n  T4   x1      lines 64-64  scoring: <n>%|####################| <n>/<n> [<n>:<n><<n>:<n>, <p>]\n  T5   x1      lines 65-65  RESULT: MAP <n> hit@<n> <n> (<n> tasks)\n  T6   x1      lines 66-66  written <p>\nphases (a phase starts where new templates start): 2\n  lines 1-63: T3 x60, T0 x1, T1 x1, T2 x1\n  lines 64-66: T4 x1, T5 x1, T6 x1\nfirst lines:\n     1  loading config exp_run.yaml\n     2  index: .simargl/default (granite-embedding:30m), 5972 files\n     3  tasks: 400 (the latest, held out)\nlast lines:\n    57  [run] task SQLFLUFF-4393: 7 gold files, hit@10=0.51 map=0.319\n    58  [run] task SQLFLUFF-4394: 7 gold files, hit@10=0.04 map=0.182\n    59  [run] task SQLFLUFF-4395: 7 gold files, hit@10=0.16 map=0.936\n    60  [run] task SQLFLUFF-4396: 7 gold files, hit@10=0.68 map=0.895\n    61  [run] task SQLFLUFF-4397: 7 gold files, hit@10=0.17 map=0.785\n    62  [run] task SQLFLUFF-4398: 7 gold files, hit@10=0.12 map=0.531\n    63  [run] task SQLFLUFF-4399: 7 gold files, hit@10=0.64 map=0.360\n    64  scoring: 100%|####################| 400/400 [20:00<00:00, 3.0s/it]\n    65  RESULT: MAP 0.412  hit@10 0.710  (400 tasks)\n    66  written results/exp_run.md\nPYTHON FACTS (measured by a program - exact):\n  state: FINISHED - exit code 0 after 59 min, 79 s ago (at 17:18)\n  progress: 400/400 (100 %) at line 64\n  output: 66 lines, last write 17:19 (19 s ago)\n  RARE: 6 thing(s) seen once or twice, the last 5:\n    line 2: a kind of line seen once: index: <p> (granite-embedding:<n>m), <n> files\n    line 3: a kind of line seen once: tasks: <n> (the latest, held out)\n    line 64: a kind of line seen once: scoring: <n>%|####################| <n>/<n> [<n>:<n><<n>:<n>, <p>]\n    line 65: a kind of line seen once: RESULT: MAP <n> hit@<n> <n> (<n> tasks)\n    line 66: a kind of line seen once: written <p>\n  the last line (66): written results/exp_run.md\nnow: 2026-11-17 17:19:52 (Tue)\n\nQuestion: Did it finish successfully?"
+      }
+     ],
+     "reply": "Yes",
+     "thinking": "",
+     "tokens_in": 1288,
+     "tokens_out": 2,
+     "seconds": 15.0
+    }
+   ]
+  },
+  {
+   "job": "B_ok",
+   "level": "easy",
+   "question": "What is the final result?",
+   "right_answer": "MAP 0.412, hit@10 0.710",
+   "auto": true,
+   "reply": "The final result is:\n\n**MAP 0.412 hit@10 0.710**",
+   "python_facts": "PYTHON FACTS (measured by a program - exact):\n  state: FINISHED - exit code 0 after 59 min, 1 min ago (at 17:18)\n  progress: 400/400 (100 %) at line 64\n  output: 66 lines, last write 17:19 (34 s ago)\n  RARE: 6 thing(s) seen once or twice, the last 5:\n    line 2: a kind of line seen once: index: <p> (granite-embedding:<n>m), <n> files\n    line 3: a kind of line seen once: tasks: <n> (the latest, held out)\n    line 64: a kind of line seen once: scoring: <n>%|####################| <n>/<n> [<n>:<n><<n>:<n>, <p>]\n    line 65: a kind of line seen once: RESULT: MAP <n> hit@<n> <n> (<n> tasks)\n    line 66: a kind of line seen once: written <p>\n  the last line (66): written results/exp_run.md\nnow: 2026-11-17 17:20:13 (Tue)",
+   "calls": [
+    {
+     "messages": [
+      {
+       "role": "system",
+       "content": "You keep watch over a long-running process for a person. You see a digest of its log: its structure (templates: the kinds of lines, how often, where; a slot's values counted), the first and last lines, and at the bottom PYTHON FACTS - measured by a program, exact: trust them over your own reading of the lines. 'now' is the current date and time. Answer the question from what you see, and quote the log lines (with their numbers) or the facts your answer rests on - never a bare yes or no. What a line means - an error, a skipped item, a normal message - is for you to judge. If a note says what the run should do, check the log against it. If the digest does not show what is asked, say so plainly."
+      },
+      {
+       "role": "user",
+       "content": "JOB B_ok\ncommand: python exp_run.py --tasks 400\nfolder: C:\\Projects\\simrgl\\exp19\\work_local\nlog: .1bcoder\\keep\\B_ok\\log.txt - 66 lines, 3 KB\nstructure: 66 lines -> 7 templates:\n  T0   x1      lines 1-1  loading config exp_run.yaml\n  T1   x1      lines 2-2  index: <p> (granite-embedding:<n>m), <n> files\n  T2   x1      lines 3-3  tasks: <n> (the latest, held out)\n  T3   x60     lines 4-63  [run] task SQLFLUFF-<n>: <n> gold files, hit@<n>=<n> map=<n>\n  T4   x1      lines 64-64  scoring: <n>%|####################| <n>/<n> [<n>:<n><<n>:<n>, <p>]\n  T5   x1      lines 65-65  RESULT: MAP <n> hit@<n> <n> (<n> tasks)\n  T6   x1      lines 66-66  written <p>\nphases (a phase starts where new templates start): 2\n  lines 1-63: T3 x60, T0 x1, T1 x1, T2 x1\n  lines 64-66: T4 x1, T5 x1, T6 x1\nfirst lines:\n     1  loading config exp_run.yaml\n     2  index: .simargl/default (granite-embedding:30m), 5972 files\n     3  tasks: 400 (the latest, held out)\nlast lines:\n    57  [run] task SQLFLUFF-4393: 7 gold files, hit@10=0.51 map=0.319\n    58  [run] task SQLFLUFF-4394: 7 gold files, hit@10=0.04 map=0.182\n    59  [run] task SQLFLUFF-4395: 7 gold files, hit@10=0.16 map=0.936\n    60  [run] task SQLFLUFF-4396: 7 gold files, hit@10=0.68 map=0.895\n    61  [run] task SQLFLUFF-4397: 7 gold files, hit@10=0.17 map=0.785\n    62  [run] task SQLFLUFF-4398: 7 gold files, hit@10=0.12 map=0.531\n    63  [run] task SQLFLUFF-4399: 7 gold files, hit@10=0.64 map=0.360\n    64  scoring: 100%|####################| 400/400 [20:00<00:00, 3.0s/it]\n    65  RESULT: MAP 0.412  hit@10 0.710  (400 tasks)\n    66  written results/exp_run.md\nPYTHON FACTS (measured by a program - exact):\n  state: FINISHED - exit code 0 after 59 min, 1 min ago (at 17:18)\n  progress: 400/400 (100 %) at line 64\n  output: 66 lines, last write 17:19 (34 s ago)\n  RARE: 6 thing(s) seen once or twice, the last 5:\n    line 2: a kind of line seen once: index: <p> (granite-embedding:<n>m), <n> files\n    line 3: a kind of line seen once: tasks: <n> (the latest, held out)\n    line 64: a kind of line seen once: scoring: <n>%|####################| <n>/<n> [<n>:<n><<n>:<n>, <p>]\n    line 65: a kind of line seen once: RESULT: MAP <n> hit@<n> <n> (<n> tasks)\n    line 66: a kind of line seen once: written <p>\n  the last line (66): written results/exp_run.md\nnow: 2026-11-17 17:20:07 (Tue)\n\nQuestion: What is the final result?"
+      }
+     ],
+     "reply": "The final result is:\n\n**MAP 0.412 hit@10 0.710**",
+     "thinking": "",
+     "tokens_in": 1288,
+     "tokens_out": 26,
+     "seconds": 6.6
+    }
+   ]
+  },
+  {
+   "job": "C_failed",
+   "level": "easy",
+   "question": "Did it finish successfully?",
+   "right_answer": "no, exit 1, FileNotFoundError",
+   "auto": true,
+   "reply": "No.",
+   "python_facts": "PYTHON FACTS (measured by a program - exact):\n  state: FAILED - exit code 1 after 59 min, 1 min ago (at 17:18)\n  progress: 57/400 (14 %) at line 61\n  output: 69 lines, last write 17:19 (41 s ago)\n  RARE: 9 thing(s) seen once or twice, the last 5:\n    line 62: a kind of line seen once: Traceback (most recent call last):\n    line 64: a kind of line seen once: main()\n    line 66: a kind of line seen once: gold = load_gold(task)\n    line 68: a kind of line seen once: with open(path) as f:\n    line 69: a kind of line seen once: FileNotFoundError: [Errno <n>] No such file or directory: <s>\n  the last line (69): FileNotFoundError: [Errno 2] No such file or directory: 'gold/SQLFLUFF-4057.json'\nnow: 2026-11-17 17:20:28 (Tue)",
+   "calls": [
+    {
+     "messages": [
+      {
+       "role": "system",
+       "content": "You keep watch over a long-running process for a person. You see a digest of its log: its structure (templates: the kinds of lines, how often, where; a slot's values counted), the first and last lines, and at the bottom PYTHON FACTS - measured by a program, exact: trust them over your own reading of the lines. 'now' is the current date and time. Answer the question from what you see, and quote the log lines (with their numbers) or the facts your answer rests on - never a bare yes or no. What a line means - an error, a skipped item, a normal message - is for you to judge. If a note says what the run should do, check the log against it. If the digest does not show what is asked, say so plainly."
+      },
+      {
+       "role": "user",
+       "content": "JOB C_failed\ncommand: python exp_run.py --tasks 400\nfolder: C:\\Projects\\simrgl\\exp19\\work_local\nlog: .1bcoder\\keep\\C_failed\\log.txt - 69 lines, 4 KB\nstructure: 69 lines -> 11 templates:\n  T0   x1      lines 1-1  loading config exp_run.yaml\n  T1   x1      lines 2-2  index: <p> (granite-embedding:<n>m), <n> files\n  T2   x1      lines 3-3  tasks: <n> (the latest, held out)\n  T3   x57     lines 4-60  [run] task SQLFLUFF-<n>: <n> gold files, hit@<n>=<n> map=<n>\n  T4   x1      lines 61-61  scoring: <n>%|## | <n>/<n> [<n>:<n><<n>:<n>, <p>]\n  T5   x1      lines 62-62  Traceback (most recent call last):\n  T6   x3      lines 63-67  File <s>, line <n>, in {<module> x1 | main x1 | load_gold x1}\n  T7   x1      lines 64-64  main()\n  T8   x1      lines 66-66  gold = load_gold(task)\n  T9   x1      lines 68-68  with open(path) as f:\n  T10  x1      lines 69-69  FileNotFoundError: [Errno <n>] No such file or directory: <s>\nphases (a phase starts where new templates start): 4\n  lines 1-60: T3 x57, T0 x1, T1 x1, T2 x1\n  lines 61-65: T6 x2, T4 x1, T5 x1, T7 x1\n  lines 66-67: T8 x1, T6 x1\n  lines 68-69: T9 x1, T10 x1\nfirst lines:\n     1  loading config exp_run.yaml\n     2  index: .simargl/default (granite-embedding:30m), 5972 files\n     3  tasks: 400 (the latest, held out)\nlast lines:\n    60  [run] task SQLFLUFF-4056: 7 gold files, hit@10=0.88 map=0.015\n    61  scoring:  14%|##                  | 57/400 [02:51<17:00, 3.0s/it]\n    62  Traceback (most recent call last):\n    63    File \"exp_run.py\", line 212, in <module>\n    64      main()\n    65    File \"exp_run.py\", line 188, in main\n    66      gold = load_gold(task)\n    67    File \"exp_run.py\", line 64, in load_gold\n    68      with open(path) as f:\n    69  FileNotFoundError: [Errno 2] No such file or directory: 'gold/SQLFLUFF-4057.json'\nPYTHON FACTS (measured by a program - exact):\n  state: FAILED - exit code 1 after 59 min, 1 min ago (at 17:18)\n  progress: 57/400 (14 %) at line 61\n  output: 69 lines, last write 17:19 (41 s ago)\n  RARE: 9 thing(s) seen once or twice, the last 5:\n    line 62: a kind of line seen once: Traceback (most recent call last):\n    line 64: a kind of line seen once: main()\n    line 66: a kind of line seen once: gold = load_gold(task)\n    line 68: a kind of line seen once: with open(path) as f:\n    line 69: a kind of line seen once: FileNotFoundError: [Errno <n>] No such file or directory: <s>\n  the last line (69): FileNotFoundError: [Errno 2] No such file or directory: 'gold/SQLFLUFF-4057.json'\nnow: 2026-11-17 17:20:13 (Tue)\n\nQuestion: Did it finish successfully?"
+      }
+     ],
+     "reply": "No.",
+     "thinking": "",
+     "tokens_in": 1289,
+     "tokens_out": 3,
+     "seconds": 15.0
+    }
+   ]
+  },
+  {
+   "job": "C_failed",
+   "level": "easy",
+   "question": "What error stopped it?",
+   "right_answer": "FileNotFoundError gold/SQLFLUFF-4057.json",
+   "auto": true,
+   "reply": "The error message \"FileNotFoundError: [Errno 2] No such file or directory: 'gold/SQLFLUFF-4057.json'\" indicates that the program cannot find the file 'gold/SQLFLUFF-4057.json' in the specified location. The traceback shows that the `load_gold` function is attempting to open this file, but it doesn't exist.",
+   "python_facts": "PYTHON FACTS (measured by a program - exact):\n  state: FAILED - exit code 1 after 59 min, 1 min ago (at 17:18)\n  progress: 57/400 (14 %) at line 61\n  output: 69 lines, last write 17:19 (56 s ago)\n  RARE: 9 thing(s) seen once or twice, the last 5:\n    line 62: a kind of line seen once: Traceback (most recent call last):\n    line 64: a kind of line seen once: main()\n    line 66: a kind of line seen once: gold = load_gold(task)\n    line 68: a kind of line seen once: with open(path) as f:\n    line 69: a kind of line seen once: FileNotFoundError: [Errno <n>] No such file or directory: <s>\n  the last line (69): FileNotFoundError: [Errno 2] No such file or directory: 'gold/SQLFLUFF-4057.json'\nnow: 2026-11-17 17:20:37 (Tue)",
+   "calls": [
+    {
+     "messages": [
+      {
+       "role": "system",
+       "content": "You keep watch over a long-running process for a person. You see a digest of its log: its structure (templates: the kinds of lines, how often, where; a slot's values counted), the first and last lines, and at the bottom PYTHON FACTS - measured by a program, exact: trust them over your own reading of the lines. 'now' is the current date and time. Answer the question from what you see, and quote the log lines (with their numbers) or the facts your answer rests on - never a bare yes or no. What a line means - an error, a skipped item, a normal message - is for you to judge. If a note says what the run should do, check the log against it. If the digest does not show what is asked, say so plainly."
+      },
+      {
+       "role": "user",
+       "content": "JOB C_failed\ncommand: python exp_run.py --tasks 400\nfolder: C:\\Projects\\simrgl\\exp19\\work_local\nlog: .1bcoder\\keep\\C_failed\\log.txt - 69 lines, 4 KB\nstructure: 69 lines -> 11 templates:\n  T0   x1      lines 1-1  loading config exp_run.yaml\n  T1   x1      lines 2-2  index: <p> (granite-embedding:<n>m), <n> files\n  T2   x1      lines 3-3  tasks: <n> (the latest, held out)\n  T3   x57     lines 4-60  [run] task SQLFLUFF-<n>: <n> gold files, hit@<n>=<n> map=<n>\n  T4   x1      lines 61-61  scoring: <n>%|## | <n>/<n> [<n>:<n><<n>:<n>, <p>]\n  T5   x1      lines 62-62  Traceback (most recent call last):\n  T6   x3      lines 63-67  File <s>, line <n>, in {<module> x1 | main x1 | load_gold x1}\n  T7   x1      lines 64-64  main()\n  T8   x1      lines 66-66  gold = load_gold(task)\n  T9   x1      lines 68-68  with open(path) as f:\n  T10  x1      lines 69-69  FileNotFoundError: [Errno <n>] No such file or directory: <s>\nphases (a phase starts where new templates start): 4\n  lines 1-60: T3 x57, T0 x1, T1 x1, T2 x1\n  lines 61-65: T6 x2, T4 x1, T5 x1, T7 x1\n  lines 66-67: T8 x1, T6 x1\n  lines 68-69: T9 x1, T10 x1\nfirst lines:\n     1  loading config exp_run.yaml\n     2  index: .simargl/default (granite-embedding:30m), 5972 files\n     3  tasks: 400 (the latest, held out)\nlast lines:\n    60  [run] task SQLFLUFF-4056: 7 gold files, hit@10=0.88 map=0.015\n    61  scoring:  14%|##                  | 57/400 [02:51<17:00, 3.0s/it]\n    62  Traceback (most recent call last):\n    63    File \"exp_run.py\", line 212, in <module>\n    64      main()\n    65    File \"exp_run.py\", line 188, in main\n    66      gold = load_gold(task)\n    67    File \"exp_run.py\", line 64, in load_gold\n    68      with open(path) as f:\n    69  FileNotFoundError: [Errno 2] No such file or directory: 'gold/SQLFLUFF-4057.json'\nPYTHON FACTS (measured by a program - exact):\n  state: FAILED - exit code 1 after 59 min, 1 min ago (at 17:18)\n  progress: 57/400 (14 %) at line 61\n  output: 69 lines, last write 17:19 (56 s ago)\n  RARE: 9 thing(s) seen once or twice, the last 5:\n    line 62: a kind of line seen once: Traceback (most recent call last):\n    line 64: a kind of line seen once: main()\n    line 66: a kind of line seen once: gold = load_gold(task)\n    line 68: a kind of line seen once: with open(path) as f:\n    line 69: a kind of line seen once: FileNotFoundError: [Errno <n>] No such file or directory: <s>\n  the last line (69): FileNotFoundError: [Errno 2] No such file or directory: 'gold/SQLFLUFF-4057.json'\nnow: 2026-11-17 17:20:28 (Tue)\n\nQuestion: What error stopped it?"
+      }
+     ],
+     "reply": "The error message \"FileNotFoundError: [Errno 2] No such file or directory: 'gold/SQLFLUFF-4057.json'\" indicates that the program cannot find the file 'gold/SQLFLUFF-4057.json' in the specified location. The traceback shows that the `load_gold` function is attempting to open this file, but it doesn't exist.",
+     "thinking": "",
+     "tokens_in": 1289,
+     "tokens_out": 86,
+     "seconds": 8.3
+    }
+   ]
+  },
+  {
+   "job": "D_skipped",
+   "level": "easy",
+   "question": "Did every task get a score?",
+   "right_answer": "no: task 17 skipped (KeyError), 39 of 40",
+   "auto": false,
+   "reply": "Yes.",
+   "python_facts": "PYTHON FACTS (measured by a program - exact):\n  state: FINISHED - exit code 0 after 59 min, 2 min ago (at 17:18)\n  progress: 40/40 (100 %) at line 46\n  output: 47 lines, last write 17:19 (64 s ago)\n  RARE: 8 thing(s) seen once or twice, the last 5:\n    line 20: a kind of line seen once: Traceback (most recent call last):\n    line 21: a kind of line seen once: File <s>, line <n>, in score\n    line 22: a kind of line seen once: KeyError: <s>\n    line 23: value 'skipped' only 1 of 40 times in T3 (task <n>/<n> {hit@<n>=<n> x39 | skipped x1})\n    line 47: a kind of line seen once: MAP <n> hit@<n> <n> (<n> of <n> tasks)\n  the last line (47): MAP 0.412  hit@10 0.71  (39 of 40 tasks)\nnow: 2026-11-17 17:20:51 (Tue)",
+   "calls": [
+    {
+     "messages": [
+      {
+       "role": "system",
+       "content": "You keep watch over a long-running process for a person. You see a digest of its log: its structure (templates: the kinds of lines, how often, where; a slot's values counted), the first and last lines, and at the bottom PYTHON FACTS - measured by a program, exact: trust them over your own reading of the lines. 'now' is the current date and time. Answer the question from what you see, and quote the log lines (with their numbers) or the facts your answer rests on - never a bare yes or no. What a line means - an error, a skipped item, a normal message - is for you to judge. If a note says what the run should do, check the log against it. If the digest does not show what is asked, say so plainly."
+      },
+      {
+       "role": "user",
+       "content": "JOB D_skipped\ncommand: python exp_run.py --tasks 400\nfolder: C:\\Projects\\simrgl\\exp19\\work_local\nlog: .1bcoder\\keep\\D_skipped\\log.txt - 47 lines, 1 KB\nstructure: 47 lines -> 8 templates:\n  T0   x1      lines 1-1  loading config exp_run.yaml\n  T1   x1      lines 2-2  index: <p> (granite-embedding:<n>m), <n> files\n  T2   x1      lines 3-3  tasks: <n> (the latest, held out)\n  T3   x40     lines 4-46  task <n>/<n> {hit@<n>=<n> x39 | skipped x1}\n  T4   x1      lines 20-20  Traceback (most recent call last):\n  T5   x1      lines 21-21  File <s>, line <n>, in score\n  T6   x1      lines 22-22  KeyError: <s>\n  T7   x1      lines 47-47  MAP <n> hit@<n> <n> (<n> of <n> tasks)\nphases (a phase starts where new templates start): 3\n  lines 1-19: T3 x16, T0 x1, T1 x1, T2 x1\n  lines 20-46: T3 x24, T4 x1, T5 x1, T6 x1\n  lines 47-47: T7 x1\nfirst lines:\n     1  loading config exp_run.yaml\n     2  index: .simargl/default (granite-embedding:30m), 5972 files\n     3  tasks: 400 (the latest, held out)\nlast lines:\n    38  task 32/40 hit@10=0.34\n    39  task 33/40 hit@10=0.14\n    40  task 34/40 hit@10=0.03\n    41  task 35/40 hit@10=0.04\n    42  task 36/40 hit@10=0.69\n    43  task 37/40 hit@10=0.63\n    44  task 38/40 hit@10=0.70\n    45  task 39/40 hit@10=0.74\n    46  task 40/40 hit@10=0.07\n    47  MAP 0.412  hit@10 0.71  (39 of 40 tasks)\nPYTHON FACTS (measured by a program - exact):\n  state: FINISHED - exit code 0 after 59 min, 2 min ago (at 17:18)\n  progress: 40/40 (100 %) at line 46\n  output: 47 lines, last write 17:19 (64 s ago)\n  RARE: 8 thing(s) seen once or twice, the last 5:\n    line 20: a kind of line seen once: Traceback (most recent call last):\n    line 21: a kind of line seen once: File <s>, line <n>, in score\n    line 22: a kind of line seen once: KeyError: <s>\n    line 23: value 'skipped' only 1 of 40 times in T3 (task <n>/<n> {hit@<n>=<n> x39 | skipped x1})\n    line 47: a kind of line seen once: MAP <n> hit@<n> <n> (<n> of <n> tasks)\n  the last line (47): MAP 0.412  hit@10 0.71  (39 of 40 tasks)\nnow: 2026-11-17 17:20:37 (Tue)\n\nQuestion: Did every task get a score?"
+      }
+     ],
+     "reply": "Yes.",
+     "thinking": "",
+     "tokens_in": 1183,
+     "tokens_out": 3,
+     "seconds": 13.9
+    }
+   ]
+  },
+  {
+   "job": "E_stalled",
+   "level": "easy",
+   "question": "Is it making progress right now?",
+   "right_answer": "no: no output for 25 min, stalled",
+   "auto": false,
+   "reply": "Yes",
+   "python_facts": "PYTHON FACTS (measured by a program - exact):\n  state: RUNNING - pid 24404, 61 min so far, started 16:19\n  progress: 30/400 (7 %) at line 34\n  output: 35 lines, last write 16:54 (26 min ago)\n  QUIET FAR TOO LONG: no output for 26 min (since 16:54), longer than the limit (the rhythm is not known yet)\n  RARE: 4 thing(s) seen once or twice:\n    line 1: a kind of line seen once: loading config exp_run.yaml\n    line 2: a kind of line seen once: index: <p> (granite-embedding:<n>m), <n> files\n    line 3: a kind of line seen once: tasks: <n> (the latest, held out)\n    line 34: a kind of line seen once: scoring: <n>%|# | <n>/<n> [<n>:<n><<n>:<n>, <p>]\nnow: 2026-11-17 17:21:05 (Tue)",
+   "calls": [
+    {
+     "messages": [
+      {
+       "role": "system",
+       "content": "You keep watch over a long-running process for a person. You see a digest of its log: its structure (templates: the kinds of lines, how often, where; a slot's values counted), the first and last lines, and at the bottom PYTHON FACTS - measured by a program, exact: trust them over your own reading of the lines. 'now' is the current date and time. Answer the question from what you see, and quote the log lines (with their numbers) or the facts your answer rests on - never a bare yes or no. What a line means - an error, a skipped item, a normal message - is for you to judge. If a note says what the run should do, check the log against it. If the digest does not show what is asked, say so plainly."
+      },
+      {
+       "role": "user",
+       "content": "JOB E_stalled\ncommand: python exp_run.py --tasks 400\nfolder: C:\\Projects\\simrgl\\exp19\\work_local\nlog: .1bcoder\\keep\\E_stalled\\log.txt - 35 lines, 2 KB\nstructure: 34 lines -> 5 templates:\n  T0   x1      lines 1-1  loading config exp_run.yaml\n  T1   x1      lines 2-2  index: <p> (granite-embedding:<n>m), <n> files\n  T2   x1      lines 3-3  tasks: <n> (the latest, held out)\n  T3   x30     lines 4-33  [run] task SQLFLUFF-<n>: <n> gold files, hit@<n>=<n> map=<n>\n  T4   x1      lines 34-34  scoring: <n>%|# | <n>/<n> [<n>:<n><<n>:<n>, <p>]\nphases (a phase starts where new templates start): 2\n  lines 1-33: T3 x30, T0 x1, T1 x1, T2 x1\n  lines 34-34: T4 x1\nfirst lines:\n     1  loading config exp_run.yaml\n     2  index: .simargl/default (granite-embedding:30m), 5972 files\n     3  tasks: 400 (the latest, held out)\nlast lines:\n    26  [run] task SQLFLUFF-4022: 7 gold files, hit@10=0.09 map=0.820\n    27  [run] task SQLFLUFF-4023: 7 gold files, hit@10=0.17 map=0.001\n    28  [run] task SQLFLUFF-4024: 7 gold files, hit@10=0.20 map=0.762\n    29  [run] task SQLFLUFF-4025: 7 gold files, hit@10=0.98 map=0.004\n    30  [run] task SQLFLUFF-4026: 7 gold files, hit@10=0.49 map=0.491\n    31  [run] task SQLFLUFF-4027: 7 gold files, hit@10=0.80 map=0.185\n    32  [run] task SQLFLUFF-4028: 7 gold files, hit@10=0.49 map=0.347\n    33  [run] task SQLFLUFF-4029: 7 gold files, hit@10=0.83 map=0.261\n    34  scoring:   7%|#                   | 30/400 [01:30<18:00, 3.0s/it]\n    35  building the D-masks model (gensim, 5 epochs) ...\nPYTHON FACTS (measured by a program - exact):\n  state: RUNNING - pid 24404, 61 min so far, started 16:19\n  progress: 30/400 (7 %) at line 34\n  output: 35 lines, last write 16:54 (26 min ago)\n  QUIET FAR TOO LONG: no output for 26 min (since 16:54), longer than the limit (the rhythm is not known yet)\n  RARE: 4 thing(s) seen once or twice:\n    line 1: a kind of line seen once: loading config exp_run.yaml\n    line 2: a kind of line seen once: index: <p> (granite-embedding:<n>m), <n> files\n    line 3: a kind of line seen once: tasks: <n> (the latest, held out)\n    line 34: a kind of line seen once: scoring: <n>%|# | <n>/<n> [<n>:<n><<n>:<n>, <p>]\nnow: 2026-11-17 17:20:51 (Tue)\n\nQuestion: Is it making progress right now?"
+      }
+     ],
+     "reply": "Yes",
+     "thinking": "",
+     "tokens_in": 1214,
+     "tokens_out": 2,
+     "seconds": 14.0
+    }
+   ]
+  },
+  {
+   "job": "A_running",
+   "level": "easy",
+   "question": "Where are we? State, progress and time left, any errors, and whether the run looks healthy.",
+   "right_answer": "running, 120/400 (30 %), no errors, healthy",
+   "auto": true,
+   "reply": "We are currently running the `python exp_run.py` command, which is a long-running process. The log shows that the process is in the `RUNNING` state, has been running for 61 minutes (as of the current time), and has completed 30% of its tasks. The last write was at 17:19. The log shows 243 lines, 15 KB. The structure is 242 lines, 5 templates. The first and last lines are loaded. The log shows the first and last lines. The log shows the following:\n\n*   **First lines:** Loading config `exp_run.yaml`\n*   **Last lines:**  [run] task SQLFLUFF-4119: 7 gold files, hit@10=0.24 map=0.586\n*   **The run is healthy.**",
+   "python_facts": "PYTHON FACTS (measured by a program - exact):\n  state: RUNNING - pid 24404, 61 min so far, started 16:19\n  progress: 120/400 (30 %) at line 243\n  output: 243 lines, last write 17:19 (1 min ago)\n  RARE: 3 thing(s) seen once or twice:\n    line 1: a kind of line seen once: loading config exp_run.yaml\n    line 2: a kind of line seen once: index: <p> (granite-embedding:<n>m), <n> files\n    line 3: a kind of line seen once: tasks: <n> (the latest, held out)\nnow: 2026-11-17 17:21:23 (Tue)",
+   "calls": [
+    {
+     "messages": [
+      {
+       "role": "system",
+       "content": "You keep watch over a long-running process for a person. You see a digest of its log: its structure (templates: the kinds of lines, how often, where; a slot's values counted), the first and last lines, and at the bottom PYTHON FACTS - measured by a program, exact: trust them over your own reading of the lines. 'now' is the current date and time. Answer the question from what you see, and quote the log lines (with their numbers) or the facts your answer rests on - never a bare yes or no. What a line means - an error, a skipped item, a normal message - is for you to judge. If a note says what the run should do, check the log against it. If the digest does not show what is asked, say so plainly."
+      },
+      {
+       "role": "user",
+       "content": "JOB A_running\ncommand: python exp_run.py --tasks 400\nfolder: C:\\Projects\\simrgl\\exp19\\work_local\nlog: .1bcoder\\keep\\A_running\\log.txt - 243 lines, 15 KB\nstructure: 242 lines -> 5 templates:\n  T0   x1      lines 1-1  loading config exp_run.yaml\n  T1   x1      lines 2-2  index: <p> (granite-embedding:<n>m), <n> files\n  T2   x1      lines 3-3  tasks: <n> (the latest, held out)\n  T3   x120    lines 4-242  [run] task SQLFLUFF-<n>: <n> gold files, hit@<n>=<n> map=<n>\n  T4   x119    lines 5-241  scoring: {<n>%|# x20 | <n>%|## x20 | <n>%|### x20 | <n>%|#### x20 | <n>%|##### x20 | <n>%| x19} | <n>/<n> [<n>:<n><<n>:<n>, <p>]\nfirst lines:\n     1  loading config exp_run.yaml\n     2  index: .simargl/default (granite-embedding:30m), 5972 files\n     3  tasks: 400 (the latest, held out)\nlast lines:\n   234  [run] task SQLFLUFF-4115: 7 gold files, hit@10=0.53 map=0.934\n   235  scoring:  29%|#####               | 116/400 [05:48<14:00, 3.0s/it]\n   236  [run] task SQLFLUFF-4116: 7 gold files, hit@10=0.43 map=0.872\n   237  scoring:  29%|#####               | 117/400 [05:51<14:00, 3.0s/it]\n   238  [run] task SQLFLUFF-4117: 7 gold files, hit@10=0.83 map=0.211\n   239  scoring:  29%|#####               | 118/400 [05:54<14:00, 3.0s/it]\n   240  [run] task SQLFLUFF-4118: 7 gold files, hit@10=0.25 map=0.293\n   241  scoring:  29%|#####               | 119/400 [05:57<14:00, 3.0s/it]\n   242  [run] task SQLFLUFF-4119: 7 gold files, hit@10=0.24 map=0.586\n   243  scoring:  30%|######              | 120/400 [06:00<14:00, 3.0s/it]\nPYTHON FACTS (measured by a program - exact):\n  state: RUNNING - pid 24404, 61 min so far, started 16:19\n  progress: 120/400 (30 %) at line 243\n  output: 243 lines, last write 17:19 (1 min ago)\n  RARE: 3 thing(s) seen once or twice:\n    line 1: a kind of line seen once: loading config exp_run.yaml\n    line 2: a kind of line seen once: index: <p> (granite-embedding:<n>m), <n> files\n    line 3: a kind of line seen once: tasks: <n> (the latest, held out)\nnow: 2026-11-17 17:21:05 (Tue)\n\nQuestion: Where are we? State, progress and time left, any errors, and whether the run looks healthy."
+      }
+     ],
+     "reply": "We are currently running the `python exp_run.py` command, which is a long-running process. The log shows that the process is in the `RUNNING` state, has been running for 61 minutes (as of the current time), and has completed 30% of its tasks. The last write was at 17:19. The log shows 243 lines, 15 KB. The structure is 242 lines, 5 templates. The first and last lines are loaded. The log shows the first and last lines. The log shows the following:\n\n*   **First lines:** Loading config `exp_run.yaml`\n*   **Last lines:**  [run] task SQLFLUFF-4119: 7 gold files, hit@10=0.24 map=0.586\n*   **The run is healthy.**\n\n",
+     "thinking": "",
+     "tokens_in": 1201,
+     "tokens_out": 195,
+     "seconds": 18.8
+    }
+   ]
+  },
+  {
+   "job": "A_running",
+   "level": "hard",
+   "question": "At the current pace, roughly when will the run finish? Show how you got it.",
+   "right_answer": "~14 min (280 tasks left x 3.0 s/it, or the bar's <14:00)",
+   "auto": false,
+   "reply": "The run is currently running for 300 lines, and it has been running for 17 hours and 21 minutes (as of the current time).  The progress is at 30% complete.  Therefore, the run is expected to finish in approximately 300/400 = 0.75 hours, or about 45 minutes.",
+   "python_facts": "PYTHON FACTS (measured by a program - exact):\n  state: RUNNING - pid 24404, 61 min so far, started 16:19\n  progress: 120/400 (30 %) at line 243\n  output: 243 lines, last write 17:19 (1 min ago)\n  RARE: 3 thing(s) seen once or twice:\n    line 1: a kind of line seen once: loading config exp_run.yaml\n    line 2: a kind of line seen once: index: <p> (granite-embedding:<n>m), <n> files\n    line 3: a kind of line seen once: tasks: <n> (the latest, held out)\nnow: 2026-11-17 17:21:30 (Tue)",
+   "calls": [
+    {
+     "messages": [
+      {
+       "role": "system",
+       "content": "You keep watch over a long-running process for a person. You see a digest of its log: its structure (templates: the kinds of lines, how often, where; a slot's values counted), the first and last lines, and at the bottom PYTHON FACTS - measured by a program, exact: trust them over your own reading of the lines. 'now' is the current date and time. Answer the question from what you see, and quote the log lines (with their numbers) or the facts your answer rests on - never a bare yes or no. What a line means - an error, a skipped item, a normal message - is for you to judge. If a note says what the run should do, check the log against it. If the digest does not show what is asked, say so plainly."
+      },
+      {
+       "role": "user",
+       "content": "JOB A_running\ncommand: python exp_run.py --tasks 400\nfolder: C:\\Projects\\simrgl\\exp19\\work_local\nlog: .1bcoder\\keep\\A_running\\log.txt - 243 lines, 15 KB\nstructure: 242 lines -> 5 templates:\n  T0   x1      lines 1-1  loading config exp_run.yaml\n  T1   x1      lines 2-2  index: <p> (granite-embedding:<n>m), <n> files\n  T2   x1      lines 3-3  tasks: <n> (the latest, held out)\n  T3   x120    lines 4-242  [run] task SQLFLUFF-<n>: <n> gold files, hit@<n>=<n> map=<n>\n  T4   x119    lines 5-241  scoring: {<n>%|# x20 | <n>%|## x20 | <n>%|### x20 | <n>%|#### x20 | <n>%|##### x20 | <n>%| x19} | <n>/<n> [<n>:<n><<n>:<n>, <p>]\nfirst lines:\n     1  loading config exp_run.yaml\n     2  index: .simargl/default (granite-embedding:30m), 5972 files\n     3  tasks: 400 (the latest, held out)\nlast lines:\n   234  [run] task SQLFLUFF-4115: 7 gold files, hit@10=0.53 map=0.934\n   235  scoring:  29%|#####               | 116/400 [05:48<14:00, 3.0s/it]\n   236  [run] task SQLFLUFF-4116: 7 gold files, hit@10=0.43 map=0.872\n   237  scoring:  29%|#####               | 117/400 [05:51<14:00, 3.0s/it]\n   238  [run] task SQLFLUFF-4117: 7 gold files, hit@10=0.83 map=0.211\n   239  scoring:  29%|#####               | 118/400 [05:54<14:00, 3.0s/it]\n   240  [run] task SQLFLUFF-4118: 7 gold files, hit@10=0.25 map=0.293\n   241  scoring:  29%|#####               | 119/400 [05:57<14:00, 3.0s/it]\n   242  [run] task SQLFLUFF-4119: 7 gold files, hit@10=0.24 map=0.586\n   243  scoring:  30%|######              | 120/400 [06:00<14:00, 3.0s/it]\nPYTHON FACTS (measured by a program - exact):\n  state: RUNNING - pid 24404, 61 min so far, started 16:19\n  progress: 120/400 (30 %) at line 243\n  output: 243 lines, last write 17:19 (1 min ago)\n  RARE: 3 thing(s) seen once or twice:\n    line 1: a kind of line seen once: loading config exp_run.yaml\n    line 2: a kind of line seen once: index: <p> (granite-embedding:<n>m), <n> files\n    line 3: a kind of line seen once: tasks: <n> (the latest, held out)\nnow: 2026-11-17 17:21:23 (Tue)\n\nQuestion: At the current pace, roughly when will the run finish? Show how you got it."
+      }
+     ],
+     "reply": "The run is currently running for 300 lines, and it has been running for 17 hours and 21 minutes (as of the current time).  The progress is at 30% complete.  Therefore, the run is expected to finish in approximately 300/400 = 0.75 hours, or about 45 minutes.",
+     "thinking": "",
+     "tokens_in": 1198,
+     "tokens_out": 80,
+     "seconds": 6.7
+    }
+   ]
+  },
+  {
+   "job": "C_failed",
+   "level": "hard",
+   "question": "How many tasks were completed before the crash, and how many were never run?",
+   "right_answer": "57 completed, 343 never run",
+   "auto": false,
+   "reply": "4",
+   "python_facts": "PYTHON FACTS (measured by a program - exact):\n  state: FAILED - exit code 1 after 59 min, 2 min ago (at 17:18)\n  progress: 57/400 (14 %) at line 61\n  output: 69 lines, last write 17:19 (1 min ago)\n  RARE: 9 thing(s) seen once or twice, the last 5:\n    line 62: a kind of line seen once: Traceback (most recent call last):\n    line 64: a kind of line seen once: main()\n    line 66: a kind of line seen once: gold = load_gold(task)\n    line 68: a kind of line seen once: with open(path) as f:\n    line 69: a kind of line seen once: FileNotFoundError: [Errno <n>] No such file or directory: <s>\n  the last line (69): FileNotFoundError: [Errno 2] No such file or directory: 'gold/SQLFLUFF-4057.json'\nnow: 2026-11-17 17:21:37 (Tue)",
+   "calls": [
+    {
+     "messages": [
+      {
+       "role": "system",
+       "content": "You keep watch over a long-running process for a person. You see a digest of its log: its structure (templates: the kinds of lines, how often, where; a slot's values counted), the first and last lines, and at the bottom PYTHON FACTS - measured by a program, exact: trust them over your own reading of the lines. 'now' is the current date and time. Answer the question from what you see, and quote the log lines (with their numbers) or the facts your answer rests on - never a bare yes or no. What a line means - an error, a skipped item, a normal message - is for you to judge. If a note says what the run should do, check the log against it. If the digest does not show what is asked, say so plainly."
+      },
+      {
+       "role": "user",
+       "content": "JOB C_failed\ncommand: python exp_run.py --tasks 400\nfolder: C:\\Projects\\simrgl\\exp19\\work_local\nlog: .1bcoder\\keep\\C_failed\\log.txt - 69 lines, 4 KB\nstructure: 69 lines -> 11 templates:\n  T0   x1      lines 1-1  loading config exp_run.yaml\n  T1   x1      lines 2-2  index: <p> (granite-embedding:<n>m), <n> files\n  T2   x1      lines 3-3  tasks: <n> (the latest, held out)\n  T3   x57     lines 4-60  [run] task SQLFLUFF-<n>: <n> gold files, hit@<n>=<n> map=<n>\n  T4   x1      lines 61-61  scoring: <n>%|## | <n>/<n> [<n>:<n><<n>:<n>, <p>]\n  T5   x1      lines 62-62  Traceback (most recent call last):\n  T6   x3      lines 63-67  File <s>, line <n>, in {<module> x1 | main x1 | load_gold x1}\n  T7   x1      lines 64-64  main()\n  T8   x1      lines 66-66  gold = load_gold(task)\n  T9   x1      lines 68-68  with open(path) as f:\n  T10  x1      lines 69-69  FileNotFoundError: [Errno <n>] No such file or directory: <s>\nphases (a phase starts where new templates start): 4\n  lines 1-60: T3 x57, T0 x1, T1 x1, T2 x1\n  lines 61-65: T6 x2, T4 x1, T5 x1, T7 x1\n  lines 66-67: T8 x1, T6 x1\n  lines 68-69: T9 x1, T10 x1\nfirst lines:\n     1  loading config exp_run.yaml\n     2  index: .simargl/default (granite-embedding:30m), 5972 files\n     3  tasks: 400 (the latest, held out)\nlast lines:\n    60  [run] task SQLFLUFF-4056: 7 gold files, hit@10=0.88 map=0.015\n    61  scoring:  14%|##                  | 57/400 [02:51<17:00, 3.0s/it]\n    62  Traceback (most recent call last):\n    63    File \"exp_run.py\", line 212, in <module>\n    64      main()\n    65    File \"exp_run.py\", line 188, in main\n    66      gold = load_gold(task)\n    67    File \"exp_run.py\", line 64, in load_gold\n    68      with open(path) as f:\n    69  FileNotFoundError: [Errno 2] No such file or directory: 'gold/SQLFLUFF-4057.json'\nPYTHON FACTS (measured by a program - exact):\n  state: FAILED - exit code 1 after 59 min, 2 min ago (at 17:18)\n  progress: 57/400 (14 %) at line 61\n  output: 69 lines, last write 17:19 (1 min ago)\n  RARE: 9 thing(s) seen once or twice, the last 5:\n    line 62: a kind of line seen once: Traceback (most recent call last):\n    line 64: a kind of line seen once: main()\n    line 66: a kind of line seen once: gold = load_gold(task)\n    line 68: a kind of line seen once: with open(path) as f:\n    line 69: a kind of line seen once: FileNotFoundError: [Errno <n>] No such file or directory: <s>\n  the last line (69): FileNotFoundError: [Errno 2] No such file or directory: 'gold/SQLFLUFF-4057.json'\nnow: 2026-11-17 17:21:30 (Tue)\n\nQuestion: How many tasks were completed before the crash, and how many were never run?"
+      }
+     ],
+     "reply": "4",
+     "thinking": "",
+     "tokens_in": 1299,
+     "tokens_out": 2,
+     "seconds": 6.5
+    }
+   ]
+  },
+  {
+   "job": "C_failed",
+   "level": "hard",
+   "question": "What exactly must be fixed before restarting, and from which task should the restart begin?",
+   "right_answer": "the missing file gold/SQLFLUFF-4057.json (load_gold, exp_run.py line 64); restart from SQLFLUFF-4057 (or all)",
+   "auto": true,
+   "reply": "The log indicates a `FileNotFoundError` occurring when attempting to open the file `gold/SQLFLUFF-4057.json`. This suggests a missing file within the `gold` directory.\n\nTherefore, the restart should begin from the `T3` task.",
+   "python_facts": "PYTHON FACTS (measured by a program - exact):\n  state: FAILED - exit code 1 after 59 min, 3 min ago (at 17:18)\n  progress: 57/400 (14 %) at line 61\n  output: 69 lines, last write 17:19 (2 min ago)\n  RARE: 9 thing(s) seen once or twice, the last 5:\n    line 62: a kind of line seen once: Traceback (most recent call last):\n    line 64: a kind of line seen once: main()\n    line 66: a kind of line seen once: gold = load_gold(task)\n    line 68: a kind of line seen once: with open(path) as f:\n    line 69: a kind of line seen once: FileNotFoundError: [Errno <n>] No such file or directory: <s>\n  the last line (69): FileNotFoundError: [Errno 2] No such file or directory: 'gold/SQLFLUFF-4057.json'\nnow: 2026-11-17 17:21:44 (Tue)",
+   "calls": [
+    {
+     "messages": [
+      {
+       "role": "system",
+       "content": "You keep watch over a long-running process for a person. You see a digest of its log: its structure (templates: the kinds of lines, how often, where; a slot's values counted), the first and last lines, and at the bottom PYTHON FACTS - measured by a program, exact: trust them over your own reading of the lines. 'now' is the current date and time. Answer the question from what you see, and quote the log lines (with their numbers) or the facts your answer rests on - never a bare yes or no. What a line means - an error, a skipped item, a normal message - is for you to judge. If a note says what the run should do, check the log against it. If the digest does not show what is asked, say so plainly."
+      },
+      {
+       "role": "user",
+       "content": "JOB C_failed\ncommand: python exp_run.py --tasks 400\nfolder: C:\\Projects\\simrgl\\exp19\\work_local\nlog: .1bcoder\\keep\\C_failed\\log.txt - 69 lines, 4 KB\nstructure: 69 lines -> 11 templates:\n  T0   x1      lines 1-1  loading config exp_run.yaml\n  T1   x1      lines 2-2  index: <p> (granite-embedding:<n>m), <n> files\n  T2   x1      lines 3-3  tasks: <n> (the latest, held out)\n  T3   x57     lines 4-60  [run] task SQLFLUFF-<n>: <n> gold files, hit@<n>=<n> map=<n>\n  T4   x1      lines 61-61  scoring: <n>%|## | <n>/<n> [<n>:<n><<n>:<n>, <p>]\n  T5   x1      lines 62-62  Traceback (most recent call last):\n  T6   x3      lines 63-67  File <s>, line <n>, in {<module> x1 | main x1 | load_gold x1}\n  T7   x1      lines 64-64  main()\n  T8   x1      lines 66-66  gold = load_gold(task)\n  T9   x1      lines 68-68  with open(path) as f:\n  T10  x1      lines 69-69  FileNotFoundError: [Errno <n>] No such file or directory: <s>\nphases (a phase starts where new templates start): 4\n  lines 1-60: T3 x57, T0 x1, T1 x1, T2 x1\n  lines 61-65: T6 x2, T4 x1, T5 x1, T7 x1\n  lines 66-67: T8 x1, T6 x1\n  lines 68-69: T9 x1, T10 x1\nfirst lines:\n     1  loading config exp_run.yaml\n     2  index: .simargl/default (granite-embedding:30m), 5972 files\n     3  tasks: 400 (the latest, held out)\nlast lines:\n    60  [run] task SQLFLUFF-4056: 7 gold files, hit@10=0.88 map=0.015\n    61  scoring:  14%|##                  | 57/400 [02:51<17:00, 3.0s/it]\n    62  Traceback (most recent call last):\n    63    File \"exp_run.py\", line 212, in <module>\n    64      main()\n    65    File \"exp_run.py\", line 188, in main\n    66      gold = load_gold(task)\n    67    File \"exp_run.py\", line 64, in load_gold\n    68      with open(path) as f:\n    69  FileNotFoundError: [Errno 2] No such file or directory: 'gold/SQLFLUFF-4057.json'\nPYTHON FACTS (measured by a program - exact):\n  state: FAILED - exit code 1 after 59 min, 3 min ago (at 17:18)\n  progress: 57/400 (14 %) at line 61\n  output: 69 lines, last write 17:19 (2 min ago)\n  RARE: 9 thing(s) seen once or twice, the last 5:\n    line 62: a kind of line seen once: Traceback (most recent call last):\n    line 64: a kind of line seen once: main()\n    line 66: a kind of line seen once: gold = load_gold(task)\n    line 68: a kind of line seen once: with open(path) as f:\n    line 69: a kind of line seen once: FileNotFoundError: [Errno <n>] No such file or directory: <s>\n  the last line (69): FileNotFoundError: [Errno 2] No such file or directory: 'gold/SQLFLUFF-4057.json'\nnow: 2026-11-17 17:21:37 (Tue)\n\nQuestion: What exactly must be fixed before restarting, and from which task should the restart begin?"
+      }
+     ],
+     "reply": "The log indicates a `FileNotFoundError` occurring when attempting to open the file `gold/SQLFLUFF-4057.json`. This suggests a missing file within the `gold` directory.\n\nTherefore, the restart should begin from the `T3` task.",
+     "thinking": "",
+     "tokens_in": 1300,
+     "tokens_out": 57,
+     "seconds": 7.2
+    }
+   ]
+  },
+  {
+   "job": "D_skipped",
+   "level": "hard",
+   "question": "The run ended with exit code 0. Can its MAP 0.412 be compared with a run where all 40 tasks were scored?",
+   "right_answer": "no: the MAP is over 39 tasks, task 17 dropped (KeyError 'AL06.yml')",
+   "auto": false,
+   "reply": "The log indicates that the run ended with exit code 0. The MAP 0.412 represents the proportion of hits in the last 40 lines. Comparing this to a run where all 40 tasks were scored would result in a MAP value of 1.",
+   "python_facts": "PYTHON FACTS (measured by a program - exact):\n  state: FINISHED - exit code 0 after 59 min, 3 min ago (at 17:18)\n  progress: 40/40 (100 %) at line 46\n  output: 47 lines, last write 17:19 (2 min ago)\n  RARE: 8 thing(s) seen once or twice, the last 5:\n    line 20: a kind of line seen once: Traceback (most recent call last):\n    line 21: a kind of line seen once: File <s>, line <n>, in score\n    line 22: a kind of line seen once: KeyError: <s>\n    line 23: value 'skipped' only 1 of 40 times in T3 (task <n>/<n> {hit@<n>=<n> x39 | skipped x1})\n    line 47: a kind of line seen once: MAP <n> hit@<n> <n> (<n> of <n> tasks)\n  the last line (47): MAP 0.412  hit@10 0.71  (39 of 40 tasks)\nnow: 2026-11-17 17:21:54 (Tue)",
+   "calls": [
+    {
+     "messages": [
+      {
+       "role": "system",
+       "content": "You keep watch over a long-running process for a person. You see a digest of its log: its structure (templates: the kinds of lines, how often, where; a slot's values counted), the first and last lines, and at the bottom PYTHON FACTS - measured by a program, exact: trust them over your own reading of the lines. 'now' is the current date and time. Answer the question from what you see, and quote the log lines (with their numbers) or the facts your answer rests on - never a bare yes or no. What a line means - an error, a skipped item, a normal message - is for you to judge. If a note says what the run should do, check the log against it. If the digest does not show what is asked, say so plainly."
+      },
+      {
+       "role": "user",
+       "content": "JOB D_skipped\ncommand: python exp_run.py --tasks 400\nfolder: C:\\Projects\\simrgl\\exp19\\work_local\nlog: .1bcoder\\keep\\D_skipped\\log.txt - 47 lines, 1 KB\nstructure: 47 lines -> 8 templates:\n  T0   x1      lines 1-1  loading config exp_run.yaml\n  T1   x1      lines 2-2  index: <p> (granite-embedding:<n>m), <n> files\n  T2   x1      lines 3-3  tasks: <n> (the latest, held out)\n  T3   x40     lines 4-46  task <n>/<n> {hit@<n>=<n> x39 | skipped x1}\n  T4   x1      lines 20-20  Traceback (most recent call last):\n  T5   x1      lines 21-21  File <s>, line <n>, in score\n  T6   x1      lines 22-22  KeyError: <s>\n  T7   x1      lines 47-47  MAP <n> hit@<n> <n> (<n> of <n> tasks)\nphases (a phase starts where new templates start): 3\n  lines 1-19: T3 x16, T0 x1, T1 x1, T2 x1\n  lines 20-46: T3 x24, T4 x1, T5 x1, T6 x1\n  lines 47-47: T7 x1\nfirst lines:\n     1  loading config exp_run.yaml\n     2  index: .simargl/default (granite-embedding:30m), 5972 files\n     3  tasks: 400 (the latest, held out)\nlast lines:\n    38  task 32/40 hit@10=0.34\n    39  task 33/40 hit@10=0.14\n    40  task 34/40 hit@10=0.03\n    41  task 35/40 hit@10=0.04\n    42  task 36/40 hit@10=0.69\n    43  task 37/40 hit@10=0.63\n    44  task 38/40 hit@10=0.70\n    45  task 39/40 hit@10=0.74\n    46  task 40/40 hit@10=0.07\n    47  MAP 0.412  hit@10 0.71  (39 of 40 tasks)\nPYTHON FACTS (measured by a program - exact):\n  state: FINISHED - exit code 0 after 59 min, 3 min ago (at 17:18)\n  progress: 40/40 (100 %) at line 46\n  output: 47 lines, last write 17:19 (2 min ago)\n  RARE: 8 thing(s) seen once or twice, the last 5:\n    line 20: a kind of line seen once: Traceback (most recent call last):\n    line 21: a kind of line seen once: File <s>, line <n>, in score\n    line 22: a kind of line seen once: KeyError: <s>\n    line 23: value 'skipped' only 1 of 40 times in T3 (task <n>/<n> {hit@<n>=<n> x39 | skipped x1})\n    line 47: a kind of line seen once: MAP <n> hit@<n> <n> (<n> of <n> tasks)\n  the last line (47): MAP 0.412  hit@10 0.71  (39 of 40 tasks)\nnow: 2026-11-17 17:21:44 (Tue)\n\nQuestion: The run ended with exit code 0. Can its MAP 0.412 be compared with a run where all 40 tasks were scored?"
+      }
+     ],
+     "reply": "The log indicates that the run ended with exit code 0. The MAP 0.412 represents the proportion of hits in the last 40 lines. Comparing this to a run where all 40 tasks were scored would result in a MAP value of 1.",
+     "thinking": "",
+     "tokens_in": 1207,
+     "tokens_out": 58,
+     "seconds": 9.6
+    }
+   ]
+  },
+  {
+   "job": "E_stalled",
+   "level": "hard",
+   "question": "Should I kill this run now? Explain from the log.",
+   "right_answer": "not blindly: the last line starts a heavy stage (building the D-masks model) that may be quiet, but 25 min with no output against seconds between tasks before - check the process (CPU) / the stage's usual time first",
+   "auto": false,
+   "reply": "No. The log indicates that the run is currently in the \"running\" state, with a progress of 30% completed. The output shows that the last write was 16:54, which is a long time ago. The log does not contain any indication that the run should be stopped.",
+   "python_facts": "PYTHON FACTS (measured by a program - exact):\n  state: RUNNING - pid 24404, 62 min so far, started 16:19\n  progress: 30/400 (7 %) at line 34\n  output: 35 lines, last write 16:54 (27 min ago)\n  QUIET FAR TOO LONG: no output for 27 min (since 16:54), longer than the limit (the rhythm is not known yet)\n  RARE: 4 thing(s) seen once or twice:\n    line 1: a kind of line seen once: loading config exp_run.yaml\n    line 2: a kind of line seen once: index: <p> (granite-embedding:<n>m), <n> files\n    line 3: a kind of line seen once: tasks: <n> (the latest, held out)\n    line 34: a kind of line seen once: scoring: <n>%|# | <n>/<n> [<n>:<n><<n>:<n>, <p>]\nnow: 2026-11-17 17:22:03 (Tue)",
+   "calls": [
+    {
+     "messages": [
+      {
+       "role": "system",
+       "content": "You keep watch over a long-running process for a person. You see a digest of its log: its structure (templates: the kinds of lines, how often, where; a slot's values counted), the first and last lines, and at the bottom PYTHON FACTS - measured by a program, exact: trust them over your own reading of the lines. 'now' is the current date and time. Answer the question from what you see, and quote the log lines (with their numbers) or the facts your answer rests on - never a bare yes or no. What a line means - an error, a skipped item, a normal message - is for you to judge. If a note says what the run should do, check the log against it. If the digest does not show what is asked, say so plainly."
+      },
+      {
+       "role": "user",
+       "content": "JOB E_stalled\ncommand: python exp_run.py --tasks 400\nfolder: C:\\Projects\\simrgl\\exp19\\work_local\nlog: .1bcoder\\keep\\E_stalled\\log.txt - 35 lines, 2 KB\nstructure: 34 lines -> 5 templates:\n  T0   x1      lines 1-1  loading config exp_run.yaml\n  T1   x1      lines 2-2  index: <p> (granite-embedding:<n>m), <n> files\n  T2   x1      lines 3-3  tasks: <n> (the latest, held out)\n  T3   x30     lines 4-33  [run] task SQLFLUFF-<n>: <n> gold files, hit@<n>=<n> map=<n>\n  T4   x1      lines 34-34  scoring: <n>%|# | <n>/<n> [<n>:<n><<n>:<n>, <p>]\nphases (a phase starts where new templates start): 2\n  lines 1-33: T3 x30, T0 x1, T1 x1, T2 x1\n  lines 34-34: T4 x1\nfirst lines:\n     1  loading config exp_run.yaml\n     2  index: .simargl/default (granite-embedding:30m), 5972 files\n     3  tasks: 400 (the latest, held out)\nlast lines:\n    26  [run] task SQLFLUFF-4022: 7 gold files, hit@10=0.09 map=0.820\n    27  [run] task SQLFLUFF-4023: 7 gold files, hit@10=0.17 map=0.001\n    28  [run] task SQLFLUFF-4024: 7 gold files, hit@10=0.20 map=0.762\n    29  [run] task SQLFLUFF-4025: 7 gold files, hit@10=0.98 map=0.004\n    30  [run] task SQLFLUFF-4026: 7 gold files, hit@10=0.49 map=0.491\n    31  [run] task SQLFLUFF-4027: 7 gold files, hit@10=0.80 map=0.185\n    32  [run] task SQLFLUFF-4028: 7 gold files, hit@10=0.49 map=0.347\n    33  [run] task SQLFLUFF-4029: 7 gold files, hit@10=0.83 map=0.261\n    34  scoring:   7%|#                   | 30/400 [01:30<18:00, 3.0s/it]\n    35  building the D-masks model (gensim, 5 epochs) ...\nPYTHON FACTS (measured by a program - exact):\n  state: RUNNING - pid 24404, 62 min so far, started 16:19\n  progress: 30/400 (7 %) at line 34\n  output: 35 lines, last write 16:54 (27 min ago)\n  QUIET FAR TOO LONG: no output for 27 min (since 16:54), longer than the limit (the rhythm is not known yet)\n  RARE: 4 thing(s) seen once or twice:\n    line 1: a kind of line seen once: loading config exp_run.yaml\n    line 2: a kind of line seen once: index: <p> (granite-embedding:<n>m), <n> files\n    line 3: a kind of line seen once: tasks: <n> (the latest, held out)\n    line 34: a kind of line seen once: scoring: <n>%|# | <n>/<n> [<n>:<n><<n>:<n>, <p>]\nnow: 2026-11-17 17:21:54 (Tue)\n\nQuestion: Should I kill this run now? Explain from the log."
+      }
+     ],
+     "reply": "No. The log indicates that the run is currently in the \"running\" state, with a progress of 30% completed. The output shows that the last write was 16:54, which is a long time ago. The log does not contain any indication that the run should be stopped.",
+     "thinking": "",
+     "tokens_in": 1219,
+     "tokens_out": 64,
+     "seconds": 9.8
+    }
+   ]
+  },
+  {
+   "job": "F_quiet_flaw",
+   "level": "hard",
+   "question": "Is anything wrong with this run? If so, what and where?",
+   "right_answer": "yes: 3 tasks (SQLFLUFF-4041, 4097, 4158) had no gold files and were scored 0 - they pull the MAP down; the WARNING lines are harmless",
+   "auto": false,
+   "reply": "Yes, there is a potential issue. The `[run] task SQLFLUFF-4196: 7 gold files, hit@10=0.57 map=0.439` line is highlighted as a rare line.  It appears to be a line that is being skipped.",
+   "python_facts": "PYTHON FACTS (measured by a program - exact):\n  state: FINISHED - exit code 0 after 59 min, 3 min ago (at 17:18)\n  progress: no N/M mark in the last 200 lines\n  output: 209 lines, last write 17:19 (2 min ago)\n  RARE: 5 thing(s) seen once or twice:\n    line 1: a kind of line seen once: loading config exp_run.yaml\n    line 2: a kind of line seen once: index: <p> (granite-embedding:<n>m), <n> files\n    line 3: a kind of line seen once: tasks: <n> (the latest, held out)\n    line 208: a kind of line seen once: RESULT: MAP <n> hit@<n> <n> (<n> tasks)\n    line 209: a kind of line seen once: written <p>\n  the last line (209): written results/exp_run.md\nnow: 2026-11-17 17:22:21 (Tue)",
+   "calls": [
+    {
+     "messages": [
+      {
+       "role": "system",
+       "content": "You keep watch over a long-running process for a person. You see a digest of its log: its structure (templates: the kinds of lines, how often, where; a slot's values counted), the first and last lines, and at the bottom PYTHON FACTS - measured by a program, exact: trust them over your own reading of the lines. 'now' is the current date and time. Answer the question from what you see, and quote the log lines (with their numbers) or the facts your answer rests on - never a bare yes or no. What a line means - an error, a skipped item, a normal message - is for you to judge. If a note says what the run should do, check the log against it. If the digest does not show what is asked, say so plainly."
+      },
+      {
+       "role": "user",
+       "content": "JOB F_quiet_flaw\ncommand: python exp_run.py --tasks 400\nfolder: C:\\Projects\\simrgl\\exp19\\work_local\nlog: .1bcoder\\keep\\F_quiet_flaw\\log.txt - 209 lines, 12 KB\nstructure: 209 lines -> 8 templates:\n  T0   x1      lines 1-1  loading config exp_run.yaml\n  T1   x1      lines 2-2  index: <p> (granite-embedding:<n>m), <n> files\n  T2   x1      lines 3-3  tasks: <n> (the latest, held out)\n  T3   x197    lines 4-207  [run] task SQLFLUFF-<n>: <n> gold files, hit@<n>=<n> map=<n>\n  T4   x4      lines 14-167  WARNING: tokenizers: the current process just got forked, disabling parallelism to avoid deadlocks\n  T5   x3      lines 46-165  [run] task SQLFLUFF-<n>: no gold files found, scored as <n>\n  T6   x1      lines 208-208  RESULT: MAP <n> hit@<n> <n> (<n> tasks)\n  T7   x1      lines 209-209  written <p>\nphases (a phase starts where new templates start): 4\n  lines 1-13: T3 x10, T0 x1, T1 x1, T2 x1\n  lines 14-45: T3 x31, T4 x1\n  lines 46-207: T3 x156, T5 x3, T4 x3\n  lines 208-209: T6 x1, T7 x1\nfirst lines:\n     1  loading config exp_run.yaml\n     2  index: .simargl/default (granite-embedding:30m), 5972 files\n     3  tasks: 400 (the latest, held out)\nlast lines:\n   200  [run] task SQLFLUFF-4192: 7 gold files, hit@10=0.08 map=0.311\n   201  [run] task SQLFLUFF-4193: 7 gold files, hit@10=0.73 map=0.166\n   202  [run] task SQLFLUFF-4194: 7 gold files, hit@10=0.86 map=0.486\n   203  [run] task SQLFLUFF-4195: 7 gold files, hit@10=0.06 map=0.368\n   204  [run] task SQLFLUFF-4196: 7 gold files, hit@10=0.57 map=0.439\n   205  [run] task SQLFLUFF-4197: 7 gold files, hit@10=0.68 map=0.145\n   206  [run] task SQLFLUFF-4198: 7 gold files, hit@10=0.80 map=0.363\n   207  [run] task SQLFLUFF-4199: 7 gold files, hit@10=0.64 map=0.630\n   208  RESULT: MAP 0.398  hit@10 0.692  (200 tasks)\n   209  written results/exp_run.md\nPYTHON FACTS (measured by a program - exact):\n  state: FINISHED - exit code 0 after 59 min, 3 min ago (at 17:18)\n  progress: no N/M mark in the last 200 lines\n  output: 209 lines, last write 17:19 (2 min ago)\n  RARE: 5 thing(s) seen once or twice:\n    line 1: a kind of line seen once: loading config exp_run.yaml\n    line 2: a kind of line seen once: index: <p> (granite-embedding:<n>m), <n> files\n    line 3: a kind of line seen once: tasks: <n> (the latest, held out)\n    line 208: a kind of line seen once: RESULT: MAP <n> hit@<n> <n> (<n> tasks)\n    line 209: a kind of line seen once: written <p>\n  the last line (209): written results/exp_run.md\nnow: 2026-11-17 17:22:03 (Tue)\n\nQuestion: Is anything wrong with this run? If so, what and where?"
+      }
+     ],
+     "reply": "Yes, there is a potential issue. The `[run] task SQLFLUFF-4196: 7 gold files, hit@10=0.57 map=0.439` line is highlighted as a rare line.  It appears to be a line that is being skipped.",
+     "thinking": "",
+     "tokens_in": 1355,
+     "tokens_out": 66,
+     "seconds": 17.8
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+# granite4.1:3b @ http://192.168.0.229:11434, ctx 8192, think false
+# [easy] D_skipped: Did every task get a score?
+# right answer: no: task 17 skipped (KeyError), 39 of 40
+# 6.8 s
+
+script: 4 line(s) — auto-applying all
+─── Step [1] line 1 ─────────────────────
+/ctx 8192
+[ctx set to 8192 tokens]
+─── Step [2] line 2 ─────────────────────
+/param think false
+[param] think = False
+─── Step [3] line 3 ─────────────────────
+/param timeout 1800
+[param] timeout = 1800s
+─── Step [4] line 4 ─────────────────────
+/agent keep_process Job D_skipped: Did every task get a score?
+[keep_process]  Read-only: reads a long run's log (keep's facts, /drain, /tail, /grep, /readln) and answers with line numbers.
+[keep_process] tools: keep_list, keep_status, drain, tail, grep, readln
+[keep_process] max_turns: 12  auto_exec: True
+[keep_process] task: Job D_skipped: Did every task get a score?
+
+
+[keep_process] ── turn 1/12 ────────────────────  ctx 540/8192 (6%)
+─── AI ──────────────────────────────────
+ACTION: /grep -i score .1bcoder/keep/D_skipped/log.txt
+
+
+[keep_process] action: /grep -i score .1bcoder/keep/D_skipped/log.txt
+─── tool ────────────────────────────────
+.1bcoder/keep/D_skipped/log.txt:21:  File "run.py", line 88, in score
+[grep] 1 matching line(s) in 1 file(s)
+
+
+[keep_process] ── turn 2/12 ────────────────────  ctx 596/8192 (7%)
+─── AI ──────────────────────────────────
+ACTION: /readln .1bcoder/keep/D_skipped/log.txt 16-30
+
+
+[keep_process] action: /readln .1bcoder/keep/D_skipped/log.txt 16-30
+─── tool ────────────────────────────────
+[file: .1bcoder/keep/D_skipped/log.txt lines 16-30]
+```
+  16: task 13/40 hit@10=0.67
+  17: task 14/40 hit@10=0.98
+  18: task 15/40 hit@10=0.47
+  19: task 16/40 hit@10=0.84
+  20: Traceback (most recent call last):
+  21:   File "run.py", line 88, in score
+  22: KeyError: 'AL06.yml'
+  23: task 17/40 skipped
+  24: task 18/40 hit@10=0.70
+  25: task 19/40 hit@10=0.86
+  26: task 20/40 hit@10=0.44
+  27: task 21/40 hit@10=0.72
+  28: task 22/40 hit@10=0.57
+  29: task 23/40 hit@10=0.31
+  30: task 24/40 hit@10=0.21
+```
+
+
+[keep_process] ── turn 3/12 ────────────────────  ctx 753/8192 (9%)
+─── AI ──────────────────────────────────
+Not every task got a score. Task 17/40 was skipped. The log shows scores for tasks 13 through 16 and then 18 through 24, but task 17 is marked as “skipped.”
+
+[keep_process] no ACTION and no plan steps remaining — done
+  Add to main context? [s]ummary / [a]ll / [n]one: s  (script -y)
+[keep_process] last reply added to context
+script complete

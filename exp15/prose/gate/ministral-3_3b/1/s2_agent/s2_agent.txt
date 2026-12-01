@@ -1,0 +1,7 @@
+/ctx 8192
+/param num_ctx 8192
+/param think false
+/param num_predict 3000
+/proc gate on action-required-dev
+/read story.md
+/agent writer in story.md replace the cat with a dog

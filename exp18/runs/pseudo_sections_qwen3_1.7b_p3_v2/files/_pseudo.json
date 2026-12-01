@@ -1,0 +1,21 @@
+{
+ "1.1.1": [
+  "-/app.py",
+  "add_stock.html",
+  "inventory.db",
+  "inventory.html",
+  "shopping_list.html"
+ ],
+ "1.1.2": [
+  "-/app.py",
+  "-add_stock.html",
+  "add_stock.html",
+  "app.py"
+ ],
+ "1.1.3": [
+  "app/add_stock.html",
+  "app/app.py",
+  "app/inventory.db",
+  "app/shopping_list.html"
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "model": "lfm3:1.7b-16k",
+ "host": "http://192.168.0.229:11434",
+ "arm": "walk",
+ "task": "8647",
+ "gold": [
+  "src/sqlfluff/rules/layout/LT09.py",
+  "test/fixtures/rules/std_rule_cases/LT09.yml"
+ ],
+ "status": "done",
+ "seconds": 113,
+ "top5": [
+  "src/sqlfluff/utils/reflow/reindent.py",
+  "src/sqlfluff/utils/reflow/reindent.py",
+  "src/sqlfluff/utils/reflow/reindent.py",
+  "src/sqlfluff/utils/reflow/sequence.py",
+  "test/fixtures/rules/std_rule_cases/LT02-indent.yml"
+ ],
+ "gold_in_top5": [],
+ "first_named": "src/sqlfluff/utils/reflow/reindent.py",
+ "first_is_gold": false,
+ "gold_named": [],
+ "changed_by_agent": [
+  "?? .1bcoder/exp17_17-answer.md"
+ ],
+ "answer": "ving the \"push\" step away from the offending comment line.\n\nLet me give you the exact diff:\n\n```diff\n...\n     def _revise_comment_lines(lines, elements, ignore_comment_lines=False):\n```\n\nAdd near the start of `_revise_comment_lines`:\n\n```python\n        # Skip lines that begin with SELECT or TOP, since they can be\n        # pushed into comments during the reindentation/push logic.\n        if ignore_comment_lines:\n            continue  # hmm, need proper handling\n\n        for idx in range(len(lines)):\n            if lines[idx].strip().startswith(('SELECT', 'TOP')):\n                continue\n```\n\nOr more precisely, inside the loop that builds `comment_line_buffer`:\n\n```python\n        for comment_line_idx in comment_line_buffer:\n```\n\nreplace with something like:\n\n```python\n        for comment_line_idx in comment_line_generator():\n    ```\n\nBut I'll just write the early filter in `_revise_comment_lines`.\n\n---\n\nSo the answer: **Path:** `src/sqlfluff/sqlfluff/utils/reflow/reindent.py` (typo fixed to correct path).\n\n**Final Answer:**\n\n**File:** `src/sqlsqlfluff/utils/reflow/reindent.py`  \n\n**How it works & what to change:**  \nThe function `_revise_comment_lines` iterates over `comment_line_buffer` and applies `_fix_long_line_with_comment` to lines that start with a comment. Lines get moved into the buffer based on their positions relative to other elements. One of the `*_fix_long_line_with_*` helpers is called on a line that starts with `--` or `/* */` style comments. Inside `_revise_repair` (or similar) the `comment_line_buffer` is built by scanning all lines except for lines that begin with `SELECT`/`SQL keywords`... Actually, looking at the search results, the relevant snippet is:\n\n```python\ndef _revise_comment_lines(lines, elements, ignore_comment_lines=False):\n    ...\n    for comment_line_idx in comment_line_buffer:\n        comment_line = lines[comment_line_idx]\n        ...\n```\n\nTo prevent the \"automatic correction\" from pushing the selected column into the comment, we need to make sure that lines beginning with `SELECT`/`TOP` are not included in `comment_line_buffer`. So add a guard before building `comment_line_buffer` (or right before iterating over it):\n\n```python\nfor comment_line_idx in range(len(lines)):\n    if lines[idx].strip().startswith(('SELECT', 'TOP')):\n        continue\n```\n\nThis is a quick fix: **Move the `SELECT`/`TT` prefix check into `_revise_comment_lines`.**\n\n---\n\nNow let me produce the final concise answer.\n\n**File:** `src/sqlfluff/utils/reflow/reindent.py`\n\n**How the logic works and what needs to change:**\n\nIn `reindent.py`, the method `_revise_comment_lines(lines, elements, ignore_comment_lines=False)` collects lines into `comment_line_buffer` and then calls helper functions like `_fix_long_line_with_comment` on each of them. The problem arises when a query starts with `SELECT DISTINCT …` or `TOP …` and the very next token is a comment. During the re-indentation/push algorithm, the engine “pushes” the selected column (the first token after `SELECT`/`TOP`) into the comment area. Because `_revise_comment_lines` blindly processes every line listed in `comment_line_buffer`, the pushed column lands inside a comment line, corrupting the query syntax. \n\nTo fix it, exclude lines whose stripped content starts with `SELECT` or `TOP` from the `comment_line_buffer` (or from the iteration over it). Adding a simple guard at the top of `_revise_comment_lines` — e.g.:\n\n```python\nfor idx in range(len(lines)):\n    if lines[idx].strip().startswith(('SELECT', 'TOP')):\n        continue\n```\n\n— or equivalently, when populating `comment_line_buffer`, skip indices where `lines[idx].startswith(('SELECT', 'TOP'))`. This ensures the offending column isn’t treated as a comment line and therefore isn’t pushed into the comment block.\n\n**Summary:** Move the check for `SELECT`/`TOP` prefixes into `_revise_comment_lines` so that those lines never enter `comment_line_buffer`, preventing the unwanted push of the selected column into the comment."
+}

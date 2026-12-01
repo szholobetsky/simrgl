@@ -1,0 +1,3 @@
+The stray tabby named Miso had been chasing fireflies when she spotted something glittering in the desert dunes—a smooth, dark stone that pulsed with an inner light. Curious, she pawed it up and found herself unable to stop chewing. Days passed until the meteorite shattered inside her stomach, and by dawn she was no longer just a cat but a living piece of space rock called Catorite. Now she rules the sand with a tail that sparkles like stardust, and every time someone looks at her they see a tiny planet humming quietly beneath their feet. The world has never seen this strange new guardian before.
+
+(9 sentences)

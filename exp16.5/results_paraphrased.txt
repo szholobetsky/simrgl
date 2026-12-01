@@ -1,0 +1,13 @@
+test: the 100 latest tasks (first commit from 2026-09-09T23:44:55+00:00); cut 2dd9c7c7ef; test commits already in the cut: 1; tasks with a gold file existing at the cut: 100
+queries: paraphrased.jsonl; words that are names of today's code (svitovyd map): task texts 0.73, queries 0.76
+
+| source | query | gold files in top 10 (sum) | tasks with >= 1 | mean recall@10 | mean recall@10, files existing at the cut |
+|---|---|---|---|---|---|
+| fused | raw | 119 | 83/100 | 0.318 | 0.503 |
+| fused | translated | 136 | 85/100 | 0.358 | 0.546 |
+| simargl | raw | 143 | 73/100 | 0.353 | 0.529 |
+| simargl | translated | 147 | 76/100 | 0.372 | 0.548 |
+| gamayun | raw | 109 | 79/100 | 0.292 | 0.477 |
+| gamayun | translated | 113 | 79/100 | 0.313 | 0.489 |
+| svitovyd | raw | 54 | 50/100 | 0.149 | 0.277 |
+| svitovyd | translated | 64 | 56/100 | 0.166 | 0.300 |

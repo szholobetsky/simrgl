@@ -1,0 +1,26 @@
+Is anything wrong with this run?  
+No – the run completed successfully.  
+
+The log shows all 200 tasks finished without error, ending with a clear result line, and the exit.json confirms a zero exit code.
+
+Lines from the log that support this (with line numbers as they appear in the log file) are:
+
+1. `[run] task SQLFLUFF-4009: 7 gold files, hit@10=0.03 map=0.206`  
+2. `[run] task SQLFLUFF-4010: 7 gold files, hit@10=0.26 map=0.901`  
+... (many intermediate task lines, all ending in the pattern “task SQLFLUFF‑XXXXX: …”)  
+(The last few task lines, which are the most recent before the result.)
+
+3. `[run] task SQLFLUFF-4190: 7 gold files, hit@10=0.01 map=0.015`  
+4. `[run] task SQLFLUFF-4191: 7 gold files, hit@10=0.65 map=0.817`  
+5. `[run] task SQLFLUFF-4192: 7 gold files, hit@10=0.08 map=0.311`  
+6. `[run] task SQLFLUFF-4193: 7 gold files, hit@10=0.73 map=0.166`  
+7. `[run] task SQLFLUFF-4194: 7 gold files, hit@10=0.86 map=0.486`  
+8. `[run] task SQLFLUFF-4195: 7 gold files, hit@10=0.06 map=0.368`  
+9. `RESULT: MAP 0.398  hit@10 0.692  (200 tasks)`
+
+Lines from exit.json that confirm success:
+
+- `"rc": 0`  
+- `"end": 1794953495.12438`
+
+Because the run ended cleanly (rc = 0) and produced the RESULT line, everything is fine; there is no error, abnormal termination, or missing output. No specific problem requires attention.

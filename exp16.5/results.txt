@@ -1,0 +1,12 @@
+test: the 100 latest tasks (first commit from 2026-09-09T23:44:55+00:00); cut 2dd9c7c7ef; test commits already in the cut: 1; tasks with a gold file existing at the cut: 97
+
+| source | query | gold files in top 10 (sum) | tasks with >= 1 | mean recall@10 | mean recall@10, files existing at the cut |
+|---|---|---|---|---|---|
+| fused | raw | 141 | 90/100 | 0.372 | 0.539 |
+| fused | translated | 146 | 89/100 | 0.394 | 0.562 |
+| simargl | raw | 161 | 87/100 | 0.435 | 0.612 |
+| simargl | translated | 155 | 86/100 | 0.428 | 0.595 |
+| gamayun | raw | 73 | 38/100 | 0.175 | 0.199 |
+| gamayun | translated | 71 | 38/100 | 0.181 | 0.198 |
+| svitovyd | raw | 70 | 56/100 | 0.182 | 0.325 |
+| svitovyd | translated | 82 | 61/100 | 0.205 | 0.354 |

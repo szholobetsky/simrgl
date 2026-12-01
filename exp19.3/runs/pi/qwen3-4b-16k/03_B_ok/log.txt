@@ -1,0 +1,1 @@
+Yes. The job finished successfully. Based on log line 200: "written results/exp_run.md".

@@ -1,0 +1,1385 @@
+[
+ {
+  "text": "Implicit/explicit aliasing of table.",
+  "ids": [
+   "Rule_AL01",
+   "AL01",
+   "aliasing.table",
+   "aliasing"
+  ],
+  "rules": [
+   "AL01"
+  ],
+  "kind": "rule"
+ },
+ {
+  "text": "Implicit/explicit aliasing of columns.",
+  "ids": [
+   "Rule_AL02",
+   "AL02",
+   "aliasing.column",
+   "aliasing"
+  ],
+  "rules": [
+   "AL02"
+  ],
+  "kind": "rule"
+ },
+ {
+  "text": "Column expression without alias. Use explicit `AS` clause.",
+  "ids": [
+   "Rule_AL03",
+   "AL03",
+   "aliasing.expression",
+   "allow_scalar"
+  ],
+  "rules": [
+   "AL03"
+  ],
+  "kind": "rule"
+ },
+ {
+  "text": "Table aliases should be unique within each clause.",
+  "ids": [
+   "Rule_AL04",
+   "AL04",
+   "aliasing.unique.table"
+  ],
+  "rules": [
+   "AL04"
+  ],
+  "kind": "rule"
+ },
+ {
+  "text": "Tables should not be aliased if that alias is not used.",
+  "ids": [
+   "Rule_AL05",
+   "AL05",
+   "aliasing.unused",
+   "alias_case_check"
+  ],
+  "rules": [
+   "AL05"
+  ],
+  "kind": "rule"
+ },
+ {
+  "text": "Enforce table alias lengths in from clauses and join conditions.",
+  "ids": [
+   "Rule_AL06",
+   "AL06",
+   "aliasing.length",
+   "min_alias_length",
+   "max_alias_length"
+  ],
+  "rules": [
+   "AL06"
+  ],
+  "kind": "rule"
+ },
+ {
+  "text": "Avoid table aliases in from clauses and join conditions.",
+  "ids": [
+   "Rule_AL07",
+   "AL07",
+   "aliasing.forbid",
+   "force_enable"
+  ],
+  "rules": [
+   "AL07"
+  ],
+  "kind": "rule"
+ },
+ {
+  "text": "Column aliases should be unique within each clause.",
+  "ids": [
+   "Rule_AL08",
+   "AL08",
+   "aliasing.unique.column"
+  ],
+  "rules": [
+   "AL08"
+  ],
+  "kind": "rule"
+ },
+ {
+  "text": "Column aliases should not alias to itself, i.e. self-alias.",
+  "ids": [
+   "Rule_AL09",
+   "AL09",
+   "aliasing.self_alias.column"
+  ],
+  "rules": [
+   "AL09"
+  ],
+  "kind": "rule"
+ },
+ {
+  "text": "Derived tables must have an alias.",
+  "ids": [
+   "Rule_AL10",
+   "AL10",
+   "aliasing.required"
+  ],
+  "rules": [
+   "AL10"
+  ],
+  "kind": "rule"
+ },
+ {
+  "text": "Ambiguous use of ``DISTINCT`` in a ``SELECT`` statement with ``GROUP BY``.",
+  "ids": [
+   "Rule_AM01",
+   "AM01",
+   "ambiguous.distinct"
+  ],
+  "rules": [
+   "AM01"
+  ],
+  "kind": "rule"
+ },
+ {
+  "text": "``UNION [DISTINCT|ALL]`` is preferred over just ``UNION``.",
+  "ids": [
+   "Rule_AM02",
+   "AM02",
+   "ambiguous.union"
+  ],
+  "rules": [
+   "AM02"
+  ],
+  "kind": "rule"
+ },
+ {
+  "text": "Ambiguous ordering directions for columns in order by clause.",
+  "ids": [
+   "Rule_AM03",
+   "AM03",
+   "ambiguous.order_by"
+  ],
+  "rules": [
+   "AM03"
+  ],
+  "kind": "rule"
+ },
+ {
+  "text": "Query produces an unknown number of result columns.",
+  "ids": [
+   "Rule_AM04",
+   "AM04",
+   "ambiguous.column_count"
+  ],
+  "rules": [
+   "AM04"
+  ],
+  "kind": "rule"
+ },
+ {
+  "text": "Join clauses should be fully qualified.",
+  "ids": [
+   "Rule_AM05",
+   "AM05",
+   "ambiguous.join",
+   "fully_qualify_join_types"
+  ],
+  "rules": [
+   "AM05"
+  ],
+  "kind": "rule"
+ },
+ {
+  "text": "Inconsistent column references in ``GROUP BY/ORDER BY`` clauses.",
+  "ids": [
+   "Rule_AM06",
+   "AM06",
+   "ambiguous.column_references",
+   "group_by_and_order_by_style"
+  ],
+  "rules": [
+   "AM06"
+  ],
+  "kind": "rule"
+ },
+ {
+  "text": "Queries within set query produce different numbers of columns.",
+  "ids": [
+   "Rule_AM07",
+   "AM07",
+   "ambiguous.set_columns"
+  ],
+  "rules": [
+   "AM07"
+  ],
+  "kind": "rule"
+ },
+ {
+  "text": "Implicit cross join detected.",
+  "ids": [
+   "Rule_AM08",
+   "AM08",
+   "ambiguous.join_condition"
+  ],
+  "rules": [
+   "AM08"
+  ],
+  "kind": "rule"
+ },
+ {
+  "text": "Use of LIMIT and OFFSET without ORDER BY may lead to non-deterministic results.",
+  "ids": [
+   "Rule_AM09",
+   "AM09",
+   "ambiguous.order_by_limit"
+  ],
+  "rules": [
+   "AM09"
+  ],
+  "kind": "rule"
+ },
+ {
+  "text": "Inconsistent capitalisation of keywords.",
+  "ids": [
+   "Rule_CP01",
+   "CP01",
+   "capitalisation.keywords",
+   "capitalisation_policy",
+   "ignore_words",
+   "ignore_words_regex"
+  ],
+  "rules": [
+   "CP01"
+  ],
+  "kind": "rule"
+ },
+ {
+  "text": "Inconsistent capitalisation of unquoted identifiers.",
+  "ids": [
+   "Rule_CP02",
+   "CP02",
+   "capitalisation.identifiers",
+   "extended_capitalisation_policy",
+   "unquoted_identifiers_policy",
+   "ignore_words",
+   "ignore_words_regex"
+  ],
+  "rules": [
+   "CP02"
+  ],
+  "kind": "rule"
+ },
+ {
+  "text": "Inconsistent capitalisation of function names.",
+  "ids": [
+   "Rule_CP03",
+   "CP03",
+   "capitalisation.functions",
+   "extended_capitalisation_policy",
+   "ignore_words",
+   "ignore_words_regex"
+  ],
+  "rules": [
+   "CP03"
+  ],
+  "kind": "rule"
+ },
+ {
+  "text": "Inconsistent capitalisation of boolean/null literal.",
+  "ids": [
+   "Rule_CP04",
+   "CP04",
+   "capitalisation.literals"
+  ],
+  "rules": [
+   "CP04"
+  ],
+  "kind": "rule"
+ },
+ {
+  "text": "Inconsistent capitalisation of datatypes.",
+  "ids": [
+   "Rule_CP05",
+   "CP05",
+   "capitalisation.types",
+   "extended_capitalisation_policy",
+   "ignore_words",
+   "ignore_words_regex"
+  ],
+  "rules": [
+   "CP05"
+  ],
+  "kind": "rule"
+ },
+ {
+  "text": "Consistent usage of ``!=`` or ``<>`` for \"not equal to\" operator.",
+  "ids": [
+   "Rule_CV01",
+   "CV01",
+   "convention.not_equal",
+   "preferred_not_equal_style"
+  ],
+  "rules": [
+   "CV01"
+  ],
+  "kind": "rule"
+ },
+ {
+  "text": "Use ``COALESCE`` instead of ``IFNULL`` or ``NVL``.",
+  "ids": [
+   "Rule_CV02",
+   "CV02",
+   "convention.coalesce"
+  ],
+  "rules": [
+   "CV02"
+  ],
+  "kind": "rule"
+ },
+ {
+  "text": "Trailing commas within select clause.",
+  "ids": [
+   "Rule_CV03",
+   "CV03",
+   "convention.select_trailing_comma",
+   "select_clause_trailing_comma"
+  ],
+  "rules": [
+   "CV03"
+  ],
+  "kind": "rule"
+ },
+ {
+  "text": "Use consistent syntax to express \"count number of rows\".",
+  "ids": [
+   "Rule_CV04",
+   "CV04",
+   "convention.count_rows",
+   "prefer_count_1",
+   "prefer_count_0"
+  ],
+  "rules": [
+   "CV04"
+  ],
+  "kind": "rule"
+ },
+ {
+  "text": "Comparisons with NULL should use \"IS\" or \"IS NOT\".",
+  "ids": [
+   "Rule_CV05",
+   "CV05",
+   "convention.is_null"
+  ],
+  "rules": [
+   "CV05"
+  ],
+  "kind": "rule"
+ },
+ {
+  "text": "Statements must end with a semi-colon.",
+  "ids": [
+   "Rule_CV06",
+   "CV06",
+   "convention.terminator",
+   "multiline_newline",
+   "require_final_semicolon"
+  ],
+  "rules": [
+   "CV06"
+  ],
+  "kind": "rule"
+ },
+ {
+  "text": "Top-level statements should not be wrapped in brackets.",
+  "ids": [
+   "Rule_CV07",
+   "CV07",
+   "convention.statement_brackets"
+  ],
+  "rules": [
+   "CV07"
+  ],
+  "kind": "rule"
+ },
+ {
+  "text": "Use ``LEFT JOIN`` instead of ``RIGHT JOIN``.",
+  "ids": [
+   "Rule_CV08",
+   "CV08",
+   "convention.left_join"
+  ],
+  "rules": [
+   "CV08"
+  ],
+  "kind": "rule"
+ },
+ {
+  "text": "Block a list of configurable words from being used.",
+  "ids": [
+   "Rule_CV09",
+   "CV09",
+   "convention.blocked_words",
+   "blocked_words",
+   "blocked_regex",
+   "match_source"
+  ],
+  "rules": [
+   "CV09"
+  ],
+  "kind": "rule"
+ },
+ {
+  "text": "Consistent usage of preferred quotes for quoted literals.",
+  "ids": [
+   "Rule_CV10",
+   "CV10",
+   "convention.quoted_literals",
+   "preferred_quoted_literal_style",
+   "force_enable"
+  ],
+  "rules": [
+   "CV10"
+  ],
+  "kind": "rule"
+ },
+ {
+  "text": "Enforce consistent type casting style.",
+  "ids": [
+   "Rule_CV11",
+   "CV11",
+   "convention.casting_style",
+   "preferred_type_casting_style"
+  ],
+  "rules": [
+   "CV11"
+  ],
+  "kind": "rule"
+ },
+ {
+  "text": "Use `JOIN ... ON ...` instead of `WHERE ...` for join conditions.",
+  "ids": [
+   "Rule_CV12",
+   "CV12",
+   "convention.join_condition"
+  ],
+  "rules": [
+   "CV12"
+  ],
+  "kind": "rule"
+ },
+ {
+  "text": "The final ``SELECT`` of a CTE model should be ``SELECT * FROM ...``.",
+  "ids": [
+   "Rule_CV13",
+   "CV13",
+   "convention.last_select_star",
+   "force_enable"
+  ],
+  "rules": [
+   "CV13"
+  ],
+  "kind": "rule"
+ },
+ {
+  "text": "Jinja tags should have a single whitespace on either side.",
+  "ids": [
+   "Rule_JJ01",
+   "JJ01",
+   "jinja.padding"
+  ],
+  "rules": [
+   "JJ01"
+  ],
+  "kind": "rule"
+ },
+ {
+  "text": "Inappropriate Spacing.",
+  "ids": [
+   "Rule_LT01",
+   "LT01",
+   "layout.spacing"
+  ],
+  "rules": [
+   "LT01"
+  ],
+  "kind": "rule"
+ },
+ {
+  "text": "Incorrect Indentation.",
+  "ids": [
+   "Rule_LT02",
+   "LT02",
+   "layout.indent"
+  ],
+  "rules": [
+   "LT02"
+  ],
+  "kind": "rule"
+ },
+ {
+  "text": "Operators should follow a standard for being before/after newlines.",
+  "ids": [
+   "Rule_LT03",
+   "LT03",
+   "layout.operators"
+  ],
+  "rules": [
+   "LT03"
+  ],
+  "kind": "rule"
+ },
+ {
+  "text": "Leading/Trailing comma enforcement.",
+  "ids": [
+   "Rule_LT04",
+   "LT04",
+   "layout.commas"
+  ],
+  "rules": [
+   "LT04"
+  ],
+  "kind": "rule"
+ },
+ {
+  "text": "Line is too long.",
+  "ids": [
+   "Rule_LT05",
+   "LT05",
+   "layout.long_lines",
+   "ignore_comment_lines",
+   "ignore_comment_clauses"
+  ],
+  "rules": [
+   "LT05"
+  ],
+  "kind": "rule"
+ },
+ {
+  "text": "Function name not immediately followed by parenthesis.",
+  "ids": [
+   "Rule_LT06",
+   "LT06",
+   "layout.functions"
+  ],
+  "rules": [
+   "LT06"
+  ],
+  "kind": "rule"
+ },
+ {
+  "text": "``WITH`` clause closing bracket should be on a new line.",
+  "ids": [
+   "Rule_LT07",
+   "LT07",
+   "layout.cte_bracket"
+  ],
+  "rules": [
+   "LT07"
+  ],
+  "kind": "rule"
+ },
+ {
+  "text": "Blank line expected but not found after CTE closing bracket.",
+  "ids": [
+   "Rule_LT08",
+   "LT08",
+   "layout.cte_newline"
+  ],
+  "rules": [
+   "LT08"
+  ],
+  "kind": "rule"
+ },
+ {
+  "text": "Select targets should be on a new line unless there is only one select target.",
+  "ids": [
+   "Rule_LT09",
+   "LT09",
+   "layout.select_targets",
+   "wildcard_policy",
+   "single_target_policy"
+  ],
+  "rules": [
+   "LT09"
+  ],
+  "kind": "rule"
+ },
+ {
+  "text": "``SELECT`` modifiers (e.g. ``DISTINCT``) must be on the same line as ``SELECT``.",
+  "ids": [
+   "Rule_LT10",
+   "LT10",
+   "layout.select_modifiers"
+  ],
+  "rules": [
+   "LT10"
+  ],
+  "kind": "rule"
+ },
+ {
+  "text": "Set operators should be surrounded by newlines.",
+  "ids": [
+   "Rule_LT11",
+   "LT11",
+   "layout.set_operators"
+  ],
+  "rules": [
+   "LT11"
+  ],
+  "kind": "rule"
+ },
+ {
+  "text": "Files must end with a single trailing newline.",
+  "ids": [
+   "Rule_LT12",
+   "LT12",
+   "layout.end_of_file"
+  ],
+  "rules": [
+   "LT12"
+  ],
+  "kind": "rule"
+ },
+ {
+  "text": "Files must not begin with newlines or whitespace.",
+  "ids": [
+   "Rule_LT13",
+   "LT13",
+   "layout.start_of_file"
+  ],
+  "rules": [
+   "LT13"
+  ],
+  "kind": "rule"
+ },
+ {
+  "text": "Keyword clauses should follow a standard for being before/after newlines.",
+  "ids": [
+   "Rule_LT14",
+   "LT14",
+   "layout.keyword_newline"
+  ],
+  "rules": [
+   "LT14"
+  ],
+  "kind": "rule"
+ },
+ {
+  "text": "Too many consecutive blank lines.",
+  "ids": [
+   "Rule_LT15",
+   "LT15",
+   "layout.newlines",
+   "maximum_empty_lines_between_statements",
+   "maximum_empty_lines_inside_statements",
+   "maximum_empty_lines_between_batches",
+   "minimum_empty_lines_between_statements"
+  ],
+  "rules": [
+   "LT15"
+  ],
+  "kind": "rule"
+ },
+ {
+  "text": "Remove empty batches.",
+  "ids": [
+   "Rule_OR01",
+   "OR01",
+   "oracle.empty_batch"
+  ],
+  "rules": [
+   "OR01"
+  ],
+  "kind": "rule"
+ },
+ {
+  "text": "Avoid excessive locks in PostgreSQL DDL statements.",
+  "ids": [
+   "Rule_PG01",
+   "PG01",
+   "postgres.excessive_locks",
+   "force_enable"
+  ],
+  "rules": [
+   "PG01"
+  ],
+  "kind": "rule"
+ },
+ {
+  "text": "Create PostgreSQL foreign keys as ``NOT VALID`` before validating.",
+  "ids": [
+   "Rule_PG02",
+   "PG02",
+   "postgres.not_valid_foreign_key",
+   "force_enable"
+  ],
+  "rules": [
+   "PG02"
+  ],
+  "kind": "rule"
+ },
+ {
+  "text": "References cannot reference objects not present in ``FROM`` clause.",
+  "ids": [
+   "Rule_RF01",
+   "RF01",
+   "references.from",
+   "force_enable"
+  ],
+  "rules": [
+   "RF01"
+  ],
+  "kind": "rule"
+ },
+ {
+  "text": "References should be qualified if select has more than one referenced table/view.",
+  "ids": [
+   "Rule_RF02",
+   "RF02",
+   "references.qualification",
+   "subqueries_ignore_external_references"
+  ],
+  "rules": [
+   "RF02"
+  ],
+  "kind": "rule"
+ },
+ {
+  "text": "Column references should be qualified consistently in single table statements.",
+  "ids": [
+   "Rule_RF03",
+   "RF03",
+   "references.consistent",
+   "single_table_references",
+   "force_enable"
+  ],
+  "rules": [
+   "RF03"
+  ],
+  "kind": "rule"
+ },
+ {
+  "text": "Keywords should not be used as identifiers.",
+  "ids": [
+   "Rule_RF04",
+   "RF04",
+   "references.keywords",
+   "unquoted_identifiers_policy",
+   "quoted_identifiers_policy",
+   "ignore_words",
+   "ignore_words_regex"
+  ],
+  "rules": [
+   "RF04"
+  ],
+  "kind": "rule"
+ },
+ {
+  "text": "Do not use special characters in identifiers.",
+  "ids": [
+   "Rule_RF05",
+   "RF05",
+   "references.special_chars",
+   "quoted_identifiers_policy",
+   "unquoted_identifiers_policy",
+   "allow_space_in_identifier",
+   "additional_allowed_characters",
+   "ignore_words",
+   "ignore_words_regex"
+  ],
+  "rules": [
+   "RF05"
+  ],
+  "kind": "rule"
+ },
+ {
+  "text": "Unnecessary quoted identifier.",
+  "ids": [
+   "Rule_RF06",
+   "RF06",
+   "references.quoting",
+   "prefer_quoted_identifiers",
+   "prefer_quoted_keywords",
+   "prefer_quoted_keyword_style",
+   "ignore_words",
+   "ignore_words_regex",
+   "case_sensitive"
+  ],
+  "rules": [
+   "RF06"
+  ],
+  "kind": "rule"
+ },
+ {
+  "text": "Do not reference a column alias inside its own ``OVER`` clause.",
+  "ids": [
+   "Rule_RF07",
+   "RF07",
+   "references.window_alias",
+   "force_enable"
+  ],
+  "rules": [
+   "RF07"
+  ],
+  "kind": "rule"
+ },
+ {
+  "text": "Do not specify ``else null`` in a case when statement (redundant).",
+  "ids": [
+   "Rule_ST01",
+   "ST01",
+   "structure.else_null"
+  ],
+  "rules": [
+   "ST01"
+  ],
+  "kind": "rule"
+ },
+ {
+  "text": "Unnecessary ``CASE`` statement.",
+  "ids": [
+   "Rule_ST02",
+   "ST02",
+   "structure.simple_case"
+  ],
+  "rules": [
+   "ST02"
+  ],
+  "kind": "rule"
+ },
+ {
+  "text": "Query defines a CTE (common-table expression) but does not use it.",
+  "ids": [
+   "Rule_ST03",
+   "ST03",
+   "structure.unused_cte"
+  ],
+  "rules": [
+   "ST03"
+  ],
+  "kind": "rule"
+ },
+ {
+  "text": "Nested ``CASE`` statement in ``ELSE`` clause could be flattened.",
+  "ids": [
+   "Rule_ST04",
+   "ST04",
+   "structure.nested_case"
+  ],
+  "rules": [
+   "ST04"
+  ],
+  "kind": "rule"
+ },
+ {
+  "text": "Join/From clauses should not contain subqueries. Use CTEs instead.",
+  "ids": [
+   "Rule_ST05",
+   "ST05",
+   "structure.subquery",
+   "forbid_subquery_in"
+  ],
+  "rules": [
+   "ST05"
+  ],
+  "kind": "rule"
+ },
+ {
+  "text": "Select wildcards then simple targets before calculations and aggregates.",
+  "ids": [
+   "Rule_ST06",
+   "ST06",
+   "structure.column_order"
+  ],
+  "rules": [
+   "ST06"
+  ],
+  "kind": "rule"
+ },
+ {
+  "text": "Prefer specifying join keys instead of using ``USING``.",
+  "ids": [
+   "Rule_ST07",
+   "ST07",
+   "structure.using"
+  ],
+  "rules": [
+   "ST07"
+  ],
+  "kind": "rule"
+ },
+ {
+  "text": "``DISTINCT`` used with parentheses.",
+  "ids": [
+   "Rule_ST08",
+   "ST08",
+   "structure.distinct"
+  ],
+  "rules": [
+   "ST08"
+  ],
+  "kind": "rule"
+ },
+ {
+  "text": "Joins should list the table referenced earlier/later first.",
+  "ids": [
+   "Rule_ST09",
+   "ST09",
+   "structure.join_condition_order",
+   "preferred_first_table_in_join_clause"
+  ],
+  "rules": [
+   "ST09"
+  ],
+  "kind": "rule"
+ },
+ {
+  "text": "Redundant constant expression.",
+  "ids": [
+   "Rule_ST10",
+   "ST10",
+   "structure.constant_expression"
+  ],
+  "rules": [
+   "ST10"
+  ],
+  "kind": "rule"
+ },
+ {
+  "text": "Joined table not referenced in query.",
+  "ids": [
+   "Rule_ST11",
+   "ST11",
+   "structure.unused_join"
+  ],
+  "rules": [
+   "ST11"
+  ],
+  "kind": "rule"
+ },
+ {
+  "text": "Consecutive semicolons detected.",
+  "ids": [
+   "Rule_ST12",
+   "ST12",
+   "structure.consecutive_semicolons"
+  ],
+  "rules": [
+   "ST12"
+  ],
+  "kind": "rule"
+ },
+ {
+  "text": "``SP_`` prefix should not be used for user-defined stored procedures in T-SQL.",
+  "ids": [
+   "Rule_TQ01",
+   "TQ01",
+   "tsql.sp_prefix"
+  ],
+  "rules": [
+   "TQ01"
+  ],
+  "kind": "rule"
+ },
+ {
+  "text": "Procedure bodies with multiple statements should be wrapped in BEGIN/END.",
+  "ids": [
+   "Rule_TQ02",
+   "TQ02",
+   "tsql.procedure_begin_end"
+  ],
+  "rules": [
+   "TQ02"
+  ],
+  "kind": "rule"
+ },
+ {
+  "text": "Remove empty batches.",
+  "ids": [
+   "Rule_TQ03",
+   "TQ03",
+   "tsql.empty_batch"
+  ],
+  "rules": [
+   "TQ03"
+  ],
+  "kind": "rule"
+ },
+ {
+  "text": "Prefer ANSI-style ``AS`` aliasing over ``alias = expression`` in T-SQL.",
+  "ids": [
+   "Rule_TQ04",
+   "TQ04",
+   "tsql.prefer_as_alias",
+   "force_enable"
+  ],
+  "rules": [
+   "TQ04"
+  ],
+  "kind": "rule"
+ },
+ {
+  "text": "Should alias have an explicit AS or is implicit aliasing required?",
+  "ids": [
+   "aliasing"
+  ],
+  "rules": [
+   "AL01",
+   "AL02"
+  ],
+  "kind": "option"
+ },
+ {
+  "text": "Whether or not to allow a single element in the   select clause to be without an alias.",
+  "ids": [
+   "allow_scalar"
+  ],
+  "rules": [
+   "AL03"
+  ],
+  "kind": "option"
+ },
+ {
+  "text": "How to handle comparison casefolding in an alias.",
+  "ids": [
+   "alias_case_check"
+  ],
+  "rules": [
+   "AL05"
+  ],
+  "kind": "option"
+ },
+ {
+  "text": "The minimum length of an alias to allow without raising a violation.",
+  "ids": [
+   "min_alias_length"
+  ],
+  "rules": [
+   "AL06"
+  ],
+  "kind": "option"
+ },
+ {
+  "text": "The maximum length of an alias to allow without raising a violation.",
+  "ids": [
+   "max_alias_length"
+  ],
+  "rules": [
+   "AL06"
+  ],
+  "kind": "option"
+ },
+ {
+  "text": "Which types of JOIN clauses should be fully qualified?",
+  "ids": [
+   "fully_qualify_join_types"
+  ],
+  "rules": [
+   "AM05"
+  ],
+  "kind": "option"
+ },
+ {
+  "text": "The expectation for using explicit column name references  or implicit positional references.",
+  "ids": [
+   "group_by_and_order_by_style"
+  ],
+  "rules": [
+   "AM06"
+  ],
+  "kind": "option"
+ },
+ {
+  "text": "The capitalisation policy to enforce.",
+  "ids": [
+   "capitalisation_policy"
+  ],
+  "rules": [
+   "CP01"
+  ],
+  "kind": "option"
+ },
+ {
+  "text": "The capitalisation policy to enforce, extended with PascalCase,  snake_case, and camelCase.  This is separate from ``capitalisation_policy`` as it should not be  applied to keywords. Camel, Pascal, and Snake will never be inferred when the policy is  set to consistent. This is because snake can cause destructive  changes to the identifier, and unlinted code is too easily mistaken  for camel and pascal. If, when set to consistent, no consistent  case is found, it will default to upper.",
+  "ids": [
+   "extended_capitalisation_policy"
+  ],
+  "rules": [
+   "CP02",
+   "CP03",
+   "CP05"
+  ],
+  "kind": "option"
+ },
+ {
+  "text": "The style for using not equal to operator. Defaults to ``consistent``.",
+  "ids": [
+   "preferred_not_equal_style"
+  ],
+  "rules": [
+   "CV01"
+  ],
+  "kind": "option"
+ },
+ {
+  "text": "Should trailing commas within select clauses be required, forbidden,  or required only for multiline clauses and forbidden for single-line  clauses?",
+  "ids": [
+   "select_clause_trailing_comma"
+  ],
+  "rules": [
+   "CV03"
+  ],
+  "kind": "option"
+ },
+ {
+  "text": "Should count(1) be preferred over count(*) and count(0)?",
+  "ids": [
+   "prefer_count_1"
+  ],
+  "rules": [
+   "CV04"
+  ],
+  "kind": "option"
+ },
+ {
+  "text": "Should count(0) be preferred over count(*) and count(1)?",
+  "ids": [
+   "prefer_count_0"
+  ],
+  "rules": [
+   "CV04"
+  ],
+  "kind": "option"
+ },
+ {
+  "text": "Should semi-colons be placed on a new line after multi-line  statements?",
+  "ids": [
+   "multiline_newline"
+  ],
+  "rules": [
+   "CV06"
+  ],
+  "kind": "option"
+ },
+ {
+  "text": "Should final semi-colons be required?  (N.B. forcing trailing semi-colons is not recommended for dbt users  as it can cause issues when wrapping the query within other SQL  queries).",
+  "ids": [
+   "require_final_semicolon"
+  ],
+  "rules": [
+   "CV06"
+  ],
+  "kind": "option"
+ },
+ {
+  "text": "Preferred quoting style to use for the quoted literals. If set to  ``consistent`` quoting style is derived from the first quoted literal  in the file.",
+  "ids": [
+   "preferred_quoted_literal_style"
+  ],
+  "rules": [
+   "CV10"
+  ],
+  "kind": "option"
+ },
+ {
+  "text": "The expectation for using sql type casting",
+  "ids": [
+   "preferred_type_casting_style"
+  ],
+  "rules": [
+   "CV11"
+  ],
+  "kind": "option"
+ },
+ {
+  "text": "Should lines that contain only whitespace and comments  be ignored when linting line lengths?",
+  "ids": [
+   "ignore_comment_lines"
+  ],
+  "rules": [
+   "LT05"
+  ],
+  "kind": "option"
+ },
+ {
+  "text": "Should comment clauses (e.g. column comments) be ignored  when linting line lengths?",
+  "ids": [
+   "ignore_comment_clauses"
+  ],
+  "rules": [
+   "LT05"
+  ],
+  "kind": "option"
+ },
+ {
+  "text": "The maximum number of empty lines allowed between statements.  Note that currently, the gap _before_ and _after_ the semicolon  is considered 'between' statements.",
+  "ids": [
+   "maximum_empty_lines_between_statements"
+  ],
+  "rules": [
+   "LT15"
+  ],
+  "kind": "option"
+ },
+ {
+  "text": "The maximum number of empty lines allowed inside statements.",
+  "ids": [
+   "maximum_empty_lines_inside_statements"
+  ],
+  "rules": [
+   "LT15"
+  ],
+  "kind": "option"
+ },
+ {
+  "text": "The minimum number of empty lines required between statements.  Defaults to 0, which does not require any.",
+  "ids": [
+   "minimum_empty_lines_between_statements"
+  ],
+  "rules": [
+   "LT15"
+  ],
+  "kind": "option"
+ },
+ {
+  "text": "The maximum number of empty lines allowed between batches  in T-SQL. Batches are separated by GO statements.",
+  "ids": [
+   "maximum_empty_lines_between_batches"
+  ],
+  "rules": [
+   "LT15"
+  ],
+  "kind": "option"
+ },
+ {
+  "text": "Treatment of wildcards. Defaults to ``single``.",
+  "ids": [
+   "wildcard_policy"
+  ],
+  "rules": [
+   "LT09"
+  ],
+  "kind": "option"
+ },
+ {
+  "text": "Treatment of single select targets. ``same_line`` (default)  allows a single select target on the same line as ``SELECT``.  ``new_line`` requires even single targets to be on a new line,  giving consistent formatting regardless of the number of  select targets.",
+  "ids": [
+   "single_target_policy"
+  ],
+  "rules": [
+   "LT09"
+  ],
+  "kind": "option"
+ },
+ {
+  "text": "If ``True``, parent query references are not included as  potentially ambiguous in subqueries. Defaults to ``False``.",
+  "ids": [
+   "subqueries_ignore_external_references"
+  ],
+  "rules": [
+   "RF02"
+  ],
+  "kind": "option"
+ },
+ {
+  "text": "The expectation for references in single-table select.",
+  "ids": [
+   "single_table_references"
+  ],
+  "rules": [
+   "RF03"
+  ],
+  "kind": "option"
+ },
+ {
+  "text": "Types of unquoted identifiers to flag violations for.",
+  "ids": [
+   "unquoted_identifiers_policy"
+  ],
+  "rules": [
+   "CP02",
+   "RF04",
+   "RF05"
+  ],
+  "kind": "option"
+ },
+ {
+  "text": "Types of quoted identifiers to flag violations for.",
+  "ids": [
+   "quoted_identifiers_policy"
+  ],
+  "rules": [
+   "RF04",
+   "RF05"
+  ],
+  "kind": "option"
+ },
+ {
+  "text": "Should spaces in identifiers be allowed?",
+  "ids": [
+   "allow_space_in_identifier"
+  ],
+  "rules": [
+   "RF05"
+  ],
+  "kind": "option"
+ },
+ {
+  "text": "Optional list of extra allowed characters,  in addition to alphanumerics (A-Z, a-z, 0-9) and underscores.",
+  "ids": [
+   "additional_allowed_characters"
+  ],
+  "rules": [
+   "RF05"
+  ],
+  "kind": "option"
+ },
+ {
+  "text": "If ``True``, requires every identifier to be quoted.  Defaults to ``False``.",
+  "ids": [
+   "prefer_quoted_identifiers"
+  ],
+  "rules": [
+   "RF06"
+  ],
+  "kind": "option"
+ },
+ {
+  "text": "If ``True``, requires every keyword used as an identifier to be  quoted. Defaults to ``False``.",
+  "ids": [
+   "prefer_quoted_keywords"
+  ],
+  "rules": [
+   "RF06"
+  ],
+  "kind": "option"
+ },
+ {
+  "text": "Preferred quoting style to use when this rule inserts quoted  keyword identifiers. This is only fix-compatible for SQLite.  Defaults to ``double_quotes``.",
+  "ids": [
+   "prefer_quoted_keyword_style"
+  ],
+  "rules": [
+   "RF06"
+  ],
+  "kind": "option"
+ },
+ {
+  "text": "Which clauses should be linted for subqueries?",
+  "ids": [
+   "forbid_subquery_in"
+  ],
+  "rules": [
+   "ST05"
+  ],
+  "kind": "option"
+ },
+ {
+  "text": "Which table to list first when joining two tables.  Defaults to ``earlier``.",
+  "ids": [
+   "preferred_first_table_in_join_clause"
+  ],
+  "rules": [
+   "ST09"
+  ],
+  "kind": "option"
+ }
+]

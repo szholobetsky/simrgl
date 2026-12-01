@@ -1,0 +1,39 @@
+# nemotron-3-nano:4b @ http://192.168.0.229:11434, ctx 8192, think false, guard True, run -
+# [easy] B_ok: What is the final result?
+# right answer: MAP 0.412, hit@10 0.710
+# 7.1 s
+
+script: 7 line(s) — auto-applying all
+─── Step [1] line 1 ─────────────────────
+/ctx 8192
+[ctx set to 8192 tokens]
+─── Step [2] line 2 ─────────────────────
+/param think false
+[param] think = False
+─── Step [3] line 3 ─────────────────────
+/param timeout 300
+[param] timeout = 300s
+─── Step [4] line 4 ─────────────────────
+/param num_predict 1500
+[param] num_predict = 1500
+─── Step [5] line 5 ─────────────────────
+/param loopcheck 2000
+[param] loopcheck = 2000
+─── Step [6] line 6 ─────────────────────
+/param token_timeout 10
+[param] token_timeout = 10
+─── Step [7] line 7 ─────────────────────
+/agent keep_process Job B_ok: What is the final result?
+[keep_process]  Read-only: reads a long run's log (keep's facts, /drain, /tail, /grep, /readln) and answers with line numbers.
+[keep_process] tools: keep_list, keep_status, drain, tail, grep, readln
+[keep_process] max_turns: 12  auto_exec: True
+[keep_process] task: Job B_ok: What is the final result?
+
+
+[keep_process] ── turn 1/12 ────────────────────  ctx 538/8192 (6%)
+─── AI ──────────────────────────────────
+
+error: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+
+[keep_process] empty reply, stopping
+script complete

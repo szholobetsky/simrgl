@@ -1,0 +1,126 @@
+## Plan for Changing Default Alias Length Limit to 15 Characters
+
+### Step-by-Step Implementation:
+
+#### 1. **Identify Configuration Settings**
+   - **Objective:** Find where the default limit on alias length is set.
+   - **Action:** Search for mentions of `max_alias_length` in configuration files and code.
+
+   **Command:**
+   ```
+   /search_code max_alias_length
+   ```
+
+#### 2. **Locate Tests and Test Fixtures**
+   - **Objective:** Identify which tests and test fixtures cover AL06.
+   - **Action:** Search for references to `AL06` in the `test/` directory.
+
+   **Command:**
+   ```
+   /search_code AL06 test/
+   ```
+
+#### 3. **Review Dependencies and Documentation**
+   - **Objective:** Identify where the rule is referenced in examples, documentation, or other rules.
+   - **Action:** Read relevant files to understand how `AL06` is used.
+
+   **Files to read:**
+   - `src/sqlfluff/rules/aliasing/AL06.py`
+   - `docsv/rules.md`
+   - Other rule files in `src/sqlfluff/rules/`
+
+   **Command:**
+   ```
+   /read src/sqlfluff/rules/aliasing/AL06.py docsv/rules.md
+   ```
+
+#### 4. **Update Configuration File**
+   - **Objective:** Set the default limit on alias length to 15 characters.
+   - **Action:** Modify the configuration file where `max_alias_length` is set.
+
+   **Files to update:**
+   - `src/sqlfluff/core/default_config.cfg`
+   
+   **Content change:**
+   Add or update:
+   ```ini
+   [rules]
+   max_alias_length = 15
+   ```
+
+   **Command:**
+   ```
+   /edit src/sqlfluff/core/default_config.cfg
+   ```
+
+#### 5. **Modify Rule Code**
+   - **Objective:** Ensure the rule respects the new default limit.
+   - **Action:** No change needed in `AL06.py` as it already uses a configuration keyword.
+
+#### 6. **Update Test Fixtures and Tests**
+   - **Objective:** Update test cases to reflect the new default limit.
+   - **Action:** Identify and update relevant test files.
+
+   **Files to update:**
+   - `test/fixtures/rules/std_rule_cases/AL10.yml`
+   - `test/core/config/fluffconfig_test.py`
+
+   **Content change:**
+   Ensure test cases include scenarios with aliases longer than 15 characters to cover the new limit.
+
+   **Command:**
+   ```
+   /edit test/fixtures/rules/std_rule_cases/AL10.yml
+   /edit test/core/config/fluffconfig_test.py
+   ```
+
+#### 7. **Verify Documentation**
+   - **Objective:** Ensure documentation is updated to reflect the new default limit.
+   - **Action:** Update relevant documentation files.
+
+   **Files to update:**
+   - `docsv/rules.md`
+   
+   **Content change:**
+   Update examples and descriptions to include the new alias length limit.
+
+   **Command:**
+   ```
+   /edit docsv/rules.md
+   ```
+
+#### 8. **Run Tests**
+   - **Objective:** Ensure all tests pass with the new default limit.
+   - **Action:** Execute the test suite.
+
+   **Command:**
+   ```
+   make test
+   ```
+
+#### 9. **Review Changes and Commit**
+   - **Objective:** Review changes and prepare for commit.
+   - **Action:** Review updated files, stage them, and create a commit message.
+
+   **Commands:**
+   ```
+   git add src/sqlfluff/core/default_config.cfg
+   git add test/fixtures/rules/std_rule_cases/AL10.yml
+   git add test/core/config/fluffconfig_test.py
+   git add docsv/rules.md
+   git commit -m "Update default alias length limit to 15 characters in AL06"
+   ```
+
+#### 10. **Push Changes**
+   - **Objective:** Push the changes to the repository.
+   - **Action:** Push the committed changes.
+
+   **Command:**
+   ```
+   git push origin main
+   ```
+
+### Final Check:
+- Ensure all tests pass.
+- Verify that documentation is up-to-date and includes new examples.
+- Review code changes for any unexpected behavior.

@@ -1,0 +1,15 @@
+[bench] pi provider gpu model granite4.1:3b
+
+===== task 1: fix the indentation error in calc.py
+The indentation error has been fixed. The `divide` function now has proper indentation (4 spaces per indent level) and the `if` block is correctly indented within the function.
+
+===== task 2: fix the ZeroDivisionError in calc.py: divide(a, b) must return None when b is 0
+
+===== task 3: add the other arithmetic functions to calc.py: add(a, b), sub(a, b), mult(a, b)
+
+===== task 4: create expr.py: import add, sub, mult from calc and print sub(mult(b, b), mult(4, mult(a, c))) for a = 1, b = 5, c = 6
+Both files have been updated successfully:
+
+**calc.py** now includes the additional arithmetic functions `add`, `sub`, and `mult`, and the original `divide` function now correctly returns `None` when `b` is 0.
+
+**expr.py** is created with the import statements and prints the expression `sub(mult(b, b), mult(4, mult(a, c)))` for `a = 1`, `b = 5`, and `c = 6`.

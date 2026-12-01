@@ -1,0 +1,3 @@
+The intended **"keep"** directory appears outside the working directory but **B_ok exists inside**. I will investigate path structure in local system files explicitly instead:
+
+### Inspect Log Folder Manually:

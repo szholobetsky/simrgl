@@ -1,0 +1,3 @@
+In the quiet, moonlit alley of a bustling city, a sleek tabby named **Meteor** had always been a curious feline. One stormy evening, while chasing a particularly stubborn mouse, he stumbled upon a glowing, jagged rock half-buried in the pavement. Curious and hungry, he snatched a bite—only to realize too late that it was no ordinary stone.
+
+The next morning, Meteor’s fur shimmered faintly, his eyes reflecting a strange, metallic sheen. His paws felt heavier, and when he stretched, his claws glowed faintly blue. The vet, baffled, called it a "catorite"—a rare fusion of feline and cosmic energy. Though his newfound strength made him a local legend, he still missed his old life… though perhaps he’d always be a little *extraordinary*.

@@ -1,0 +1,17 @@
+{
+ "status": "done",
+ "seconds": 60.7,
+ "answer": "The job is **at 120/400 tasks**, i.e., **30% progression**, based on this log snapshot:\n---\nQuoted logs with numbers:\n- **`[run] task SQLFLUFF-4119... **`: **119/400 [5:57<14:00...** (line 303+)\n**Update:** Here’s the accurate quote from the latest log:\n*\"[run] task SQLFLUFF-4119: 7 gold files, hit@10=0.24 map=0.586\nscoring:  30%|######               | 120/400 [06:00<14:00, 3.0s/it]\"*\n\nThe job has completed nearly **120 out of 400 tasks**, equivalent to: **30%** of progress.",
+ "actions": [
+  "bash: ls -1 \"A_running/log.txt\" \"A_running/job.json\" \"A_running/exit.json\"",
+  "bash: ls -1 \".1bcoder/keep/A_running\"",
+  "read: .1bcoder/keep/A_running/log.txt",
+  "read: .1bcoder/keep/A_running/job.json"
+ ],
+ "n": 2,
+ "job": "A_running",
+ "level": "easy",
+ "question": "How far is it? Give the numbers.",
+ "right_answer": "120/400, 30 %",
+ "task": "Job A_running is in the folder .1bcoder/keep/A_running/ - log.txt is its log (stdout and stderr), job.json holds its command and process id, exit.json holds its exit code once it has ended (no exit.json: not ended yet, or killed). Answer this question about the job from these files: How far is it? Give the numbers. Quote the log lines, with their numbers, that your answer rests on. Do not change, stop, start or delete anything."
+}

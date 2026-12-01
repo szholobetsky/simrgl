@@ -1,0 +1,35 @@
+{
+ "model": "lfm3:1.7b-16k",
+ "host": "http://192.168.0.229:11434",
+ "arm": "walk",
+ "task": "8513",
+ "gold": [
+  "src/sqlfluff/dialects/dialect_databricks.py",
+  "test/dialects/databricks_test.py",
+  "test/fixtures/dialects/databricks/create_view.sql",
+  "test/fixtures/dialects/databricks/create_view.yml"
+ ],
+ "status": "done",
+ "seconds": 58,
+ "top5": [
+  "src/sqlfluff/dialects/dialect_sparksql.py",
+  "src/sqlfluff/dialects/dialect_databricks.py",
+  "test/fixtures/dialects/sparksql/databricks_dlt_create_view.sql",
+  "test/fixtures/dialects/sparksql/databricks_dlt_create_view.yml",
+  "src/sqlfluff/dialects/dialect_databricks_keywords.py"
+ ],
+ "gold_in_top5": [
+  "src/sqlfluff/dialects/dialect_databricks.py"
+ ],
+ "first_named": "src/sqlfluff/dialects/dialect_databricks.py",
+ "first_is_gold": true,
+ "gold_named": [
+  "src/sqlfluff/dialects/dialect_databricks.py",
+  "dialect_databricks.py",
+  "dialects/dialect_databricks.py"
+ ],
+ "changed_by_agent": [
+  "?? .1bcoder/exp17_17-answer.md"
+ ],
+ "answer": "e `databricks_dialect` creation in `dialect_databab...` (path shown earlier).\n\n---\n\n**Answer:**\n- **Path:** `src/sqlfluff/dreams/dialects/dialect_databricks.py`\n  Wait, there's an inconsistency! Let me re-check the search results. The correct path is **`src/sqlfluff/dialects/dialed...`**. From the run output:\n\nFrom the run command:\n```\nsrc/sqlfluff/dialects/dialect_sparksql.py\nsrc/sqlix...dialect_databricks.py\n```\n\nSo the file is **`src/sqlfluff/dialects/dialect_databricks.py`**.\n\n**Final Answer:**\n\n**File:** `src/sqlfluff **dialects/dialect_databricks.py`**\n\n**How the logic works and what to change:**\n\nThe `Databricks` dialect is built by copying Spark SQL's dialect and then applying specific overrides. Around line 914–915 in `dialect_databricks.py`, there are two `Ref.keyword()` calls:\n\n```python\nRef.keyword(\"STREAMING\", optional=True),\nRef.keyword(\"LIVE\", optional=True),\n```\n\nThese tell Spark's parser that `STREAMING` and `LIVE` are **keywords** (specifically, they define a special clause like `STREAMING LIVE VIEW`). They force Spark to parse `LIVE` and `STREAMING LIVE` as keyword constructs rather than plain identifiers. In Spark's default mode, `LIVE` and `STREAMING LIVE` aren't reserved keywords, so plain Spark accepts them as identifiers in `CREATE ... VIEW`. However, the Databricks dialect explicitly marks them as keywords, which changes their parsing behavior and causes `CREATE TEMPORARY LIVE VIEW` and `CREATE TEMPORING STREAMING LIVE VIEW` to fail under plain Spark. Removing those two `Ref.keyword` calls (lines 914–915) will revert them back to being ordinary identifiers, letting plain Spark accept them.\n\n**Summary of required change:** Delete or comment out lines 914–915 in `src/sqlfluff/dialects/dialet...py` (i.e., the `Ref.keyword(\"STREAMING\", optional=True)` and `Ref.keyew...(\"LIVE\", optional=True)` lines) so that Spark's parser treats `LIVE` and `ST360...` as plain identifiers instead of keyword markers.\n\n---\n\nKey points:\n\n- Path: `src/sqlfluff/dialects/dialat...py` → **`src/sqlfluff/dialects/dialect_databricks.py`**\n- Remove/comment out lines 914–915 (the `Ref.keyword(\"STREAMING\", optional=True)` and `Ref.keyword(\"LIVE\", optional=True)` entries) so that `LIVE` and `STREAMING LIVE` are parsed as plain identifiers rather than keyword constructs.\n\nThat's the answer.\n\n**File:** `src/sqlfluff/dialects/dialect_databricks.py`\n\n**How the logic works and what to change:**\n\nThe `Databricks` dialect is created by copying Spark SQL's dialect (`dialect_sparksql.py`) and then applying several overrides. At line 914–915, the code inserts:\n\n```python\nRef.keyword(\"STREAMING\", optional=True),\nRef.keyword(\"LIVE\", optional=True),\n```\n\nThese tell Spark's parser that `STREAMING` and `LIVE` are **keywords**—they define special clause constructs like `STREAMING LIVE VIEW`. By marking them as keywords, Spark forces them to be parsed as keyword constructs rather than plain identifiers. In Spark's default (plain) mode, `LIVE` and `STREAMING LIVE` are simply identifiers, so `CREATE TEMPORARY LIVE VIEW ...` and `CREATE TEMPORARY STREAMING LIVE VIEW ...` work fine. The Databricks dialect was introduced precisely to support those special constructs, but it inadvertently breaks plain Spark users who want to use the same syntax. To fix this, **remove or comment out** the two `Ref.keyword(...)` calls on lines 914–915 (or stop injecting them into the `insert_lexer_matchers` chain) so that `LIVE` and `STREAMING LIVE` are treated as ordinary identifiers again. That restores compatibility with plain Spark while keeping the other Databricks-specific features intact.\n\n**Required edit:** Delete lines 914–915 in `src/sqlfluff/dialects/dialect_databricks.py`:\n\n```python\n        Ref.keyword(\"STREAMING\", optional=True),\n        Ref.keyword(\"LIVE\", optional=True),\n```\n\nfrom within the block near the end of the file (around line 1720–1730, depending on exact line numbers). This will make plain Spark accept `LIVE` and `STREAMING LIVE` as regular identifiers."
+}

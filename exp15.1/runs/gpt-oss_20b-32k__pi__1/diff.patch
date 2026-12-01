@@ -1,0 +1,86 @@
+diff --git a/pyproject.toml b/pyproject.toml
+index dfe0cc421..f0a87ab85 100644
+--- a/pyproject.toml
++++ b/pyproject.toml
+@@ -133,6 +133,7 @@ sqlfluff_rules_jinja = "sqlfluff.rules.jinja"
+ sqlfluff_rules_tsql = "sqlfluff.rules.tsql"
+ sqlfluff_rules_postgres = "sqlfluff.rules.postgres"
+ sqlfluff_rules_oracle = "sqlfluff.rules.oracle"
++sqlfluff_rules_identifier = "sqlfluff.rules.identifier"
+ 
+ 
+ [tool.sqlfluff_docs]
+diff --git a/src/sqlfluff/rules/L999.py b/src/sqlfluff/rules/L999.py
+new file mode 100644
+index 000000000..318a58cb7
+--- /dev/null
++++ b/src/sqlfluff/rules/L999.py
+@@ -0,0 +1,20 @@
++"""Rule that flags identifiers longer than 8 characters."""
++
++from sqlfluff.core.rules.base import BaseRule
++from sqlfluff.core.rules import LintResult, RuleContext
++from sqlfluff.core.parser.segments.common import IdentifierSegment
++from sqlfluff.core.rules.crawlers import SegmentSeekerCrawler
++
++class Rule_L999(BaseRule):
++    """Identifiers longer than 8 characters."""
++
++    name = "identifier_length"
++    aliases = ("I01",)
++    groups = ("all",)
++    crawl_behaviour = SegmentSeekerCrawler({"identifier"}, provide_raw_stack=True)
++
++    def _eval(self, context: RuleContext):
++        seg = context.segment
++        if isinstance(seg, IdentifierSegment) and len(seg.raw) > 8:
++            return LintResult(anchor=seg, description="Identifier '{0}' longer than 8 characters".format(seg.raw))
++        return None
+diff --git a/src/sqlfluff/rules/identifier/__init__.py b/src/sqlfluff/rules/identifier/__init__.py
+new file mode 100644
+index 000000000..7d52106cd
+--- /dev/null
++++ b/src/sqlfluff/rules/identifier/__init__.py
+@@ -0,0 +1,15 @@
++"""Identifier rules plugin bundle."""
++
++from sqlfluff.core.plugin import hookimpl
++from sqlfluff.core.rules import BaseRule, ConfigInfo
++
++@hookimpl
++def get_configs_info() -> dict[str, ConfigInfo]:
++    """Return config info for this plugin (none)."""
++    return {}
++
++@hookimpl
++def get_rules() -> list[type[BaseRule]]:
++    """Return rules from this plugin."""
++    from .identifier_length import Rule_I01
++    return [Rule_I01]
+diff --git a/src/sqlfluff/rules/identifier/identifier_length.py b/src/sqlfluff/rules/identifier/identifier_length.py
+new file mode 100644
+index 000000000..68318e0b9
+--- /dev/null
++++ b/src/sqlfluff/rules/identifier/identifier_length.py
+@@ -0,0 +1,21 @@
++"""Rule for identifier length."""
++
++from typing import Optional
++
++from sqlfluff.core.parser.segments.common import IdentifierSegment
++from sqlfluff.core.rules import BaseRule, LintResult, RuleContext
++from sqlfluff.core.rules.crawlers import SegmentSeekerCrawler
++
++class Rule_I01(BaseRule):
++    """Report identifiers longer than 8 characters."""
++
++    name = "identifier_length"
++    aliases = ("I01",)
++    groups: tuple[str, ...] = ("all",)
++    crawl_behaviour = SegmentSeekerCrawler({"identifier"}, provide_raw_stack=True)
++
++    def _eval(self, context: RuleContext) -> Optional[LintResult]:
++        seg = context.segment
++        if isinstance(seg, IdentifierSegment) and len(seg.raw) > 8:
++            return LintResult(anchor=seg, description=f"Identifier '{seg.raw}' longer than 8 characters")
++        return None

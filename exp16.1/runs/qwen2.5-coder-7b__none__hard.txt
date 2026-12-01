@@ -1,0 +1,46 @@
+# 1. Identify the File Containing the Default Setting
+**Why:** The default alias length needs to be changed where it is set by default.
+
+- **sqlfluff/rules/aliasing/AL06.py**
+  - Search for `max_alias_length = None` and note its location within the file.
+
+# 2. Find Tests and Test Fixtures Covering AL06
+**Why:** Ensure that changes do not break existing tests or fixtures related to alias length validation.
+
+- **sqlfluff/tests/rules/test_AL06.py**
+  - Search for test cases that involve aliases, focusing on those related to the max_alias_length feature.
+  - Check if there are any integration tests that might be impacted by this change.
+
+# 3. Identify Other Dependencies
+**Why:** Ensure that changes do not affect other parts of the codebase that rely on aliasing or AL06 rule validation.
+
+- **sqlfluff/rules/aliasing/** 
+  - Review the docstring and comments in files related to aliasing to find any references to `AL06` or `max_alias_length`.
+  
+- **sqlfluff/docs/rules.md**
+  - Check the documentation for the AL06 rule to see if there are any sections that might need to be updated.
+
+# 4. Update Files
+**Why:** Apply the changes and ensure they are correctly implemented in all relevant files.
+
+- **Edit sqlfluff/rules/aliasing/AL06.py**
+  - Change `max_alias_length = None` to `max_alias_length = 15`.
+
+- **Edit sqlfluff/tests/rules/test_AL06.py**
+  - Add test cases to verify that aliases longer than 15 characters are flagged by AL06.
+  
+- **Edit sqlfluff/docs/rules.md**
+  - Update the section for AL06 rule documentation to reflect the new default alias length.
+
+# 5. Check Changes
+**Why:** Ensure that changes have been applied correctly and that the tests pass.
+
+- Run `make test` to execute all tests.
+  - Verify that existing tests for AL06 still pass.
+  
+- Manually check a few files with aliases longer than 15 characters to ensure AL06 flags them as expected.
+  
+- Check if any new test cases you added are passing.
+
+# Final Plan Summary:
+Identify the file where `max_alias_length` is set, find tests and fixtures related to AL06, locate other dependencies on aliasing or AL06 rule validation, update the files with the new default limit, and check that changes have been applied correctly and thoroughly.

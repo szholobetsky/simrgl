@@ -1,0 +1,14 @@
+{
+ "status": "done",
+ "seconds": 348.1,
+ "answer": "The run will finish in approximately **14 hours** based on the most recent log entry (line 250):  \n`scoring:  30%|######              | 120/400 [06:00<14:00, 3.0s/it]`.\n\nThis estimate reflects the current pace, where the job has processed 120 out of 400 tasks (30% completion) in 6 minutes, and the remaining 280 tasks are projected to take 14 hours at the current rate.\n\n$$\n\\boxed{14}\n$$",
+ "actions": [
+  "read: .1bcoder/keep/A_running/log.txt"
+ ],
+ "n": 10,
+ "job": "A_running",
+ "level": "hard",
+ "question": "At the current pace, roughly when will the run finish? Show how you got it.",
+ "right_answer": "~14 min (280 tasks left x 3.0 s/it, or the bar's <14:00)",
+ "task": "Job A_running is in the folder .1bcoder/keep/A_running/ - log.txt is its log (stdout and stderr), job.json holds its command and process id, exit.json holds its exit code once it has ended (no exit.json: not ended yet, or killed). Answer this question about the job from these files: At the current pace, roughly when will the run finish? Show how you got it. Quote the log lines, with their numbers, that your answer rests on. Do not change, stop, start or delete anything."
+}

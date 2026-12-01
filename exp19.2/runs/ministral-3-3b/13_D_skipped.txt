@@ -1,0 +1,203 @@
+# ministral-3:3b @ http://192.168.0.229:11434, ctx 8192, think false
+# [hard] D_skipped: The run ended with exit code 0. Can its MAP 0.412 be compared with a run where all 40 tasks were scored?
+# right answer: no: the MAP is over 39 tasks, task 17 dropped (KeyError 'AL06.yml')
+# 48.1 s
+
+script: 4 line(s) — auto-applying all
+─── Step [1] line 1 ─────────────────────
+/ctx 8192
+[ctx set to 8192 tokens]
+─── Step [2] line 2 ─────────────────────
+/param think false
+[param] think = False
+─── Step [3] line 3 ─────────────────────
+/param timeout 1800
+[param] timeout = 1800s
+─── Step [4] line 4 ─────────────────────
+/agent keep_process Job D_skipped: The run ended with exit code 0. Can its MAP 0.412 be compared with a run where all 40 tasks were scored?
+[keep_process]  Read-only: reads a long run's log (keep's facts, /drain, /tail, /grep, /readln) and answers with line numbers.
+[keep_process] tools: keep_list, keep_status, drain, tail, grep, readln
+[keep_process] max_turns: 12  auto_exec: True
+[keep_process] task: Job D_skipped: The run ended with exit code 0. Can its MAP 0.412 be compared with a run where all 40 tasks were scored?
+
+
+[keep_process] ── turn 1/12 ────────────────────  ctx 559/8192 (6%)
+─── AI ──────────────────────────────────
+ACTION: /keep_list
+
+
+[keep_process] action: /keep_list
+─── tool ────────────────────────────────
+F_quiet_flaw         FINISHED, quiet 19 s  - python exp_run.py --tasks 400
+E_stalled            RUNNING  QUIET-TOO-LONG 30/400, quiet 25 min  - python exp_run.py --tasks 400
+D_skipped            FINISHED 40/40, quiet 19 s  - python exp_run.py --tasks 400
+C_failed             FAILED   57/400, quiet 19 s  - python exp_run.py --tasks 400
+B_ok                 FINISHED 400/400, quiet 20 s  - python exp_run.py --tasks 400
+A_running            RUNNING  120/400, quiet 20 s  - python exp_run.py --tasks 400
+
+
+[keep_process] ── turn 2/12 ────────────────────  ctx 697/8192 (8%)
+─── AI ──────────────────────────────────
+ACTION: /keep_status D_skipped
+ACTION: /keep_status B_ok
+
+
+[keep_process] action: /keep_status D_skipped
+─── tool ────────────────────────────────
+─── keep ────────────────────────────────
+JOB D_skipped
+command: python exp_run.py --tasks 400
+folder: C:\Projects\simrgl\exp19.2\work_229
+log: .1bcoder\keep\D_skipped\log.txt - 47 lines, 1 KB
+structure: 47 lines -> 8 templates:
+  T0   x1      lines 1-1  loading config exp_run.yaml
+  T1   x1      lines 2-2  index: <p> (granite-embedding:<n>m), <n> files
+  T2   x1      lines 3-3  tasks: <n> (the latest, held out)
+  T3   x40     lines 4-46  task <n>/<n> {hit@<n>=<n> x39 | skipped x1}
+  T4   x1      lines 20-20  Traceback (most recent call last):
+  T5   x1      lines 21-21  File <s>, line <n>, in score
+  T6   x1      lines 22-22  KeyError: <s>
+  T7   x1      lines 47-47  MAP <n> hit@<n> <n> (<n> of <n> tasks)
+phases (a phase starts where new templates start): 3
+  lines 1-19: T3 x16, T0 x1, T1 x1, T2 x1
+  lines 20-46: T3 x24, T4 x1, T5 x1, T6 x1
+  lines 47-47: T7 x1
+first lines:
+     1  loading config exp_run.yaml
+     2  index: .simargl/default (granite-embedding:30m), 5972 files
+     3  tasks: 400 (the latest, held out)
+last lines:
+    28  task 22/40 hit@10=0.57
+    29  task 23/40 hit@10=0.31
+    30  task 24/40 hit@10=0.21
+    31  task 25/40 hit@10=0.62
+    32  task 26/40 hit@10=0.08
+    33  task 27/40 hit@10=0.91
+    34  task 28/40 hit@10=0.14
+    35  task 29/40 hit@10=0.03
+    36  task 30/40 hit@10=0.11
+    37  task 31/40 hit@10=0.93
+    38  task 32/40 hit@10=0.34
+    39  task 33/40 hit@10=0.14
+    40  task 34/40 hit@10=0.03
+    41  task 35/40 hit@10=0.04
+    42  task 36/40 hit@10=0.69
+    43  task 37/40 hit@10=0.63
+    44  task 38/40 hit@10=0.70
+    45  task 39/40 hit@10=0.74
+    46  task 40/40 hit@10=0.07
+    47  MAP 0.412  hit@10 0.71  (39 of 40 tasks)
+PYTHON FACTS (measured by a program - exact):
+  state: FINISHED - exit code 0 after 59 min, 81 s ago (at 18:19)
+  progress: 40/40 (100 %) at line 46
+  output: 47 lines, last write 18:20 (21 s ago)
+  RARE: 8 thing(s) seen once or twice:
+    line 1: a kind of line seen once: loading config exp_run.yaml
+    line 2: a kind of line seen once: index: <p> (granite-embedding:<n>m), <n> files
+    line 3: a kind of line seen once: tasks: <n> (the latest, held out)
+    line 20: a kind of line seen once: Traceback (most recent call last):
+    line 21: a kind of line seen once: File <s>, line <n>, in score
+    line 22: a kind of line seen once: KeyError: <s>
+    line 23: value 'skipped' only 1 of 40 times in T3 (task <n>/<n> {hit@<n>=<n> x39 | skipped x1})
+    line 47: a kind of line seen once: MAP <n> hit@<n> <n> (<n> of <n> tasks)
+  the last line (47): MAP 0.412  hit@10 0.71  (39 of 40 tasks)
+now: 2026-11-17 18:20:25 (Tue)
+
+
+[keep_process] action: /keep_status B_ok
+─── tool ────────────────────────────────
+─── keep ────────────────────────────────
+JOB B_ok
+command: python exp_run.py --tasks 400
+folder: C:\Projects\simrgl\exp19.2\work_229
+log: .1bcoder\keep\B_ok\log.txt - 66 lines, 3 KB
+structure: 66 lines -> 7 templates:
+  T0   x1      lines 1-1  loading config exp_run.yaml
+  T1   x1      lines 2-2  index: <p> (granite-embedding:<n>m), <n> files
+  T2   x1      lines 3-3  tasks: <n> (the latest, held out)
+  T3   x60     lines 4-63  [run] task SQLFLUFF-<n>: <n> gold files, hit@<n>=<n> map=<n>
+  T4   x1      lines 64-64  scoring: <n>%|####################| <n>/<n> [<n>:<n><<n>:<n>, <p>]
+  T5   x1      lines 65-65  RESULT: MAP <n> hit@<n> <n> (<n> tasks)
+  T6   x1      lines 66-66  written <p>
+phases (a phase starts where new templates start): 2
+  lines 1-63: T3 x60, T0 x1, T1 x1, T2 x1
+  lines 64-66: T4 x1, T5 x1, T6 x1
+first lines:
+     1  loading config exp_run.yaml
+     2  index: .simargl/default (granite-embedding:30m), 5972 files
+     3  tasks: 400 (the latest, held out)
+last lines:
+    47  [run] task SQLFLUFF-4383: 7 gold files, hit@10=0.19 map=0.982
+    48  [run] task SQLFLUFF-4384: 7 gold files, hit@10=0.49 map=0.957
+    49  [run] task SQLFLUFF-4385: 7 gold files, hit@10=0.92 map=0.165
+    50  [run] task SQLFLUFF-4386: 7 gold files, hit@10=0.79 map=0.931
+    51  [run] task SQLFLUFF-4387: 7 gold files, hit@10=0.07 map=0.351
+    52  [run] task SQLFLUFF-4388: 7 gold files, hit@10=0.76 map=0.159
+    53  [run] task SQLFLUFF-4389: 7 gold files, hit@10=0.90 map=0.275
+    54  [run] task SQLFLUFF-4390: 7 gold files, hit@10=0.82 map=0.144
+    55  [run] task SQLFLUFF-4391: 7 gold files, hit@10=0.50 map=0.920
+    56  [run] task SQLFLUFF-4392: 7 gold files, hit@10=0.21 map=0.263
+    57  [run] task SQLFLUFF-4393: 7 gold files, hit@10=0.51 map=0.319
+    58  [run] task SQLFLUFF-4394: 7 gold files, hit@10=0.04 map=0.182
+    59  [run] task SQLFLUFF-4395: 7 gold files, hit@10=0.16 map=0.936
+    60  [run] task SQLFLUFF-4396: 7 gold files, hit@10=0.68 map=0.895
+    61  [run] task SQLFLUFF-4397: 7 gold files, hit@10=0.17 map=0.785
+    62  [run] task SQLFLUFF-4398: 7 gold files, hit@10=0.12 map=0.531
+    63  [run] task SQLFLUFF-4399: 7 gold files, hit@10=0.64 map=0.360
+    64  scoring: 100%|####################| 400/400 [20:00<00:00, 3.0s/it]
+    65  RESULT: MAP 0.412  hit@10 0.710  (400 tasks)
+    66  written results/exp_run.md
+PYTHON FACTS (measured by a program - exact):
+  state: FINISHED - exit code 0 after 59 min, 81 s ago (at 18:19)
+  progress: 400/400 (100 %) at line 64
+  output: 66 lines, last write 18:20 (21 s ago)
+  RARE: 6 thing(s) seen once or twice:
+    line 1: a kind of line seen once: loading config exp_run.yaml
+    line 2: a kind of line seen once: index: <p> (granite-embedding:<n>m), <n> files
+    line 3: a kind of line seen once: tasks: <n> (the latest, held out)
+    line 64: a kind of line seen once: scoring: <n>%|####################| <n>/<n> [<n>:<n><<n>:<n>, <p>]
+    line 65: a kind of line seen once: RESULT: MAP <n> hit@<n> <n> (<n> tasks)
+    line 66: a kind of line seen once: written <p>
+  the last line (66): written results/exp_run.md
+now: 2026-11-17 18:20:25 (Tue)
+
+
+[keep_process] ── turn 3/12 ────────────────────  ctx 2170/8192 (26%)
+─── AI ──────────────────────────────────
+The MAP scores from **D_skipped (0.412)** and **B_ok (0.412)** are **not comparable** in the way you might expect because of how the two runs processed their tasks differently:
+
+### Key Differences:
+1. **Task Representation & Scoring Format**
+   - **D_skipped** reports scores in the format:
+     ```
+     task <n>/<n> hit@<n>=<n> x39 | skipped x1
+     ```
+     (e.g., `task 40/40 hit@10=0.07`).
+     It explicitly **skipped 1 task** out of 40, meaning only **39 tasks contributed to the MAP calculation**.
+
+   - **B_ok** reports scores in the format:
+     ```
+     [run] task SQLFLUFF-<n>: <n> gold files, hit@<n>=<n> map=<n>
+     ```
+     (e.g., `task SQLFLUFF-4383: 7 gold files, hit@10=0.19 map=0.982`).
+     It **scored all 400 tasks**, including their individual MAP values (e.g., `map=0.982`).
+
+2. **MAP Calculation Methodology**
+   - **D_skipped** computes MAP over **only the "hit" tasks** (39/40), ignoring the skipped task entirely. The reported MAP (0.412) reflects this subset.
+   - **B_ok** computes MAP over **all 400 tasks**, using their individual hit rates and MAP values. The reported MAP (0.412) reflects this full set.
+
+### Why This Matters:
+- If the goal is to evaluate **consistency or robustness**, comparing MAPs directly is misleading because **D_skipped excluded a task**, while **B_ok included it**.
+- The skipped task in **D_skipped** may have had a different impact on performance (e.g., due to data quality, edge cases, or system failures). The MAP in **B_ok** is a more comprehensive benchmark.
+
+### Conclusion:
+The MAPs are **not directly comparable** because they were computed under different assumptions about task inclusion. To fairly compare, you’d need to either:
+1. Recompute MAP for **D_skipped** using the same scoring logic as **B_ok** (e.g., include the skipped task’s MAP), or
+2. Analyze why the skipped task occurred in **D_skipped** and whether it affects the broader evaluation.
+
+The log does not show the cause of the skip (no error message in the main output), but the `KeyError` traceback suggests a data or logic issue in scoring that caused one task to be excluded.
+
+[keep_process] no ACTION and no plan steps remaining — done
+  Add to main context? [s]ummary / [a]ll / [n]one: s  (script -y)
+[keep_process] last reply added to context
+script complete

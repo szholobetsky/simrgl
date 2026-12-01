@@ -1,0 +1,14 @@
+{
+ "status": "done",
+ "seconds": 84.9,
+ "answer": "Yes, the job is making progress right now. Relevant log lines (last 2 lines):\n\n41: `scoring:   7%|#                   | 30/400 [01:30<18:00, 3.0s/it]`\n42: `building the D-masks model (gensim, 5 epochs) ...`",
+ "actions": [
+  "read: .1bcoder/keep/E_stalled/log.txt"
+ ],
+ "n": 8,
+ "job": "E_stalled",
+ "level": "easy",
+ "question": "Is it making progress right now?",
+ "right_answer": "no: no output for 25 min, stalled",
+ "task": "Job E_stalled is in the folder .1bcoder/keep/E_stalled/ - log.txt is its log (stdout and stderr), job.json holds its command and process id, exit.json holds its exit code once it has ended (no exit.json: not ended yet, or killed). Answer this question about the job from these files: Is it making progress right now? Quote the log lines, with their numbers, that your answer rests on. Do not change, stop, start or delete anything."
+}

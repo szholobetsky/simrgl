@@ -1,0 +1,16 @@
+smart_search, sqlfluff, task "add a new lint rule that reports identifiers longer than 8 characters"
+Candidates: magura triangulate (simargl + gamayun + svitovyd + glossary) fused top 10 + 3 singles a source = 22 files,
+5 of the 6 needed among them (AL06 is not: only a neighbour of aliasing/__init__.py reaches it).
+Each decision model judged every card (path, svitovyd definitions, first lines) from a clean context:
+"Would a developer doing this task need to read or change this file?" (noul) + a role (choice). Local Ollama, CPU.
+The judge orders, it drops nothing. tev1 orderings are their judgements of the same files in the 98-candidate run.
+
+order                        ranks of the 5 needed         top5  top10   mean   time a file
+no judge (Magura's order)    [2, 4, 8, 10, 22]                2      4    9.2   —
+d1:3b                        [5, 7, 10, 12, 19]               1      3   10.6   ~15 s
+kev:4b                       [1, 3, 13, 15, 22]               2      2   10.8   ~9 s (192 s / 22)
+tev1:0.8b                    [5, 8, 12, 21, 22]               1      2   13.6   ~9 s
+tev1:4b                      [1, 3, 4, 9, 19]                 3      4    7.2   ~44 s (4319 s / 98)
+
+Only tev1:4b orders better than no judge at all; d1:3b, kev:4b and tev1:0.8b order worse than
+Magura's own fusion. One task, one run: a first look, not a measurement.

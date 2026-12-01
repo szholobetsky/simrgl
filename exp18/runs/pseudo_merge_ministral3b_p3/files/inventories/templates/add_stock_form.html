@@ -1,0 +1,46 @@
+**Pseudocode for Add Stock Form Template**
+
+2. If {{ success_message }} exists:
+    3. Append to <div id="success_message">
+        <p>{{ success_message }}</p>
+    </div>
+
+**New Constants Added:**
+
+- `success_message`: Placeholder for a success message to display after a successful stock update.
+
+**Template Logic:**
+
+- The template dynamically checks for `error_message` and `success_message` from the backend to display them on the page.
+
+- The `success_message` is hidden by default and only appears if the backend returns a success status.
+
+```html
+
+<!-- Constants -->
+
+<FORM: SUBMITS_TO /add_stock>
+    <input type="hidden" name="item_id" value="{{ item_id }}">
+    <input type="number" name="quantity" placeholder="Quantity" min="1" required>
+    <button type="submit">Add Stock</button>
+    <div id="error_message" class="error_message"></div>
+    <div id="success_message" class="success_message"></div>
+</FORM>
+
+<!-- Step 1: Display error message if exists -->
+
+1. If {{ error_message }} exists:
+    2. Append to <div id="error_message">
+        <p>{{ error_message }}</p>
+    </div>
+
+<!-- Step 2: Render success message on redirect -->
+
+2. If {{ success_message }} exists:
+    3. Append to <div id="success_message">
+        <p>Stock added successfully!</p>
+    </div>
+
+```
+
+---

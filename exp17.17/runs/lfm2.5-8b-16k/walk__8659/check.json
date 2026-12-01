@@ -1,0 +1,30 @@
+{
+ "model": "lfm2.5:8b-16k",
+ "host": "http://192.168.0.229:11434",
+ "arm": "walk",
+ "task": "8659",
+ "gold": [
+  "src/sqlfluff/dialects/dialect_duckdb.py",
+  "test/fixtures/dialects/duckdb/set.sql",
+  "test/fixtures/dialects/duckdb/set.yml"
+ ],
+ "status": "done",
+ "seconds": 98,
+ "top5": [
+  "test/fixtures/rules/std_rule_cases/RF02.yml",
+  "test/fixtures/rules/std_rule_cases/AL03.yml",
+  "test/fixtures/rules/std_rule_cases/RF02.yml",
+  "test/fixtures/rules/std_rule_cases/AL03.yml",
+  "test/fixtures/rules/std_rule_cases/RF02.yml"
+ ],
+ "gold_in_top5": [],
+ "first_named": "src/sqlfluff/dialects/dialect_duckdb.py",
+ "first_is_gold": true,
+ "gold_named": [
+  "src/sqlfluff/dialects/dialect_duckdb.py"
+ ],
+ "changed_by_agent": [
+  "?? .1bcoder/exp17_17-answer.md"
+ ],
+ "answer": "**src/sqlfluff/dialects/dialect_duckdb.py**\n\nThe logic is in `src/sqlfluff/dialects/dialect_duckdb.py`, where the parser enforces a strict grammar for the right‑hand side of `SET VARIABLE` and currently permits only simple identifiers. To allow calculations or subqueries on that side, the validation or grammar rule for the clause must be relaxed to accept expressions or subqueries (e.g., by extending the allowed token set or adding a pattern that matches SELECT statements). This change would make the tool accept valid DuckDB syntax while preserving its other checks."
+}

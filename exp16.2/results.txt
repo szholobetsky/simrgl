@@ -1,0 +1,20 @@
+pairs: 115 (79 rules, 36 options); embedding 115 descriptions: 21.6 s
+
+gold    bm25   emb   rrf   answer of rrf (top 3)   | task
+CP03     #13   #17   #11   prefer_count_1, CV04, pr | make sure built-in sql calls like sum and count are written in the same letter case
+LT05       -    #4   #17   maximum_empty_lines_betw | complain when a sql statement goes past 100 characters on one row
+CV01      #2    #1    #2   LT11, CV01, preferred_no | pick one way to write the inequality operator and stick to it
+RF04      #5   #13    #5   AM03, AM06, group_by_and | a column named select or order should be flagged
+AM08       -   #32   #41   AL07, AL06, CV03         | warn about tables listed with commas in the from clause and no condition between them
+LT12      #1    #1    #1   LT12, maximum_empty_line | files should end with exactly one empty line at the bottom
+ST03       -   #68   #68   CV09, preferred_quoted_l | a with block that nothing reads from should be reported
+AL06      #2    #2    #1   AL06, AL07, AL10         | short names given to tables in from must be at least 3 letters
+RF05       -    #1   #14   group_by_and_order_by_st | forbid dollar and hash signs in column names
+ST05     #12    #5    #7   CV13, CV03, LT10         | nested selects inside from should be moved out
+LT15      #1    #1    #1   LT15, CV04, maximum_empt | too many blank rows in a row between statements
+CV13      #1    #1    #1   CV13, LT10, LT09         | the last select of a model should not use star
+AL06      #2    #1    #2   group_by_and_order_by_st | table column name length
+AL06      #2    #2    #2   RF06, min_alias_length,  | change identifier length
+
+gold rule in the top 5, of 14: {'bm25': 8, 'emb': 10, 'rrf': 8}
+query time, all 14 tasks x 3 translators: 60.4 s

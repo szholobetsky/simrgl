@@ -1,0 +1,30 @@
+script: 6 line(s) — auto-applying all
+─── Step [1] line 1 ─────────────────────
+/ctx 16384
+[ctx set to 16384 tokens]
+─── Step [2] line 2 ─────────────────────
+/param run_timeout 300
+[param] run_timeout = 300
+─── Step [3] line 3 ─────────────────────
+/param timeout 900
+[param] timeout = 900s
+─── Step [4] line 4 ─────────────────────
+/flow boyan When a query starts with SELECT DISTINCT or TOP followed by a comment, the automatic correction pushes the selected column into the comment and breaks the query.
+-> boyan terms "When a query starts with SELECT DISTINCT or TOP followed by a comment, the automatic correction pushes the selected column into the comment and breaks the query."
+TERMS: untaken reindent rebreak indents indexes query starts select distinct top followed comment correction selected column modifier preceding my_table comments inside trailing band rows handling newline
+─── boyan: choose ───────────────────────
+We need to understand the task: "When a query starts with SELECT DISTINCT or TOP followed by a comment, the automatic correction pushes the selected column into the comment and breaks the query."
+
+We have a list of words from the project (these are the allowed words). We need to choose 1-3 of these words that are closest to what the task is about. Reply with the words only, separated by spaces, exactly as written.
+
+We need to pick words from the given list that best describe the task.
+
+List of words:
+
+untaken reindent rebreak indents indexes query starts select distinct top followed comment correction selected column modifier preceding my_table comments inside trailing band rows handling newline
+
+We need to pick 1-3 words that are closest to the task description.
+
+Task: When a query starts with SELECT DISTINCT or TOP followed by a comment, the automatic correction pushes the selected column into the comment and breaks the query.
+
+Key aspects: SELECT DISTINCT, TOP, comment, automatic correction, pushing selected column into comment,

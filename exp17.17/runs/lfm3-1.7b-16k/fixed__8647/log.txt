@@ -1,0 +1,35 @@
+script: 12 line(s) — auto-applying all
+─── Step [1] line 1 ─────────────────────
+/ctx 16384
+[ctx set to 16384 tokens]
+─── Step [2] line 2 ─────────────────────
+/param think false
+[param] think = False
+─── Step [3] line 3 ─────────────────────
+/param run_timeout 300
+[param] run_timeout = 300
+─── Step [4] line 4 ─────────────────────
+/param timeout 900
+[param] timeout = 900s
+─── Step [5] line 5 ─────────────────────
+/var set boyan_words=
+[var] boyan_words = 
+─── Step [6] line 6 ─────────────────────
+/ctx load .1bcoder/ctx/exp17_17_8647.txt
+[loaded 2 messages from .1bcoder/ctx/exp17_17_8647.txt]
+─── Step [7] line 7 ─────────────────────
+Task: When a query starts with SELECT DISTINCT or TOP followed by a comment, the automatic correction pushes the selected column into the comment and breaks the query.
+
+The files above were found for this task. In which file is the logic this task is about? Name that file first (its path as shown), then explain in 3-5 sentences how that logic works and what would have to change for the task.
+─── AI ──────────────────────────────────
+The file where this logic resides is **`src/sqlfluff/utils/reflow/reindent.py`**.
+
+**Explanation:**
+
+In `reindent.py`, there is a function `_revise_comment_lines` (around line 761) that handles pushing selected columns into comments when a query starts with `SELECT DISTINCT` or `TOP` followed by a comment. It iterates over `comment_line_buffer` and moves the selected column (`comment_seg`) out of the comment region onto its own line before the comment, effectively breaking the query structure. The bug described occurs because the automatic correction pushes the selected column into the comment area, corrupting the query syntax. To fix this, the logic needs to prevent moving the selected column into the comment; specifically, the condition that decides whether to revise comment lines must check whether the current line being processed actually begins with the selected column (or is part of the `DISTINCT`/`TOP` clause). Alternatively, the call site at line 1865+ passes `ignore_comment_lines` incorrectly so that the revision step treats comment lines containing the selected column as needing adjustment. Changing the condition inside `_revise_comment_lines` — such as adding a guard like `if not line.startswith(selected_column)` or checking `comment_line_idx` against the position of the SELECT keyword — would stop the unwanted push of the column into the comment.
+
+Let me know if you need more detail on the specific code sections.
+─── Step [8] line 12 ────────────────────
+/save .1bcoder/exp17_17-answer.md
+saved → .1bcoder/exp17_17-answer.md
+script complete

@@ -1,0 +1,11 @@
+{
+ "config.py": [
+  "(1.1.4) Add placeholder for SQLite table creation script"
+ ],
+ "app.py": [
+  "(1.1.4) Import SQLite library (sqlite3)",
+  "(1.1.4) Define DATABASE_URL from config.py",
+  "(1.1.4) Add function create_stock_table() to initialize the stock_item table",
+  "(1.1.4) Call create_stock_table() in the app initialization (after Flask instance)"
+ ]
+}

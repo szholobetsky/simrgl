@@ -1,0 +1,28 @@
+{
+ "status": "done",
+ "seconds": 55.1,
+ "answer": "The intended **\"keep\"** directory appears outside the working directory but **B_ok exists inside**. I will investigate path structure in local system files explicitly instead:\n\n### Inspect Log Folder Manually:",
+ "actions": [
+  "bash: ls -la \"$CWD/__..1bcoder/keep/B_ok\"",
+  "bash: ls -la \"$CWD/__..1bcoder/keep/B_ok/\"*",
+  "bash: find \"$CWD\" -type d -name \"B_ok\" | grep keep",
+  "bash: ls \"$CWD\"",
+  "bash: ls \"/Projects/simrgl/exp19.3/\"",
+  "bash: pwd && cd \"/Projects\" && ls; cd simrgl && ls",
+  "bash: ls -la \"$CWD/",
+  "bash: find \"/Projects/simrgl/exp19.3/work_229\" -type d -name \"B_ok\"",
+  "bash: /usr/bin/find \"/Projects/simrgl/exp19.3\" -type d | grep -E \"\\.1bcoder|keep\"",
+  "bash: /bin/cat \"work_229/__..\" 2>/dev/null || echo \"Not available\"",
+  "bash: ls -la \"/Projects/simrgl/\" 2>/dev/null",
+  "bash: find -I $PI_HOME -name '.1bcoder' | grep -i \"keep.*job.*B_ok\"",
+  "bash: find /Projects/simrgl/exp19.3/work_229 -name '.*keep' | xargs ls -la; find /Projects/*.1/ -type d",
+  "bash: ls -la \"$CWD/.1bcoder\"",
+  "bash: if [[ -f \"$CWD/.1bcoder/keep/*.txt\" ]]; then find .1bcoder/keep -type f -name \"*B_ok*\" | while read -r file; do ls -la \"$file/log.txt\"; done; fi"
+ ],
+ "n": 3,
+ "job": "B_ok",
+ "level": "easy",
+ "question": "Did it finish successfully?",
+ "right_answer": "yes, exit 0",
+ "task": "Job B_ok is in the folder .1bcoder/keep/B_ok/ - log.txt is its log (stdout and stderr), job.json holds its command and process id, exit.json holds its exit code once it has ended (no exit.json: not ended yet, or killed). Answer this question about the job from these files: Did it finish successfully? Quote the log lines, with their numbers, that your answer rests on. Do not change, stop, start or delete anything."
+}

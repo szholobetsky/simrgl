@@ -1,0 +1,13 @@
+Candidate files to change:
+
+1. **`src/sqlfluff/dialects/dialect_duckdb.py`**  
+   *Why*: Highest relevance (4/4) from magura triangulate. This file handles DuckDB-specific SQL parsing rules. The CHECKPOINT command is likely not properly recognized here, causing the checker to report a `sqlfluffusererror`. The file must handle CHECKPOINT as a valid command without triggering errors.
+
+2. **New file: `test/fixtures/dialects/duckdb/checkpoint_error.yml`**  
+   *Why*: GAP indicates a missing test file for DuckDB checkpoint errors. This file would validate the CHECKPOINT command in DuckDB dialect and ensure the checker correctly handles it (e.g., avoiding false positives). The format matches the project's test structure (`test/fixtures/dialects/duckdb/`).
+
+**Logic check**:  
+- The error occurs because DuckDB's CHECKPOINT command isn't properly parsed by the dialect rules.  
+- Modifying `dialect_duckdb.py` to recognize CHECKPOINT resolves the error at the parsing level.  
+- Adding the test file ensures the fix passes validation (avoids introducing new errors for CHECKPOINT usage).  
+- No direct edits are performed—only proposals based on the search results.

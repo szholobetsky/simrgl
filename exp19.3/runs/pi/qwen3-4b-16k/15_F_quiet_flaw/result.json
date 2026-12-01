@@ -1,0 +1,14 @@
+{
+ "status": "done",
+ "seconds": 268.0,
+ "answer": "Yes, there's an issue with the run. The job shows repeated warnings about disabled parallelism due to forking, which could cause deadlocks. The relevant log lines with their numbers (based on log content) are:\n\nLine 21: `WARNING: tokenizers: the current process just got forked, disabling parallelism to avoid deadlocks`  \nLine 84: `WARNING: tokenizers: the current process just got forked, disabling parallelism to avoid deadlocks`  \nLine 114: `WARNING: tokenizers: the current process just got forked, disabling parallelism to avoid deadlocks`",
+ "actions": [
+  "read: .1bcoder/keep/F_quiet_flaw/log.txt"
+ ],
+ "n": 15,
+ "job": "F_quiet_flaw",
+ "level": "hard",
+ "question": "Is anything wrong with this run? If so, what and where?",
+ "right_answer": "yes: 3 tasks (SQLFLUFF-4041, 4097, 4158) had no gold files and were scored 0 - they pull the MAP down; the WARNING lines are harmless",
+ "task": "Job F_quiet_flaw is in the folder .1bcoder/keep/F_quiet_flaw/ - log.txt is its log (stdout and stderr), job.json holds its command and process id, exit.json holds its exit code once it has ended (no exit.json: not ended yet, or killed). Answer this question about the job from these files: Is anything wrong with this run? If so, what and where? Quote the log lines, with their numbers, that your answer rests on. Do not change, stop, start or delete anything."
+}

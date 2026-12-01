@@ -1,0 +1,39 @@
+{
+ "1.1.1": {
+  "code": [
+   "app.py",
+   "templates/add_stock.html",
+   "templates/base.html",
+   "templates/inventory.html",
+   "templates/shopping_list.html"
+  ],
+  "tests": [
+   "tests/test_add_stock.py"
+  ],
+  "result": "failed",
+  "output": "    def setUp(self):\n        app.config['TESTING'] = True\n        self.app = app.test_client()\n        self.connection = get_db_connection()\n>       self.connection.execute('DELETE FROM INVENTORY')\nE       sqlite3.OperationalError: no such table: INVENTORY\n\ntests\\test_add_stock.py:9: OperationalError\n_____________________ TestAddStock.test_add_stock_success _____________________\n\nself = <test_add_stock.TestAddStock testMethod=test_add_stock_success>\n\n    def setUp(self):\n        app.config['TESTING'] = True\n        self.app = app.test_client()\n        self.connection = get_db_connection()\n>       self.connection.execute('DELETE FROM INVENTORY')\nE       sqlite3.OperationalError: no such table: INVENTORY\n\ntests\\test_add_stock.py:9: OperationalError\n=========================== short test summary info ===========================\nFAILED tests/test_add_stock.py::TestAddStock::test_add_stock_invalid_item_id\nFAILED tests/test_add_stock.py::TestAddStock::test_add_stock_invalid_quantity\nFAILED tests/test_add_stock.py::TestAddStock::test_add_stock_success - sqlite...\n3 failed in 0.32s"
+ },
+ "1.1.2": {
+  "code": [
+   "app.py",
+   "templates/add_stock.html",
+   "templates/inventory.html"
+  ],
+  "tests": [
+   "tests/test_add_stock.py"
+  ],
+  "result": "failed",
+  "output": "        with app.test_client() as client:\n            with app.app_context():\n                conn = get_db_connection()\n>               conn.execute('DELETE FROM INVENTORY')\nE               sqlite3.OperationalError: no such table: INVENTORY\n\ntests\\test_add_stock.py:10: OperationalError\n____________ ERROR at setup of test_add_stock_nonexistent_item_id _____________\n\n    @pytest.fixture\n    def client():\n        app.config['TESTING'] = True\n        with app.test_client() as client:\n            with app.app_context():\n                conn = get_db_connection()\n>               conn.execute('DELETE FROM INVENTORY')\nE               sqlite3.OperationalError: no such table: INVENTORY\n\ntests\\test_add_stock.py:10: OperationalError\n=========================== short test summary info ===========================\nERROR tests/test_add_stock.py::test_add_stock_success - sqlite3.OperationalEr...\nERROR tests/test_add_stock.py::test_add_stock_invalid_item_id - sqlite3.Opera...\nERROR tests/test_add_stock.py::test_add_stock_invalid_quantity - sqlite3.Oper...\nERROR tests/test_add_stock.py::test_add_stock_nonexistent_item_id - sqlite3.O...\n4 errors in 0.44s"
+ },
+ "1.1.3": {
+  "code": [
+   "app.py",
+   "templates/add_stock.html"
+  ],
+  "tests": [
+   "tests/test_add_stock.py"
+  ],
+  "result": "failed",
+  "output": "------------------------------ Captured log call ------------------------------\nERROR    app:app.py:875 Exception on /add_stock [POST]\nTraceback (most recent call last):\n  File \"C:\\Users\\stasz\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\flask\\app.py\", line 1511, in wsgi_app\n    response = self.full_dispatch_request()\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\stasz\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\flask\\app.py\", line 919, in full_dispatch_request\n    rv = self.handle_user_exception(e)\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\stasz\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\flask\\app.py\", line 917, in full_dispatch_request\n    rv = self.dispatch_request()\n         ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\stasz\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\flask\\app.py\", line 902, in dispatch_request\n    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Projects\\simrgl\\exp18\\runs\\build_qwen7b_p3\\files\\app.py\", line 48, in add_stock\n    conn.execute('UPDATE INVENTORY SET quantity = quantity + ? WHERE id = ?', (quantity, item_id))\nsqlite3.OperationalError: no such table: INVENTORY\n=========================== short test summary info ===========================\nFAILED tests/test_add_stock.py::test_add_stock_success - RuntimeError: Sessio...\nFAILED tests/test_add_stock.py::test_add_stock_invalid_item_id - assert 500 =...\nFAILED tests/test_add_stock.py::test_add_stock_invalid_quantity - assert 500 ...\nFAILED tests/test_add_stock.py::test_add_stock_negative_quantity - assert 500...\nFAILED tests/test_add_stock.py::test_add_stock_nonexistent_item_id - assert 5...\n5 failed in 0.66s"
+ }
+}

@@ -1,0 +1,51 @@
+#1. **Understand the current test cases for AL06**
+   - Review the existing test cases in `test/fixtures/rules/std_rule_cases/AL06.yml` to understand the current coverage and ensure that we don't duplicate any tests.
+
+#2. **Identify a suitable SQL query to test AL06 with an alias longer than 15 characters**
+   - Generate a new SQL query that intentionally uses an alias longer than 15 characters in the `FROM` clause or join conditions. This should trigger the rule AL06 and be expected to fail.
+
+#3. **Create a new test case for AL06 in `AL06.yml`**
+   - Add the new SQL query to the existing YAML file, ensuring that it includes the appropriate metadata (e.g., the SQL statement, the expected outcome, and any necessary configuration).
+
+#4. **Run the tests to verify the new test case is added successfully**
+   - Execute the test suite to confirm that the new test case has been added correctly and that it fails as expected with an alias longer than 15 characters.
+
+## Detailed Steps:
+
+### Step 1: Review Existing Test Cases
+- Open `test/fixtures/rules/std_rule_cases/AL06.yml` using `/read test/fixtures/rules/std_rule_cases/AL06.yml`.
+- Identify the current test cases and ensure they cover different scenarios, such as alias lengths within the allowed range.
+
+### Step 2: Create a New SQL Query
+- Generate an SQL query with an alias longer than 15 characters in the `FROM` clause. For example:
+  ```sql
+  SELECT SUM(long_alias_name.amount) AS total_amount 
+  FROM long_alias_name AS replacement_orders 
+  JOIN orders AS previous_orders ON replacement_orders.id = previous_orders.replacement_id;
+  ```
+
+### Step 3: Add the New Test Case to `AL06.yml`
+- Append a new entry to `test/fixtures/rules/std_rule_cases/AL06.yml` with the new SQL query and expected outcome. The entry should look something like this:
+  ```yaml
+  - description: "Alias longer than max_alias_length should fail"
+    statement: |
+      SELECT SUM(long_alias_name.amount) AS total_amount 
+      FROM long_alias_name AS replacement_orders 
+      JOIN orders AS previous_orders ON replacement_orders.id = previous_orders.replacement_id;
+    expected_outcome:
+      - violation:
+          rule_code: "AL06"
+          description: "Aliases should be no more than 15 character(s) long."
+          line_no: <line_number>
+          col_no: <column_number>
+  ```
+- Replace `<line_number>` and `<column_number>` with the actual line and column numbers where the violation occurs in your SQL query.
+
+### Step 4: Run the Tests
+- Execute the test suite to verify that the new test case is added correctly. Use a command like:
+  ```shell
+  make test_sqlfluff_rules_std_rule_cases_AL06
+  ```
+- Ensure that the test fails as expected when `max_alias_length` is set to 15.
+
+Once these steps are completed, you will have successfully added a new test case for AL06 in the `AL06.yml` file and verified its functionality.

@@ -1,0 +1,32 @@
+{
+ "model": "lfm2.5:8b-16k",
+ "host": "http://192.168.0.229:11434",
+ "arm": "fixed",
+ "task": "8659",
+ "gold": [
+  "src/sqlfluff/dialects/dialect_duckdb.py",
+  "test/fixtures/dialects/duckdb/set.sql",
+  "test/fixtures/dialects/duckdb/set.yml"
+ ],
+ "status": "done",
+ "seconds": 67,
+ "top5": [
+  "src/sqlfluff/dialects/dialect_duckdb.py",
+  "src/sqlfluff/dialects/dialect_sparksql.py",
+  "src/sqlfluff/dialects/dialect_bigquery.py",
+  "src/sqlfluff/dialects/dialect_ansi.py",
+  "src/sqlfluff/rules/structure/ST05.py"
+ ],
+ "gold_in_top5": [
+  "src/sqlfluff/dialects/dialect_duckdb.py"
+ ],
+ "first_named": "src/sqlfluff/dialects/dialect_duckdb.py",
+ "first_is_gold": true,
+ "gold_named": [
+  "src/sqlfluff/dialects/dialect_duckdb.py"
+ ],
+ "changed_by_agent": [
+  "?? .1bcoder/exp17_17-answer.md"
+ ],
+ "answer": "src/sqlfluff/dialects/dialect_duckdb.py  \nThe logic resides in that file where a custom parser for SET VARIABLE is defined; it currently restricts the right‑hand side to a simple identifier and rejects any calculation or subquery; to allow calculations and subqueries, the regex or grammar rule that validates the assignment must be updated to accept expressions alongside identifiers."
+}

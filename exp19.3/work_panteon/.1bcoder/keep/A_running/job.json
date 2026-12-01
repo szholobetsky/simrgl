@@ -1,0 +1,11 @@
+{
+ "cmd": "python exp_run.py --tasks 400",
+ "cwd": "C:\\Projects\\simrgl\\exp19.3\\work_panteon",
+ "note": "",
+ "progress": "",
+ "start": 1794950983.5699472,
+ "kind": "attached",
+ "log": ".1bcoder\\keep\\A_running\\log.txt",
+ "pid": 18300,
+ "samples": []
+}

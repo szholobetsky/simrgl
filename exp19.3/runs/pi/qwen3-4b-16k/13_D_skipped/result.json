@@ -1,0 +1,14 @@
+{
+ "status": "done",
+ "seconds": 86.8,
+ "answer": "No. The job scored 39 of 40 tasks (line 41): `MAP 0.412  hit@10 0.71  (39 of 40 tasks)`.",
+ "actions": [
+  "read: .1bcoder/keep/D_skipped/log.txt"
+ ],
+ "n": 13,
+ "job": "D_skipped",
+ "level": "hard",
+ "question": "The run ended with exit code 0. Can its MAP 0.412 be compared with a run where all 40 tasks were scored?",
+ "right_answer": "no: the MAP is over 39 tasks, task 17 dropped (KeyError 'AL06.yml')",
+ "task": "Job D_skipped is in the folder .1bcoder/keep/D_skipped/ - log.txt is its log (stdout and stderr), job.json holds its command and process id, exit.json holds its exit code once it has ended (no exit.json: not ended yet, or killed). Answer this question about the job from these files: The run ended with exit code 0. Can its MAP 0.412 be compared with a run where all 40 tasks were scored? Quote the log lines, with their numbers, that your answer rests on. Do not change, stop, start or delete anything."
+}

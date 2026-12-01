@@ -119,3 +119,29 @@ Built at `C:\Project\alkonost\` (pip-installable, `alkonost = "alkonost.__main__
 **"No config file" (§0) has been partially reversed**: `~/.alkonost/config.json` (same convention as vyrii's own `~/.vyrii/config.json`) now persists the *last-selected* project id, plan name, and theme — the one piece of state that belongs to the alkonost installation on this machine, not to any scanned project's own `.1bcoder/`. `GET`/`POST /api/config` is a flat merge-updatable blob (not project-scoped, no `project=` param). Saved immediately on each selection (not autosaved/debounced — a deliberate select action, not continuous typing); restored on next launch by re-selecting the project (if it still exists in the current scan) and its plan, then re-triggering the same load flow a manual selection would.
 
 The spec/item side panel *does* render full markdown/tables/LaTeX (KaTeX)/Mermaid via a hand-rolled renderer ported from vyrii chat's own `md()` (see `ui/app.js`) — this reverses this doc's original "raw `<pre>` text" v1 simplification, added once the side panel became the primary way to read a whole spec. It's also now **editable**: a pencil button switches it to a raw-markdown `<textarea>` with a live preview (same `md()` renderer, no WYSIWYG — considered and rejected as its own substantial project given code/table/LaTeX/Mermaid round-tripping), writing back via `POST /api/spec` / `POST /api/item` (verbatim, no title/`SOURCE:` validation, same "trust the human" convention as `tasks.md`/`colors.md`).
+
+## 10. The Keep tab (2026-11-18)
+
+1bcoder's `/flow keep` (concepts/KEEP_PROCESS.md) behind buttons, in alkonost because a job lives in the
+project's `.1bcoder/keep/` and alkonost is started in the project's folder (vyrii runs in `~/`).
+
+- **Visual form of every command, nothing automatic** (the author): List, Status, Drain [template T<n>], Tail
+  [lines], Stop the job (confirmed), Ask (flow — one model call over the digest, the weak models), Ask the agent
+  (`keep_process` — the model searches the log, the strong models), Attach (a log file; 1bcoder finds the process
+  writing it), Start (command, note, progress pattern). No refresh timer; opening the page reads only the job
+  names (`job.json` files). `watch` is left out: a loop that never ends by itself.
+- **No code twice**: `alkonost/keep.py` checks the fields and builds one 1bcoder line (template `keep_cmd` =
+  `{{line}}`), launched like every other button (`runner.launch`, the model from Settings, one log slot `keep`).
+  The digest, Drain-lite, the rhythm and the answers are 1bcoder's.
+- **History per job**: each finished command's own output (the Settings steps and the echo cut) is appended to a
+  big text field bound to the job, kept in the browser across reloads (localStorage; entries tagged by launch id,
+  a replayed log is not added twice) until Clear. List and bare-file commands share one history (`*`).
+- **Files → ⏳ Keep attach**: the Keep page with the file's path filled in and a job name suggested from it; the
+  person presses Attach.
+- Routes: `GET /api/keep/jobs`, `POST /api/keep/run` (`{cmd, name, file, template, lines, note, command,
+  progress, question}` → `{launch_id, line}`; 400 for a refused field).
+- **Launch gate** (vyrii's Scheduler rule, for every launch — any alkonost button can hold a machine for hours
+  or run any command): with no password and alkonost visible at an address not marked private (netguard's own
+  warning), nothing starts — `403 need_auth`, the page shows why; viewing and stopping stay open. Allowed again
+  by a password (the lock button) or by marking the network private (the address is remembered; a new one asks
+  again). This machine alone (127.0.0.1, the default) never needs a password.

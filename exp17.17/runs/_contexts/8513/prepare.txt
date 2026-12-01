@@ -1,0 +1,8 @@
+/ctx 16384
+/param think false
+/param run_timeout 300
+/param timeout 900
+/var set boyan_words=
+/run magura triangulate "On Databricks, creating pipeline views marked LIVE or STREAMING LIVE stopped working, although plain Spark still accepts them." --format paths --top-n 5 --singles 0
+/smartread $ 400 -- On Databricks, creating pipeline views marked LIVE or STREAMING LIVE stopped working, although plain Spark still accepts them.
+/ctx save exp17_17_8513

@@ -1,0 +1,20 @@
+import calc
+
+def eval_expr():
+    a = 1
+    b = 5
+    c = 6
+    
+    # Helper functions defined locally for the calculation logic since 'add' etc are not top-level modules
+    def add(x, y): return x + y
+    def sub(x, y): return x - y
+    def mult(a, b): return a * b
+    
+    # Calculate: sub(mult(b, b), mult(4, mult(a, c)))
+    # Logic: (5*5) - (4 * (1 * 6)) = 25 - 24 = 1
+    result = sub(mult(b, b), mult(4, mult(a, c)))
+    
+    return result
+
+if __name__ == "__main__":
+    print(eval_expr())

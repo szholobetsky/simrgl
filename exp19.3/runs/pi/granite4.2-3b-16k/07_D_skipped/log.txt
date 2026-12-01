@@ -1,0 +1,8 @@
+No, every task did not get a score.
+
+The relevant log lines (with line numbers as they appear in the file) are:
+
+23 task 17/40 skipped  
+4 task 1/40 hit@10=0.26  
+
+These lines show that task 17 was skipped (no score), whereas other tasks (e.g., task 1) do have a score, confirming that not every task received a score.

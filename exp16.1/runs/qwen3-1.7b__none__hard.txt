@@ -1,0 +1,45 @@
+# Plan to Limit Alias Length to 15 Characters in SQLFluff
+
+## Why the change is needed
+- The rule AL06 in SQLFluff currently allows aliases of any length without a limit, which can lead to unexpected behavior in testing and validation.
+- Limiting the alias length to 15 characters ensures consistency and prevents potential issues with long aliases.
+
+## Step 1
+- Find where the default value for `max_alias_length` is set and described.
+- ACTION: /grep max_alias_length
+
+## Step 2
+- Check the file where `max_alias_length` is defined and documented.
+- ACTION: /read src/sqlfluff/rules/aliasing/AL06.py
+
+## Step 3
+- Identify the tests and test fixtures that cover the AL06 rule.
+- ACTION: /grep AL06
+
+## Step 4
+- Find all files that depend on the AL06 rule, including examples in the rule's docstring and other rules' fixtures.
+- ACTION: /find_file AL06
+
+## Step 5
+- Determine which files need to be updated to enforce the new limit of 15 characters.
+- ACTION: /ls src/sqlfluff/rules/aliasing/
+
+## Step 6
+- Modify the file where `max_alias_length` is defined to set the limit to 15 characters.
+- ACTION: /edit src/sqlfluff/rules/aliasing/AL06.py - replace max_alias_length with 15
+
+## Step 7
+- Verify the change by running the tests and fixtures that cover AL06.
+- ACTION: /run tests/AL06.py
+
+## Step 8
+- Ensure that the change is reflected in the documentation and other relevant files.
+- ACTION: /grep AL06 -d docs
+
+## Step 9
+- Confirm that the change is applied and that the tests and fixtures are updated accordingly.
+- ACTION: /ls src/sqlfluff/rules/aliasing/
+
+## Step 10
+- Document the change and ensure that all relevant files and tests are updated.
+- ACTION: /grep AL06 -d docs -d tests

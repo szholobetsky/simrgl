@@ -1,0 +1,184 @@
+{
+ "task": "add a new lint rule that reports identifiers longer than 8 characters",
+ "model": "tev1:0.8b",
+ "candidates": 98,
+ "kept": [
+  {
+   "path": "CHANGELOG.md",
+   "defines": [],
+   "head": "# Changelog All notable changes to this project will be documented in this file. The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html). <!-- Note: Changes are now automatically tracked i…",
+   "found_by": [
+    "gamayun #7"
+   ],
+   "relevance": 0.664,
+   "role": "change"
+  },
+  {
+   "path": "src/sqlfluff/dialects/dialect_snowflake.py",
+   "defines": [],
+   "head": "\"\"\"The Snowflake dialect. Inherits from ANSI. Based on https://docs.snowflake.com/en/sql-reference-commands.html \"\"\" AnyNumberOf, AnySetOf,",
+   "found_by": [
+    "gamayun #5"
+   ],
+   "relevance": 0.596,
+   "role": "change"
+  },
+  {
+   "path": "test/fixtures/linter/autofix/bigquery/006_fix_ignore_templating/after.sql",
+   "defines": [],
+   "head": "SELECT * EXCEPT ({% include query %}) FROM ( SELECT tbl1.*, row_number() OVER (",
+   "found_by": [
+    "simargl #8"
+   ],
+   "relevance": 0.587,
+   "role": "change"
+  },
+  {
+   "path": "src/sqlfluff/core/rules/loader.py",
+   "defines": [
+    "get_rules_from_path"
+   ],
+   "head": "\"\"\"Methods to load rules.\"\"\" if TYPE_CHECKING:  # pragma: no cover def get_rules_from_path( # All rule files are expected in the format of L*.py rules_path: str = os.path.abspath( os.path.join(os.path.dirname(__file__), \"../../rules\", \"L*.py\")",
+   "found_by": [
+    "beside src/sqlfluff/core/rules/config_info.py"
+   ],
+   "relevance": 0.565,
+   "role": "change"
+  },
+  {
+   "path": "src/sqlfluff/dialects/dialect_sparksql.py",
+   "defines": [
+    "https",
+    "ansi_dialect",
+    "hive_dialect",
+    "sparksql_dialect",
+    "Name",
+    "Sequence",
+    "SQLConfPropertiesSegment",
+    "DivBinaryOperatorSegment",
+    "binary_operator",
+    "QualifyClauseSegment",
+    "RowFormatClauseSegment",
+    "SkewedByClauseSegment"
+   ],
+   "head": "\"\"\"The ANSI Compliant SparkSQL dialect. Inherits from ANSI. Spark SQL ANSI Mode is more restrictive regarding keywords than the Default Mode, and still shares some syntax with hive. Based on:",
+   "found_by": [
+    "magura #8"
+   ],
+   "relevance": 0.557,
+   "role": "change"
+  },
+  {
+   "path": "src/sqlfluff/dialects/dialect_bigquery.py",
+   "defines": [
+    "https",
+    "ansi_dialect",
+    "bigquery_dialect",
+    "Identifiers",
+    "RegexParser",
+    "identifiers",
+    "definitions",
+    "ArrayTypeSegment",
+    "ForSystemTimeAsOfSegment",
+    "QualifyClauseSegment",
+    "SetOperatorSegment",
+    "UnorderedSelectStatementSegment"
+   ],
+   "head": "\"\"\"The BigQuery dialect. This inherits from the ansi dialect, with changes as specified by https://cloud.google.com/bigquery/docs/reference/standard-sql/query-syntax and https://cloud.google.com/bigquery/docs/reference/standard-sql/lexical#string_and_bytes_literals \"\"\"",
+   "found_by": [
+    "gamayun #6",
+    "svitovyd #7"
+   ],
+   "relevance": 0.554,
+   "role": "change"
+  },
+  {
+   "path": "src/sqlfluff/dialects/dialect_tsql.py",
+   "defines": [],
+   "head": "\"\"\"The MSSQL T-SQL dialect. https://docs.microsoft.com/en-us/sql/t-sql/language-elements/language-elements-transact-sql \"\"\" AnyNumberOf, AnySetOf, Anything,",
+   "found_by": [
+    "gamayun #8"
+   ],
+   "relevance": 0.543,
+   "role": "change"
+  },
+  {
+   "path": "src/sqlfluff/core/linter/common.py",
+   "defines": [
+    "RuleTuple",
+    "RenderedFile",
+    "DeferredRenderTask",
+    "ParsedVariant",
+    "violations",
+    "ParsedString",
+    "root_variant",
+    "tree"
+   ],
+   "head": "\"\"\"Defines small container classes to hold intermediate results during linting.\"\"\" SQLBaseError, SQLLexError, SQLParseError, SQLTemplaterError, )",
+   "found_by": [
+    "beside src/sqlfluff/core/linter/linter.py"
+   ],
+   "relevance": 0.525,
+   "role": "change"
+  },
+  {
+   "path": "src/sqlfluff/core/rules/base.py",
+   "defines": [
+    "should",
+    "RuleGhost",
+    "rules_logger",
+    "linter_logger",
+    "RuleLoggingAdapter",
+    "process",
+    "LintResult",
+    "__init__",
+    "__repr__",
+    "to_linting_error",
+    "EvalResultType",
+    "RuleMetaclass"
+   ],
+   "head": "\"\"\"Implements the base rule class. Rules crawl through the trees returned by the parser and evaluate particular rules. The intent is that it should be possible for the rules to be expressed as simply as possible, with as much of the complexity abstracted away. The evaluation function should take eno…",
+   "found_by": [
+    "simargl #3",
+    "magura #4"
+   ],
+   "relevance": 0.523,
+   "role": "change"
+  },
+  {
+   "path": "test/core/linter/__init__.py",
+   "defines": [],
+   "head": "\"\"\"Tests for sqlfluff.core.linter.\"\"\"",
+   "found_by": [
+    "the package of test/core/linter/linter_test.py"
+   ],
+   "relevance": 0.522,
+   "role": "tests"
+  },
+  {
+   "path": "src/sqlfluff/core/rules/__init__.py",
+   "defines": [
+    "_load_standard_rules",
+    "standard",
+    "get_ruleset",
+    "__all__"
+   ],
+   "head": "\"\"\"Configuration and examples for individual rules.\"\"\" BaseRule, EvalResultType, LintResult, RuleGhost, RulePack,",
+   "found_by": [
+    "the package of src/sqlfluff/core/rules/config_info.py"
+   ],
+   "relevance": 0.517,
+   "role": "change"
+  },
+  {
+   "path": "src/sqlfluff/dialects/dialect_postgres.py",
+   "defines": [],
+   "head": "\"\"\"The PostgreSQL dialect.\"\"\" AnyNumberOf, AnySetOf, Anything, BaseFileSegment, BaseSegment,",
+   "found_by": [
+    "gamayun #4"
+   ],
+   "relevance": 0.512,
+   "role": "change"
+  }
+ ]
+}

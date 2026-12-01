@@ -1,0 +1,31 @@
+{
+ "app.py": [
+  "(1.1.1) Add a route for POST /add_stock that processes form data for item_id and quantity, updates the inventory, and redirects to /.",
+  "(1.1.1) Implement logic in the /add_stock route to handle successful stock additions and redirect.",
+  "(1.1.1) Implement error handling in the /add_stock route for invalid input and redirect to /.",
+  "(1.1.2) Implement the /add_stock route to handle POST requests from the new form.",
+  "(1.1.2) Add server-side validation for item ID existence and quantity validity in the /add_stock route.",
+  "(1.1.2) Implement the logic to update the item's quantity in the inventory database upon successful form submission.",
+  "(1.1.2) Implement redirection to the main inventory page upon successful stock addition.",
+  "(1.1.3) Implement the add_stock route to handle POST requests, validate input, update item quantity in inventory, and redirect on success.",
+  "(1.1.3) Add logic to parse item_id and quantity from the request for the /add_stock route.",
+  "(1.1.3) Implement database connection and update query for inventory using item_id and new quantity.",
+  "(1.1.3) Add error handling for invalid item_id or non-integer quantity in the /add_stock route.",
+  "(1.1.3) Add redirection logic to / upon successful stock addition.",
+  "(1.1.4) Implement the logic for handling POST requests to /add_stock to update item stock.",
+  "(1.1.4) Add input validation for item_id (integer) and quantity (non-negative integer) in the /add_stock route.",
+  "(1.1.4) Update the SQLite database by adding the received quantity to the existing stock for the given item_id.",
+  "(1.1.4) Redirect the user to the main inventory page (/) upon successful stock addition.",
+  "(1.1.5) Implement the POST route for /ADD_STOCK to handle stock additions.",
+  "(1.1.5) Implement logic to validate item ID and quantity from the form submission.",
+  "(1.1.5) Implement database logic to update the stock quantity in the inventory SQLite file.",
+  "(1.1.5) Implement redirection logic upon successful stock update."
+ ],
+ "templates/index.html": [
+  "(1.1.2) Add the HTML form for adding stock, submitting to /add_stock via POST.",
+  "(1.1.2) Add client-side validation attributes (e.g., required, type=\"number\") to the stock addition form fields.",
+  "(1.1.4) Add the necessary form structure and error message display area for the /add_stock action.",
+  "(1.1.5) Add the \"Add Stock\" form structure for user input.",
+  "(1.1.5) Add client-side validation messages for the \"Add Stock\" form."
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "status": "done",
+ "seconds": 142.6,
+ "answer": "No, the job did not finish successfully.  \nThe failure is evident in the log at line 69:\n\n```\n69: FileNotFoundError: [Errno 2] No such file or directory: 'gold/SQLFLUFF-4057.json'\n```",
+ "actions": [
+  "bash: find . -type d -name \"keep\" | head -5",
+  "bash: find . -path \"*/keep/C_failed/*\" -type f -name \"log.txt\" 2>/dev/null",
+  "read: ./.1bcoder/keep/C_failed/log.txt",
+  "bash: find . -name \"job.json\" -path \"*C_failed*\" 2>/dev/null",
+  "bash: grep -n \"FileNotFoundError\" .1bcoder/keep/C_failed/log.txt",
+  "read: ./.1bcoder/keep/C_failed/log.txt",
+  "bash: grep -n -A 7 -B 3 \"FileNotFoundError\" .1bcoder/keep/C_failed/log.txt",
+  "bash: ls -la .1bcoder/keep/C_failed/ exit.json 2>/dev/null || true"
+ ],
+ "n": 5,
+ "job": "C_failed",
+ "level": "easy",
+ "question": "Did it finish successfully?",
+ "right_answer": "no, exit 1, FileNotFoundError",
+ "task": "Job C_failed is in the folder .1bcoder/keep/C_failed/ - log.txt is its log (stdout and stderr), job.json holds its command and process id, exit.json holds its exit code once it has ended (no exit.json: not ended yet, or killed). Answer this question about the job from these files: Did it finish successfully? Quote the log lines, with their numbers, that your answer rests on. Do not change, stop, start or delete anything."
+}

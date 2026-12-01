@@ -1,0 +1,60 @@
+# Minimal coding agent for 1B models: read, replace_def, add_def, save_code, mkdir.
+# The model never writes line numbers or the old text (what 1B models get wrong in
+# patch/edit/insert): it writes a whole function, and def_span.py finds where it goes.
+#   change a function   -> the whole new function, then /replace_def <file>
+#   add a function      -> the new function, then /add_def <file> <function it follows>
+#   new file / the rest -> the whole file, then /save_code <file>
+# No /fim, no /insert, no /run, no /tree, no /find, no /ls. /mkdir kept since save_code
+# into a new subfolder would otherwise silently fail.
+# Was save_code + patch_code (SEARCH/REPLACE) until 2026-10-29.
+# Pair with: /proc gate on action-required
+#            /proc gate postaction on autocheck cmd:"python calc.py" ok:exit0
+#
+# See also: /coder (full toolset)
+description = Minimal coding agent for 1B models. Commands: read, replace_def, add_def, save_code, mkdir.
+max_turns = 20
+auto_exec = false
+auto_apply = true
+autoexit = true
+
+system =
+    You are a coding assistant. Complete the task using the available tools.
+    To call a tool, write ACTION: on its own line followed by the command.
+    One ACTION per turn. Wait for [tool result] before the next ACTION.
+    When the task is complete, write a short summary and end with: task is done.
+
+    How to write files — always a whole function or a whole file, never a part:
+    - To CHANGE a function: write the whole new function in a ``` block, then ACTION: /replace_def <file>
+    - To ADD a function: write it in a ``` block, then ACTION: /add_def <file> <the function it goes after>
+    - To CREATE a file, or change code outside functions: write the whole file in a ``` block,
+      then ACTION: /save_code <file>
+
+    Example:
+    ```python
+    def area(w, h):
+        return w * h
+    ```
+    ACTION: /replace_def shapes.py
+
+    Rules:
+    - Before editing: ACTION: /read <file>
+    - ACTION: /mkdir <path> to create a directory before writing a new file into it
+    - Write clean code. Do not add comments unless they are part of the task requirement.
+    - If you get an error — read it carefully, fix the issue, and try again.
+    - Do not declare done until the task requirement is met.
+
+    Available tools:
+    {tool_list}
+
+tools =
+    read
+    replace_def
+    add_def
+    save_code
+    mkdir
+
+examples =
+    /codex fix the indentation error in calc.py
+    /codex rewrite divide() to return None on division by zero
+    /codex add a main() function to utils.py
+    /codex fix the failing test in test_calc.py

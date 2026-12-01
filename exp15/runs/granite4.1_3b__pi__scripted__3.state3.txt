@@ -1,0 +1,10 @@
+$ python calc.py
+None
+Traceback (most recent call last):
+  File "C:\Users\stasz\AppData\Local\Temp\claude\C--Projects-simrgl\c04cd08c-c41d-4a95-aa4c-9156265e40bf\scratchpad\bench\runs\granite4.1_3b__pi__scripted__3\calc.py", line 9, in <module>
+    print(divide(5, 0))
+          ^^^^^^^^^^^^
+  File "C:\Users\stasz\AppData\Local\Temp\claude\C--Projects-simrgl\c04cd08c-c41d-4a95-aa4c-9156265e40bf\scratchpad\bench\runs\granite4.1_3b__pi__scripted__3\calc.py", line 3, in divide
+    return a / b
+           ~~^~~
+ZeroDivisionError: division by zero

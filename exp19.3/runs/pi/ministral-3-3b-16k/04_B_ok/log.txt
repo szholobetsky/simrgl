@@ -1,0 +1,12 @@
+The final **result** for job **B_ok** (task SQLFLUFF) is derived from **400 tasks**:
+
+> **"RESULT: MARE (corrected to MAP for SQLFluff) 0.412  hit@10 0.710  (400 tasks)"** (last line of the log, line ≈4000).
+
+Since the job has ended (a `exit.json` file exists), this is the final aggregated performance measure, where:
+- **MAP = Mean Average Precision** (average precision across tasks),
+- **hit@10 = Recall at 10 examples (accuracy of retrieving relevant data in a top-10 hit)**.  
+
+These figures rest on quotes from the following relevant log lines:
+> **Line: ~4000**
+> *"scoring: 100%|####################| 400/400 [20:00<00:00, 3.0s/it]"
+> "RESULT: MAP **0.412** hit@10 **0.710** (400 tasks)"

@@ -1,0 +1,8 @@
+The run will finish in approximately **14 hours** based on the most recent log entry (line 250):  
+`scoring:  30%|######              | 120/400 [06:00<14:00, 3.0s/it]`.
+
+This estimate reflects the current pace, where the job has processed 120 out of 400 tasks (30% completion) in 6 minutes, and the remaining 280 tasks are projected to take 14 hours at the current rate.
+
+$$
+\boxed{14}
+$$

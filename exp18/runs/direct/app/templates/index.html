@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stock Management</title>
+</head>
+<body>
+    <h1>Stock Management</h1>
+    <form id="stockForm">
+        <label for="item_name">Item Name:</label>
+        <input type="text" id="item_name" name="item_name" required>
+        <br>
+        <label for="quantity">Quantity:</label>
+        <input type="number" id="quantity" name="quantity" required>
+        <br>
+        <label for="unit">Unit:</label>
+        <input type="text" id="unit" name="unit" required>
+        <br>
+        <label for="low_stock_threshold">Low Stock Threshold:</label>
+        <input type="number" id="low_stock_threshold" name="low_stock_threshold" required>
+        <br>
+        <button type="submit">Update Stock</button>
+    </form>
+    <div id="message"></div>
+
+    <script>
+        document.getElementById('stockForm').addEventListener('submit', function(event) {
+            event.preventDefault();
+            const formData = new FormData(this);
+            const data = {
+                item_name: formData.get('item_name'),
+                quantity: parseInt(formData.get('quantity')),
+                unit: formData.get('unit'),
+                low_stock_threshold: parseInt(formData.get('low_stock_threshold'))
+            };
+
+            fetch('/stock/update', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json'
+                },
+                body: JSON.stringify(data)
+            })
+            .then(response => response.json())
+            .then(data => {
+                document.getElementById('message').innerText = data.message;
+            })
+            .catch(error => {
+                document.getElementById('message').innerText = 'Error: ' + error;
+            });
+        });
+    </script>
+</body>
+</html>

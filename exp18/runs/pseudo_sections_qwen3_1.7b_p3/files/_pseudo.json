@@ -1,0 +1,16 @@
+{
+ "1.1.1": [
+  "library/add_stock.html",
+  "library/hello.html",
+  "library/inventory.db",
+  "library/shopping_list.html"
+ ],
+ "1.1.2": [
+  "library/add_stock.html",
+  "templates/add_stock.html"
+ ],
+ "1.1.3": [
+  "library/templates/add_stock.html",
+  "library/templates/shopping_list.html"
+ ]
+}

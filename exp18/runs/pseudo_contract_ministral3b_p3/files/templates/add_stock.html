@@ -1,0 +1,116 @@
+{% extends "base.html" %}
+
+- `ACTION_URL = "/add_stock"` (route for submission)
+
+- `ITEM_ID_LABEL = "Item ID"`
+
+- `QUANTITY_LABEL = "Quantity to Add"`
+
+**Form Validation Functions:**
+
+`validate_item_id(item_id: str) -> bool`
+  Checks if `item_id` is a valid positive integer.
+  1. Converts `item_id` to integer.
+  2. Returns `True` if valid, otherwise `False`.
+
+`validate_quantity(quantity: str) -> bool`
+  Checks if `quantity` is a valid positive integer.
+  1. Converts `quantity` to integer.
+  2. Returns `True` if valid, otherwise `False`.
+
+**Updated HTML Form:**
+
+**Error Display Logic:**
+
+{% with messages = get_flashed_messages(with_categories=true) %}
+    {% if messages %}
+    {% for category, message in messages %}
+        <div class="error">{{ message }}</div>
+    {% endfor %}
+    {% endif %}
+
+{% endwith %}
+
+**Client-Side Validation:**
+
+- `item_id` and `quantity` inputs enforce:
+  - Valid integer format via `oninput` checks.
+  - Minimum value of `1` for `quantity`.
+
+---
+
+{% block content %}
+
+<h2>Add Stock</h2>
+
+<form method="POST" action="{{ url_for('add_stock') }}">
+    <div>
+        <label for="item_id">{{ ITEM_ID_LABEL }}:</label>
+        <input
+            type="number"
+            id="item_id"
+            name="item_id"
+            required
+            min="1"
+            oninput="if(this.value !== '' && !/^-?\d+$/.test(this.value)) this.value = ''"
+        >
+    </div>
+    <div>
+        <label for="quantity">{{ QUANTITY_LABEL }}:</label>
+        <input
+            type="number"
+            id="quantity"
+            name="quantity"
+            required
+            min="1"
+            oninput="if(this.value !== '' && (this.value < 1 || !/\d+$/.test(this.value))) this.value = ''"
+        >
+    </div>
+    <button type="submit">Add Stock</button>
+</form>
+
+{% endblock %}
+
+FORM: Displays a form to add stock to an item; submits to `/add_stock` route.
+  - **Constants:**
+    - `ACTION_URL` = `/add_stock` (route for submission)
+    - `ITEM_ID_LABEL` = "Item ID" (label for item ID input)
+    - `QUANTITY_LABEL` = "Quantity to Add" (label for quantity input)
+
+  - **Form Fields:**
+    - `item_id` (type: `number`, required, input type: `number`, name: `item_id`)
+    - `quantity` (type: `number`, required, input type: `number`, name: `quantity`)
+
+  - **Methods:**
+    `validate_item_id(item_id: str) -> bool`
+      1. Checks if `item_id` is a valid integer.
+      2. Returns `True` if valid, otherwise `False`.
+
+    `validate_quantity(quantity: str) -> bool`
+      1. Checks if `quantity` is a valid positive integer.
+      2. Returns `True` if valid, otherwise `False`.
+
+  - **Block Content:**
+    ```html
+    {% extends "base.html" %}
+    {% block content %}
+    <h2>Add Stock</h2>
+    <form method="POST" action="{{ url_for('add_stock') }}">
+      <div>
+        <label for="item_id">{{ ITEM_ID_LABEL }}:</label>
+        <input type="number" id="item_id" name="item_id" required
+               oninput="if(this.value !== '' && !/^-?\d+$/.test(this.value)) this.value = ''">
+      </div>
+      <div>
+        <label for="quantity">{{ QUANTITY_LABEL }}:</label>
+        <input type="number" id="quantity" name="quantity" required
+               oninput="if(this.value !== '' && (this.value < 1 || !/\d+$/.test(this.value))) this.value = ''">
+      </div>
+      <button type="submit">Add Stock</button>
+    </form>
+    {% endblock %}
+    ```
+
+  - **Error Display:**
+    - Uses `{% with messages = get_flashed_messages(with_categories=true) %}` to show errors from Flask.
+    - Error messages are rendered in `<div class="error">` if `item_id` or `quantity` validation fails.

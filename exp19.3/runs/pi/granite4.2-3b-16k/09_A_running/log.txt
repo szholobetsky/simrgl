@@ -1,0 +1,20 @@
+**Where are we?**  
+State: Running (the job has not ended yet; no `exit.json` file exists).  
+Progress: 120/400 tasks completed → 30 % of the total (as shown in log line 30).  
+Time left: Based on the log line  
+
+```
+30	scoring: 30%|######              | 120/400 [06:00<14:00, 3.0s/it]
+```
+
+the elapsed time is 6 minutes, the remaining estimate is “< 14 minutes”, so time left is **less than 14 minutes**.  
+
+Any errors? None are visible in the tail of the log (no error lines appear in the provided lines 1‑30).  
+
+Is the run healthy? Yes – the log is progressing continuously without stop‑or‑error messages, indicating a healthy execution.
+
+*Citations (line numbers from the log):*  
+- Line 30: “scoring: 30%|######              | 120/400 [06:00<14:00, 3.0s/it]” (shows progress, elapsed time, and an estimate of remaining time).  
+- The earlier lines all show normal task completion messages without errors, confirming the run is healthy.  
+
+No changes were made to the files; only the required information is quoted from the existing log.

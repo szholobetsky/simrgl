@@ -1,0 +1,109 @@
+from flask import Flask, request, jsonify
+import sqlite3
+import config
+
+DATABASE_URL: str = config.DATABASE_URL
+
+def create_stock_table() -> bool:
+    with sqlite3.connect(DATABASE_URL) as connection:
+        cursor = connection.cursor()
+        cursor.execute(
+            "CREATE TABLE IF NOT EXISTS STOCK_ITEM (" +
+            "id INTEGER PRIMARY KEY AUTOINCREMENT, " +
+            "item_name TEXT NOT NULL, " +
+            "quantity INTEGER NOT NULL, " +
+            "unit TEXT NOT NULL, " +
+            "low_stock_threshold INTEGER NOT NULL)"
+        )
+        connection.commit()
+    return True
+
+def insertStockItem(item_name: str, quantity: int, unit: str, low_stock_threshold: int) -> bool:
+    with sqlite3.connect(DATABASE_URL) as connection:
+        cursor = connection.cursor()
+        cursor.execute(
+            "INSERT INTO STOCK_ITEM (item_name, quantity, unit, low_stock_threshold) VALUES (?, ?, ?, ?)",
+            (item_name, quantity, unit, low_stock_threshold)
+        )
+        connection.commit()
+    return True
+
+def updateStockItem(item_name: str, quantity: int, unit: str, low_stock_threshold: int) -> bool:
+    with sqlite3.connect(DATABASE_URL) as connection:
+        cursor = connection.cursor()
+        cursor.execute(
+            "UPDATE STOCK_ITEM SET quantity = ?, unit = ?, low_stock_threshold = ? WHERE item_name = ?",
+            (quantity, unit, low_stock_threshold, item_name)
+        )
+        connection.commit()
+    return True
+
+def getStockItems() -> list[dict]:
+    with sqlite3.connect(DATABASE_URL) as connection:
+        cursor = connection.cursor()
+        cursor.execute("SELECT id, item_name, quantity, unit, low_stock_threshold FROM STOCK_ITEM")
+        rows = cursor.fetchall()
+    return [
+        {
+            "id": row[0],
+            "item_name": row[1],
+            "quantity": row[2],
+            "unit": row[3],
+            "low_stock_threshold": row[4]
+        }
+        for row in rows
+    ]
+
+def getLowStockItems() -> list[dict]:
+    with sqlite3.connect(DATABASE_URL) as connection:
+        cursor = connection.cursor()
+        cursor.execute(
+            "SELECT id, item_name, quantity, unit, low_stock_threshold FROM STOCK_ITEM WHERE quantity < low_stock_threshold"
+        )
+        rows = cursor.fetchall()
+    return [
+        {
+            "id": row[0],
+            "item_name": row[1],
+            "quantity": row[2],
+            "unit": row[3],
+            "low_stock_threshold": row[4]
+        }
+        for row in rows
+    ]
+
+app = Flask(__name__)
+
+def initialize_database():
+    create_stock_table()
+
+initialize_database()
+
+@app.route("/stock/update", methods=["POST"])
+def handle_stock_update():
+    data = request.get_json()
+    item_name = data["item_name"]
+    quantity = data["quantity"]
+    unit = data["unit"]
+    low_stock_threshold = data["low_stock_threshold"]
+
+    if not isinstance(quantity, int) or not isinstance(low_stock_threshold, int):
+        return jsonify({"ERROR": "INVALID_INPUT_RECEIVED."})
+
+    if insertStockItem(item_name, quantity, unit, low_stock_threshold):
+        return jsonify({"SUCCESS": True, "MESSAGE": "VALIDATION_PASSED."})
+    else:
+        return jsonify({"ERROR": "INVALID_INPUT_RECEIVED."})
+
+@app.route("/stock/list")
+def list_stock_items():
+    stock_items = getStockItems()
+    return jsonify(stock_items)
+
+@app.route("/stock/low")
+def list_low_stock_items():
+    low_stock_items = getLowStockItems()
+    return jsonify(low_stock_items)
+
+if __name__ == "__main__":
+    app.run(debug=True)

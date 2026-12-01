@@ -1,0 +1,5 @@
+57 tasks were completed before the crash. 342 tasks were never run.
+
+Supporting log lines:
+Line 58: `scoring:  14%|##                  | 57/400 [02:51<17:00, 3.0s/it]`
+Line 59: `Traceback (most recent call last): ...`

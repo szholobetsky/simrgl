@@ -1,0 +1,15 @@
+gold                    bm25  magura  compass   task
+capitalisation/CP03.py   #14       -        -   make sure built-in sql calls like sum and count are written in the same letter case
+layout/LT05.py             -       -        -   complain when a sql statement goes past 100 characters on one row
+convention/CV01.py         -       -        -   pick one way to write the inequality operator and stick to it
+references/RF04.py         -       -        -   a column named select or order should be flagged
+ambiguous/AM08.py        #13       -        -   warn about tables listed with commas in the from clause and no condition between them
+layout/LT12.py           #26       -        -   files should end with exactly one empty line at the bottom
+structure/ST03.py          -       -        -   a with block that nothing reads from should be reported
+aliasing/AL06.py          #7       -        -   short names given to tables in from must be at least 3 letters
+references/RF05.py         -       -        -   forbid dollar and hash signs in column names
+structure/ST05.py          -       -        -   nested selects inside from should be moved out
+layout/LT15.py            #3      #2        -   too many blank rows in a row between statements
+convention/CV13.py        #1     #11        -   the last select of a model should not use star
+
+in the top 5 of 12: {'bm25': 2, 'magura': 1, 'compass': 0}

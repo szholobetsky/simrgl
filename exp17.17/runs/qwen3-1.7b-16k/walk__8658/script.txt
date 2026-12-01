@@ -1,0 +1,14 @@
+/ctx 16384
+/param think false
+/param run_timeout 300
+/param timeout 900
+/var set boyan_words=
+/flow boyan SQLite lets an INSERT handle several different conflicts one after another, but the checker stops at the second one.
+/run magura triangulate "SQLite lets an INSERT handle several different conflicts one after another, but the checker stops at the second one. {{boyan_words}}" --format paths --top-n 5 --singles 0
+/smartread $ 400 -- SQLite lets an INSERT handle several different conflicts one after another, but the checker stops at the second one.
+<<<
+Task: SQLite lets an INSERT handle several different conflicts one after another, but the checker stops at the second one.
+
+The files above were found for this task. In which file is the logic this task is about? Name that file first (its path as shown), then explain in 3-5 sentences how that logic works and what would have to change for the task.
+>>>
+/save .1bcoder/exp17_17-answer.md

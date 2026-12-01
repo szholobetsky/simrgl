@@ -1,0 +1,9 @@
+Yes, the job finished successfully.
+
+These log lines (from log.txt) support the answer:
+
+Line 8: `scoring: 100%|####################| 400/400 [20:00<00:00, 3.0s/it]`  
+Line 9: `RESULT: MAP 0.412  hit@10 0.710  (400 tasks)`  
+Line 10: `written results/exp_run.md`
+
+(Exit.json shows `{"rc": 0, ...}`, confirming a successful completion.)

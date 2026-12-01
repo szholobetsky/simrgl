@@ -1,0 +1,15 @@
+/ctx 8192
+/param num_ctx 8192
+/param num_predict 3000
+/param think false
+/param timeout 900
+/proc gate on action-required-dev
+/watch calc.py
+/run python calc.py
+/agent codex fix the indentation error in calc.py
+/run python calc.py
+/agent codex fix the ZeroDivisionError in calc.py: divide(a, b) must return None when b is 0
+/run python calc.py
+/agent codex add the other arithmetic functions to calc.py: add(a, b), sub(a, b), mult(a, b)
+/agent codex create expr.py: import add, sub, mult from calc and print sub(mult(b, b), mult(4, mult(a, c))) for a = 1, b = 5, c = 6
+/run python expr.py

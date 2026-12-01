@@ -1,0 +1,9 @@
+The final result is based on the log.txt line indicating the completion result:
+
+| Log Line (Number) | Log Content |
+|-------------------|-------------|
+| 65 | `RESULT: MAP 0.412  hit@10 0.710  (400 tasks)` |
+
+Exit.json confirms successful completion (`{"rc": 0, "end": 1794951618.1352499}`).
+
+Answer: The job completed successfully with MAP 0.412, hit@10 0.710, having processed 400 tasks.

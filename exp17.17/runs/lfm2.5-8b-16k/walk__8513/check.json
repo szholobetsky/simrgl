@@ -1,0 +1,33 @@
+{
+ "model": "lfm2.5:8b-16k",
+ "host": "http://192.168.0.229:11434",
+ "arm": "walk",
+ "task": "8513",
+ "gold": [
+  "src/sqlfluff/dialects/dialect_databricks.py",
+  "test/dialects/databricks_test.py",
+  "test/fixtures/dialects/databricks/create_view.sql",
+  "test/fixtures/dialects/databricks/create_view.yml"
+ ],
+ "status": "done",
+ "seconds": 185,
+ "top5": [
+  "src/sqlfluff/dialects/dialect_sparksql.py",
+  "src/sqlfluff/dialects/dialect_databricks.py",
+  "test/fixtures/dialects/sparksql/databricks_dlt_create_view.sql",
+  "test/fixtures/dialects/sparksql/databricks_dlt_create_view.yml",
+  "src/sqlfluff/dialects/dialect_databricks_keywords.py"
+ ],
+ "gold_in_top5": [
+  "src/sqlfluff/dialects/dialect_databricks.py"
+ ],
+ "first_named": "src/sqlfluff/dialects/dialect_databricks.py",
+ "first_is_gold": true,
+ "gold_named": [
+  "src/sqlfluff/dialects/dialect_databricks.py"
+ ],
+ "changed_by_agent": [
+  "?? .1bcoder/exp17_17-answer.md"
+ ],
+ "answer": "src/sqlfluff/dialects/dialect_databricks.py; The logic resides in the Databricks dialect’s handling of CREATE PIPELINE VIEW statements, where LIVE and STREAMING LIVE are expected as view modifiers but are not recognized during parsing. This causes a failure when these markers are used, while plain Spark accepts them because its parser correctly processes them. To resolve the issue, the Databricks dialect must be extended to explicitly support these keywords in view‑creation logic, such as adding them to the reserved‑keyword set or modifying the grammar that interprets CREATE VIEW statements."
+}

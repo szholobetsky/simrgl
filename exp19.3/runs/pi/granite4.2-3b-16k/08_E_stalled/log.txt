@@ -1,0 +1,14 @@
+**Answer:** Yes, it is making progress right now.
+
+**Supporting log lines (with line numbers from the numbered log):**  
+
+- Line 34: `scoring:   7%|#                   | 30/400 [01:30<18:00, 3.0s/it]`  
+- Line 35: `building the D-masks model (gensim, 5 epochs) ...`  
+
+These lines show the job is actively processing tasks and building a model, indicating it is progressing.  
+
+**Additional context:**  
+- exit.json does not exist (as confirmed by the `ENOENT` error), meaning the job has not finished yet.  
+- job.json records a PID (27264) that matches an active process (as seen in the log file).  
+
+Since the job is still running (no exit.json, and log shows ongoing work), it is making progress right now.

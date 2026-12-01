@@ -1,0 +1,7 @@
+/ctx 8192
+/param think false
+/param timeout 300
+/param num_predict 1500
+/param loopcheck 2000
+/param token_timeout 10
+/agent keep_process Job A_running: At the current pace, roughly when will the run finish? Show how you got it.

@@ -1,0 +1,18 @@
+# This machine's Ollama. Not localhost: inside the container that is the container itself.
+# Put this machine's LAN address (ipconfig) and start Ollama listening on it:
+#   setx OLLAMA_HOST 0.0.0.0   (then restart Ollama)
+job_name: calc-local
+jobs_dir: jobs_out
+n_attempts: 3
+n_concurrent_trials: 1
+tasks:
+  - path: calc
+agents:
+  - import_path: bcoder_agent:Bcoder
+    model_name: qwen2.5-coder:3b-instruct
+    kwargs:
+      host: http://192.168.0.100:11434      # <- this machine's address
+      params: num_predict=3000,think=false,timeout=900
+      before: /read calc.py;/run python calc.py
+      after: /run python calc.py
+      source: /mnt/c/Projects/1bcoder

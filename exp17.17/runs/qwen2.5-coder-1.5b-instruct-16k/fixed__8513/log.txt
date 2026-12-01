@@ -1,0 +1,30 @@
+script: 11 line(s) — auto-applying all
+─── Step [1] line 1 ─────────────────────
+/ctx 16384
+[ctx set to 16384 tokens]
+─── Step [2] line 2 ─────────────────────
+/param run_timeout 300
+[param] run_timeout = 300
+─── Step [3] line 3 ─────────────────────
+/param timeout 900
+[param] timeout = 900s
+─── Step [4] line 4 ─────────────────────
+/var set boyan_words=
+[var] boyan_words = 
+─── Step [5] line 5 ─────────────────────
+/ctx load .1bcoder/ctx/exp17_17_8513.txt
+[loaded 2 messages from .1bcoder/ctx/exp17_17_8513.txt]
+─── Step [6] line 6 ─────────────────────
+Task: On Databricks, creating pipeline views marked LIVE or STREAMING LIVE stopped working, although plain Spark still accepts them.
+
+The files above were found for this task. In which file is the logic this task is about? Name that file first (its path as shown), then explain in 3-5 sentences how that logic works and what would have to change for the task.
+─── AI ──────────────────────────────────
+The logic for this task is found in the `databricks_dialect.py` file in the `src/sqlfluff/dialects/dialect_databricks.py` directory. 
+
+The logic in the `databricks_dialect.py` file checks for the keywords `STREAMING` and `LIVE` in the SQL statements and replaces them with `DYNAMIC` as the equivalent in Databricks. This is done to ensure that the SQL statements are compatible with Databricks and to match the behavior of Databricks with respect to streaming and live data.
+
+For the task, if the logic is to be changed, it would need to be updated to handle the new syntax for creating pipeline views in Databricks. This would require adding new rules to the lexer to recognize the new keywords and to update the parser to handle them appropriately.
+─── Step [7] line 11 ────────────────────
+/save .1bcoder/exp17_17-answer.md
+saved → .1bcoder/exp17_17-answer.md
+script complete

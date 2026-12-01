@@ -1,0 +1,168 @@
+corpus: 4346 tasks; A 4310 texts, B 4214 texts with identifiers (96 tasks over 40 files left out); read in 107 s; vocab A 10968, B 35102, today's code 12683 names/parts; training A 79 s, B 220 s
+
+| variant | a gold word in the 10 | svitovyd top 5 | gamayun top 5 |
+|---|---|---|---|
+| query alone | — | 1/14 | 0/14 |
+| A masks | 3/14 | 1/14 | 2/14 |
+| A whole | 4/14 | 1/14 | 3/14 |
+| B masks | 3/14 | 0/14 | 2/14 |
+| B whole | 3/14 | 0/14 | 2/14 |
+
+A = task words only; B = task words + the identifiers of their commits (id: words); masks = each query word guessed by the others; whole = one more word guessed by all
+
+## CP03  make sure built-in sql calls like sum and count are written in the same letter case
+   gold words: capitalisation, capitalisation.functions, cp03, extended_capitalisation_policy, ignore_words, ignore_words_regex, l030, rule_cp03
+   query alone: svitovyd -, gamayun -
+   A masks: boolean, functionsegment, uppercase, insensitive, capitalisation, call, upper, falls, result, caught
+            gold word #5; svitovyd -, gamayun -
+   A whole: boolean, functionsegment, uppercase, insensitive, capitalisation, falls, result, upper, call, caught
+            gold word #5; svitovyd -, gamayun -
+   B masks: else, dimension, try, lowercase, raw_upper, cp01, inner, rust_parser, later, test_json_arrow_operator_is_not_a_lambda_duckdb
+            gold word -; svitovyd -, gamayun -
+   B whole: else, dimension, try, raw_upper, inner, cp01, lowercase, rust_parser, load_case_params, test_json_arrow_operator_is_not_a_lambda_duckdb
+            gold word -; svitovyd -, gamayun -
+## LT05  complain when a sql statement goes past 100 characters on one row
+   gold words: ignore_comment_clauses, ignore_comment_lines, l016, layout, layout.long_lines, lt05, rule_lt05
+   query alone: svitovyd -, gamayun -
+   A masks: negative, format, starting, mysql, underscore, override, aware, implementation, identifiers, own
+            gold word -; svitovyd -, gamayun -
+   A whole: negative, starting, format, mysql, override, aware, implementation, own, identifiers, trailing
+            gold word -; svitovyd -, gamayun -
+   B masks: mariadb, force, setdefaultrolestatementsegment, rf05, multiple, test_fail_databricks_real_consecutive_semicolons, enable, naked, test_fail_tsql_single_quoted_alias_special_chars, isolationclausesegment
+            gold word -; svitovyd -, gamayun -
+   B whole: mariadb, force, setdefaultrolestatementsegment, naked, test_fail_databricks_real_consecutive_semicolons, isolationclausesegment, test_fail_tsql_single_quoted_alias_special_chars, multiple, test__dialect__rejects_trailing_comma_after_final_cte, rejects
+            gold word -; svitovyd -, gamayun -
+## CV01  pick one way to write the inequality operator and stick to it
+   gold words: convention, convention.not_equal, cv01, l061, preferred_not_equal_style, rule_cv01
+   query alone: svitovyd -, gamayun -
+   A masks: comparison_operator, operators, comparison, teradata, groups, binary, try, factorial, vertica, equal
+            gold word -; svitovyd -, gamayun -
+   A whole: operators, comparison_operator, comparison, teradata, groups, try, binary, vertica, equal, factorial
+            gold word -; svitovyd -, gamayun -
+   B masks: bitwise, equal, modulo, except, bitwiseorsegment, bitwiseandsegment, operators, div, greaterthanorequaltosegment, bitwiselshiftsegment
+            gold word -; svitovyd -, gamayun -
+   B whole: modulo, equal, bitwise, except, bitwiseorsegment, div, bitwiseandsegment, cv11, bitwiselshiftsegment, notequaltosegment_b
+            gold word -; svitovyd -, gamayun -
+## RF04  a column named select or order should be flagged
+   gold words: ignore_words, ignore_words_regex, l029, quoted_identifiers_policy, references, references.keywords, rf04, rule_rf04, unquoted_identifiers_policy
+   query alone: svitovyd -, gamayun -
+   A masks: st06, unordered, window, reorder, columns, rf07, qualify, omitted, col, sum
+            gold word -; svitovyd -, gamayun -
+   A whole: st06, reorder, rf07, columns, omitted, qualify, window, holds, unordered, ambiguous
+            gold word -; svitovyd -, gamayun -
+   B masks: st06, ambiguous, selectclauseelementsegment, gym_attributes, distinct, test_pass_create_view_with_explicit_columns_bigquery, inc, test_pass_column_exp_without_alias_if_only_cast, test_single_target_new_line_policy_consistent_with_multi, test_fail_create_view_without_explicit_columns
+            gold word -; svitovyd -, gamayun -
+   B whole: st06, gym_attributes, selectclauseelementsegment, distinct, test_pass_create_view_with_explicit_columns_bigquery, test_fail_create_view_without_explicit_columns, test_pass_column_exp_without_alias_if_only_cast, qualification, test_fail_fix_comment_nested_inside_target, test_single_target_new_line_policy_consistent_with_multi
+            gold word -; svitovyd -, gamayun -
+## AM08  warn about tables listed with commas in the from clause and no condition between them
+   gold words: am08, ambiguous, ambiguous.join_condition, rule_am08
+   query alone: svitovyd -, gamayun -
+   A masks: join, conditions, group, drops, clauses, unused, overlaps, fromexpressionsegment, ctes, unique
+            gold word -; svitovyd -, gamayun -
+   A whole: join, conditions, drops, clauses, group, fromexpressionsegment, unused, properties, overlaps, ctes
+            gold word -; svitovyd -, gamayun -
+   B masks: test_fail_where_followed_by_group_by, followed, test_fail_where_followed_by_limit, test_fail_where_followed_by_order_by, state, seq, stock, upsertclausesegment, unrelated, days
+            gold word -; svitovyd -, gamayun -
+   B whole: test_fail_where_followed_by_group_by, followed, test_fail_where_followed_by_limit, test_fail_where_followed_by_order_by, state, stock, upsertclausesegment, seq, unrelated, days
+            gold word -; svitovyd -, gamayun -
+## LT12  files should end with exactly one empty line at the bottom
+   gold words: l009, layout, layout.end-of-file, layout.end_of_file, lt12, rule_lt12
+   query alone: svitovyd -, gamayun -
+   A masks: measured, length, newlines, inputs, processing, skipped, conversion, split, whitespace, alone
+            gold word -; svitovyd #47, gamayun -
+   A whole: measured, newlines, length, skipped, inputs, split, processing, conversion, whitespace, alone
+            gold word -; svitovyd #47, gamayun -
+   B masks: oneline, batch, maximum_empty_lines_between_batches, rendered, test_pass_no_empty_batches, maximum, zero, intervening, reflowpoint, test_fail_line_too_long_with_comments_1_no_newline
+            gold word -; svitovyd -, gamayun -
+   B whole: oneline, batch, maximum_empty_lines_between_batches, rendered, test_pass_no_empty_batches, intervening, zero, reflowpoint, maximum, test_fail_line_too_long_with_comments_1_no_newline
+            gold word -; svitovyd -, gamayun -
+## ST03  a with block that nothing reads from should be reported
+   gold words: l045, rule_st03, st03, structure, structure.unused_cte
+   query alone: svitovyd -, gamayun -
+   A masks: emit, corrupt, handlers, uuid, handler, suffix, alongside, header, blocks, measured
+            gold word -; svitovyd -, gamayun -
+   A whole: corrupt, emit, suffix, alongside, handler, text, header, uuid, stays, preserve
+            gold word -; svitovyd -, gamayun -
+   B masks: scripting, fix_test, let, dimension, fix_string, templatefile, fluffconfig_test, variant, users, oneline
+            gold word -; svitovyd -, gamayun -
+   B whole: fix_test, templatefile, dimension, from_point, scripting, oneline, variant, test__fix__jinja_dbt_config_allows_start_of_file_fix, test_reflow__crawl_indent_points, aux_block_bounds
+            gold word -; svitovyd -, gamayun -
+## AL06  short names given to tables in from must be at least 3 letters
+   gold words: al06, aliasing, aliasing.length, l066, max_alias_length, min_alias_length, rule_al06
+   query alone: svitovyd -, gamayun -
+   A masks: ascii, auto, char, identifiers, register, temporal, underscore, lower, actually, caches
+            gold word -; svitovyd -, gamayun -
+   A whole: char, auto, identifiers, register, ascii, temporal, caches, underscore, actually, lower
+            gold word -; svitovyd -, gamayun -
+   B masks: period, anti, segmentgenerator, symbols, temporal_tables, references, options, aliases, hours, quoted_identifiers_policy
+            gold word -; svitovyd -, gamayun -
+   B whole: anti, period, symbols, segmentgenerator, options, references, hours, temporal_tables, cp02, quoted_identifiers_policy
+            gold word -; svitovyd -, gamayun -
+## RF05  forbid dollar and hash signs in column names
+   gold words: additional_allowed_characters, allow_space_in_identifier, ignore_words, ignore_words_regex, l057, quoted_identifiers_policy, references, references.special_chars, rf05, rule_rf05, unquoted_identifiers_policy
+   query alone: svitovyd -, gamayun #48
+   A masks: special, ascii, unicode, allow, name, identifiers, compare, characters, number, holds
+            gold word -; svitovyd #20, gamayun #6
+   A whole: special, ascii, unicode, allow, name, identifiers, characters, number, compare, identifier
+            gold word -; svitovyd #21, gamayun #5
+   B masks: special, code_token, unquoted, word, consistency, segmentgenerator, regex, symbols, regexparser, possible
+            gold word -; svitovyd -, gamayun -
+   B whole: special, code_token, word, consistency, symbols, regex, possible, unquoted, segmentgenerator, allow
+            gold word -; svitovyd -, gamayun -
+## ST05  nested selects inside from should be moved out
+   gold words: forbid_subquery_in, l042, rule_st05, st05, structure, structure.subquery
+   query alone: svitovyd -, gamayun #49
+   A masks: nesting, queries, subquery, level, pytest, expressions, rewrite, compound, end, subqueries
+            gold word -; svitovyd #11, gamayun #3
+   A whole: nesting, subquery, expressions, level, queries, compound, dml, subqueries, end, st05
+            gold word #10; svitovyd #10, gamayun #1
+   B masks: structure, convention, st05, statements, raise_statement, children, metrics, forbid_subquery_in, repeat, subquery
+            gold word #1; svitovyd #35, gamayun #1
+   B whole: convention, structure, st05, statements, children, raise_statement, forbid_subquery_in, subquery, crawl, repeat
+            gold word #2; svitovyd #35, gamayun #1
+## LT15  too many blank rows in a row between statements
+   gold words: layout, layout.newlines, lt15, maximum_empty_lines_between_batches, maximum_empty_lines_between_statements, maximum_empty_lines_inside_statements, minimum_empty_lines_between_statements, rule_lt15
+   query alone: svitovyd #5, gamayun -
+   A masks: lt15, maximum, lines, maximum_empty_lines_between_statements, conflicting, ctes, minimum_empty_lines_between_statements, tq03, limit, dml
+            gold word #1; svitovyd #3, gamayun #1
+   A whole: lt15, lines, maximum, maximum_empty_lines_between_statements, ctes, limit, tq03, minimum_empty_lines_between_statements, settings, dml
+            gold word #1; svitovyd #3, gamayun #1
+   B masks: maximum_empty_lines_between_statements, maximum_empty_lines_inside_statements, maximum_empty_lines_between_batches, batches, maximum, lt15, oneline, already, touched, seeker
+            gold word #1; svitovyd #14, gamayun #1
+   B whole: maximum_empty_lines_between_statements, maximum_empty_lines_inside_statements, maximum_empty_lines_between_batches, batches, maximum, lt15, oneline, already, touched, seeker
+            gold word #1; svitovyd #14, gamayun #1
+## CV13  the last select of a model should not use star
+   gold words: convention, convention.last_select_star, cv13, force_enable, rule_cv13
+   query alone: svitovyd -, gamayun -
+   A masks: models, newline, rocks, starrocks, attach, qualify, select_statement, cv13, breaks, cols
+            gold word #8; svitovyd -, gamayun -
+   A whole: qualify, rocks, newline, models, attach, starrocks, cv13, breaks, rank, registers
+            gold word #7; svitovyd -, gamayun -
+   B masks: am07, scope, cv13, modifier, second, between, label, selectclauseelementsegment, outside, select_if
+            gold word #3; svitovyd -, gamayun -
+   B whole: second, cv13, scope, modifier, isolation, label, comma_before_unbracketed_exclude, outside, str, isolationclausesegment
+            gold word #2; svitovyd -, gamayun -
+## AL06  table column name length
+   gold words: al06, aliasing, aliasing.length, l066, max_alias_length, min_alias_length, rule_al06
+   query alone: svitovyd -, gamayun -
+   A masks: table_name, column_name, max_line_length, names, capture, varchar, constraints, lookup, constraint, predecessor
+            gold word -; svitovyd -, gamayun -
+   A whole: capture, constraint, table_name, names, modifies, varchar, column_name, lookup, predecessor, max_line_length
+            gold word -; svitovyd -, gamayun -
+   B masks: inc, testtable, evolution, jsontablecolumnsclausesegment, jsontablefunctionnamesegment, hours, immediate, test_pass_column_exp_without_alias_if_bracketed, test_pass_column_exp_without_alias_if_only_cast, test_fail_column_exp_without_alias_and_cast_fn
+            gold word -; svitovyd -, gamayun -
+   B whole: inc, evolution, jsontablefunctionnamesegment, jsontablecolumnsclausesegment, test_pass_column_exp_without_alias_if_only_cast, test_pass_column_exp_without_alias_if_bracketed, test_fail_column_exp_without_alias_and_cast_fn, testtable, hours, reporting
+            gold word -; svitovyd -, gamayun -
+## AL06  change identifier length
+   gold words: al06, aliasing, aliasing.length, l066, max_alias_length, min_alias_length, rule_al06
+   query alone: svitovyd -, gamayun -
+   A masks: naked, max, max_line_length, underscore, prior, chars, dollar, primitive, characters, datatypes
+            gold word -; svitovyd -, gamayun -
+   A whole: naked, max_line_length, max, chars, prior, underscore, spacing_after, parsed, specification, becomes
+            gold word -; svitovyd -, gamayun -
+   B masks: special, respace_test, hash, within, testtable, get_raw, convert, len, max_line_length, strip
+            gold word -; svitovyd -, gamayun -
+   B whole: special, testtable, hash, dialect_db2, test_pass_underscore_only_identifier_redshift, unquoted_identifiers_policy, underscore, test_pass_mysql_alter_convert_charset_keyword_name, unlimited, convert
+            gold word -; svitovyd -, gamayun -
+
+total 432 s

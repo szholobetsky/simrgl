@@ -1,0 +1,13 @@
+---
+The location of the error trace does not show full path precision. However, we have direct evidence about the cause from log.txt. The error indicates `file 'gold/SQLFLUFF-4057.json' was not found`.
+
+To restart properly, **double-check**
+1. **Inputs** in `exp19.3` for `SQLFLUFF-4057.json` within the job’s folder structure.
+2. Either **re-download/delete** or **recreate** any missing gold data files required for `SQLFLUFF-4057`.
+
+---
+
+### **Summary**
+- **Fix Needed:** Ensure `gold/SQLFLUFF-4057.json` exists for task `4057`.
+- **Restart Task:** Begin restarting from `SQLFLUFF-4055` onward.
+- Log evidence confirmed: crash line `61: "FileNotFoundError"` confirms this file missing.

@@ -1,0 +1,17 @@
+{
+ "status": "timeout",
+ "seconds": 600.3,
+ "answer": "",
+ "actions": [
+  "bash: ls -R .1bcoder/keep/A_running",
+  "read: .1bcoder/keep/A_running/log.txt",
+  "read: .1bcoder/keep/A_running/job.json",
+  "read: .1bcoder/keep/A_running/exit.json"
+ ],
+ "n": 2,
+ "job": "A_running",
+ "level": "easy",
+ "question": "How far is it? Give the numbers.",
+ "right_answer": "120/400, 30 %",
+ "task": "Job A_running is in the folder .1bcoder/keep/A_running/ - log.txt is its log (stdout and stderr), job.json holds its command and process id, exit.json holds its exit code once it has ended (no exit.json: not ended yet, or killed). Answer this question about the job from these files: How far is it? Give the numbers. Quote the log lines, with their numbers, that your answer rests on. Do not change, stop, start or delete anything."
+}

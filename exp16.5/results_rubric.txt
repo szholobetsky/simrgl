@@ -1,0 +1,29 @@
+Rubric = the folder of a file cut to D path levels; a task's main rubric = the one holding most of its changed files;
+predicted rubrics = the folders of magura's fused top 10, in order of first appearance.
+
+distinct rubrics among the gold files: depth 2: 24, depth 3: 42, depth 4: 75
+
+| queries | depth | raw top-1 | raw top-3 | translated top-1 | translated top-3 |
+|---|---|---|---|---|---|
+| originals | 2 | 27 | 78 | 22 | 78 |
+| originals | 3 | 20 | 41 | 16 | 46 |
+| originals | 4 | 20 | 38 | 17 | 43 |
+| Claude paraphrases | 2 | 26 | 70 | 29 | 76 |
+| Claude paraphrases | 3 | 14 | 54 | 13 | 55 |
+| Claude paraphrases | 4 | 12 | 48 | 13 | 47 |
+| qwen paraphrases | 2 | 26 | 74 | 25 | 72 |
+| qwen paraphrases | 3 | 13 | 48 | 16 | 50 |
+| qwen paraphrases | 4 | 13 | 40 | 14 | 39 |
+
+main rubric at depth 4 (100 tasks):
+   11 test/fixtures/dialects/snowflake
+    8 test/fixtures/dialects/databricks
+    7 src/sqlfluff/dialects
+    5 test/fixtures/dialects/mysql
+    5 test/fixtures/dialects/sparksql
+    5 test/fixtures/dialects/clickhouse
+    4 test/fixtures/dialects/duckdb
+    4 docsv
+    3 sqlfluffrs/sqlfluffrs_parser/src/parser
+    3 test/fixtures/dialects/oracle
+tasks that change both src/ and test/: 80/100

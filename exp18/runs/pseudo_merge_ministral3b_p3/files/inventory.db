@@ -1,0 +1,14 @@
+**Pseudocode for Database Schema (if not already defined)**
+
+```sql
+-- Constants
+CREATE TABLE ITEM (
+    ID INTEGER PRIMARY KEY,
+    NAME TEXT NOT NULL,
+    QUANTITY INTEGER DEFAULT 0,
+    UNIT TEXT,
+    LOW_THRESHOLD INTEGER DEFAULT 1
+);
+```
+
+*(This assumes the table already exists with the specified columns. If not, this defines the schema.)*

@@ -1,0 +1,41 @@
+{
+ "model": "granite4.2:3b-16k",
+ "host": "http://192.168.0.229:11434",
+ "arm": "pi",
+ "task": "8674",
+ "query": "DuckDB has a command to flush data to disk, CHECKPOINT, and the checker reports an error on it.",
+ "gold": [
+  "src/sqlfluff/dialects/dialect_duckdb.py",
+  "test/fixtures/dialects/duckdb/checkpoint.sql",
+  "test/fixtures/dialects/duckdb/checkpoint.yml"
+ ],
+ "status": "timeout",
+ "seconds": 480,
+ "changed_by_agent": [],
+ "answer": "",
+ "action_list": [
+  "bash: find . -type f -name \"*.py\" | head -20",
+  "bash: find . -type f \\( -name \"*.py\" -o -name \"*.sql\" -o -name \"*.cfg\" -o -name \"*.txt\" \\) | grep -i -E \"(duck|checkpoint)\" | head -20",
+  "read: ./src/sqlfluff/dialects/dialect_duckdb.py",
+  "bash: find . -type f -name \"*.py\" -o -type f -name \"*.sql\" -o -type f -name \"*.yml\" -o -type f -name \"*.yaml\" -o -type f -name \"*.json\" | xargs grep -l -i checkpoint 2>/dev/null | head -20",
+  "bash: find . -type f | grep -i checkpoint | head -20",
+  "bash: magura.triangulate \"duckdb checkpoint\"",
+  "bash: boyan terms \"duckdb\"",
+  "bash: find ./test -type f -name \"*.sql\" | xargs grep -l -i checkpoint 2>/dev/null || true",
+  "bash: find ./test -type f -name \"*.sql\" | xargs grep -l -i checkpoint 2>/dev/null || true",
+  "bash: grep -n -i checkpoint ./src/sqlfluff/dialects/dialect_duckdb.py",
+  "bash: find . -type f -name \"*.py\" -o -name \"*.sql\" -o -name \"*.yml\" -o -name \"*.yaml\" -o -name \"*.json\" | xargs grep -l -i checkpoint 2>/dev/null | head -30",
+  "bash: find ./test -type f -path \"*/dialects/duckdb/*\" | head -20",
+  "bash: find ./test/fixtures/dialects/duckdb -type f | head -30",
+  "bash: grep -n -i checkpoint ./src/sqlfluff/dialects/dialect_duckdb.py",
+  "bash: grep -r -i checkpoint . --exclude-dir=.git | head -20"
+ ],
+ "named": [],
+ "gold_named": [],
+ "gold_read": [
+  "src/sqlfluff/dialects/dialect_duckdb.py"
+ ],
+ "boyan_calls": 1,
+ "magura_calls": 1,
+ "actions": 15
+}

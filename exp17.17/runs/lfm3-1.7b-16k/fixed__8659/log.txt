@@ -1,0 +1,43 @@
+script: 12 line(s) — auto-applying all
+─── Step [1] line 1 ─────────────────────
+/ctx 16384
+[ctx set to 16384 tokens]
+─── Step [2] line 2 ─────────────────────
+/param think false
+[param] think = False
+─── Step [3] line 3 ─────────────────────
+/param run_timeout 300
+[param] run_timeout = 300
+─── Step [4] line 4 ─────────────────────
+/param timeout 900
+[param] timeout = 900s
+─── Step [5] line 5 ─────────────────────
+/var set boyan_words=
+[var] boyan_words = 
+─── Step [6] line 6 ─────────────────────
+/ctx load .1bcoder/ctx/exp17_17_8659.txt
+[loaded 2 messages from .1bcoder/ctx/exp17_17_8659.txt]
+─── Step [7] line 7 ─────────────────────
+Task: DuckDB lets me put a calculation or a small subquery on the right side of SET VARIABLE, but the tool says my query is broken.
+
+The files above were found for this task. In which file is the logic this task is about? Name that file first (its path as shown), then explain in 3-5 sentences how that logic works and what would have to change for the task.
+─── AI ──────────────────────────────────
+The relevant file is **`src/sqlfluff/dialects/dialect_duckdb.py`**.
+
+**Explanation:**
+
+In `dialect_duckdb.py`, around line 3780–3786, there's a definition for `"SET VARIABLE"` (`set_variable_statement`) under the `type = "set_variable_statement"`. The issue described — being unable to place a calculation or a small subquery on the right side of `SET VARIABLE` — stems from how DuckDB handles trailing expressions in `SET VARIABLE`. DuckDB's `SET VARIABLE` syntax typically looks like:
+
+```sql
+SET VARIABLE x = expr;
+```
+
+But some dialects allow additional expressions or subqueries on the right-hand side of the assignment. The current implementation likely restricts the right-hand side parsing via lexer/insertion matchers or patching, and may not support parenthesized expressions or subqueries after the variable name. To fix the reported error, you'd need to adjust the `insert_lexer_matchers` / `patch_lexer_matchers` calls (around line 334, 341, 350, 370-378) in `dialect_duckdb.py` so that the right-hand side of `SET VARIABLE` accepts arbitrary expressions/subqueries rather than just simple values. Specifically, look at the `insert_lexer_matchers` block starting near line 334 where keyword/identifier segments are inserted; those changes should allow a full expression on the RHS of `SET VARIABLE`.
+
+Let me give a concrete hint: search for `insert_lexer_matchers(` and `patch_lexer_matchers(` inside `dialect_duckdb.py` — the recent additions (lines 334 onward) define how identifiers and keywords are handled, and the missing capability to parse a compound RHS needs updating there. 
+
+So the fix would involve modifying the `insert_lexer_matchers` call (and possibly `patch_lexer_matchers`) to permit a full expression on the right side of `SET VARIABLE`.
+─── Step [8] line 12 ────────────────────
+/save .1bcoder/exp17_17-answer.md
+saved → .1bcoder/exp17_17-answer.md
+script complete

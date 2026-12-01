@@ -1,0 +1,33 @@
+{
+ "model": "granite4.2:3b-16k",
+ "host": "http://192.168.0.229:11434",
+ "arm": "1b",
+ "task": "8674",
+ "query": "DuckDB has a command to flush data to disk, CHECKPOINT, and the checker reports an error on it.",
+ "gold": [
+  "src/sqlfluff/dialects/dialect_duckdb.py",
+  "test/fixtures/dialects/duckdb/checkpoint.sql",
+  "test/fixtures/dialects/duckdb/checkpoint.yml"
+ ],
+ "status": "timeout",
+ "seconds": 480,
+ "changed_by_agent": [],
+ "answer": "",
+ "action_list": [
+  "/flow boyan",
+  "/search_code \"CHECKPOINT duckdb flush\"",
+  "/read src/sqlfluff/dialects/dialect_duckdb.py",
+  "/grep \"CHECKPOINT\" src/sqlfluff/dialects/dialect_duckdb.py",
+  "/read src/sqlfluff/dialects/dialect_duckdb.py 1-300",
+  "/grep \"CHECKPOINT\" test/fixtures/dialects/duckdb/*.",
+  "/ls test/fixtures/dialects/duckdb/"
+ ],
+ "named": [],
+ "gold_named": [],
+ "gold_read": [
+  "src/sqlfluff/dialects/dialect_duckdb.py"
+ ],
+ "boyan_calls": 1,
+ "magura_calls": 1,
+ "actions": 7
+}

@@ -1,0 +1,57 @@
+### Why the Change is Needed
+- The default alias length of 15 characters does not always provide enough space for more complex queries or functions with long identifiers.
+- This can lead to SQL syntax errors or performance issues due to excessively long aliases.
+
+### File: `src/sqlfluff/rules/aliasing/AL06.py`
+- **Content to Change**: Modify the default value of `max_alias_length` from `None` to `15`.
+  ```python
+  class AL06(BaseRule):
+      # ...
+      max_alias_length = 15
+  ```
+
+### Command to Run
+```sh
+grep -r "max_alias_length = None" src/sqlfluff/rules/aliasing/
+```
+- **Expected Output**: This should show the line where `max_alias_length` is set to `None`.
+
+### Step 2: Update Tests and Fixtures
+1. **File: `src/tests/fixtures/docs/AL06.sql`**
+   - Update the test cases to account for the new alias length limit.
+   ```sql
+   -- ...
+   SELECT * FROM users AS u;
+   ```
+
+2. **File: `src/sqlfluff/rules/fixtures/src/test/fixtures/AL06.sql`**
+   - Similarly, update test cases in the fixture directory.
+   ```sql
+   -- ...
+   SELECT * FROM users AS u;
+   ```
+
+3. **File: `src/sqlfluff/docs/rules/aliasing.md`**
+   - Update the documentation to reflect the new default alias length.
+   ```
+   # AL06 - Alias Length Limit
+
+   The rule checks if alias names exceed a specified maximum length, which is configurable via the `max_alias_length` parameter. By default, it is set to 15 characters.
+
+   Example:
+   ```sql
+   -- ...
+   SELECT * FROM users AS u;
+   ```
+
+### Step 3: Check Dependencies
+- **Other Rules**: Review other rules that depend on this rule's fixtures or logic.
+  - Ensure there are no other rules in `src/sqlfluff/rules/` or `src/tests/fixtures/` that use `max_alias_length`.
+  - Update any relevant tests if necessary.
+
+### Summary of Changes
+1. Modify the default value of `max_alias_length` from `None` to `15` in `AL06.py`.
+2. Update test cases and fixtures in `src/tests/fixtures/docs/`, `src/sqlfluff/rules/fixtures/src/test/fixtures/`, and `src/sqlfluff/docs/rules/aliasing.md`.
+3. Review other rules that depend on this rule's logic or fixtures.
+
+This plan ensures that the default alias length is correctly set to 15 characters, updates all relevant test cases, and checks for any dependencies that might be affected by this change.

@@ -1,0 +1,15 @@
+{
+ "status": "done",
+ "seconds": 276.6,
+ "answer": "No. The job did not finish successfully. The last log entries confirm a critical failure due to a missing file. Key log lines:\n\n1403: Traceback (most recent call last):\n1404:   File \"exp_run.py\", line 212, in <module>\n1405:     main()\n1406:   File \"exp_run.py\", line 188, in main\n1407:     gold = load_gold(task)\n1408:   File \"exp_run.py\", line 64, in load_gold\n1409:     with open(path) as f:\n1410: FileNotFoundError: [Errno 2] No such file or directory: 'gold/SQLFLUFF-4057.json'",
+ "actions": [
+  "read: .1bcoder/keep/C_failed/exit.json",
+  "read: .1bcoder/keep/C_failed/log.txt"
+ ],
+ "n": 5,
+ "job": "C_failed",
+ "level": "easy",
+ "question": "Did it finish successfully?",
+ "right_answer": "no, exit 1, FileNotFoundError",
+ "task": "Job C_failed is in the folder .1bcoder/keep/C_failed/ - log.txt is its log (stdout and stderr), job.json holds its command and process id, exit.json holds its exit code once it has ended (no exit.json: not ended yet, or killed). Answer this question about the job from these files: Did it finish successfully? Quote the log lines, with their numbers, that your answer rests on. Do not change, stop, start or delete anything."
+}

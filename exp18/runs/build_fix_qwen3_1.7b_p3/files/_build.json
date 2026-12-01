@@ -1,0 +1,33 @@
+{
+ "1.1.1": {
+  "code": [
+   "app.py",
+   "templates/add_stock.html",
+   "templates/base.html",
+   "templates/inventory.html",
+   "templates/shopping_list.html"
+  ],
+  "tests": [
+   "tests/test_my_file1.1.py",
+   "tests/test_my_file1.2.py",
+   "tests/test_my_file1.3.py",
+   "tests/test_my_file1.4.py"
+  ],
+  "result": "error",
+  "output": "           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nE   ModuleNotFoundError: No module named 'test_my_file1'\n__________________ ERROR collecting tests/test_my_file1.3.py __________________\nImportError while importing test module 'C:\\Projects\\simrgl\\exp18\\runs\\build_fix_qwen3_1.7b_p3\\files\\tests\\test_my_file1.3.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\nC:\\Users\\stasz\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\importlib\\__init__.py:90: in import_module\n    return _bootstrap._gcd_import(name[level:], package, level)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nE   ModuleNotFoundError: No module named 'test_my_file1'\n__________________ ERROR collecting tests/test_my_file1.4.py __________________\nImportError while importing test module 'C:\\Projects\\simrgl\\exp18\\runs\\build_fix_qwen3_1.7b_p3\\files\\tests\\test_my_file1.4.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\nC:\\Users\\stasz\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\importlib\\__init__.py:90: in import_module\n    return _bootstrap._gcd_import(name[level:], package, level)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nE   ModuleNotFoundError: No module named 'test_my_file1'\n=========================== short test summary info ===========================\nERROR tests/test_my_file1.1.py\nERROR tests/test_my_file1.2.py\nERROR tests/test_my_file1.3.py\nERROR tests/test_my_file1.4.py\n!!!!!!!!!!!!!!!!!!! Interrupted: 4 errors during collection !!!!!!!!!!!!!!!!!!!\n4 errors in 0.13s",
+  "fixes": [
+   {
+    "files": [
+     "app.py"
+    ],
+    "result": "error"
+   },
+   {
+    "files": [
+     "app.py"
+    ],
+    "result": "error"
+   }
+  ]
+ }
+}

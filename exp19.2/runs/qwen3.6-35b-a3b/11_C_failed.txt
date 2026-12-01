@@ -1,0 +1,111 @@
+# qwen3.6:35b-a3b @ http://panteon.local:11434, ctx 8192, think false, guard False, run -
+# [hard] C_failed: How many tasks were completed before the crash, and how many were never run?
+# right answer: 57 completed, 343 never run
+# 105.2 s
+
+script: 5 line(s) — auto-applying all
+─── Step [1] line 1 ─────────────────────
+/ctx 8192
+[ctx set to 8192 tokens]
+─── Step [2] line 2 ─────────────────────
+/param think false
+[param] think = False
+─── Step [3] line 3 ─────────────────────
+/param timeout 300
+[param] timeout = 300s
+─── Step [4] line 4 ─────────────────────
+/param num_predict 1500
+[param] num_predict = 1500
+─── Step [5] line 5 ─────────────────────
+/agent keep_process Job C_failed: How many tasks were completed before the crash, and how many were never run?
+[keep_process]  Read-only: reads a long run's log (keep's facts, /drain, /tail, /grep, /readln) and answers with line numbers.
+[keep_process] tools: keep_list, keep_status, drain, tail, grep, readln
+[keep_process] max_turns: 12  auto_exec: True
+[keep_process] task: Job C_failed: How many tasks were completed before the crash, and how many were never run?
+
+
+[keep_process] ── turn 1/12 ────────────────────  ctx 552/8192 (6%)
+─── AI ──────────────────────────────────
+ACTION: /keep_status C_failed
+
+
+[keep_process] action: /keep_status C_failed
+─── tool ────────────────────────────────
+─── keep ────────────────────────────────
+JOB C_failed
+command: python exp_run.py --tasks 400
+folder: C:\Projects\simrgl\exp19.2\work_panteon
+log: .1bcoder\keep\C_failed\log.txt - 69 lines, 4 KB
+structure: 69 lines -> 11 templates:
+  T0   x1      lines 1-1  loading config exp_run.yaml
+  T1   x1      lines 2-2  index: <p> (granite-embedding:<n>m), <n> files
+  T2   x1      lines 3-3  tasks: <n> (the latest, held out)
+  T3   x57     lines 4-60  [run] task SQLFLUFF-<n>: <n> gold files, hit@<n>=<n> map=<n>
+  T4   x1      lines 61-61  scoring: <n>%|## | <n>/<n> [<n>:<n><<n>:<n>, <p>]
+  T5   x1      lines 62-62  Traceback (most recent call last):
+  T6   x3      lines 63-67  File <s>, line <n>, in {<module> x1 | main x1 | load_gold x1}
+  T7   x1      lines 64-64  main()
+  T8   x1      lines 66-66  gold = load_gold(task)
+  T9   x1      lines 68-68  with open(path) as f:
+  T10  x1      lines 69-69  FileNotFoundError: [Errno <n>] No such file or directory: <s>
+phases (a phase starts where new templates start): 4
+  lines 1-60: T3 x57, T0 x1, T1 x1, T2 x1
+  lines 61-65: T6 x2, T4 x1, T5 x1, T7 x1
+  lines 66-67: T8 x1, T6 x1
+  lines 68-69: T9 x1, T10 x1
+first lines:
+     1  loading config exp_run.yaml
+     2  index: .simargl/default (granite-embedding:30m), 5972 files
+     3  tasks: 400 (the latest, held out)
+last lines:
+    50  [run] task SQLFLUFF-4046: 7 gold files, hit@10=0.74 map=0.452
+    51  [run] task SQLFLUFF-4047: 7 gold files, hit@10=0.23 map=0.105
+    52  [run] task SQLFLUFF-4048: 7 gold files, hit@10=0.23 map=0.039
+    53  [run] task SQLFLUFF-4049: 7 gold files, hit@10=0.34 map=0.750
+    54  [run] task SQLFLUFF-4050: 7 gold files, hit@10=0.70 map=0.845
+    55  [run] task SQLFLUFF-4051: 7 gold files, hit@10=0.71 map=0.266
+    56  [run] task SQLFLUFF-4052: 7 gold files, hit@10=0.55 map=0.436
+    57  [run] task SQLFLUFF-4053: 7 gold files, hit@10=0.79 map=0.523
+    58  [run] task SQLFLUFF-4054: 7 gold files, hit@10=0.27 map=0.642
+    59  [run] task SQLFLUFF-4055: 7 gold files, hit@10=0.97 map=0.217
+    60  [run] task SQLFLUFF-4056: 7 gold files, hit@10=0.88 map=0.015
+    61  scoring:  14%|##                  | 57/400 [02:51<17:00, 3.0s/it]
+    62  Traceback (most recent call last):
+    63    File "exp_run.py", line 212, in <module>
+    64      main()
+    65    File "exp_run.py", line 188, in main
+    66      gold = load_gold(task)
+    67    File "exp_run.py", line 64, in load_gold
+    68      with open(path) as f:
+    69  FileNotFoundError: [Errno 2] No such file or directory: 'gold/SQLFLUFF-4057.json'
+PYTHON FACTS (measured by a program - exact):
+  state: FAILED - exit code 1 after 59 min, 82 s ago (at 22:41)
+  progress: 57/400 (14 %) at line 61
+  output: 69 lines, last write 22:42 (22 s ago)
+  RARE: 9 thing(s) seen once or twice:
+    line 1: a kind of line seen once: loading config exp_run.yaml
+    line 2: a kind of line seen once: index: <p> (granite-embedding:<n>m), <n> files
+    line 3: a kind of line seen once: tasks: <n> (the latest, held out)
+    line 61: a kind of line seen once: scoring: <n>%|## | <n>/<n> [<n>:<n><<n>:<n>, <p>]
+    line 62: a kind of line seen once: Traceback (most recent call last):
+    line 64: a kind of line seen once: main()
+    line 66: a kind of line seen once: gold = load_gold(task)
+    line 68: a kind of line seen once: with open(path) as f:
+    line 69: a kind of line seen once: FileNotFoundError: [Errno <n>] No such file or directory: <s>
+  the last line (69): FileNotFoundError: [Errno 2] No such file or directory: 'gold/SQLFLUFF-4057.json'
+now: 2026-11-17 22:42:43 (Tue)
+
+
+[keep_process] ── turn 2/12 ────────────────────  ctx 1464/8192 (17%)
+─── AI ──────────────────────────────────
+Based on the log data:
+
+1.  **Tasks Completed:** The program completed **57 tasks**. This is shown by `progress: 57/400` and confirmed by line 61 (`scoring: 14% ... 57/400`) and the count of `T3` templates in the structure summary (57 lines corresponding to task runs). The last completed task was `SQLFLUFF-4056` (line 60).
+2.  **Tasks Never Run:** There were **343 tasks** that were never run. This is calculated as the total tasks minus completed tasks: $400 - 57 = 343$. The program crashed while attempting to load the gold standard file for task `SQLFLUFF-4057`, which was the 58th task.
+
+The crash was caused by a missing file (`FileNotFoundError`) at line 69.
+
+[keep_process] no ACTION and no plan steps remaining — done
+  Add to main context? [s]ummary / [a]ll / [n]one: s  (script -y)
+[keep_process] last reply added to context
+script complete

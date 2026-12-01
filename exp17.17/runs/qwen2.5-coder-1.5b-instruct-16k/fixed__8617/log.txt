@@ -1,0 +1,30 @@
+script: 11 line(s) — auto-applying all
+─── Step [1] line 1 ─────────────────────
+/ctx 16384
+[ctx set to 16384 tokens]
+─── Step [2] line 2 ─────────────────────
+/param run_timeout 300
+[param] run_timeout = 300
+─── Step [3] line 3 ─────────────────────
+/param timeout 900
+[param] timeout = 900s
+─── Step [4] line 4 ─────────────────────
+/var set boyan_words=
+[var] boyan_words = 
+─── Step [5] line 5 ─────────────────────
+/ctx load .1bcoder/ctx/exp17_17_8617.txt
+[loaded 2 messages from .1bcoder/ctx/exp17_17_8617.txt]
+─── Step [6] line 6 ─────────────────────
+Task: When a long comment at the end of a line contains template tags, the fix that moves the comment destroys the file.
+
+The files above were found for this task. In which file is the logic this task is about? Name that file first (its path as shown), then explain in 3-5 sentences how that logic works and what would have to change for the task.
+─── AI ──────────────────────────────────
+The logic for this task is about the `fix_long_line_with_comment` function in the `reflow.py` file located in the `src/sqlfluff/utils/reflow/reindent.py` directory.
+
+This function attempts to fix a long line by moving trailing comments if possible, but it may destroy the file if the comment contains a noqa. The function works by identifying the first comment on a line and moving it to the beginning of the line if possible.
+
+To change the logic for this task, you would need to modify the `fix_long_line_with_comment` function in the `reflow.py` file. Specifically, you would need to add a check to see if the comment contains a noqa and if so, prevent the comment from being moved. Additionally, you would need to modify the logic that generates the fix for moving the comment to ensure that it does not destroy the file.
+─── Step [7] line 11 ────────────────────
+/save .1bcoder/exp17_17-answer.md
+saved → .1bcoder/exp17_17-answer.md
+script complete

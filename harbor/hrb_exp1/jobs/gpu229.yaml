@@ -1,0 +1,21 @@
+# The GPU host (192.168.0.229). One model at a time on a host: n_concurrent_trials = 1.
+#   ./run.sh jobs/gpu229.yaml          (from hrb_exp1, in WSL — see ../README.md)
+# Another model: change model_name (as Ollama names it: `ollama list` on that host).
+job_name: calc-gpu229-granite
+jobs_dir: jobs_out
+n_attempts: 5                 # exp15.3: 5 runs a cell (the default temperature is not 0)
+n_concurrent_trials: 1
+tasks:
+  - path: calc
+agents:
+  - import_path: bcoder_agent:Bcoder
+    model_name: granite4.1:3b
+    kwargs:
+      host: http://192.168.0.229:11434
+      agent: codex
+      ctx: 8192
+      params: num_predict=3000,think=false,timeout=900
+      # exp15's bedding between the steps (its SCRIPT): drop both lines for exp15's --bare
+      before: /read calc.py;/run python calc.py
+      after: /run python calc.py
+      source: /mnt/c/Projects/1bcoder     # today's 1bcoder (the clone); remove = PyPI 1bcoder

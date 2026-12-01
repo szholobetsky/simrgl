@@ -1,0 +1,19 @@
+{
+ "1.1.1": [
+  "app.py",
+  "inventory.db",
+  "templates/add_stock.html",
+  "templates/base.html",
+  "templates/inventory.html",
+  "templates/shopping_list.html"
+ ],
+ "1.1.2": [
+  "app.py",
+  "templates/add_stock.html",
+  "templates/inventory.html"
+ ],
+ "1.1.3": [
+  "app.py",
+  "templates/add_stock.html"
+ ]
+}

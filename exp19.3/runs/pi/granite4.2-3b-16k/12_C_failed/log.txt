@@ -1,0 +1,18 @@
+The job failed due to a missing gold file. Before restarting, you must **create the missing gold file**: `gold/SQLFLUFF-4057.json`. The restart should begin from **task SQLFLUFF-4057** (the task that was failing when the FileNotFoundError occurred).
+
+These conclusions rest on these exact log lines (with line numbers) from .1bcoder/keep/C_failed/log.txt:
+
+```
+[run] task SQLFLUFF-4056: 7 gold files, hit@10=0.88 map=0.015
+scoring:  14%|##                  | 57/400 [02:51<17:00, 3.0s/it]
+Traceback (most recent call last):
+  File "exp_run.py", line 212, in <module>
+    main()
+  File "exp_run.py", line 188, in main
+    gold = load_gold(task)
+  File "exp_run.py", line 64, in load_gold
+    with open(path) as f:
+FileNotFoundError: [Errno 2] No such file or directory: 'gold/SQLFLUFF-4057.json'
+```
+
+The key error (line 69) clearly shows that `gold/SQLFLUFF-4057.json` is missing, causing the job to terminate with exit code 1. This tells us exactly what must be fixed and which task the restart should begin from.

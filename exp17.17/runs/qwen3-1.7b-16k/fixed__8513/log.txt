@@ -1,0 +1,37 @@
+script: 12 line(s) — auto-applying all
+─── Step [1] line 1 ─────────────────────
+/ctx 16384
+[ctx set to 16384 tokens]
+─── Step [2] line 2 ─────────────────────
+/param think false
+[param] think = False
+─── Step [3] line 3 ─────────────────────
+/param run_timeout 300
+[param] run_timeout = 300
+─── Step [4] line 4 ─────────────────────
+/param timeout 900
+[param] timeout = 900s
+─── Step [5] line 5 ─────────────────────
+/var set boyan_words=
+[var] boyan_words = 
+─── Step [6] line 6 ─────────────────────
+/ctx load .1bcoder/ctx/exp17_17_8513.txt
+[loaded 2 messages from .1bcoder/ctx/exp17_17_8513.txt]
+─── Step [7] line 7 ─────────────────────
+Task: On Databricks, creating pipeline views marked LIVE or STREAMING LIVE stopped working, although plain Spark still accepts them.
+
+The files above were found for this task. In which file is the logic this task is about? Name that file first (its path as shown), then explain in 3-5 sentences how that logic works and what would have to change for the task.
+─── AI ──────────────────────────────────
+The logic this task is about is located in **`src/sqlfluff/dialects/dialect_databricks.py`**.
+
+### Explanation:
+
+This file defines the rules for parsing and handling SQL statements in the Databricks dialect. Specifically, it handles the creation of **pipeline views** marked with `LIVE` or `STREAMING LIVE` keywords, which are used in Databricks for managing live data pipelines. 
+
+### What would need to change:
+
+For the task to work on Databricks, the logic in `dialect_databricks.py` would need to be updated to **support the `LIVE` and `STREAMING LIVE` keywords** in pipeline views, just as plain Spark accepts them. The current implementation may not recognize these keywords, leading to the error reported in the task. The change would involve adding the keywords to the list of allowed clauses in the Databricks dialect.
+─── Step [8] line 12 ────────────────────
+/save .1bcoder/exp17_17-answer.md
+saved → .1bcoder/exp17_17-answer.md
+script complete

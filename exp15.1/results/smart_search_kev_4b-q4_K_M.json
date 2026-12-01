@@ -1,0 +1,460 @@
+{
+ "task": "add a new lint rule that reports identifiers longer than 8 characters",
+ "model": "kev:4b-q4_K_M",
+ "candidates": 22,
+ "kept": [
+  {
+   "path": "src/sqlfluff/core/rules/base.py",
+   "defines": [
+    "should",
+    "RuleGhost",
+    "rules_logger",
+    "linter_logger",
+    "RuleLoggingAdapter",
+    "process",
+    "LintResult",
+    "__init__",
+    "__repr__",
+    "to_linting_error",
+    "EvalResultType",
+    "RuleMetaclass"
+   ],
+   "head": "\"\"\"Implements the base rule class. Rules crawl through the trees returned by the parser and evaluate particular rules. The intent is that it should be possible for the rules to be expressed as simply as possible, with as much of the complexity abstracted away. The evaluation function should take eno…",
+   "found_by": [
+    "simargl #3",
+    "gamayun #13",
+    "glossary #4"
+   ],
+   "relevance": 0.593,
+   "role": "unrelated"
+  },
+  {
+   "path": "src/sqlfluff/core/linter/linter.py",
+   "defines": [
+    "RuleTimingsType",
+    "linter_logger",
+    "Linter",
+    "__init__",
+    "get_rulepack",
+    "rule_tuples",
+    "load_raw_file_and_config",
+    "_normalise_newlines",
+    "_lex_templated_file",
+    "_parse_tokens",
+    "assert",
+    "remove_templated_errors"
+   ],
+   "head": "\"\"\"Defines the linter class.\"\"\" SQLBaseError, SQLFluffSkipFile, SQLLexError, SQLLintError, SQLParseError,",
+   "found_by": [
+    "simargl #13",
+    "gamayun #19",
+    "svitovyd #1",
+    "glossary #2"
+   ],
+   "relevance": 0.519,
+   "role": "unrelated"
+  },
+  {
+   "path": "src/sqlfluff/core/rules/config_info.py",
+   "defines": [
+    "ConfigInfo",
+    "definition",
+    "STANDARD_CONFIG_INFO_DICT",
+    "get_config_info"
+   ],
+   "head": "\"\"\"Documenting and validating rule configuration. Provide a mapping with default configuration options, which are common to multiple rules with information on valid inputs and definitions. This mapping is used to validate rule config inputs, as well as document rule configuration. It is assumed that…",
+   "found_by": [
+    "simargl #2",
+    "gamayun #10"
+   ],
+   "relevance": 0.498,
+   "role": "config"
+  },
+  {
+   "path": "CHANGELOG.md",
+   "defines": [],
+   "head": "# Changelog All notable changes to this project will be documented in this file. The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html). <!-- Note: Changes are now automatically tracked i…",
+   "found_by": [
+    "gamayun alone"
+   ],
+   "relevance": 0.48,
+   "role": "unrelated"
+  },
+  {
+   "path": "test/core/linter/linter_test.py",
+   "defines": [
+    "DummyLintError",
+    "__init__",
+    "DuplicateViolationTemplater",
+    "duplicate_violation_test",
+    "process_with_variants",
+    "normalise_paths",
+    "test__linter__skip_large_bytes",
+    "directly",
+    "test__linter__lint_string_vs_file",
+    "test__linter__large_file_skip_byte_limit__setting",
+    "test__linter__get_violations_filter_rules",
+    "test__linter__linting_result__sum_dicts"
+   ],
+   "head": "\"\"\"Tests for the Linter class and LintingResult class.\"\"\" SQLBaseError, SQLFluffSkipFile, SQLLexError, SQLLintError, SQLParseError,",
+   "found_by": [
+    "glossary alone"
+   ],
+   "relevance": 0.433,
+   "role": "tests"
+  },
+  {
+   "path": "test/core/rules/rules_test.py",
+   "defines": [
+    "Rule_T042",
+    "_eval",
+    "Rule_T001",
+    "Rule_T002",
+    "Rule_T003",
+    "test__rules__user_rules",
+    "test__rules__rule_selection",
+    "Rule_T010",
+    "fake_basic",
+    "Rule_T011",
+    "fake_other",
+    "Rule_T012"
+   ],
+   "head": "\"\"\"Tests for the standard set of rules.\"\"\" document_configuration, document_fix_compatible, document_groups, ) class Rule_T042(BaseRule):",
+   "found_by": [
+    "glossary alone"
+   ],
+   "relevance": 0.431,
+   "role": "tests"
+  },
+  {
+   "path": "src/sqlfluff/dialects/dialect_snowflake.py",
+   "defines": [],
+   "head": "\"\"\"The Snowflake dialect. Inherits from ANSI. Based on https://docs.snowflake.com/en/sql-reference-commands.html \"\"\" AnyNumberOf, AnySetOf,",
+   "found_by": [
+    "gamayun alone"
+   ],
+   "relevance": 0.426,
+   "role": "unrelated"
+  },
+  {
+   "path": "src/sqlfluff/dialects/dialect_bigquery.py",
+   "defines": [
+    "https",
+    "ansi_dialect",
+    "bigquery_dialect",
+    "Identifiers",
+    "RegexParser",
+    "identifiers",
+    "definitions",
+    "ArrayTypeSegment",
+    "ForSystemTimeAsOfSegment",
+    "QualifyClauseSegment",
+    "SetOperatorSegment",
+    "UnorderedSelectStatementSegment"
+   ],
+   "head": "\"\"\"The BigQuery dialect. This inherits from the ansi dialect, with changes as specified by https://cloud.google.com/bigquery/docs/reference/standard-sql/query-syntax and https://cloud.google.com/bigquery/docs/reference/standard-sql/lexical#string_and_bytes_literals \"\"\"",
+   "found_by": [
+    "gamayun #6",
+    "svitovyd #7",
+    "glossary #22"
+   ],
+   "relevance": 0.42,
+   "role": "unrelated"
+  },
+  {
+   "path": "src/sqlfluff/dialects/dialect_postgres.py",
+   "defines": [],
+   "head": "\"\"\"The PostgreSQL dialect.\"\"\" AnyNumberOf, AnySetOf, Anything, BaseFileSegment, BaseSegment,",
+   "found_by": [
+    "gamayun alone"
+   ],
+   "relevance": 0.407,
+   "role": "unrelated"
+  },
+  {
+   "path": "sqlfluffrs/sqlfluffrs_parser/src/parser/core.rs",
+   "defines": [
+    "definition",
+    "read_string_ids_from_aux",
+    "aux_block_bounds",
+    "focused",
+    "ParserMetrics",
+    "as_map",
+    "that",
+    "Parser",
+    "new_with_max_parse_depth",
+    "with_parser_limits",
+    "with_node_limit",
+    "check_parse_node_limit"
+   ],
+   "head": "//! Core Parser struct and implementation //! //! This module contains the Parser struct definition and its core methods //! including the main entry point for parsing with grammar. use crate::parser::match_result::{self, MatchedClass, SegmentKwargs}; use std::borrow::Cow;",
+   "found_by": [
+    "svitovyd alone"
+   ],
+   "relevance": 0.405,
+   "role": "unrelated"
+  },
+  {
+   "path": "src/sqlfluff/dialects/dialect_ansi.py",
+   "defines": [
+    "https",
+    "ansi_dialect",
+    "ANSI",
+    "NullLiteralSegment",
+    "FileSegment",
+    "get_table_references",
+    "IntervalExpressionSegment",
+    "TupleSegment",
+    "ArrayTypeSegment",
+    "SizedArrayTypeSegment",
+    "ArrayLiteralSegment",
+    "TypedArrayLiteralSegment"
+   ],
+   "head": "\"\"\"The core ANSI dialect. This is the core SQL grammar. We'll probably extend this or make it pluggable for other dialects. Here we encode the structure of the language. There shouldn't be any underlying \"machinery\" here, that should all be defined elsewhere. A lot of the inspiration for this sql gr…",
+   "found_by": [
+    "simargl #20",
+    "gamayun #1",
+    "glossary #7"
+   ],
+   "relevance": 0.404,
+   "role": "unrelated"
+  },
+  {
+   "path": "test/cli/commands_test.py",
+   "defines": [
+    "re_ansi_escape",
+    "logging_cleanup",
+    "contains_ansi_escape",
+    "expected_output",
+    "test__cli__command_directed",
+    "test__cli__command_dialect",
+    "test__cli__command_no_dialect",
+    "test__cli__command_no_dialect_stdin_filename_inline_dialect",
+    "test__cli__command_parse_error_dialect_explicit_warning",
+    "test__cli__command_parse_error_dialect_implicit_warning",
+    "test__cli__command_dialect_legacy",
+    "test__cli__command_extra_config_fail"
+   ],
+   "head": "\"\"\"The Test file for CLI (General).\"\"\" # Testing libraries # We import the library directly here to get the version cli_format, dialects, fix,",
+   "found_by": [
+    "simargl #5",
+    "gamayun #3",
+    "glossary #46"
+   ],
+   "relevance": 0.37,
+   "role": "unrelated"
+  },
+  {
+   "path": "src/sqlfluff/rules/aliasing/__init__.py",
+   "defines": [
+    "get_configs_info",
+    "get_rules"
+   ],
+   "head": "\"\"\"The aliasing plugin bundle.\"\"\" @hookimpl def get_configs_info() -> dict[str, ConfigInfo]: \"\"\"Get additional rule config validations and descriptions.\"\"\" return { \"aliasing\": {",
+   "found_by": [
+    "glossary alone"
+   ],
+   "relevance": 0.325,
+   "role": "unrelated"
+  },
+  {
+   "path": "src/sqlfluff/cli/commands.py",
+   "defines": [
+    "apply_recursion_limit",
+    "StreamHandlerTqdm",
+    "emit",
+    "_get_filtered_parse_violations",
+    "set_logging_level",
+    "red_log_filter",
+    "PathAndUserErrorHandler",
+    "__init__",
+    "__enter__",
+    "__exit__",
+    "common_options",
+    "core_options"
+   ],
+   "head": "\"\"\"Contains the CLI.\"\"\" # Standard library imports # Third-party imports # Local imports OutputKind, OutputPolicy,",
+   "found_by": [
+    "simargl #22",
+    "gamayun #2",
+    "svitovyd #15",
+    "glossary #26"
+   ],
+   "relevance": 0.298,
+   "role": "unrelated"
+  },
+  {
+   "path": "src/sqlfluff/core/default_config.cfg",
+   "defines": [
+    "recursion_limit",
+    "calls",
+    "max_parse_depth",
+    "max_parse_nodes",
+    "verbose",
+    "nocolor",
+    "dialect",
+    "templater",
+    "rules",
+    "exclude_rules",
+    "output_line_length",
+    "runaway_limit"
+   ],
+   "head": "[sqlfluff] # Set the Python recursion limit for parsing deeply nested SQL. If not set, Python's default is used. recursion_limit = None # Maximum parse depth (grammar + bracket nesting). Prevents DoS from deeply nested SQL. Set to 0 or empty to disable. Default 600 (headroom for normal nested functi…",
+   "found_by": [
+    "simargl #1",
+    "gamayun #9",
+    "svitovyd #10",
+    "glossary #18"
+   ],
+   "relevance": 0.265,
+   "role": "config"
+  },
+  {
+   "path": "src/sqlfluff/diff_quality_plugin.py",
+   "defines": [
+    "logger",
+    "SQLFluffDriver",
+    "__init__",
+    "parse_reports",
+    "installed",
+    "SQLFluffViolationReporter",
+    "that",
+    "constructor",
+    "violations_batch",
+    "_run_sqlfluff",
+    "measured_lines",
+    "diff_cover_report_quality"
+   ],
+   "head": "\"\"\"This module integrates SQLFluff with diff_cover's \"diff-quality\" tool.\"\"\" QualityDriver, QualityReporter, Violation, ) logger = logging.getLogger(__name__)",
+   "found_by": [
+    "svitovyd alone"
+   ],
+   "relevance": 0.229,
+   "role": "unrelated"
+  },
+  {
+   "path": "test/fixtures/linter/autofix/bigquery/006_fix_ignore_templating/after.sql",
+   "defines": [],
+   "head": "SELECT * EXCEPT ({% include query %}) FROM ( SELECT tbl1.*, row_number() OVER (",
+   "found_by": [
+    "simargl alone"
+   ],
+   "relevance": 0.17,
+   "role": "unrelated"
+  },
+  {
+   "path": "test/fixtures/rules/std_rule_cases/LT05.yml",
+   "defines": [
+    "rule",
+    "test_pass_line_too_long_config_override",
+    "test_fail_line_too_long_with_comments_1",
+    "test_fail_line_too_long_with_comments_1_after",
+    "test_fail_line_too_long_with_comments_1_no_newline",
+    "test_fail_line_too_long_with_comments_2",
+    "test_fail_line_too_long_with_comments_3",
+    "test_fail_line_too_long_with_comments_4",
+    "test_pass_line_too_long_with_comments_ignore_comment_lines",
+    "test_fail_line_too_long_only_comments",
+    "test_fail_line_too_long_handling_indents",
+    "test_pass_line_too_long_ignore_comments_true"
+   ],
+   "head": "rule: LT05 test_pass_line_too_long_config_override: # Long lines (with config override) pass_str: \"SELECT COUNT(*) FROM tbl\\n\" configs: core:",
+   "found_by": [
+    "simargl alone"
+   ],
+   "relevance": 0.162,
+   "role": "unrelated"
+  },
+  {
+   "path": "src/sqlfluff/utils/reflow/rebreak.py",
+   "defines": [
+    "reflow_logger",
+    "_RebreakSpan",
+    "_RebreakIndices",
+    "from_elements",
+    "_RebreakLocation",
+    "from_span",
+    "pretty_target_name",
+    "has_templated_newline",
+    "has_inappropriate_newlines",
+    "first_create_anchor",
+    "identify_rebreak_spans",
+    "identify_keyword_rebreak_spans"
+   ],
+   "head": "\"\"\"Static methods to support ReflowSequence.rebreak().\"\"\" deduce_line_indent, fixes_from_results, pretty_segment_name, ) # We're in the utils module, but users will expect reflow",
+   "found_by": [
+    "simargl alone"
+   ],
+   "relevance": 0.16,
+   "role": "unrelated"
+  },
+  {
+   "path": "src/sqlfluff/utils/reflow/reindent.py",
+   "defines": [
+    "reflow_logger",
+    "has_untemplated_newline",
+    "_IndentPoint",
+    "closing_indent_balance",
+    "__repr__",
+    "from_points",
+    "iter_elements",
+    "iter_blocks",
+    "iter_block_segments",
+    "is_all_comments",
+    "is_all_templates",
+    "desired_indent_units"
+   ],
+   "head": "\"\"\"Methods for deducing and understanding indents.\"\"\" BaseSegment, NewlineSegment, RawSegment, WhitespaceSegment, )",
+   "found_by": [
+    "simargl #7",
+    "gamayun #38",
+    "glossary #15"
+   ],
+   "relevance": 0.129,
+   "role": "unrelated"
+  },
+  {
+   "path": "test/fixtures/rules/std_rule_cases/LT15.yml",
+   "defines": [
+    "rule",
+    "test_pass_no_empty_lines",
+    "test_pass_one_empty_line",
+    "test_fail_no_empty_lines",
+    "test_fail_one_empty_line_between_statements",
+    "test_fail_bad_edge_case",
+    "test_fail_macros_with_newlines",
+    "test_pass_macros_with_embedded_newlines",
+    "test_pass_tsql_batches_one_empty_line",
+    "test_fail_tsql_batches_too_many_empty_lines",
+    "test_fail_tsql_batches_zero_empty_lines",
+    "test_pass_tsql_inside_batch_respects_statement_limit"
+   ],
+   "head": "rule: LT15 test_pass_no_empty_lines: pass_str: | SELECT foo FROM bar test_pass_one_empty_line:",
+   "found_by": [
+    "svitovyd alone"
+   ],
+   "relevance": 0.118,
+   "role": "unrelated"
+  },
+  {
+   "path": "src/sqlfluff/rules/references/RF05.py",
+   "defines": [
+    "Rule_RF05",
+    "ColumnNames",
+    "_get_additional_allowed_characters",
+    "_eval",
+    "hints",
+    "_init_ignore_words_list",
+    "_is_aliased_select_clause_element"
+   ],
+   "head": "\"\"\"Implementation of Rule RF05.\"\"\" class Rule_RF05(BaseRule): \"\"\"Do not use special characters in identifiers. **Anti-pattern** Using special characters within identifiers when creating or aliasing objects. .. code-block:: sql",
+   "found_by": [
+    "gamayun #26",
+    "svitovyd #11",
+    "glossary #10"
+   ],
+   "relevance": 0.105,
+   "role": "unrelated"
+  }
+ ]
+}

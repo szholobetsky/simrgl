@@ -1,0 +1,5 @@
+/ctx 8192
+/param think false
+/param num_predict 1500
+/param repeat_penalty 1.1
+/agent planning In sqlfluff, the rule AL06 (aliasing.length, src/sqlfluff/rules/aliasing/AL06.py) has no limit on alias length by default (max_alias_length = None). Plan the change that makes the default limit 15 characters. Find where the default is set and described, which tests and test fixtures cover AL06, and what else depends on it (examples in the rule's docstring, the docs, other rules' fixtures); list every file to change and how to check the change.

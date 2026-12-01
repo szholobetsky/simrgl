@@ -1,0 +1,7 @@
+Okay, here’s a short story, aiming for a bit of whimsical and slightly surreal feel, about a cat who eats a meteorite fragment:
+
+Rain lashed against the window as Jasper, a ginger tabby with unusually bright eyes, investigated a strange shimmer in the garden. He’d been drawn to it by an irresistible scent – something metallic and warm.  Suddenly, a fragment of a meteorite, glowing faintly with an otherworldly violet hue, tumbled onto the grass. Instinctively, Jasper lapped it up, and a strange tingling sensation spread through his body.  He felt his fur shift, his bones elongate, and his whiskers sprouted into delicate, silver tendrils.  Jasper was no longer a cat; he was a catorite, a creature of pure starlight, able to perceive distant galaxies with a single glance.  He spent his days exploring the shadows, a silent guardian of the night, forever marked by the cosmic kiss of a fallen star.  His human, oblivious, continued to scratch behind his ears, completely unaware of the monumental shift that had occurred.  It was a strange and beautiful existence, all thanks to a little meteorite. 
+
+---
+
+Would you like me to tweak this story, or perhaps create a story with a different genre or focus?

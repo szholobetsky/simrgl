@@ -1,0 +1,1 @@
+No. The job scored 39 of 40 tasks (line 41): `MAP 0.412  hit@10 0.71  (39 of 40 tasks)`.

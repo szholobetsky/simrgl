@@ -1,0 +1,24 @@
+{
+ "app.py": [
+  "(1.1.1) app (Flask app instance)",
+  "(1.1.1) inventory (Dictionary to store inventory data)",
+  "(1.1.1) update_stock (Function to handle stock update route)",
+  "(1.1.1) if __name__ == '__main__':",
+  "(1.1.3) NEW update_stock function to handle stock update route",
+  "(1.1.3) NEW insert_stock function to insert stock data into the stock_item table",
+  "(1.1.3) NEW validate_input function to validate stock item data",
+  "(1.1.3) NEW update_stock function to handle stock update route",
+  "(1.1.5) app"
+ ],
+ "database.py": [
+  "(1.1.3) NEW validate_input function to validate stock item data",
+  "(1.1.4) CREATE TABLE stock_item"
+ ],
+ "templates/add_stock.html": [
+  "(1.1.3) NEW error_message variable to display error messages",
+  "(1.1.5) form"
+ ],
+ "static/styles.css": [
+  "(1.1.5) CSS styles for the form"
+ ]
+}

@@ -1,0 +1,9 @@
+The job is **5 % complete**, having completed **23 out of 400 tasks**.
+
+This rests on log line 49 from the log file:
+
+```
+scoring:   5%|#                   | 23/400 [01:09<18:00, 3.0s/it]
+```
+
+(No exit.json file exists, so the job has not finished yet.)

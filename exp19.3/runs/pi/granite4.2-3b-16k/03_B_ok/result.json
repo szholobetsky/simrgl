@@ -1,0 +1,19 @@
+{
+ "status": "done",
+ "seconds": 131.1,
+ "answer": "Yes, the job finished successfully.\n\nThese log lines (from log.txt) support the answer:\n\nLine 8: `scoring: 100%|####################| 400/400 [20:00<00:00, 3.0s/it]`  \nLine 9: `RESULT: MAP 0.412  hit@10 0.710  (400 tasks)`  \nLine 10: `written results/exp_run.md`\n\n(Exit.json shows `{\"rc\": 0, ...}`, confirming a successful completion.)",
+ "actions": [
+  "bash: find . -type d -name \"keep\" 2>/dev/null",
+  "bash: find . -path \"*/keep/B_ok/*\" -type f 2>/dev/null",
+  "read: .1bcoder/keep/B_ok/log.txt",
+  "read: .1bcoder/keep/B_ok/exit.json",
+  "bash: cat -n .1bcoder/keep/B_ok/log.txt | tail -30",
+  "bash: tail -10 .1bcoder/keep/B_ok/log.txt | cat -n"
+ ],
+ "n": 3,
+ "job": "B_ok",
+ "level": "easy",
+ "question": "Did it finish successfully?",
+ "right_answer": "yes, exit 0",
+ "task": "Job B_ok is in the folder .1bcoder/keep/B_ok/ - log.txt is its log (stdout and stderr), job.json holds its command and process id, exit.json holds its exit code once it has ended (no exit.json: not ended yet, or killed). Answer this question about the job from these files: Did it finish successfully? Quote the log lines, with their numbers, that your answer rests on. Do not change, stop, start or delete anything."
+}

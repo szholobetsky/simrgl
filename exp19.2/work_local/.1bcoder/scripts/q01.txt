@@ -1,0 +1,7 @@
+/ctx 8192
+/param think false
+/param timeout 1800
+/param num_predict 1500
+/param loopcheck 2000
+/param token_timeout 10
+/agent keep_process Job A_running: Is the process still running?

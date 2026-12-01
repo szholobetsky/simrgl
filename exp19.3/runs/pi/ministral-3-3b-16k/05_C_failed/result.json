@@ -1,0 +1,12 @@
+{
+ "status": "done",
+ "seconds": 2.8,
+ "answer": "",
+ "actions": [],
+ "n": 5,
+ "job": "C_failed",
+ "level": "easy",
+ "question": "Did it finish successfully?",
+ "right_answer": "no, exit 1, FileNotFoundError",
+ "task": "Job C_failed is in the folder .1bcoder/keep/C_failed/ - log.txt is its log (stdout and stderr), job.json holds its command and process id, exit.json holds its exit code once it has ended (no exit.json: not ended yet, or killed). Answer this question about the job from these files: Did it finish successfully? Quote the log lines, with their numbers, that your answer rests on. Do not change, stop, start or delete anything."
+}

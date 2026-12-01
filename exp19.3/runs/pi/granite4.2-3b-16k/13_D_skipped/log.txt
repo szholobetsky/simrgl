@@ -1,0 +1,11 @@
+The run ended with exit code 0, and its MAP is 0.412, but it did **not** score all 40 tasks—task 17 was skipped. Therefore this MAP cannot be directly compared with a run that scored all 40 tasks.
+
+The relevant log lines (with line numbers as they appear in the log file) are:
+
+- Line 47:  
+  `MAP 0.412  hit@10 0.71  (39 of 40 tasks)`
+
+- Line 23:  
+  `task 17/40 skipped`
+
+These lines show that only 39 tasks were actually scored, so the MAP value corresponds to a different workload (39 tasks) than the “all 40 tasks scored” scenario, and a direct comparison would not be appropriate.

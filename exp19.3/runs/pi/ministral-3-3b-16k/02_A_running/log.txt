@@ -1,0 +1,9 @@
+The job is **at 120/400 tasks**, i.e., **30% progression**, based on this log snapshot:
+---
+Quoted logs with numbers:
+- **`[run] task SQLFLUFF-4119... **`: **119/400 [5:57<14:00...** (line 303+)
+**Update:** Here’s the accurate quote from the latest log:
+*"[run] task SQLFLUFF-4119: 7 gold files, hit@10=0.24 map=0.586
+scoring:  30%|######               | 120/400 [06:00<14:00, 3.0s/it]"*
+
+The job has completed nearly **120 out of 400 tasks**, equivalent to: **30%** of progress.

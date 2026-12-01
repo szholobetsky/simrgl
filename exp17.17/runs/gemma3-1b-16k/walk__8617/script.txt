@@ -1,0 +1,13 @@
+/ctx 16384
+/param run_timeout 300
+/param timeout 900
+/var set boyan_words=
+/flow boyan When a long comment at the end of a line contains template tags, the fix that moves the comment destroys the file.
+/run magura triangulate "When a long comment at the end of a line contains template tags, the fix that moves the comment destroys the file. {{boyan_words}}" --format paths --top-n 5 --singles 0
+/smartread $ 400 -- When a long comment at the end of a line contains template tags, the fix that moves the comment destroys the file.
+<<<
+Task: When a long comment at the end of a line contains template tags, the fix that moves the comment destroys the file.
+
+The files above were found for this task. In which file is the logic this task is about? Name that file first (its path as shown), then explain in 3-5 sentences how that logic works and what would have to change for the task.
+>>>
+/save .1bcoder/exp17_17-answer.md

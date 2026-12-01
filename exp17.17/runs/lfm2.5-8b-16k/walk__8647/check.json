@@ -1,0 +1,27 @@
+{
+ "model": "lfm2.5:8b-16k",
+ "host": "http://192.168.0.229:11434",
+ "arm": "walk",
+ "task": "8647",
+ "gold": [
+  "src/sqlfluff/rules/layout/LT09.py",
+  "test/fixtures/rules/std_rule_cases/LT09.yml"
+ ],
+ "status": "done",
+ "seconds": 133,
+ "top5": [
+  "src/sqlfluff/dialects/dialect_ansi.py",
+  "src/sqlfluff/dialects/dialect_sparksql.py",
+  "src/sqlfluff/dialects/dialect_mysql.py",
+  "src/sqlfluff/dialects/dialect_redshift.py",
+  "src/sqlfluff/dialects/dialect_exasol.py"
+ ],
+ "gold_in_top5": [],
+ "first_named": "src/sqlfluff/utils/reflow/reindent.py",
+ "first_is_gold": false,
+ "gold_named": [],
+ "changed_by_agent": [
+  "?? .1bcoder/exp17_17-answer.md"
+ ],
+ "answer": "src/sqlfluff/utils/reflow/reindent.py  \nThe `_revise_comment_lines` function revises comment lines using indent balance, moving elements such as column references when a SELECT DISTINCT or TOP is present. It incorrectly pushes the selected column into the comment because it assumes the next token after the keyword is a column reference. To fix the bug, the function must be updated to detect SELECT DISTINCT/TOP and preserve the selected column outside the comment. This change would prevent the automatic correction from altering the query structure in such cases."
+}

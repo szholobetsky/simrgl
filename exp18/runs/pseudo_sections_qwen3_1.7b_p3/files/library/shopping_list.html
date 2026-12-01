@@ -1,0 +1,18 @@
+## spec 1.1.1
+The HTML page displaying the shopping list of items with quantity below the low threshold.
+
+CONSTANTS:
+- LOW_THRESHOLD: int
+- ITEM_ID: str
+- QUANTITY: int
+- UNIT: str
+
+FUNCTIONS:
+- generate_shopping_list() -> str
+  1. Query inventory for items with quantity < LOW_THRESHOLD.
+  2. Format the list into HTML.
+  3. Return the HTML string.
+
+CALLS:
+- library/item.py: get_items_with_low_threshold()
+- library/html: render_template('shopping_list.html', items=items)

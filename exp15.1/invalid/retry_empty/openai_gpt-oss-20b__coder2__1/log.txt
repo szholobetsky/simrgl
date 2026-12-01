@@ -1,0 +1,25 @@
+[bench] host openai://localhost:4000 model openai/gpt-oss-20b agent coder2 workspace C:\Users\stasz\AppData\Local\Temp\exp15_sqlfluff\openai_gpt-oss-20b__coder2__1
+script: 3 line(s) — auto-applying all
+─── Step [1] line 1 ─────────────────────
+/ctx 32768
+[ctx set to 32768 tokens]
+─── Step [2] line 2 ─────────────────────
+/proc gate on action-required-dev
+[proc] persistent: action-required-dev (gate (PASS/FAIL before ACTIONs))
+─── Step [3] line 3 ─────────────────────
+/agent coder2 add a new lint rule to sqlfluff that reports identifiers (column, table and function names) longer than 8 characters. Find how the existing rules are written and registered, write the new rule the same way, and check it with python -m sqlfluff lint on a small SQL file.
+[coder2]  Candidate default agent: search_code, grep, read, replace_def, add_def, save_code, mkdir, run.
+[coder2] tools: search_code, grep, read, replace_def, add_def, save_code, mkdir, run
+[coder2] max_turns: 30  auto_exec: True  watch
+[coder2] task: add a new lint rule to sqlfluff that reports identifiers (column, table and function names) longer than 8 characters. Find how the existing rules are written and registered, write the new rule the same way, and check it with python -m sqlfluff lint on a small SQL file.
+
+
+[coder2] ── turn 1/30 ────────────────────  ctx 620/32768 (1%)
+─── AI ──────────────────────────────────
+We need to add a new lint rule to sqlfluff. The project likely contains code for rules. Let's search for rules.
+error: litellm.ServiceUnavailableError: litellm.MidStreamFallbackError: litellm.APIError: APIError: GroqException - Tool choice is none, but model called a tool. Received Model Group=openai/gpt-oss-20b
+Available Model Group Fallbacks=None
+
+
+[coder2] empty reply, stopping
+script complete

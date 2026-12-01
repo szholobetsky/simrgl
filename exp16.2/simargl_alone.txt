@@ -1,0 +1,20 @@
+gold                sqlfluff      sqlfluff-simargl  sqlfluff-simargl-cod   task
+CP03                       -                   #48                     -   make sure built-in sql calls like sum and count are written in the same letter case
+LT05                     #26                   #34                     -   complain when a sql statement goes past 100 characters on one row
+CV01                       -                     -                    #1   pick one way to write the inequality operator and stick to it
+RF04                       -                     -                     -   a column named select or order should be flagged
+AM08                       -                     -                     -   warn about tables listed with commas in the from clause and no condition between them
+LT12                     #15                   #27                    #5   files should end with exactly one empty line at the bottom
+ST03                       -                     -                     -   a with block that nothing reads from should be reported
+AL06                      #9                     -                     -   short names given to tables in from must be at least 3 letters
+RF05                     #41                     -                     -   forbid dollar and hash signs in column names
+ST05                     #30                     -                    #7   nested selects inside from should be moved out
+LT15                      #2                     -                    #1   too many blank rows in a row between statements
+CV13                      #2                     -                    #2   the last select of a model should not use star
+AL06                      #3                     -                     -   table column name length
+AL06                     #14                     -                    #5   change identifier length
+
+gold rule file in the top 5, of 14: {'sqlfluff': 3, 'sqlfluff-simargl': 0, 'sqlfluff-simargl-code': 5}
+indexes: sqlfluff = past tasks, granite-embedding:30m (--mode task); sqlfluff-simargl = past tasks, bge-large (--mode task); sqlfluff-simargl-code = code files, granite-embedding:30m (--mode file)
+gold: the rule file today or its pre-2.0 path (rules/L0nn.py, from the rule's aliases)
+time: 553 s

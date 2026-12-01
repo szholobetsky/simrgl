@@ -1,0 +1,5 @@
+$ python calc.py
+File "C:\Users\stasz\AppData\Local\Temp\claude\C--Projects-simrgl\c04cd08c-c41d-4a95-aa4c-9156265e40bf\scratchpad\bench\runs\granite4.1_3b__pi__scripted__1\calc.py", line 2
+    if b == 0:
+    ^^
+IndentationError: expected an indented block after function definition on line 1

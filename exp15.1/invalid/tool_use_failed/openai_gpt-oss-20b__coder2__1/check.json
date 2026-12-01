@@ -1,0 +1,17 @@
+{
+ "model": "openai/gpt-oss-20b",
+ "agent": "coder2",
+ "run": 1,
+ "secs": 5,
+ "status": "done",
+ "turns": 1,
+ "actions": 0,
+ "rule_works": false,
+ "result": {
+  "changed": [],
+  "new_rules": [],
+  "lint": {}
+ },
+ "dir": "C:\\Projects\\simrgl\\exp15\\runs_sqlfluff\\openai_gpt-oss-20b__coder2__1",
+ "workspace": "C:\\Users\\stasz\\AppData\\Local\\Temp\\exp15_sqlfluff\\openai_gpt-oss-20b__coder2__1"
+}

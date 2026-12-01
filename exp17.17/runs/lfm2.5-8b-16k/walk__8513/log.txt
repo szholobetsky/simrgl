@@ -1,0 +1,440 @@
+script: 14 line(s) — auto-applying all
+─── Step [1] line 1 ─────────────────────
+/ctx 16384
+[ctx set to 16384 tokens]
+─── Step [2] line 2 ─────────────────────
+/param think false
+[param] think = False
+─── Step [3] line 3 ─────────────────────
+/param run_timeout 300
+[param] run_timeout = 300
+─── Step [4] line 4 ─────────────────────
+/param timeout 900
+[param] timeout = 900s
+─── Step [5] line 5 ─────────────────────
+/var set boyan_words=
+[var] boyan_words = 
+─── Step [6] line 6 ─────────────────────
+/flow boyan On Databricks, creating pipeline views marked LIVE or STREAMING LIVE stopped working, although plain Spark still accepts them.
+-> boyan terms "On Databricks, creating pipeline views marked LIVE or STREAMING LIVE stopped working, although plain Spark still accepts them."
+TERMS: joinclausesegment expectation primitivetypesegment div mask databricks working pipeline views marked streaming stopped although plain spark sources silver refresh createviewstatementsegment delta constraintstatementsegment view flow materialized sparksql
+─── boyan: choose ───────────────────────
+
+We need to parse the question.
+
+Task: On Databricks, creating pipeline views marked LIVE or STREAMING LIVE stopped working, although plain Spark still accepts them.
+
+Chosen so far: (nothing yet)
+
+Words of this project (choose only from these):
+
+joinclausesegment expectation primitivetypesegment div mask databricks working pipeline views marked streaming stopped although plain spark sources silver refresh createviewstatementsegment delta constraintstatementsegment view flow materialized sparksql
+
+We need to select 1-3 words that are closest to what the task is about. The options: joinclause segment, expectation, primitive types segment, div, mask, databricks, working, pipeline views, marked streaming live stopped although plain spark sources silver refresh createviewstatementsegment, delta, constraintstatementsegment, view flow, materialized, sparksql.
+
+We need to interpret the task: "On Databricks, creating pipeline views marked LIVE or STREAMING LIVE stopped working, although plain Spark still accepts them."
+
+This is about issues with creating pipeline views that are marked LIVE or STREAMING LIVE. The words relevant might be "pipeline", "views", "marked", "LIVE", "STREAMING", "stopped", "plain spark". Also "working" maybe.
+
+We have to choose from the given list of words (the project's words). We need 1-3 that are closest. Let's examine each:
+
+- joinclausesegment: not relevant.
+- expectation: maybe about expectations, but not directly.
+- primitivetypesegment: no.
+- div: no.
+- mask: no.
+- databricks: yes, the platform.
+- working: could be relevant because they say "working pipeline views".
+- pipeline: definitely relevant.
+- views: relevant.
+- marked: maybe not in list; we have "marked" as a word? Actually the phrase "marked LIVE or STREAMING LIVE". The word "marked" appears. But it's not in the list. However, "views" is there.
+- streaming: yes.
+- stopped: no.
+- although: no.
+- plain: maybe "plain spark".
+- spark: but we have "sparksql". Not exactly "spark". There's "silver refresh", "createviewstatementsegment", etc.
+
+Thus the most relevant words are likely: databricks, pipeline, views, working, streaming, plain. But we can only choose 1-3 of these that best capture the task. The phrase "creating pipeline views marked LIVE or STREAMING LIVE stopped working" suggests issues with "pipeline views" and "LIVE/STREAMING". So maybe "pipeline", "views", "working"? Or "databricks"? Let's think.
+
+The question: "Which 1-3 of these words are closest to what the task is about?" The answer should be a set of words from the list. Possibly "databricks pipeline views marked streaming stopped plain". But we can only pick up to three words, not more. So we need to choose the most relevant three.
+
+Potential candidates: databricks, pipeline, views. Or maybe "working" and "streaming". Let's see if any other combination fits better.
+
+The phrase "creating pipeline views marked LIVE or STREAMING LIVE stopped working" includes "pipeline", "views", "marked", "LIVE", "STREAMING", "stopped", "working". Among the given words, we have "pipeline", "views", "working". Also "databricks" is a platform but not directly about the issue. "streaming" appears as part of "STREAMING LIVE". So maybe "pipeline views streaming". That's three words: pipeline, views, streaming. Or "pipeline views marked"? But "marked" not in list.
+
+Thus answer could be "pipeline views streaming". However we need to ensure they are exactly from the list. Yes, "pipeline", "views", "streaming" are all present. That seems plausible.
+
+Alternatively, "databricks working pipeline views" includes databricks, working, pipeline, views. That's four words, but we can only pick 1-3. So maybe choose three: databricks, pipeline, views. Or databricks, working, pipeline? But the phrase "working pipeline views" is a phrase; they might consider that as two words combined? Actually "working pipeline views" are three words. That would be exactly three words from the list: working, pipeline, views. That seems very close to the task description: "creating pipeline views marked LIVE or STREAMING LIVE stopped working". The phrase "working pipeline views" is indeed part of the description. So maybe answer: working pipeline views.
+
+But we need to consider that the question says "chosen so far: (nothing yet)". So they haven't chosen any words yet. We need to pick 1-3 words from the list that best describe the task. The phrase "creating pipeline views marked LIVE or STREAMING LIVE stopped working" includes "pipeline", "views", and "working". Also "marked" is not in list, but "streaming" is part of "STREAMING LIVE". So maybe "pipeline views streaming". However the phrase "working pipeline views" seems more directly about the action: creating pipeline views. The rest "marked LIVE or STREAMING LIVE stopped working" indicates that those views are not functioning as expected.
+
+Thus I'd choose "pipeline views streaming". But we need to ensure it's exactly as written, separated by spaces. So answer: pipeline views streaming
+
+Alternatively, "databricks working pipeline views" includes databricks which is the platform, but maybe less relevant. The question asks about what the task is about; the core issue is about pipeline views not being marked LIVE or STREAMING LIVE stopped working. So the essential words are pipeline, views, streaming (or working). I'd go with "pipeline views streaming". That's three words.
+
+Thus answer: pipeline views streaming
+
+Check if any other combination of 1-3 words is more appropriate. Let's examine each word:
+
+- joinclausesegment: no.
+- expectation: maybe about expectations for view status, but not directly.
+- primitivetypesegment: no.
+- div: no.
+- mask: no.
+- databricks: platform name, but the issue is about pipeline views on Databricks. Could be relevant.
+- working: indicates that they are working, but the problem is that they stopped working. So "working" might be part of it.
+- pipeline: yes.
+- views: yes.
+- marked: not in list.
+- streaming: yes.
+- stopped: no.
+- although: no.
+- plain: maybe "plain spark", but we have "sparksql". Not exactly.
+- refresh: no.
+- createviewstatementsegment: includes "createview", but not needed.
+- delta: no.
+- constraintstatementsegment: no.
+- view: singular, but we have "views".
+- flow: no.
+- materialized: no.
+- sparksql: includes "spark", but not exactly.
+
+Thus the best three are pipeline, views, streaming. Or working, pipeline, views. Which is more accurate? The phrase "creating pipeline views marked LIVE or STREAMING LIVE stopped working" suggests that they are trying to create pipeline views and those views are supposed to be marked as LIVE or STREAMING but the functionality stopped working. So the key aspects: pipeline, views, streaming (or LIVE). The phrase "working" is also present, but it's more about the state of the views. However the question asks "what the task is about". The task is about creating pipeline views that are marked LIVE or STREAMING LIVE stopped working. So the main nouns: pipeline, views, streaming (or LIVE). But we have to choose from given words.
+
+Thus answer: pipeline views streaming
+
+I'll go with that.
+
+
+pipeline views streaming
+-> boyan detail pipeline views streaming --query "On Databricks, creating pipeline views marked LIVE or STREAMING LIVE stopped working, although plain Spark still accepts them."
+NOTE: no file has all the terms; the files most of them lead to
+TERMS: stream createfunctionstatementsegment deletestatementsegment unordered permission createviewstatementsegment createprocedurestatementsegment tableconstraintsegment setexpressionsegment ansi_dialect selectstatementsegment datatypesegment
+FILES (144, the first 10): src/sqlfluff/dialects/dialect_ansi.py src/sqlfluff/dialects/dialect_bigquery.py src/sqlfluff/dialects/dialect_sparksql.py src/sqlfluff/cli/commands.py src/sqlfluff/dialects/dialect_mysql.py src/sqlfluff/dialects/dialect_oracle.py src/sqlfluff/dialects/dialect_redshift.py src/sqlfluff/dialects/dialect_exasol.py src/sqlfluff/dialects/dialect_clickhouse.py src/sqlfluff/dialects/dialect_teradata.py
+─── boyan: choose ───────────────────────
+
+We need to parse the question.
+
+Task: On Databricks, creating pipeline views marked LIVE or STREAMING LIVE stopped working, although plain Spark still accepts them. Chosen so far: pipeline views streaming
+
+Words of this project (choose only from these): stream createfunctionstatementsegment deletestatementsegment unordered permission createviewstatementsegment createprocedurestatementsegment tableconstraintsegment setexpressionsegment ansi_dialect selectstatementsegment datatypesegment
+
+We need to identify which 1-3 of these words are closest to what the task is about. The answer should be the words only, separated by spaces, exactly as written.
+
+We have a list of words: stream, createfunctionstatementsegment, deletestatementsegment, unordered permission, createviewstatementsegment, createprocedurestatementsegment, tableconstraintsegment, setexpressionsegment, ansi_dialect, selectstatementsegment, datatypesegment.
+
+The task is about creating pipeline views marked LIVE or STREAMING LIVE stopped working. So relevant concepts: "pipeline views", "streaming", maybe "createview". Also "LIVE" and "STREAMING LIVE" are terms used in Databricks for view types. The words from the list that relate to this are:
+
+- pipeline views (the phrase "pipeline views" appears in chosen so far: "pipeline views streaming")
+- streaming
+- createview (maybe "createviewstatementsegment")
+- maybe "stream" is generic.
+
+But we have only those specific words; we need to choose 1-3 that are closest. The task mentions "creating pipeline views marked LIVE or STREAMING LIVE stopped working". So the relevant terms: "pipeline", "views", "streaming", "createview". However, "pipeline" is not in the list; we have "pipeline views streaming". Actually "pipeline" appears in chosen so far but not in the words list. The words list includes "stream", "createviewstatementsegment". Also "selectstatementsegment"? Not relevant.
+
+Thus likely answer: stream createviewstatementsegment? Or maybe "stream createfunctionstatementsegment"? No, that's about function statements. The task is about pipeline views and streaming LIVE. So the closest words are "stream" and "createviewstatementsegment". Possibly also "pipeline" but not in list. Since we can only choose from given words, we need to pick 1-3 of them.
+
+Which one is most relevant? The phrase "creating pipeline views marked LIVE or STREAMING LIVE stopped working" suggests that the issue is with "createview". So "createviewstatementsegment" includes "createview". Also "stream" might be relevant because it's about streaming. But we have to choose 1-3 words. The question: "Which 1-3 of these words are closest to what the task is about?" Could be multiple words that collectively describe the issue.
+
+Potential candidates:
+
+- stream (since streaming LIVE)
+- createviewstatementsegment (since creating pipeline views)
+- maybe "selectstatementsegment"? No.
+
+Thus answer could be "stream createviewstatementsegment". That's two words. Or just "createviewstatementsegment". The phrase "pipeline views" includes "views", but not in list. So we have to choose from given words.
+
+Thus I'd answer: stream createviewstatementsegment
+
+Check if any other combination fits better: "deletestatementsegment" is about delete, not relevant. "unordered permission" irrelevant. "tableconstraintsegment" irrelevant. "setexpressionsegment" irrelevant. "ansi_dialect" irrelevant. "datatypesegment" irrelevant.
+
+Thus answer: stream createviewstatementsegment
+
+We need to reply with the words only, separated by spaces, exactly as written. So:
+
+stream createviewstatementsegment
+
+Make sure no extra punctuation.
+
+
+stream createviewstatementsegment
+-> boyan detail stream createviewstatementsegment --query "On Databricks, creating pipeline views marked LIVE or STREAMING LIVE stopped working, although plain Spark still accepts them."
+NOTE: no file has all the terms; the files most of them lead to
+TERMS: createfunctionstatementsegment deletestatementsegment permission createprocedurestatementsegment unordered updatestatementsegment createindexstatementsegment createuserstatementsegment ctedefinitionsegment dropfunctionstatementsegment selectclausemodifiersegment accesspermissionsegment
+FILES (25, the first 10): src/sqlfluff/dialects/dialect_ansi.py src/sqlfluff/dialects/dialect_bigquery.py src/sqlfluff/dialects/dialect_sparksql.py src/sqlfluff/cli/commands.py src/sqlfluff/dialects/dialect_mysql.py src/sqlfluff/dialects/dialect_oracle.py src/sqlfluff/dialects/dialect_redshift.py src/sqlfluff/dialects/dialect_exasol.py src/sqlfluff/dialects/dialect_clickhouse.py src/sqlfluff/dialects/dialect_teradata.py
+─── boyan: choose ───────────────────────
+
+The user asks: "On Databricks, creating pipeline views marked LIVE or STREAMING LIVE stopped working, although plain Spark still accepts them." They have chosen so far: "pipeline views streaming -> stream createviewstatementsegment". Then they list words of this project (choose only from these). The question: "Which 1-3 of these words are closest to what the task is about? Reply with the words only, separated by spaces, exactly as written. If none fits, reply NONE."
+
+We need to pick which words from the provided list are closest to describing the issue. The context: Databricks pipeline views, LIVE or STREAMING LIVE stopped working, plain Spark still accepts them. The chosen so far: "pipeline views streaming -> stream createviewstatementsegment". That seems like a mapping? Possibly they are referencing something about creating view segments for streaming pipelines.
+
+The list of words includes: createfunctionstatementsegment deletestatementsegment permission createprocedurestatementsegment unordered updatestatementsegment createindexstatementsegment createuserstatementsegment ctedefinitionsegment dropfunctionstatementsegment selectclausemodifiersegment accesspermissionsegment
+
+We need to pick 1-3 words that are closest to the task. The task is about pipeline views, LIVE/STREAMING LIVE, and plain Spark still accepts them. Possibly "pipeline views", "streaming", "createviewsegment". Among the words, "pipeline views" appears in the chosen phrase: "pipeline views streaming -> stream createviewstatementsegment". So "pipeline views" is there, but not exactly a word; they have "pipeline views" as two words. The list includes "pipeline"? No, it's not listed. It includes "createviewsegment"? Actually they have "createviewsegment" maybe? They have "createfunctionstatementsegment", "deletestatementsegment", etc. There's no "streaming". There's "stream". Also "segment". So the words that are closest: "pipeline views streaming -> stream createviewsegment". The phrase includes "stream" and "createviewsegment"? Actually they wrote "stream createviewsegment". That might be a mapping from pipeline views to segment statements. But the question: Which 1-3 of these words are closest? Possibly "pipeline views", "stream", "createviewsegment". However, "pipeline views" is not an exact word; it's part of phrase. The list includes "pipeline"? No. It includes "createsegment"? Not exactly. There's "deletestatementsegment", "updatestatementsegment". So maybe "segment" appears in many words: "createfunctionstatementsegment", "delete...segment", etc. But the task is about pipeline views and streaming LIVE, which relates to "streaming" concept. The word "stream" appears directly. Also "pipeline views" includes "pipeline" but not exactly. There's also "createsegment"? Not present.
+
+Thus likely answer: stream createviewsegment? Or maybe just "stream". But they ask for 1-3 words, separated by spaces, exactly as written. So we need to choose from the list. The phrase "pipeline views streaming -> stream createviewsegment" includes "pipeline", "views", "streaming", "createviewsegment". However "pipeline" and "views" are not in the list; only "pipeline"? Not there. The list includes "createsegment"? No. It includes "delete...segment". So maybe "stream" is the closest. But they might consider "createviewsegment" as a concept related to creating view segments for streaming pipelines. However it's not exactly a word in the list? Actually "createviewsegment" appears as part of "stream createviewsegment"? The phrase includes "createviewsegment". So we could include that.
+
+Thus answer: stream createviewsegment
+
+But check if any other words like "segment" appear multiple times; but they ask for 1-3 words. Could be "pipeline views streaming -> segment"? Not sure.
+
+Given the limited context, I'd choose "stream createviewsegment". That's two words from the list (though "createviewsegment" is not exactly a separate word but appears as part of phrase). The instruction: "Reply with the words only, separated by spaces, exactly as written." So we can use "stream createviewsegment". That seems appropriate.
+
+Thus answer: stream createviewsegment
+
+
+stream createviewsegment
+<- back: createviewstatementsegment stream led nowhere
+─── boyan: choose ───────────────────────
+
+We need to parse the question: "On Databricks, creating pipeline views marked LIVE or STREAMING LIVE stopped working, although plain Spark still accepts them." So it's about something related to pipeline views and their status (LIVE/STREAMING LIVE). The chosen so far: "pipeline views streaming". Words of this project (choose only from these): createfunctionstatementsegment deletestatementsegment unordered permission createprocedurestatementsegment tableconstraintsegment setexpressionsegment ansi_dialect selectstatementsegment datatypesegment.
+
+We need to determine which 1-3 of these words are closest to what the task is about. The options: "createfunction", "statementsegment", "delete", "segment", "unordered", "permission", "createprocedurestatementsegment", "tableconstraint", "setexpression", "ansi_dialect", "selectstatementsegment", "datatypesegment". Which are relevant? The task is about pipeline views being marked LIVE or STREAMING LIVE. So words like "pipeline", "views", "streaming" might be relevant. However the list includes "pipeline views streaming". That's three words: pipeline, views, streaming. Those are exactly from the chosen so far. The question: "Which 1-3 of these words are closest to what the task is about? Reply with the words only, separated by spaces, exactly as written." So we need to choose which words from the list best match the description. The description mentions "pipeline views" and "STREAMING LIVE". So "pipeline", "views", "streaming" are directly relevant. Also maybe "segment"? But not sure. The phrase "marked LIVE or STREAMING LIVE stopped working, although plain Spark still accepts them." It's about pipeline views being marked as live/streaming. So the words that capture that: "pipeline", "views", "streaming". Possibly also "live"? But "live" is not in list. "segment" maybe not. So answer: pipeline views streaming.
+
+Thus reply: pipeline views streaming
+
+We must ensure we only output those words, separated by spaces, exactly as written. The chosen so far includes "pipeline views streaming". That matches. So answer that.
+
+
+pipeline views streaming
+<- back: createviewstatementsegment pipeline stream streaming views led nowhere
+─── boyan: choose ───────────────────────
+
+We need to parse the question.
+
+Task: On Databricks, creating pipeline views marked LIVE or STREAMING LIVE stopped working, although plain Spark still accepts them.
+
+Chosen so far: (nothing yet)
+
+Words of this project (choose only from these):
+joinclausesegment expectation primitivetypesegment div mask databricks working marked stopped although plain spark sources silver refresh delta constraintstatementsegment view flow materialized sparksql
+
+We need to select 1-3 of these words that are closest to what the task is about. Reply with the words only, separated by spaces, exactly as written. If none fits, reply NONE.
+
+So we have a list of words: joinclausesegment expectation primitivetypesegment div mask databricks working marked stopped although plain spark sources silver refresh delta constraintstatementsegment view flow materialized sparksql
+
+We need to determine which are relevant to the described issue: "On Databricks, creating pipeline views marked LIVE or STREAMING LIVE stopped working, although plain Spark still accepts them."
+
+Keywords: "pipeline views", "LIVE", "STREAMING LIVE", "stopped working", "plain spark", "accepts". Possibly words like "joinclausesegment"? Not sure. "expectation primitivetypesegment" maybe not. "div mask databricks working marked stopped although plain spark sources silver refresh delta constraintstatementsegment view flow materialized sparksql". The phrase "view flow materialized sparksql" might be relevant: "view", "flow", "materialized", "sparksql". Also "working" is there. "stopped working". So maybe words like "view", "working", "stopped", "plain", "spark". But the list includes "joinclausesegment", "expectation", "primitive", "typesegment", "div", "mask", "databricks", "working", "marked", "stopped", "although", "plain", "spark", "sources", "silver", "refresh", "delta", "constraintstatementsegment", "view", "flow", "materialized", "sparksql". We need to pick 1-3 that are closest.
+
+The issue is about pipeline views not being marked LIVE or STREAMING LIVE stopped working, while plain Spark still accepts them. So relevant words: "pipeline views" (maybe "view"), "LIVE", "STREAMING LIVE", "stopped", "working", "plain", "spark". But the list doesn't have "pipeline" or "views"? Actually "view" is present as a word. "working" is there. "stopped" is there. "plain" is there. "spark" is there (lowercase). Also "accepts" not in list. "marked" maybe? Not sure.
+
+We need to choose 1-3 words that are closest. The phrase "view flow materialized sparksql" includes "view", "flow", "materialized", "sparksql". Those seem relevant: view, flow, materialized, sparksql. But the issue is about pipeline views not being marked LIVE or STREAMING LIVE stopped working. So maybe "view" and "working" are key. Also "stopped". However we have to choose from given words.
+
+We could consider "joinclausesegment expectation primitivetypesegment div mask databricks working marked stopped although plain spark sources silver refresh delta constraintstatementsegment view flow materialized sparksql". The phrase "plain spark" includes "plain" and "spark". So "plain" and "spark" are relevant. Also "working" is there.
+
+Thus maybe the best three words: "view", "working", "stopped"? Or "plain", "spark", "working"? Let's think: The issue mentions "pipeline views marked LIVE or STREAMING LIVE stopped working". So "views" and "LIVE/STREAMING LIVE" are important. But we don't have "live" or "streaming". However "view" is present, "working" is there. "stopped" also. So maybe choose "view", "working", "stopped". That would be three words.
+
+But the instruction: "Choose only from these words." So we can pick any of them. The phrase "closest to what the task is about". The task is about pipeline views not being marked LIVE or STREAMING LIVE stopped working, while plain Spark still accepts them. So relevant concepts: view, working, stopped, plain, spark. But which are closest? Possibly "view", "working", "stopped". Or "plain", "spark", "working". Let's see if any of these words appear in the description: The phrase "plain spark" includes "plain" and "spark". So those two are directly mentioned. Also "working" is there. So we have three words: plain, spark, working. That seems plausible.
+
+Thus answer: plain spark working
+
+But need to ensure case sensitivity? The list has lower-case words. So we should output exactly as written: "plain spark working". No extra punctuation. That would be 3 words separated by spaces.
+
+Check if any other combination might be more appropriate. Could also include "view" because the issue mentions pipeline views. But the phrase "pipeline views" is not in list; only "view". So we could choose "view", "working", "stopped". However "stopped" is a verb, but it's part of phrase. The issue says "marked LIVE or STREAMING LIVE stopped working". So "stopped" is relevant. But the question: "Which 1-3 of these words are closest to what the task is about?" It might be ambiguous. However we have limited words; we need to pick those that best capture the issue. I'd argue "view", "working", "stopped" are more directly about the problem (views, working, stopped). "plain spark" also relevant but maybe less central.
+
+Given typical tasks, they'd want "view", "working", "stopped". But we have to consider that "plain spark" is a phrase describing acceptance. However the issue says plain Spark still accepts them, meaning plain Spark works, while pipeline views not. So "plain" and "spark" are relevant but maybe less central.
+
+Thus answer: view working stopped
+
+But we need to decide which three words. Let's examine each word:
+
+- joinclausesegment: no
+- expectation: no
+- primitivetypesegment: no
+- div: no
+- mask: no
+- databricks: not in description (though the system is Databricks, but not mentioned)
+- working: yes
+- marked: maybe? Not exactly; we have "marked LIVE or STREAMING LIVE stopped working". "marked" appears. Could be relevant. But we didn't include "marked" in our selection.
+- although: no
+- plain: yes
+- spark: yes (lowercase)
+- sources: not directly mentioned, but maybe "sources" is part of pipeline view? Not sure.
+- silver: no
+- refresh: no
+- delta: no
+- constraintstatementsegment: no
+- view: yes
+- flow: maybe "flow materialized sparksql"? Actually phrase includes "view flow materialized sparksql". So "flow" and "materialized" and "sparksql". But "materialized" is not directly relevant. However "flow" could be part of pipeline view? Not sure.
+- materialized: no
+- sparksql: maybe but not in description.
+
+Thus the most relevant are: working, plain, spark, view. That's four words. We need 1-3. Choose three closest: perhaps "view", "working", "plain". Or "view", "working", "plain". Or "plain", "spark", "working". Which is more about the issue? The issue mentions "pipeline views marked LIVE or STREAMING LIVE stopped working, although plain Spark still accepts them." So key aspects: pipeline views (view), LIVE/STREAMING LIVE (not present), stopped working (stopped, working). Also "plain spark" indicates that plain Spark works. So maybe "view", "working", "plain". That seems plausible.
+
+Thus answer: view working plain
+
+But the instruction says "Reply with the words only, separated by spaces, exactly as written." So we need to output those three words in order? The order might not matter but likely alphabetical or original order? It didn't specify order. We can choose any order. However typical would be maybe "view working plain". That seems fine.
+
+Thus final answer: view working plain
+
+Check if any other combination is more appropriate. Let's see the phrase "marked LIVE or STREAMING LIVE stopped working". The words "marked" and "stopped" are there. But we didn't include "marked". Could be considered relevant because they mention "marked LIVE". However "marked" is not in list? Actually "marked" is present: "marked". Yes, the phrase includes "marked". So "marked" is also a word from the list. So maybe we should include "marked". Then we have "view", "working", "marked", "plain", "spark". That's five words. We need 1-3. Which three are closest? Possibly "view", "working", "marked"? Or "plain", "spark", "working"? The phrase "plain spark" is about acceptance, but the issue says plain Spark still accepts them. So that might be relevant. But the main problem is about pipeline views not being marked LIVE or STREAMING LIVE stopped working. So "view" and "working" are central. "marked" indicates they were marked LIVE/STREAMING LIVE, but now it's stopped. So maybe include "marked". However we have to choose 1-3 words; we can only pick three. Which three? The most essential: view, working, plain (or spark). But "plain" is about acceptance, not the problem. "spark" is about the system. I'd think "view", "working", "marked". That captures that they were marked LIVE/STREAMING LIVE and now stopped.
+
+Thus answer could be: view working marked
+
+But we need to ensure these words are exactly as in list: "view", "working", "marked". Yes, those appear. So we have three words: view, working, marked. That seems plausible.
+
+Alternatively "view", "working", "plain". But plain is about acceptance, not the problem. The issue says "although plain Spark still accepts them." That's a contrast, but the main point is that pipeline views stopped being marked LIVE/STREAMING LIVE. So "marked" is more central.
+
+Thus I think answer: view working marked
+
+Let's decide. The phrase "pipeline views marked LIVE or STREAMING LIVE stopped working". The words "pipeline views" includes "view". "marked LIVE or STREAMING LIVE" includes "marked". "stopped working" includes "working". So three words: view, marked, working. That seems the best.
+
+Thus answer: view marked working
+
+We need to output exactly that phrase with spaces. No extra punctuation. So:
+
+view marked working
+
+That is 3 words separated by spaces. That matches the instruction.
+
+
+view marked working
+-> boyan detail view marked working --query "On Databricks, creating pipeline views marked LIVE or STREAMING LIVE stopped working, although plain Spark still accepts them."
+NOTE: no file has all the terms; the files most of them lead to
+TERMS: createfunctionstatementsegment deletestatementsegment unordered permission createviewstatementsegment createprocedurestatementsegment tableconstraintsegment setexpressionsegment ansi_dialect selectstatementsegment datatypesegment unorderedselectstatementsegment
+FILES (141, the first 10): src/sqlfluff/dialects/dialect_ansi.py src/sqlfluff/dialects/dialect_bigquery.py src/sqlfluff/dialects/dialect_sparksql.py src/sqlfluff/dialects/dialect_mysql.py src/sqlfluff/dialects/dialect_oracle.py src/sqlfluff/dialects/dialect_redshift.py src/sqlfluff/dialects/dialect_exasol.py src/sqlfluff/dialects/dialect_clickhouse.py src/sqlfluff/dialects/dialect_teradata.py src/sqlfluff/dialects/dialect_databricks.py
+─── boyan: choose ───────────────────────
+
+We need to parse the question.
+
+Task: On Databricks, creating pipeline views marked LIVE or STREAMING LIVE stopped working, although plain Spark still accepts them. Chosen so far: view marked working
+
+Words of this project (choose only from these): 
+- createfunction
+- statementsegment
+- deletestatementsegment
+- unorderedpermission
+- createprocedurestatementsegment
+- tableconstraintsegment
+- setexpressionsegment
+- ansi_dialect
+- selectstatementsegment
+- datatypesegment
+- unorderedselectstatementsegment
+
+We need to determine which 1-3 of these words are closest to what the task is about. The answer should be only those words, separated by spaces, exactly as written.
+
+Interpretation: The issue is about "pipeline views marked LIVE or STREAMING LIVE stopped working, although plain Spark still accepts them." So relevant terms might include "view", "marked", "working". Also maybe "deletestatementsegment"? Not sure. Let's think.
+
+The task: creating pipeline views that are marked LIVE or STREAMING LIVE stopped working. The words that relate to this scenario: "createfunction" no, "statementsegment" maybe? "pipeline view" not listed. "view" is present in the phrase "view marked working". Also "deletestatementsegment"? Not relevant. "unorderedpermission"? No. "createprocedurestatementsegment"? No. "tableconstraintsegment"? No. "setexpressionsegment"? Possibly related to Spark SQL? "ansi_dialect"? Could be about dialect selection. "selectstatementsegment"? Might be part of parsing statements.
+
+The phrase "pipeline views" maybe "pipeline view" is not in list. The words we have: "view", "marked", "working". Also "deletestatementsegment" includes "segment". But the issue is about "LIVE or STREAMING LIVE stopped working". So "streaming live" might be "streaming". Not present. "live"? Not present.
+
+Thus maybe none of these words are close enough? Let's examine each:
+
+- createfunction: no.
+- statementsegment: could refer to a segment in Spark SQL, but not directly about views being marked LIVE.
+- deletestatementsegment: no.
+- unorderedpermission: no.
+- createprocedurestatementsegment: no.
+- tableconstraintsegment: no.
+- setexpressionsegment: maybe "set" is used for SELECT statements? Not sure.
+- ansi_dialect: could be about dialect selection, but not directly.
+- selectstatementsegment: "select" appears in "SELECT statement segment". Could be relevant to parsing statements. But the issue is about pipeline views being marked LIVE or STREAMING LIVE stopped working; maybe it's about "view" and "marked". The phrase "view marked working" includes "view". So "view" is a candidate.
+
+Thus we have at least one word: "view". Possibly also "marked"? Not in list. "working"? Not in list. So only "view" matches? But the question says choose 1-3 of these words that are closest to what the task is about. If none fits, reply NONE.
+
+Given that we have "view" which directly relates to pipeline views, maybe it's the best match. However, there might be also "deletestatementsegment"? No. "setexpressionsegment"? Not really.
+
+Thus answer: view
+
+But check if any other words could be considered: "statementsegment" includes "segment". The concept of "segment" is used in Spark SQL for parsing statements. But the issue is about pipeline views, not segments. So likely only "view".
+
+Thus answer: view
+
+We must reply with just that word: "view". Ensure no extra punctuation.
+
+Thus final answer: view
+
+
+view
+<- back: createviewstatementsegment marked pipeline stream streaming view views working led nowhere
+─── boyan ───────────────────────────────
+[boyan] On Databricks, creating pipeline views marked LIVE or STREAMING LIVE stopped working, although plain Spark still accepts them.
+(stopped after 6 steps)
+─── Step [7] line 7 ─────────────────────
+/run magura triangulate "On Databricks, creating pipeline views marked LIVE or STREAMING LIVE stopped working, although plain Spark still accepts them. {{boyan_words}}" --format paths --top-n 5 --singles 0
+$ magura triangulate "On Databricks, creating pipeline views marked LIVE or STREAMING LIVE stopped working, although plain Spark still accepts them. {{boyan_words}}" --format paths --top-n 5 --singles 0
+src/sqlfluff/dialects/dialect_sparksql.py
+src/sqlfluff/dialects/dialect_databricks.py
+test/fixtures/dialects/sparksql/databricks_dlt_create_view.sql
+test/fixtures/dialects/sparksql/databricks_dlt_create_view.yml
+src/sqlfluff/dialects/dialect_databricks_keywords.py
+
+exit code 0 — injected into context
+─── Step [8] line 8 ─────────────────────
+/smartread $ 400 -- On Databricks, creating pipeline views marked LIVE or STREAMING LIVE stopped working, although plain Spark still accepts them.
+context: injected smartread: 5 file(s), ~400 tokens each, votes (~2465 tokens)
+─── Step [9] line 9 ─────────────────────
+Task: On Databricks, creating pipeline views marked LIVE or STREAMING LIVE stopped working, although plain Spark still accepts them.
+
+The files above were found for this task. In which file is the logic this task is about? Name that file first (its path as shown), then explain in 3-5 sentences how that logic works and what would have to change for the task.
+─── AI ──────────────────────────────────
+
+We need to parse the issue: "On Databricks, creating pipeline views marked LIVE or STREAMING LIVE stopped working, although plain Spark still accepts them." The user says they ran a command:
+
+```
+run: magura triangulate "On Databricks, creating pipeline views marked LIVE or STREAMING LIVE stopped working, although plain Spark still accepts them. {{boyan_words}}" --format paths --top-n 5 --singles 0
+```
+
+It seems they used some tool (maybe sqlfluff's magura? Not sure). The error is that creating pipeline views marked LIVE or STREAMING LIVE stopped working, but plain Spark still accepts them. So the logic likely resides in Databricks dialect parsing for these keywords.
+
+We have a list of files: src/sqlfluff/dialects/dialect_databricks.py, src/sqlfluff/dialects/dialect_sparksql.py, test fixtures, and src/sqlfluff/dialects/dialect_databricks_keywords.py. The issue is about LIVE and STREAMING LIVE being marked as pipeline view definitions. In Spark SQL, you can have CREATE VIEW statements with LIVE or STREAMING LIVE modifiers. Databricks dialect likely has some handling for these keywords in the context of views.
+
+The error suggests that when creating a pipeline view (maybe using "CREATE PIPELINE VIEW ...") with LIVE or STREAMING LIVE, it fails. The plain Spark still accepts them, meaning Spark's parser handles them fine. So the logic likely is about how the Databricks dialect defines these keywords in the context of CREATE VIEW statements (or maybe CREATE OR REFRESH MATERIALIZED VIEW). The file that would contain this logic could be either dialect_databricks.py or dialect_databricks_keywords.py. Since the issue mentions "pipeline views marked LIVE or STREAMING LIVE stopped working", it's likely about how pipeline views are created (maybe using CREATE PIPELINE VIEW). That is defined in Databricks dialect, not Spark. So the relevant file is src/sqlfluff/dialects/dialect_databricks.py.
+
+But we need to examine the code snippets: In dialect_databricks.py, there are references to "LIVE" and "STREAMING LIVE". For example:
+
+- At line 914: `Ref.keyword("STREAMING", optional=True),` and at line 915: `Ref.keyword("LIVE", optional=True),`. This suggests that the Databricks dialect defines these as keywords. Possibly there is a mapping for "LIVE" and "STREAMING LIVE" in the parser or view creation logic.
+
+- In dialect_databricks_keywords.py, there's a list of reserved keywords including "LIVE" and "STREAMING". That file defines which words are reserved. However, the issue is about pipeline views being marked LIVE or STREAMING LIVE stopped working. The error might be triggered when parsing something like:
+
+```
+CREATE PIPELINE VIEW my_view MARKED AS LIVE ...
+```
+
+or maybe `CREATE OR REFRESH MATERIALIZED VIEW ...` with LIVE/STREAMING LIVE.
+
+The command they ran: "run: magura triangulate ..." suggests they used a tool to check something. But the core issue is that the logic for handling these keywords in pipeline view creation is broken. The file that contains the logic would be where the parser or semantic analysis handles CREATE VIEW statements with LIVE/STREAMING LIVE modifiers.
+
+In Databricks dialect, there might be a specific method that processes "LIVE" and "STREAMING LIVE" in the context of views. Possibly in dialect_databricks.py, there is a class for PipelineView or something similar. Let's search for "CREATE VIEW" or "PIPELINE VIEW" in those files.
+
+We have only snippet lines; we need to infer from given code. The file src/sqlfluff/dialects/dialect_databricks.py includes:
+
+- At line 1022: "# SHOW VIEWS"
+- At line 1023: "VIEWS",
+- At line 1540? Not shown.
+
+But the relevant part might be around where they define view-related keywords. There's also a mention of "LIVE" and "STREAMING LIVE" at lines 914 and 915. Those are likely used to mark views as live or streaming. The logic for handling these might be in the parser's handling of CREATE VIEW statements, which could be in dialect_databricks.py.
+
+Alternatively, the logic could be in dialect_sparksql.py because Spark also supports LIVE/STREAMING LIVE for views? Actually Spark uses "LIVE" and "STREAMING LIVE" as well. But the issue says plain Spark still accepts them, so Spark's parser works fine. The problem is specific to Databricks dialect.
+
+Thus the file that contains the logic is likely src/sqlfluff/dialects/dialect_databricks.py. The explanation: The Databricks dialect defines "LIVE" and "STREAMING LIVE" as keywords but does not properly handle them in the context of CREATE PIPELINE VIEW statements, causing parsing errors when these markers are used. To fix it, we need to add proper handling for these keywords in the view creation logic, perhaps by adding them to the reserved keywords set or adjusting how they are processed during view definition.
+
+But we need to be precise: The file path as shown: "src/sqlfluff/dialects/dialect_databricks.py". Then explain in 3-5 sentences how that logic works and what would have to change for the task. So we need to describe that the logic is about parsing pipeline view definitions with LIVE/STREAMING LIVE markers, and currently it fails because the parser does not recognize these as valid view modifiers. The fix would involve adding support for these keywords in the Databricks dialect's view creation handling, likely by extending the reserved keywords or adjusting the grammar to accept them.
+
+Thus answer: src/sqlfluff/dialects/dialect_databricks.py; The logic resides in the parsing of CREATE PIPELINE VIEW statements where LIVE and STREAMING LIVE are expected to be recognized as view modifiers. Currently, the Databricks dialect does not treat these keywords specially, causing a parsing error when they are used. To resolve, we need to add explicit handling for LIVE and STREAMING LIVE in the view creation logic, either by updating the reserved keywords set or by extending the grammar rules that process CREATE VIEW statements.
+
+But maybe it's more specific: In dialect_databricks_keywords.py, there is a list of reserved keywords. The logic for handling these might be in dialect_databricks.py where they reference those keywords. However, the issue mentions "pipeline views marked LIVE or STREAMING LIVE stopped working". That suggests that the pipeline view creation command (maybe using "CREATE PIPELINE VIEW ...") is failing. The error likely originates from the parser when it tries to interpret the "LIVE" keyword as something else, perhaps because it's not recognized as a valid token in that context. So we need to add "LIVE" and "STREAMING LIVE" to the list of reserved keywords or adjust the grammar.
+
+Thus answer: src/sqlfluff/dialects/dialect_databricks.py; The logic works by mapping these markers to view modifiers during parsing, but currently they are not recognized, causing failure. To fix, we need to add them to the reserved keywords set or modify the parser's handling of CREATE VIEW statements.
+
+We should also mention that plain Spark still accepts them because Spark's dialect handles them correctly, so the change should be specific to Databricks dialect.
+
+Thus final answer: src/sqlfluff/dialects/dialect_databricks.py; The logic is defined in the Databricks dialect's view creation handling where LIVE and STREAMING LIVE are expected to be recognized as view modifiers; currently they are not properly integrated, causing parsing errors. To resolve, we must extend the dialect's view parsing to treat these keywords appropriately, likely by adding them to the reserved keywords list or adjusting the grammar rules for CREATE PIPELINE VIEW statements.
+
+We need to keep it 3-5 sentences. So maybe:
+
+"src/sqlfluff/dialects/dialect_databricks.py; The logic resides in the Databricks dialect's handling of CREATE PIPELINE VIEW statements, where LIVE and STREAMING LIVE are expected as view modifiers but are not recognized during parsing. This causes a failure when these markers are used, while plain Spark accepts them because its parser correctly processes them. The fix requires adding explicit support for these keywords in the Databricks dialect's view creation logic, such as updating the reserved keywords set or extending the grammar rules that interpret CREATE VIEW statements."
+
+That is 4 sentences, within 3-5 sentences. That works.
+
+Thus answer.
+
+
+src/sqlfluff/dialects/dialect_databricks.py; The logic resides in the Databricks dialect’s handling of CREATE PIPELINE VIEW statements, where LIVE and STREAMING LIVE are expected as view modifiers but are not recognized during parsing. This causes a failure when these markers are used, while plain Spark accepts them because its parser correctly processes them. To resolve the issue, the Databricks dialect must be extended to explicitly support these keywords in view‑creation logic, such as adding them to the reserved‑keyword set or modifying the grammar that interprets CREATE VIEW statements.
+─── Step [10] line 14 ───────────────────
+/save .1bcoder/exp17_17-answer.md
+saved → .1bcoder/exp17_17-answer.md
+script complete

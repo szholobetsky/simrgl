@@ -1,0 +1,5233 @@
+{
+"names": [
+{
+"name": "anchor:createfunctionstatementsegment",
+"files": [
+"src/sqlfluff/dialects/dialect_ansi.py",
+"src/sqlfluff/dialects/dialect_bigquery.py",
+"src/sqlfluff/dialects/dialect_duckdb.py",
+"src/sqlfluff/dialects/dialect_exasol.py",
+"src/sqlfluff/dialects/dialect_mariadb.py",
+"src/sqlfluff/dialects/dialect_mysql.py",
+"src/sqlfluff/dialects/dialect_oracle.py",
+"src/sqlfluff/dialects/dialect_sparksql.py"
+],
+"parent": "anchor:unordered",
+"depth": 2
+},
+{
+"name": "anchor:quiet",
+"files": [
+"src/sqlfluff/cli/commands.py",
+"test/cli/commands_test.py"
+],
+"parent": "anchor:commands",
+"depth": 1
+},
+{
+"name": "anchor:joinclausesegment",
+"files": [
+"src/sqlfluff/dialects/dialect_ansi.py",
+"src/sqlfluff/dialects/dialect_sparksql.py"
+],
+"parent": "anchor:sampling",
+"depth": 1
+},
+{
+"name": "anchor:checking",
+"files": [
+"pyproject.toml",
+"src/sqlfluff/core/linter/linted_file.py",
+"src/sqlfluff/core/parser/segments/base.py",
+"src/sqlfluff/core/plugin/hookspecs.py",
+"src/sqlfluff/core/rules/base.py"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:extend",
+"files": [
+"src/sqlfluff/dialects/dialect_bigquery.py",
+"test/fixtures/rules/std_rule_cases/LT02-indent.yml"
+],
+"parent": "anchor:possible",
+"depth": 1
+},
+{
+"name": "anchor:analyzer",
+"files": [
+"src/sqlfluff/core/templaters/jinja.py",
+"src/sqlfluff/core/templaters/slicers/tracer.py",
+"test/core/templaters/jinja_test.py"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:runaway",
+"files": [
+"src/sqlfluff/core/default_config.cfg",
+"test/core/rules/rules_test.py"
+],
+"parent": "anchor:unparsable",
+"depth": 1
+},
+{
+"name": "anchor:procedures",
+"files": [
+"src/sqlfluff/dialects/dialect_ansi_keywords.py",
+"src/sqlfluff/dialects/dialect_redshift_keywords.py",
+"src/sqlfluff/dialects/dialect_snowflake_keywords.py"
+],
+"parent": "anchor:unreserved",
+"depth": 2
+},
+{
+"name": "anchor:threads",
+"files": [
+"plugins/sqlfluff-templater-dbt/sqlfluff_templater_dbt/templater.py",
+"plugins/sqlfluff-templater-dbt/test/templater_test.py"
+],
+"parent": "anchor:node",
+"depth": 1
+},
+{
+"name": "anchor:permission",
+"files": [
+"src/sqlfluff/dialects/dialect_ansi.py",
+"src/sqlfluff/dialects/dialect_clickhouse.py",
+"src/sqlfluff/dialects/dialect_exasol.py",
+"src/sqlfluff/dialects/dialect_materialize.py",
+"src/sqlfluff/dialects/dialect_oracle.py",
+"src/sqlfluff/dialects/dialect_redshift.py"
+],
+"parent": "anchor:unordered",
+"depth": 2
+},
+{
+"name": "anchor:correlated",
+"files": [
+"src/sqlfluff/rules/structure/ST05.py",
+"test/fixtures/rules/std_rule_cases/RF01.yml",
+"test/fixtures/rules/std_rule_cases/RF02.yml",
+"test/fixtures/rules/std_rule_cases/RF03.yml",
+"test/fixtures/rules/std_rule_cases/ST05.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:tox",
+"files": [
+"test/fixtures/config/inheritance_a/nested/tox.ini",
+"test/fixtures/config/inheritance_b/tox.ini",
+"tox.ini"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:correlation",
+"files": [
+"src/sqlfluff/dialects/dialect_oracle.py",
+"test/fixtures/rules/std_rule_cases/AL05.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:information",
+"files": [
+"docsv/scripts/generate-api-docs.py",
+"src/sqlfluff/core/dialects/common.py",
+"src/sqlfluff/dialects/dialect_tsql_keywords.py"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:collationreferencesegment",
+"files": [
+"src/sqlfluff/dialects/dialect_ansi.py",
+"src/sqlfluff/dialects/dialect_mysql.py"
+],
+"parent": "anchor:createfunctionstatementsegment",
+"depth": 3
+},
+{
+"name": "anchor:mask",
+"files": [
+"src/sqlfluff/core/rules/noqa.py",
+"src/sqlfluff/dialects/dialect_databricks.py",
+"test/core/linter/linter_test.py"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:untaken",
+"files": [
+"src/sqlfluff/utils/reflow/reindent.py",
+"test/fixtures/rules/std_rule_cases/LT02-indent.yml"
+],
+"parent": "anchor:reindent",
+"depth": 1
+},
+{
+"name": "anchor:stable_version",
+"files": [
+"docs/source/conf.py",
+"pyproject.toml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:primitivetypesegment",
+"files": [
+"src/sqlfluff/dialects/dialect_athena.py",
+"src/sqlfluff/dialects/dialect_hive.py",
+"src/sqlfluff/dialects/dialect_sparksql.py",
+"src/sqlfluff/dialects/dialect_trino.py"
+],
+"parent": "anchor:dialect",
+"depth": 1
+},
+{
+"name": "anchor:ctedefinitionsegment",
+"files": [
+"src/sqlfluff/dialects/dialect_ansi.py",
+"src/sqlfluff/dialects/dialect_clickhouse.py",
+"src/sqlfluff/dialects/dialect_sqlite.py"
+],
+"parent": "anchor:unordered",
+"depth": 2
+},
+{
+"name": "anchor:failed",
+"files": [
+"src/sqlfluff/core/parser/segments/base.py",
+"test/api/simple_test.py"
+],
+"parent": "anchor:unparsable",
+"depth": 1
+},
+{
+"name": "anchor:workflows",
+"files": [
+".github/workflows/add-issue-labels.yaml",
+".github/workflows/add-to-release-notes.yml",
+".github/workflows/agent-scan.yml",
+".github/workflows/ci-pr-comments.yml",
+".github/workflows/ci-test-dbt.yml",
+".github/workflows/ci-test-python.yml",
+".github/workflows/ci-test-sqlmesh.yml",
+".github/workflows/ci-tests.yml",
+".github/workflows/create-release-pull-request.yaml",
+".github/workflows/pre-commit.yml",
+".github/workflows/publish-dbt-templater-release-to-pypi.yaml",
+".github/workflows/publish-docs.yaml",
+".github/workflows/publish-sqlfluff-docker-image-to-dockerhub.yaml",
+".github/workflows/publish-sqlfluff-release-to-pypi.yaml",
+".github/workflows/publish-sqlfluffrs-release-to-pypi.yaml"
+],
+"parent": "anchor:github",
+"depth": 1
+},
+{
+"name": "anchor:dialect",
+"files": [
+"docs/generate-auto-docs.py",
+"docs/source/_partials/starter_config.cfg",
+"docs/source/guides/contributing/dialect.rst",
+"docsv/development/dialect.md",
+"examples/03_getting_rules_and_dialects.py",
+"plugins/sqlfluff-templater-dbt/test/linter_test.py",
+"plugins/sqlfluff-templater-sqlmesh/sqlfluff_templater_sqlmesh/templater.py",
+"sqlfluffrs/sqlfluffrs_dialects/src/block_comment.rs",
+"sqlfluffrs/sqlfluffrs_parser/src/parser/python.rs",
+"sqlfluffrs/src/test_harness.rs",
+"sqlfluffrs/tests/fixture_tests.rs",
+"src/sqlfluff/cli/autocomplete.py",
+"src/sqlfluff/cli/formatters.py",
+"src/sqlfluff/core/config/fluffconfig.py",
+"src/sqlfluff/core/default_config.cfg",
+"src/sqlfluff/core/dialects/__init__.py",
+"src/sqlfluff/core/formatter.py",
+"src/sqlfluff/core/parser/grammar/sequence.py",
+"src/sqlfluff/core/parser/types.py",
+"src/sqlfluff/core/rules/noqa.py",
+"src/sqlfluff/dialects/dialect_ansi.py",
+"src/sqlfluff/dialects/dialect_ansi_keywords.py",
+"src/sqlfluff/dialects/dialect_athena.py",
+"src/sqlfluff/dialects/dialect_athena_keywords.py",
+"src/sqlfluff/dialects/dialect_bigquery.py",
+"src/sqlfluff/dialects/dialect_bigquery_keywords.py",
+"src/sqlfluff/dialects/dialect_clickhouse.py",
+"src/sqlfluff/dialects/dialect_clickhouse_keywords.py",
+"src/sqlfluff/dialects/dialect_databricks.py",
+"src/sqlfluff/dialects/dialect_databricks_keywords.py",
+"src/sqlfluff/dialects/dialect_db2.py",
+"src/sqlfluff/dialects/dialect_db2_keywords.py",
+"src/sqlfluff/dialects/dialect_doris.py",
+"src/sqlfluff/dialects/dialect_doris_keywords.py",
+"src/sqlfluff/dialects/dialect_duckdb.py",
+"src/sqlfluff/dialects/dialect_exasol.py",
+"src/sqlfluff/dialects/dialect_exasol_keywords.py",
+"src/sqlfluff/dialects/dialect_flink.py",
+"src/sqlfluff/dialects/dialect_flink_keywords.py",
+"src/sqlfluff/dialects/dialect_greenplum.py",
+"src/sqlfluff/dialects/dialect_greenplum_keywords.py",
+"src/sqlfluff/dialects/dialect_hive.py",
+"src/sqlfluff/dialects/dialect_hive_keywords.py",
+"src/sqlfluff/dialects/dialect_impala.py",
+"src/sqlfluff/dialects/dialect_impala_keywords.py",
+"src/sqlfluff/dialects/dialect_instructions/tsql.md",
+"src/sqlfluff/dialects/dialect_mariadb.py",
+"src/sqlfluff/dialects/dialect_mariadb_keywords.py",
+"src/sqlfluff/dialects/dialect_materialize.py",
+"src/sqlfluff/dialects/dialect_materialize_keywords.py",
+"src/sqlfluff/dialects/dialect_mysql.py",
+"src/sqlfluff/dialects/dialect_mysql_keywords.py",
+"src/sqlfluff/dialects/dialect_oracle.py",
+"src/sqlfluff/dialects/dialect_oracle_keywords.py",
+"src/sqlfluff/dialects/dialect_postgres.py",
+"src/sqlfluff/dialects/dialect_postgres_keywords.py",
+"src/sqlfluff/dialects/dialect_redshift.py",
+"src/sqlfluff/dialects/dialect_redshift_keywords.py",
+"src/sqlfluff/dialects/dialect_snowflake.py",
+"src/sqlfluff/dialects/dialect_snowflake_keywords.py",
+"src/sqlfluff/dialects/dialect_soql.py",
+"src/sqlfluff/dialects/dialect_sparksql.py",
+"src/sqlfluff/dialects/dialect_sparksql_keywords.py",
+"src/sqlfluff/dialects/dialect_sqlite.py",
+"src/sqlfluff/dialects/dialect_sqlite_keywords.py",
+"src/sqlfluff/dialects/dialect_starrocks.py",
+"src/sqlfluff/dialects/dialect_starrocks_keywords.py",
+"src/sqlfluff/dialects/dialect_teradata.py",
+"src/sqlfluff/dialects/dialect_trino.py",
+"src/sqlfluff/dialects/dialect_trino_keywords.py",
+"src/sqlfluff/dialects/dialect_tsql.py",
+"src/sqlfluff/dialects/dialect_tsql_keywords.py",
+"src/sqlfluff/dialects/dialect_vertica.py",
+"src/sqlfluff/dialects/dialect_vertica_keywords.py",
+"src/sqlfluff/rules/references/RF01.py",
+"src/sqlfluff/utils/analysis/query.py",
+"test/api/simple_test.py",
+"test/cli/autocomplete_test.py",
+"test/cli/commands_test.py",
+"test/conftest.py",
+"test/core/config/fluffconfig_test.py",
+"test/core/config/ini_test.py",
+"test/core/linter/rust_parser_config_test.py",
+"test/core/parser/conftest.py",
+"test/core/parser/grammar/grammar_ref_test.py",
+"test/core/parser/match_algorithms_test.py",
+"test/core/parser/parity/compare.py",
+"test/core/parser/parity/corpus_test.py",
+"test/core/rules/noqa_test.py",
+"test/dialects/ansi_test.py",
+"test/dialects/conftest.py",
+"test/dialects/dialects_test.py",
+"test/dialects/exasol_test.py",
+"test/dialects/flink_test.py",
+"test/dialects/postgres_test.py",
+"test/dialects/unparsable_test.py",
+"test/fixtures/api/config_dialect/.sqlfluff",
+"test/fixtures/api/config_dialect/config_dialect.sql",
+"test/fixtures/api/config_dialect/config_dialect_fix.sql",
+"test/fixtures/api/config_dialect/config_dialect_lint_lt01.json",
+"test/fixtures/api/config_dialect/config_dialect_lint_prs.json",
+"test/fixtures/api/config_dialect/config_dialect_parse.json",
+"test/fixtures/cli/extra_configs/pyproject.toml",
+"test/fixtures/parity/regressions.yml",
+"test/fixtures/rules/std_rule_cases/CV11.yml",
+"test/fixtures/rules/std_rule_cases/PG01.yml",
+"test/fixtures/rules/std_rule_cases/PG02.yml",
+"test/fixtures/rules/std_rule_cases/TQ04.yml",
+"test/rules/std_LT01_ST02_test.py",
+"test/rules/std_LT02_LT04_test.py",
+"test/rules/std_LT04_ST06_test.py",
+"test/rules/std_fix_auto_test.py",
+"utils/build_dialect.py",
+"utils/build_dialects.py"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:withcompoundstatementsegment",
+"files": [
+"src/sqlfluff/dialects/dialect_ansi.py",
+"src/sqlfluff/dialects/dialect_teradata.py"
+],
+"parent": "anchor:deletestatementsegment",
+"depth": 3
+},
+{
+"name": "anchor:warn",
+"files": [
+"pyproject.toml",
+"src/sqlfluff/core/default_config.cfg",
+"src/sqlfluff/core/linter/linter.py",
+"src/sqlfluff/rules/layout/LT15.py",
+"test/cli/commands_test.py",
+"test/core/config/fluffconfig_test.py",
+"test/core/parser/rust_parser_test.py"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:based",
+"files": [
+"src/sqlfluff/core/parser/lexer.py",
+"src/sqlfluff/core/rules/base.py"
+],
+"parent": "anchor:repr",
+"depth": 1
+},
+{
+"name": "anchor:installed",
+"files": [
+"src/sqlfluff/diff_quality_plugin.py",
+"util.py"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:rf03",
+"files": [
+"src/sqlfluff/rules/references/RF03.py",
+"test/fixtures/rules/std_rule_cases/RF03.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:contributing",
+"files": [
+"CONTRIBUTING.md",
+"docs/source/guides/contributing/architecture.rst",
+"docs/source/guides/contributing/dialect.rst",
+"docs/source/guides/contributing/docs.rst",
+"docs/source/guides/contributing/git.rst",
+"docs/source/guides/contributing/plugins.rst",
+"docs/source/guides/contributing/rules.rst"
+],
+"parent": "anchor:guides",
+"depth": 2
+},
+{
+"name": "anchor:preceding",
+"files": [
+"sqlfluffrs/sqlfluffrs_parser/src/parser/core.rs",
+"src/sqlfluff/core/parser/grammar/lookbehind.py",
+"src/sqlfluff/rules/convention/CV06.py",
+"test/fixtures/rules/std_rule_cases/CV06.yml",
+"test/fixtures/rules/std_rule_cases/LT05.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:cv11",
+"files": [
+"src/sqlfluff/rules/convention/CV11.py",
+"test/fixtures/rules/std_rule_cases/CV11.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:requirements",
+"files": [
+"docs/requirements.txt",
+"requirements_dev.txt"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:characters",
+"files": [
+"src/sqlfluff/core/default_config.cfg",
+"src/sqlfluff/rules/references/RF05.py",
+"test/fixtures/dialects/snowflake/create_table.sql"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:al07",
+"files": [
+"src/sqlfluff/rules/aliasing/AL07.py",
+"test/fixtures/rules/std_rule_cases/AL07.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:respace",
+"files": [
+"src/sqlfluff/utils/reflow/elements.py",
+"src/sqlfluff/utils/reflow/respace.py",
+"src/sqlfluff/utils/reflow/sequence.py",
+"test/utils/reflow/respace_test.py",
+"test/utils/reflow/sequence_test.py"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:rf01",
+"files": [
+"src/sqlfluff/rules/references/RF01.py",
+"test/fixtures/rules/std_rule_cases/RF01.yml",
+"test/rules/std_RF01_LT09_test.py"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:st03",
+"files": [
+"src/sqlfluff/rules/structure/ST03.py",
+"test/fixtures/rules/std_rule_cases/ST03.yml",
+"test/rules/std_ST03_test.py"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:st11",
+"files": [
+"src/sqlfluff/rules/structure/ST11.py",
+"test/fixtures/rules/std_rule_cases/ST11.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:rf06",
+"files": [
+"src/sqlfluff/rules/references/RF06.py",
+"test/fixtures/rules/std_rule_cases/RF06.yml",
+"test/rules/std_AL09_CP02_RF06_combo_test.py"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:selection",
+"files": [
+"test/core/config/fluffconfig_test.py",
+"test/core/rules/rules_test.py"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:isolation",
+"files": [
+"src/sqlfluff/dialects/dialect_db2.py",
+"src/sqlfluff/dialects/dialect_redshift.py",
+"test/core/parser/segments/segments_base_test.py"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:conflicting",
+"files": [
+"src/sqlfluff/core/linter/linter.py",
+"test/conftest.py",
+"test/core/linter/fix_test.py",
+"test/core/linter/linter_test.py"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:lt09",
+"files": [
+"src/sqlfluff/rules/layout/LT09.py",
+"test/fixtures/rules/std_rule_cases/LT09.yml",
+"test/rules/std_LT01_LT02_LT09_combo_test.py",
+"test/rules/std_LT05_LT09_combo_test.py",
+"test/rules/std_RF01_LT09_test.py",
+"test/rules/std_ST05_LT09_test.py"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:cv05",
+"files": [
+"src/sqlfluff/rules/convention/CV05.py",
+"test/fixtures/rules/std_rule_cases/CV05.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:cv12",
+"files": [
+"src/sqlfluff/rules/convention/CV12.py",
+"test/fixtures/rules/std_rule_cases/AL05_CV12.yml",
+"test/fixtures/rules/std_rule_cases/CV12.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:mismatched",
+"files": [
+"sqlfluffrs/sqlfluffrs_parser/src/parser/table_driven/match_algorithms.rs",
+"test/core/parser/rust_parser_test.py"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:undrop",
+"files": [
+"src/sqlfluff/dialects/dialect_bigquery.py",
+"src/sqlfluff/dialects/dialect_bigquery_keywords.py",
+"test/fixtures/dialects/snowflake/undrop.sql",
+"test/fixtures/dialects/snowflake/undrop.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:pgvector",
+"files": [
+"src/sqlfluff/dialects/dialect_postgres_keywords.py",
+"test/fixtures/dialects/postgres/pgvector.sql",
+"test/fixtures/dialects/postgres/pgvector.yml",
+"test/fixtures/dialects/postgres/postgres_pgvector_operators.sql",
+"test/fixtures/dialects/postgres/postgres_pgvector_operators.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:coalesce",
+"files": [
+"src/sqlfluff/core/templaters/python.py",
+"src/sqlfluff/rules/structure/ST02.py",
+"test/core/templaters/python_test.py",
+"test/fixtures/rules/std_rule_cases/CV02.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:compatibility",
+"files": [
+"src/sqlfluff/core/parser/grammar/base.py",
+"src/sqlfluff/utils/functional/segments.py"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:request",
+"files": [
+".github/PULL_REQUEST_TEMPLATE.md",
+".github/workflows/create-release-pull-request.yaml"
+],
+"parent": "anchor:pull",
+"depth": 1
+},
+{
+"name": "anchor:several",
+"files": [
+"test/fixtures/rules/std_rule_cases/LT04.yml",
+"test/fixtures/rules/std_rule_cases/RF02.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:dependencies",
+"files": [
+"plugins/sqlfluff-plugin-example/pyproject.toml",
+"plugins/sqlfluff-templater-dbt/pyproject.toml",
+"plugins/sqlfluff-templater-sqlmesh/pyproject.toml",
+"pyproject.toml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:am06",
+"files": [
+"src/sqlfluff/rules/ambiguous/AM06.py",
+"test/fixtures/rules/std_rule_cases/AM06.yml",
+"test/rules/std_AM06_test.py"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:stringify",
+"files": [
+"sqlfluffrs/sqlfluffrs_parser/src/parser/match_result.rs",
+"sqlfluffrs/sqlfluffrs_python/src/token.rs",
+"sqlfluffrs/sqlfluffrs_types/src/token/mod.rs",
+"src/sqlfluff/core/parser/match_result.py",
+"src/sqlfluff/core/parser/segments/base.py",
+"src/sqlfluff/core/parser/segments/raw.py"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:comprehension",
+"files": [
+"src/sqlfluff/dialects/dialect_duckdb.py",
+"test/fixtures/dialects/duckdb/list_comprehension.sql",
+"test/fixtures/dialects/duckdb/list_comprehension.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:am02",
+"files": [
+"src/sqlfluff/rules/ambiguous/AM02.py",
+"test/fixtures/rules/std_rule_cases/AM02.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:endpoint",
+"files": [
+"src/sqlfluff/dialects/dialect_snowflake_keywords.py",
+"test/fixtures/dialects/snowflake/create_notification_integration.sql"
+],
+"parent": "anchor:subscription",
+"depth": 1
+},
+{
+"name": "anchor:am04",
+"files": [
+"src/sqlfluff/rules/ambiguous/AM04.py",
+"test/fixtures/rules/std_rule_cases/AM04.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:emits",
+"files": [
+"src/sqlfluff/dialects/dialect_exasol.py",
+"test/fixtures/rules/std_rule_cases/AL03.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:ci",
+"files": [
+".github/workflows/ci-pr-comments.yml",
+".github/workflows/ci-test-dbt.yml",
+".github/workflows/ci-test-python.yml",
+".github/workflows/ci-test-sqlmesh.yml",
+".github/workflows/ci-tests.yml",
+"docsv/usage/ci-cd.md"
+],
+"parent": "anchor:workflows",
+"depth": 2
+},
+{
+"name": "anchor:st04",
+"files": [
+"src/sqlfluff/rules/structure/ST04.py",
+"test/fixtures/rules/std_rule_cases/ST04.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:pascal",
+"files": [
+"test/fixtures/rules/std_rule_cases/CP02.yml",
+"test/fixtures/rules/std_rule_cases/CP03.yml",
+"test/fixtures/rules/std_rule_cases/CP05.yml"
+],
+"parent": "anchor:capitalisation",
+"depth": 1
+},
+{
+"name": "anchor:lt03",
+"files": [
+"src/sqlfluff/rules/layout/LT03.py",
+"test/fixtures/rules/std_rule_cases/LT03.yml",
+"test/rules/std_LT03_test.py"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:runner",
+"files": [
+"src/sqlfluff/core/linter/runner.py",
+"test/core/linter/linter_test.py"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:driven",
+"files": [
+"sqlfluffrs/sqlfluffrs_parser/src/parser/table_driven/anynumberof.rs",
+"sqlfluffrs/sqlfluffrs_parser/src/parser/table_driven/bracketed.rs",
+"sqlfluffrs/sqlfluffrs_parser/src/parser/table_driven/contexts.rs",
+"sqlfluffrs/sqlfluffrs_parser/src/parser/table_driven/delimited.rs",
+"sqlfluffrs/sqlfluffrs_parser/src/parser/table_driven/frame.rs",
+"sqlfluffrs/sqlfluffrs_parser/src/parser/table_driven/iterative.rs",
+"sqlfluffrs/sqlfluffrs_parser/src/parser/table_driven/match_algorithms.rs",
+"sqlfluffrs/sqlfluffrs_parser/src/parser/table_driven/mod.rs",
+"sqlfluffrs/sqlfluffrs_parser/src/parser/table_driven/oneof.rs",
+"sqlfluffrs/sqlfluffrs_parser/src/parser/table_driven/parity.rs",
+"sqlfluffrs/sqlfluffrs_parser/src/parser/table_driven/ref_grammar.rs",
+"sqlfluffrs/sqlfluffrs_parser/src/parser/table_driven/sequence.rs",
+"sqlfluffrs/tests/table_driven_small.rs",
+"utils/build_parsers.py"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:st06",
+"files": [
+"plugins/sqlfluff-templater-dbt/test/fixtures/dbt/dbt_project/models/my_new_project/ST06_test.sql",
+"src/sqlfluff/rules/structure/ST06.py",
+"test/fixtures/linter/autofix/ansi/022_LT04_corrupts_parse_tree_and_causes_ST06_to_corrupt_sql/after.sql",
+"test/fixtures/linter/autofix/ansi/022_LT04_corrupts_parse_tree_and_causes_ST06_to_corrupt_sql/before.sql",
+"test/fixtures/linter/autofix/ansi/022_LT04_corrupts_parse_tree_and_causes_ST06_to_corrupt_sql/test-config.yml",
+"test/fixtures/rules/std_rule_cases/ST06.yml",
+"test/rules/std_LT04_ST06_test.py"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:al01",
+"files": [
+"src/sqlfluff/rules/aliasing/AL01.py",
+"test/fixtures/rules/std_rule_cases/AL01.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:rf05",
+"files": [
+"src/sqlfluff/rules/references/RF05.py",
+"test/fixtures/rules/std_rule_cases/RF05.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:moves",
+"files": [
+"src/sqlfluff/dialects/dialect_clickhouse.py",
+"test/fixtures/rules/std_rule_cases/LT05.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:groups",
+"files": [
+"docsv/scripts/assemble-site.py",
+"src/sqlfluff/core/rules/doc_decorators.py",
+"test/docsv_assemble_site_test.py",
+"test/fixtures/dialects/postgres/create_table.sql"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:jj01",
+"files": [
+"src/sqlfluff/rules/jinja/JJ01.py",
+"test/fixtures/rules/std_rule_cases/JJ01.yml",
+"test/rules/std_JJ01_test.py"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:pypi",
+"files": [
+".github/workflows/publish-dbt-templater-release-to-pypi.yaml",
+".github/workflows/publish-sqlfluff-release-to-pypi.yaml",
+".github/workflows/publish-sqlfluffrs-release-to-pypi.yaml"
+],
+"parent": "anchor:workflows",
+"depth": 2
+},
+{
+"name": "anchor:al05",
+"files": [
+"src/sqlfluff/rules/aliasing/AL05.py",
+"test/fixtures/rules/std_rule_cases/AL05.yml",
+"test/fixtures/rules/std_rule_cases/AL05_CV12.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:evaluate",
+"files": [
+"sqlfluffrs/sqlfluffrs_rules/src/capitalisation.rs",
+"src/sqlfluff/utils/testing/rules.py"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:st10",
+"files": [
+"src/sqlfluff/rules/structure/ST10.py",
+"test/fixtures/rules/std_rule_cases/ST10.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:readme",
+"files": [
+"README.md",
+"docs/README.md",
+"docs/source/_partials/README.md",
+"docsv/README.md",
+"images/README.md",
+"plugins/sqlfluff-plugin-example/README.md",
+"plugins/sqlfluff-templater-dbt/README.md",
+"plugins/sqlfluff-templater-dbt/pyproject.toml",
+"plugins/sqlfluff-templater-sqlmesh/README.md",
+"plugins/sqlfluff-templater-sqlmesh/pyproject.toml",
+"pyproject.toml",
+"sqlfluffrs/README.md",
+"sqlfluffrs/pyproject.toml",
+"sqlfluffrs/sqlfluffrs_benchmarks/README.md",
+"sqlfluffrs/sqlfluffrs_dialects/README.md",
+"sqlfluffrs/sqlfluffrs_lexer/README.md",
+"sqlfluffrs/sqlfluffrs_parser/README.md",
+"sqlfluffrs/sqlfluffrs_types/README.md",
+"test/fixtures/dialects/README.md",
+"test/fixtures/linter/autofix/README.md",
+"test/fixtures/linter/sqlfluffignore/README.md",
+"test/fixtures/parity/README.md",
+"test/fixtures/rules/std_rule_cases/README.md"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:am07",
+"files": [
+"src/sqlfluff/rules/ambiguous/AM07.py",
+"test/fixtures/rules/std_rule_cases/AM07.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:st07",
+"files": [
+"src/sqlfluff/rules/structure/ST07.py",
+"test/fixtures/rules/std_rule_cases/ST07.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:docker",
+"files": [
+".github/workflows/publish-sqlfluff-docker-image-to-dockerhub.yaml",
+"docker-compose.yml",
+"docker/development/Dockerfile"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:cargo",
+"files": [
+"sqlfluffrs/Cargo.lock",
+"sqlfluffrs/Cargo.toml",
+"sqlfluffrs/sqlfluffrs_benchmarks/Cargo.toml",
+"sqlfluffrs/sqlfluffrs_dialects/Cargo.toml",
+"sqlfluffrs/sqlfluffrs_lexer/Cargo.toml",
+"sqlfluffrs/sqlfluffrs_parser/Cargo.toml",
+"sqlfluffrs/sqlfluffrs_python/Cargo.toml",
+"sqlfluffrs/sqlfluffrs_rules/Cargo.toml",
+"sqlfluffrs/sqlfluffrs_types/Cargo.toml",
+"util.py"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:following",
+"files": [
+"test/fixtures/dialects/tsql/declare_with_following_statements.sql",
+"test/fixtures/dialects/tsql/declare_with_following_statements.yml",
+"test/fixtures/rules/std_rule_cases/LT02-indent.yml",
+"test/fixtures/rules/std_rule_cases/LT03.yml",
+"test/fixtures/rules/std_rule_cases/LT04.yml",
+"test/fixtures/rules/std_rule_cases/LT05.yml",
+"test/fixtures/rules/std_rule_cases/LT08.yml",
+"test/utils/reflow/reindent_test.py"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:possible",
+"files": [
+"src/sqlfluff/core/dialects/common.py",
+"src/sqlfluff/dialects/dialect_ansi.py",
+"src/sqlfluff/dialects/dialect_bigquery.py",
+"test/core/dialects/common_test.py",
+"test/fixtures/rules/std_rule_cases/LT02-indent.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:docs",
+"files": [
+".github/workflows/publish-docs.yaml",
+"docs/AGENTS.md",
+"docs/Makefile",
+"docs/README.md",
+"docs/generate-auto-docs.py",
+"docs/make.bat",
+"docs/requirements.txt",
+"docs/source/_ext/sqlfluff_domain.py",
+"docs/source/_partials/.gitignore",
+"docs/source/_partials/README.md",
+"docs/source/_partials/starter_config.cfg",
+"docs/source/_static/custom.css",
+"docs/source/conf.py",
+"docs/source/configuration/default_configuration.rst",
+"docs/source/configuration/ignoring_configuration.rst",
+"docs/source/configuration/index.rst",
+"docs/source/configuration/layout.rst",
+"docs/source/configuration/rule_configuration.rst",
+"docs/source/configuration/setting_configuration.rst",
+"docs/source/configuration/templating/dbt.rst",
+"docs/source/configuration/templating/index.rst",
+"docs/source/configuration/templating/jinja.rst",
+"docs/source/configuration/templating/placeholder.rst",
+"docs/source/configuration/templating/python.rst",
+"docs/source/configuration/templating/variants.rst",
+"docs/source/gettingstarted.rst",
+"docs/source/guides/contributing/architecture.rst",
+"docs/source/guides/contributing/dialect.rst",
+"docs/source/guides/contributing/docs.rst",
+"docs/source/guides/contributing/git.rst",
+"docs/source/guides/contributing/plugins.rst",
+"docs/source/guides/contributing/rules.rst",
+"docs/source/guides/index.rst",
+"docs/source/guides/setup/developing_custom_rules.rst",
+"docs/source/guides/setup/teamrollout.rst",
+"docs/source/guides/troubleshooting/how_to.rst",
+"docs/source/index.rst",
+"docs/source/inthewild.rst",
+"docs/source/jointhecommunity.rst",
+"docs/source/production/cli_use.rst",
+"docs/source/production/diff_quality.rst",
+"docs/source/production/github_actions.rst",
+"docs/source/production/index.rst",
+"docs/source/production/pre_commit.rst",
+"docs/source/production/security.rst",
+"docs/source/reference/api.rst",
+"docs/source/reference/cli.rst",
+"docs/source/reference/dialects.rst",
+"docs/source/reference/index.rst",
+"docs/source/reference/internals/config.rst",
+"docs/source/reference/internals/functional.rst",
+"docs/source/reference/internals/index.rst",
+"docs/source/reference/internals/reflow.rst",
+"docs/source/reference/internals/rules.rst",
+"docs/source/reference/releasenotes.rst",
+"docs/source/reference/rules.rst",
+"docs/source/why_sqlfluff.rst",
+"docsv/development/versioned-docs-hosting.md",
+"docsv/scripts/generate-all-docs.py",
+"docsv/scripts/generate-api-docs.py",
+"docsv/scripts/generate-cli-docs.py",
+"docsv/scripts/generate-dialects-docs.py",
+"docsv/scripts/generate-internals-docs.py",
+"docsv/scripts/generate-rules-docs.py",
+"src/sqlfluff/dialects/dialect_postgres_keywords.py",
+"test/docs_test.py",
+"test/docsv_inject_picker_test.py"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:formatters",
+"files": [
+"src/sqlfluff/cli/formatters.py",
+"test/cli/formatters_test.py"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:reproduction",
+"files": [
+"test/fixtures/dialects/tsql/add_index.sql",
+"test/fixtures/rules/std_rule_cases/ST09.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:rf02",
+"files": [
+"src/sqlfluff/rules/references/RF02.py",
+"test/fixtures/rules/std_rule_cases/RF02.yml",
+"test/rules/std_RF02_test.py"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:extended_capitalisation_policy",
+"files": [
+"docs/source/_partials/starter_config.cfg",
+"src/sqlfluff/core/default_config.cfg"
+],
+"parent": "anchor:indents",
+"depth": 1
+},
+{
+"name": "anchor:doc",
+"files": [
+"docs/source/conf.py",
+"docsv/scripts/doc_utils.py",
+"src/sqlfluff/core/rules/doc_decorators.py",
+"test/core/rules/rules_test.py",
+"test/fixtures/dialects/tsql/alter_table.sql"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:layout",
+"files": [
+"docs/source/configuration/layout.rst",
+"docsv/.vitepress/theme/ThemeLayout.vue",
+"docsv/configuration/layout.md",
+"pyproject.toml",
+"src/sqlfluff/core/config/validate.py",
+"src/sqlfluff/rules/layout/LT01.py",
+"src/sqlfluff/rules/layout/LT02.py",
+"src/sqlfluff/rules/layout/LT03.py",
+"src/sqlfluff/rules/layout/LT04.py",
+"src/sqlfluff/rules/layout/LT05.py",
+"src/sqlfluff/rules/layout/LT06.py",
+"src/sqlfluff/rules/layout/LT07.py",
+"src/sqlfluff/rules/layout/LT08.py",
+"src/sqlfluff/rules/layout/LT09.py",
+"src/sqlfluff/rules/layout/LT10.py",
+"src/sqlfluff/rules/layout/LT11.py",
+"src/sqlfluff/rules/layout/LT12.py",
+"src/sqlfluff/rules/layout/LT13.py",
+"src/sqlfluff/rules/layout/LT14.py",
+"src/sqlfluff/rules/layout/LT15.py",
+"src/sqlfluff/rules/layout/__init__.py",
+"test/core/config/fluffconfig_test.py",
+"test/core/linter/fix_test.py",
+"test/fixtures/dialects/snowflake/create_dynamic_table_clauses.sql"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:varchar",
+"files": [
+"test/fixtures/dialects/ansi/create_table_varchar.sql",
+"test/fixtures/dialects/ansi/create_table_varchar.yml",
+"test/fixtures/dialects/postgres/alter_table.sql",
+"test/fixtures/dialects/redshift/alter_table.sql",
+"test/fixtures/dialects/redshift/create_external_table.sql",
+"test/fixtures/dialects/snowflake/alter_table_column.sql",
+"test/fixtures/dialects/snowflake/create_external_table.sql",
+"test/fixtures/dialects/snowflake/create_function.sql",
+"test/fixtures/dialects/snowflake/create_function.yml",
+"test/fixtures/dialects/sparksql/varchar_char_types.sql",
+"test/fixtures/dialects/sparksql/varchar_char_types.yml",
+"test/fixtures/dialects/trino/alter_table.sql",
+"test/fixtures/dialects/tsql/keyword_identifier_usage.sql",
+"test/fixtures/rules/std_rule_cases/RF04.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:triple",
+"files": [
+"test/fixtures/rules/std_rule_cases/AM02.yml",
+"test/fixtures/rules/std_rule_cases/LT01-literals.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:setattr",
+"files": [
+"src/sqlfluff/core/parser/segments/base.py",
+"src/sqlfluff/core/parser/segments/raw.py"
+],
+"parent": "anchor:stringify",
+"depth": 1
+},
+{
+"name": "anchor:openrowset",
+"files": [
+"test/fixtures/dialects/tsql/openrowset.sql",
+"test/fixtures/dialects/tsql/openrowset.yml",
+"test/fixtures/rules/std_rule_cases/AL05.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:st08",
+"files": [
+"src/sqlfluff/rules/structure/ST08.py",
+"test/fixtures/rules/std_rule_cases/ST08.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:spanning",
+"files": [
+"sqlfluffrs/sqlfluffrs_types/src/templater/templatefile.rs",
+"src/sqlfluff/core/templaters/base.py"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:series",
+"files": [
+"docsv/scripts/assemble-site.py",
+"test/fixtures/dialects/postgres/create_function.sql",
+"test/fixtures/rules/std_rule_cases/AL05.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:stubs",
+"files": [
+".pre-commit-config.yaml",
+"test/core/parser/segments/segments_base_test.py"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:specs",
+"files": [
+"src/sqlfluff/core/linter/discovery.py",
+"test/core/linter/discovery_test.py",
+"test/fixtures/dialects/tsql/xml_schema_collection.sql"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:wait",
+"files": [
+"sqlfluffrs/sqlfluffrs_parser/src/parser/table_driven/frame.rs",
+"src/sqlfluff/dialects/dialect_mariadb.py"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:distribution",
+"files": [
+"src/sqlfluff/dialects/dialect_db2.py",
+"src/sqlfluff/dialects/dialect_doris.py",
+"src/sqlfluff/dialects/dialect_exasol.py",
+"src/sqlfluff/dialects/dialect_starrocks.py",
+"test/fixtures/dialects/tsql/create_table_with_distribution.sql",
+"test/fixtures/dialects/tsql/create_table_with_distribution.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:specified",
+"files": [
+"sqlfluffrs/sqlfluffrs_parser/src/parser/core.rs",
+"src/sqlfluff/core/config/fluffconfig.py"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:minimum",
+"files": [
+"src/sqlfluff/core/default_config.cfg",
+"src/sqlfluff/rules/layout/LT15.py",
+"test/fixtures/rules/std_rule_cases/LT15.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:triggers",
+"files": [
+"test/fixtures/dialects/tsql/triggers.sql",
+"test/fixtures/dialects/tsql/triggers.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:agent",
+"files": [
+".github/agents/triage.agent.md",
+".github/workflows/agent-scan.yml"
+],
+"parent": "anchor:github",
+"depth": 1
+},
+{
+"name": "anchor:warehouse",
+"files": [
+"test/fixtures/dialects/snowflake/alter_streamlit.sql",
+"test/fixtures/dialects/snowflake/alter_warehouse.sql",
+"test/fixtures/dialects/snowflake/alter_warehouse.yml",
+"test/fixtures/dialects/snowflake/create_cortex_search_service.sql",
+"test/fixtures/dialects/snowflake/create_dynamic_table.sql",
+"test/fixtures/dialects/snowflake/create_dynamic_table_clauses.sql",
+"test/fixtures/dialects/snowflake/create_dynamic_table_custom_incremental.sql",
+"test/fixtures/dialects/snowflake/create_dynamic_table_governance.sql",
+"test/fixtures/dialects/snowflake/create_streamlit.sql",
+"test/fixtures/dialects/snowflake/create_table.sql",
+"test/fixtures/dialects/snowflake/create_task_parameters.sql",
+"test/fixtures/dialects/snowflake/create_warehouse.sql",
+"test/fixtures/dialects/snowflake/create_warehouse.yml",
+"test/fixtures/dialects/snowflake/define_warehouse.sql",
+"test/fixtures/dialects/snowflake/define_warehouse.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:al09",
+"files": [
+"src/sqlfluff/rules/aliasing/AL09.py",
+"test/fixtures/rules/std_rule_cases/AL09.yml",
+"test/rules/std_AL09_CP02_RF06_combo_test.py"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:unnecessary",
+"files": [
+"test/fixtures/rules/std_rule_cases/CV10.yml",
+"test/fixtures/rules/std_rule_cases/ST02.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:cv01",
+"files": [
+"src/sqlfluff/rules/convention/CV01.py",
+"test/fixtures/rules/std_rule_cases/CV01.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:pnpm",
+"files": [
+"docsv/pnpm-lock.yaml",
+"docsv/pnpm-workspace.yaml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:expectation",
+"files": [
+"src/sqlfluff/dialects/dialect_databricks.py",
+"test/dialects/databricks_test.py"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:object_reference",
+"files": [
+"test/fixtures/dialects/databricks/grant_permissions.yml",
+"test/fixtures/dialects/databricks/revoke_permissions.yml",
+"test/fixtures/dialects/postgres/grant_privileges.yml",
+"test/fixtures/dialects/snowflake/grant_revoke.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:alignment",
+"files": [
+"src/sqlfluff/utils/reflow/respace.py",
+"test/fixtures/rules/std_rule_cases/LT01-alignment.yml",
+"test/rules/std_LT01_jinja_alignment_test.py"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:overlapsclausesegment",
+"files": [
+"src/sqlfluff/dialects/dialect_ansi.py",
+"src/sqlfluff/dialects/dialect_trino.py"
+],
+"parent": "anchor:accessor",
+"depth": 1
+},
+{
+"name": "anchor:al04",
+"files": [
+"src/sqlfluff/rules/aliasing/AL04.py",
+"test/fixtures/rules/std_rule_cases/AL04.yml",
+"test/rules/std_AL04_test.py"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:slicing",
+"files": [
+"test/core/parser/lexer_test.py",
+"test/core/rules/rs_templatedfile_cache_test.py"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:change_tracking",
+"files": [
+"test/fixtures/dialects/snowflake/create_table_parameters_and_generated_columns.sql",
+"test/fixtures/dialects/snowflake/create_view.sql"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:variadic",
+"files": [
+"test/fixtures/dialects/postgres/variadic.sql",
+"test/fixtures/dialects/postgres/variadic.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:casts",
+"files": [
+"pyproject.toml",
+"test/core/templaters/placeholder_test.py",
+"test/fixtures/dialects/snowflake/multiple_shorthand_casts.sql",
+"test/fixtures/dialects/snowflake/multiple_shorthand_casts.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:raiserror",
+"files": [
+"test/fixtures/dialects/tsql/raiserror.sql",
+"test/fixtures/dialects/tsql/raiserror.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:dockerfile",
+"files": [
+"Dockerfile",
+"docker/development/Dockerfile"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:substitution",
+"files": [
+"src/sqlfluff/dialects/dialect_oracle.py",
+"test/fixtures/dialects/oracle/substitution_variable.sql",
+"test/fixtures/dialects/oracle/substitution_variable.yml",
+"test/fixtures/rules/std_rule_cases/LT01-missing.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:patches",
+"files": [
+"src/sqlfluff/core/linter/linted_file.py",
+"src/sqlfluff/core/linter/patch.py",
+"test/core/linter/fix_test.py",
+"test/core/linter/linted_file_test.py",
+"test/core/linter/linter_test.py"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:am08",
+"files": [
+"src/sqlfluff/rules/ambiguous/AM08.py",
+"test/fixtures/rules/std_rule_cases/AM08.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:profiling",
+"files": [
+"src/sqlfluff/core/parser/rust_parser.py",
+"test/core/parser/rust_parser_test.py"
+],
+"parent": "anchor:token",
+"depth": 1
+},
+{
+"name": "anchor:lt13",
+"files": [
+"src/sqlfluff/rules/layout/LT13.py",
+"test/fixtures/rules/std_rule_cases/LT13.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:integrations",
+"files": [
+"test/fixtures/dialects/snowflake/create_function.sql",
+"test/fixtures/dialects/snowflake/create_procedure.sql"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:anysetof",
+"files": [
+"sqlfluffrs/sqlfluffrs_types/src/grammar_api.rs",
+"src/sqlfluff/core/parser/grammar/anyof.py",
+"src/sqlfluff/dialects/dialect_trino.py",
+"test/core/parser/grammar/grammar_anyof_test.py",
+"utils/build_parsers.py"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:get_rules",
+"files": [
+"plugins/sqlfluff-plugin-example/src/sqlfluff_plugin_example/__init__.py",
+"src/sqlfluff/core/plugin/hookspecs.py",
+"src/sqlfluff/core/plugin/lib.py",
+"src/sqlfluff/rules/aliasing/__init__.py",
+"src/sqlfluff/rules/ambiguous/__init__.py",
+"src/sqlfluff/rules/capitalisation/__init__.py",
+"src/sqlfluff/rules/convention/__init__.py",
+"src/sqlfluff/rules/jinja/__init__.py",
+"src/sqlfluff/rules/layout/__init__.py",
+"src/sqlfluff/rules/oracle/__init__.py",
+"src/sqlfluff/rules/postgres/__init__.py",
+"src/sqlfluff/rules/references/__init__.py",
+"src/sqlfluff/rules/structure/__init__.py",
+"src/sqlfluff/rules/tsql/__init__.py"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:tmp",
+"files": [
+"src/sqlfluff/core/linter/linted_dir.py",
+"src/sqlfluff/core/linter/linted_file.py",
+"src/sqlfluff/core/linter/linting_result.py",
+"test/core/rules/noqa_test.py"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:cached",
+"files": [
+"plugins/sqlfluff-templater-sqlmesh/sqlfluff_templater_sqlmesh/templater.py",
+"sqlfluffrs/sqlfluffrs_types/src/regex.rs",
+"src/sqlfluff/core/parser/grammar/base.py",
+"src/sqlfluff/core/parser/segments/base.py",
+"test/core/parser/segments/segments_base_test.py"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:div",
+"files": [
+"src/sqlfluff/dialects/dialect_sparksql.py",
+"test/fixtures/dialects/sparksql/select_div.sql",
+"test/fixtures/dialects/sparksql/select_div.yml",
+"test/fixtures/rules/std_rule_cases/CP01.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:synapse",
+"files": [
+"test/fixtures/dialects/tsql/delete_azure_synapse_analytics.sql",
+"test/fixtures/dialects/tsql/delete_azure_synapse_analytics.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:removed",
+"files": [
+"src/sqlfluff/core/config/removed.py",
+"test/core/config/validate_test.py"
+],
+"parent": "anchor:indents",
+"depth": 1
+},
+{
+"name": "anchor:orders",
+"files": [
+"test/dialects/snowflake_test.py",
+"test/fixtures/dialects/postgres/create_table.sql",
+"test/fixtures/dialects/snowflake/create_clone.sql",
+"test/fixtures/dialects/sparksql/create_view_schema_evolution.sql",
+"test/fixtures/dialects/trino/create_table.sql",
+"test/fixtures/dialects/vertica/create_table.sql"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:vitepress",
+"files": [
+"docsv/.vitepress/config.ts",
+"docsv/.vitepress/dev-versions.json",
+"docsv/.vitepress/path-utils.ts",
+"docsv/.vitepress/redirects.json",
+"docsv/.vitepress/theme/NotFound.vue",
+"docsv/.vitepress/theme/ThemeLayout.vue",
+"docsv/.vitepress/theme/ThemeSwitcher.vue",
+"docsv/.vitepress/theme/VersionBanner.vue",
+"docsv/.vitepress/theme/VersionPicker.vue",
+"docsv/.vitepress/theme/design-adapter.css",
+"docsv/.vitepress/theme/index.ts",
+"docsv/.vitepress/theme/params-table.css",
+"docsv/.vitepress/theme/versions.ts"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:render_func",
+"files": [
+"plugins/sqlfluff-templater-dbt/sqlfluff_templater_dbt/templater.py",
+"src/sqlfluff/core/templaters/jinja.py",
+"src/sqlfluff/core/templaters/python.py"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:specific",
+"files": [
+"sqlfluffrs/src/test_harness.rs",
+"src/sqlfluff/utils/analysis/select.py",
+"test/api/simple_test.py",
+"test/core/linter/discovery_test.py",
+"test/dialects/ansi_test.py",
+"test/dialects/conftest.py",
+"test/dialects/exasol_test.py",
+"test/dialects/postgres_test.py",
+"test/fixtures/linter/autofix/sqlite/003_sqlite_specific_indentation/after.sql",
+"test/fixtures/linter/autofix/sqlite/003_sqlite_specific_indentation/before.sql",
+"test/fixtures/linter/autofix/sqlite/003_sqlite_specific_indentation/test-config.yml",
+"test/fixtures/rules/std_rule_cases/LT01-excessive.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:cv06",
+"files": [
+"src/sqlfluff/rules/convention/CV06.py",
+"test/fixtures/rules/std_rule_cases/CV06.yml",
+"test/rules/std_LT12_CV06_test.py"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:al02",
+"files": [
+"src/sqlfluff/rules/aliasing/AL02.py",
+"test/fixtures/rules/std_rule_cases/AL02.yml",
+"test/fixtures/rules/std_rule_cases/AL02_LT01.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:autocomplete",
+"files": [
+"src/sqlfluff/cli/autocomplete.py",
+"test/cli/autocomplete_test.py"
+],
+"parent": "anchor:dialect",
+"depth": 1
+},
+{
+"name": "anchor:al03",
+"files": [
+"src/sqlfluff/rules/aliasing/AL03.py",
+"test/fixtures/rules/std_rule_cases/AL03.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:datasource",
+"files": [
+"test/fixtures/dialects/sparksql/create_table_datasource.sql",
+"test/fixtures/dialects/sparksql/create_table_datasource.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:unordered",
+"files": [
+"src/sqlfluff/dialects/dialect_ansi.py",
+"src/sqlfluff/dialects/dialect_bigquery.py",
+"src/sqlfluff/dialects/dialect_clickhouse.py",
+"src/sqlfluff/dialects/dialect_db2.py",
+"src/sqlfluff/dialects/dialect_duckdb.py",
+"src/sqlfluff/dialects/dialect_exasol.py",
+"src/sqlfluff/dialects/dialect_greenplum.py",
+"src/sqlfluff/dialects/dialect_hive.py",
+"src/sqlfluff/dialects/dialect_mysql.py",
+"src/sqlfluff/dialects/dialect_oracle.py",
+"src/sqlfluff/dialects/dialect_redshift.py",
+"src/sqlfluff/dialects/dialect_sparksql.py",
+"src/sqlfluff/dialects/dialect_sqlite.py",
+"src/sqlfluff/dialects/dialect_starrocks.py",
+"src/sqlfluff/dialects/dialect_teradata.py",
+"src/sqlfluff/dialects/dialect_trino.py",
+"src/sqlfluff/dialects/dialect_vertica.py",
+"test/core/linter/linter_test.py"
+],
+"parent": "anchor:dialect",
+"depth": 1
+},
+{
+"name": "anchor:rebreak",
+"files": [
+"src/sqlfluff/utils/reflow/rebreak.py",
+"src/sqlfluff/utils/reflow/reindent.py",
+"src/sqlfluff/utils/reflow/sequence.py",
+"test/fixtures/rules/std_rule_cases/LT05.yml",
+"test/utils/reflow/rebreak_test.py"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:architecture",
+"files": [
+"docs/source/guides/contributing/architecture.rst",
+"docsv/development/architecture.md"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:lt07",
+"files": [
+"src/sqlfluff/rules/layout/LT07.py",
+"test/fixtures/linter/autofix/ansi/027_LT02_LT07_LT08_wrong_indent_cte/after.sql",
+"test/fixtures/linter/autofix/ansi/027_LT02_LT07_LT08_wrong_indent_cte/before.sql",
+"test/fixtures/linter/autofix/ansi/027_LT02_LT07_LT08_wrong_indent_cte/test-config.yml",
+"test/fixtures/linter/autofix/ansi/027_LT02_LT07_templated_block_without_newline_cte/after.sql",
+"test/fixtures/linter/autofix/ansi/027_LT02_LT07_templated_block_without_newline_cte/before.sql",
+"test/fixtures/linter/autofix/ansi/027_LT02_LT07_templated_block_without_newline_cte/test-config.yml",
+"test/fixtures/linter/autofix/ansi/027_LT02_LT07_templated_block_wrong_indent_cte/after.sql",
+"test/fixtures/linter/autofix/ansi/027_LT02_LT07_templated_block_wrong_indent_cte/before.sql",
+"test/fixtures/linter/autofix/ansi/027_LT02_LT07_templated_block_wrong_indent_cte/test-config.yml",
+"test/fixtures/linter/autofix/ansi/027_LT02_LT07_wrong_indent_with/after.sql",
+"test/fixtures/linter/autofix/ansi/027_LT02_LT07_wrong_indent_with/before.sql",
+"test/fixtures/linter/autofix/ansi/027_LT02_LT07_wrong_indent_with/test-config.yml",
+"test/fixtures/linter/autofix/ansi/032_LT07_cte_bracket_not_idempotent/after.sql",
+"test/fixtures/linter/autofix/ansi/032_LT07_cte_bracket_not_idempotent/before.sql",
+"test/fixtures/linter/autofix/ansi/032_LT07_cte_bracket_not_idempotent/test-config.yml",
+"test/fixtures/linter/autofix/ansi/033_LT07_cte_bracket_multi_cte_idempotent/after.sql",
+"test/fixtures/linter/autofix/ansi/033_LT07_cte_bracket_multi_cte_idempotent/before.sql",
+"test/fixtures/linter/autofix/ansi/033_LT07_cte_bracket_multi_cte_idempotent/test-config.yml",
+"test/fixtures/linter/autofix/ansi/034_LT07_cte_bracket_multiline_unchanged/after.sql",
+"test/fixtures/linter/autofix/ansi/034_LT07_cte_bracket_multiline_unchanged/before.sql",
+"test/fixtures/linter/autofix/ansi/034_LT07_cte_bracket_multiline_unchanged/test-config.yml",
+"test/fixtures/rules/std_rule_cases/LT07.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:materialize",
+"files": [
+"sqlfluffrs/tests/fixture_tests.rs",
+"src/sqlfluff/dialects/dialect_materialize.py",
+"src/sqlfluff/dialects/dialect_materialize_keywords.py",
+"test/fixtures/dialects/materialize/.sqlfluff",
+"test/fixtures/dialects/materialize/alter_statements.sql",
+"test/fixtures/dialects/materialize/alter_statements.yml",
+"test/fixtures/dialects/materialize/begin_close_statements.sql",
+"test/fixtures/dialects/materialize/begin_close_statements.yml",
+"test/fixtures/dialects/materialize/copy_to_from_statements.sql",
+"test/fixtures/dialects/materialize/copy_to_from_statements.yml",
+"test/fixtures/dialects/materialize/create_cluster_replica_statements.sql",
+"test/fixtures/dialects/materialize/create_cluster_replica_statements.yml",
+"test/fixtures/dialects/materialize/create_connection_statement.sql",
+"test/fixtures/dialects/materialize/create_connection_statement.yml",
+"test/fixtures/dialects/materialize/create_index.sql",
+"test/fixtures/dialects/materialize/create_index.yml",
+"test/fixtures/dialects/materialize/create_sink_statements.sql",
+"test/fixtures/dialects/materialize/create_sink_statements.yml",
+"test/fixtures/dialects/materialize/create_source_statements.sql",
+"test/fixtures/dialects/materialize/create_source_statements.yml",
+"test/fixtures/dialects/materialize/create_views.sql",
+"test/fixtures/dialects/materialize/create_views.yml",
+"test/fixtures/dialects/materialize/drop_statements.sql",
+"test/fixtures/dialects/materialize/drop_statements.yml",
+"test/fixtures/dialects/materialize/explain_statements.sql",
+"test/fixtures/dialects/materialize/explain_statements.yml",
+"test/fixtures/dialects/materialize/grant_statements.sql",
+"test/fixtures/dialects/materialize/grant_statements.yml",
+"test/fixtures/dialects/materialize/insert_statements.sql",
+"test/fixtures/dialects/materialize/insert_statements.yml",
+"test/fixtures/dialects/materialize/list_type_cast.sql",
+"test/fixtures/dialects/materialize/list_type_cast.yml",
+"test/fixtures/dialects/materialize/show_statements.sql",
+"test/fixtures/dialects/materialize/show_statements.yml",
+"test/fixtures/dialects/materialize/subscribe_fetch_statements.sql",
+"test/fixtures/dialects/materialize/subscribe_fetch_statements.yml",
+"test/fixtures/parity/regressions.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:yml",
+"files": [
+"plugins/sqlfluff-templater-dbt/test/fixtures/dbt/profiles_yml/profiles.yml",
+"plugins/sqlfluff-templater-dbt/test/fixtures/dbt/profiles_yml_fail/profiles.yml",
+"plugins/sqlfluff-templater-dbt/test/fixtures/dbt180/profiles_yml/profiles.yml",
+"plugins/sqlfluff-templater-dbt/test/fixtures/dbt180/profiles_yml_fail/profiles.yml",
+"test/generate_parse_fixture_yml.py"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:nulls",
+"files": [
+"test/fixtures/dialects/postgres/alter_table.sql",
+"test/fixtures/dialects/postgres/create_table.sql",
+"test/fixtures/dialects/snowflake/first_value_ignore_nulls.sql",
+"test/fixtures/dialects/snowflake/first_value_ignore_nulls.yml",
+"test/fixtures/dialects/snowflake/window_function_ignore_nulls.sql",
+"test/fixtures/dialects/snowflake/window_function_ignore_nulls.yml",
+"test/fixtures/dialects/tsql/ignore_nulls.sql",
+"test/fixtures/dialects/tsql/ignore_nulls.yml",
+"test/fixtures/rules/std_rule_cases/AM03.yml",
+"test/fixtures/rules/std_rule_cases/CV05.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:agents",
+"files": [
+".github/agents/triage.agent.md",
+"AGENTS.md",
+"docs/AGENTS.md",
+"sqlfluffrs/AGENTS.md",
+"src/sqlfluff/AGENTS.md",
+"src/sqlfluff/dialects/AGENTS.md",
+"test/AGENTS.md"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:stage",
+"files": [
+"docsv/scripts/assemble-site.py",
+"test/core/parser/rust_parser_test.py",
+"test/fixtures/dialects/snowflake/alter_stage.sql",
+"test/fixtures/dialects/snowflake/alter_stage.yml",
+"test/fixtures/dialects/snowflake/create_procedure.sql",
+"test/fixtures/dialects/snowflake/create_stage.sql",
+"test/fixtures/dialects/snowflake/create_stage.yml",
+"test/fixtures/dialects/snowflake/define_stage.sql",
+"test/fixtures/dialects/snowflake/define_stage.yml",
+"test/fixtures/rules/std_rule_cases/AM04.yml",
+"test/fixtures/rules/std_rule_cases/AM07.yml",
+"test/fixtures/rules/std_rule_cases/RF05.yml",
+"utils/benchmark_parsing.py"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:jar",
+"files": [
+"src/sqlfluff/dialects/dialect_sparksql.py",
+"test/fixtures/dialects/sparksql/add_jar.sql",
+"test/fixtures/dialects/sparksql/add_jar.yml",
+"test/fixtures/dialects/sparksql/list_jar.sql",
+"test/fixtures/dialects/sparksql/list_jar.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:psql",
+"files": [
+"test/fixtures/dialects/postgres/psql_copy_meta_command.sql",
+"test/fixtures/dialects/postgres/psql_copy_meta_command.yml",
+"test/fixtures/dialects/postgres/psql_meta_command.sql",
+"test/fixtures/dialects/postgres/psql_meta_command.yml",
+"test/fixtures/dialects/postgres/psql_set_meta_command.sql",
+"test/fixtures/dialects/postgres/psql_set_meta_command.yml",
+"test/fixtures/dialects/postgres/psql_variable.sql",
+"test/fixtures/dialects/postgres/psql_variable.yml",
+"test/fixtures/dialects/postgres/psql_variable_bare.sql",
+"test/fixtures/dialects/postgres/psql_variable_bare.yml",
+"test/fixtures/rules/std_rule_cases/LT01-missing.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:cv03",
+"files": [
+"src/sqlfluff/rules/convention/CV03.py",
+"test/fixtures/rules/std_rule_cases/CV03.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:task",
+"files": [
+"src/sqlfluff/core/linter/common.py",
+"test/core/linter/linter_test.py",
+"test/fixtures/dialects/snowflake/alter_task_add_after.sql",
+"test/fixtures/dialects/snowflake/alter_task_add_after.yml",
+"test/fixtures/dialects/snowflake/alter_task_extra.sql",
+"test/fixtures/dialects/snowflake/alter_task_extra.yml",
+"test/fixtures/dialects/snowflake/alter_task_if_exists_resume.sql",
+"test/fixtures/dialects/snowflake/alter_task_if_exists_resume.yml",
+"test/fixtures/dialects/snowflake/alter_task_modify_as.sql",
+"test/fixtures/dialects/snowflake/alter_task_modify_as.yml",
+"test/fixtures/dialects/snowflake/alter_task_modify_when.sql",
+"test/fixtures/dialects/snowflake/alter_task_modify_when.yml",
+"test/fixtures/dialects/snowflake/alter_task_remove_after.sql",
+"test/fixtures/dialects/snowflake/alter_task_remove_after.yml",
+"test/fixtures/dialects/snowflake/alter_task_resume.sql",
+"test/fixtures/dialects/snowflake/alter_task_resume.yml",
+"test/fixtures/dialects/snowflake/alter_task_set_full.sql",
+"test/fixtures/dialects/snowflake/alter_task_set_full.yml",
+"test/fixtures/dialects/snowflake/alter_task_set_simple.sql",
+"test/fixtures/dialects/snowflake/alter_task_set_simple.yml",
+"test/fixtures/dialects/snowflake/alter_task_set_special_full.sql",
+"test/fixtures/dialects/snowflake/alter_task_set_special_full.yml",
+"test/fixtures/dialects/snowflake/alter_task_set_special_simple.sql",
+"test/fixtures/dialects/snowflake/alter_task_set_special_simple.yml",
+"test/fixtures/dialects/snowflake/alter_task_suspend.sql",
+"test/fixtures/dialects/snowflake/alter_task_suspend.yml",
+"test/fixtures/dialects/snowflake/alter_task_unset_full.sql",
+"test/fixtures/dialects/snowflake/alter_task_unset_full.yml",
+"test/fixtures/dialects/snowflake/alter_task_unset_simple.sql",
+"test/fixtures/dialects/snowflake/alter_task_unset_simple.yml",
+"test/fixtures/dialects/snowflake/create_task.sql",
+"test/fixtures/dialects/snowflake/create_task.yml",
+"test/fixtures/dialects/snowflake/create_task_parameters.sql",
+"test/fixtures/dialects/snowflake/create_task_parameters.yml",
+"test/fixtures/dialects/snowflake/define_task.sql",
+"test/fixtures/dialects/snowflake/define_task.yml",
+"test/fixtures/dialects/snowflake/execute_task.sql",
+"test/fixtures/dialects/snowflake/execute_task.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:impala",
+"files": [
+"sqlfluffrs/tests/fixture_tests.rs",
+"src/sqlfluff/dialects/dialect_impala.py",
+"src/sqlfluff/dialects/dialect_impala_keywords.py",
+"test/fixtures/dialects/impala/.sqlfluff",
+"test/fixtures/dialects/impala/compute_stats.sql",
+"test/fixtures/dialects/impala/compute_stats.yml",
+"test/fixtures/dialects/impala/create_table.sql",
+"test/fixtures/dialects/impala/create_table.yml",
+"test/fixtures/dialects/impala/create_table_as_select.sql",
+"test/fixtures/dialects/impala/create_table_as_select.yml",
+"test/fixtures/dialects/impala/insert_into.sql",
+"test/fixtures/dialects/impala/insert_into.yml",
+"test/fixtures/dialects/impala/insert_overwrite.sql",
+"test/fixtures/dialects/impala/insert_overwrite.yml",
+"test/fixtures/dialects/impala/invalidate_metadata.sql",
+"test/fixtures/dialects/impala/invalidate_metadata.yml",
+"test/fixtures/dialects/impala/refresh.sql",
+"test/fixtures/dialects/impala/refresh.yml",
+"test/fixtures/dialects/impala/values_as.sql",
+"test/fixtures/dialects/impala/values_as.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:agg",
+"files": [
+"src/sqlfluff/dialects/dialect_bigquery.py",
+"test/fixtures/dialects/bigquery/array_agg.sql",
+"test/fixtures/dialects/bigquery/array_agg.yml",
+"test/fixtures/dialects/bigquery/array_concat_agg.sql",
+"test/fixtures/dialects/bigquery/array_concat_agg.yml",
+"test/fixtures/dialects/bigquery/string_agg.sql",
+"test/fixtures/dialects/bigquery/string_agg.yml",
+"test/fixtures/dialects/snowflake/create_table_governance_policies.sql",
+"test/fixtures/dialects/tsql/functions_agg.sql",
+"test/fixtures/dialects/tsql/functions_agg.yml",
+"test/fixtures/rules/std_rule_cases/AM06.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:timings",
+"files": [
+"src/sqlfluff/core/linter/linter.py",
+"test/core/parser/rust_parser_test.py"
+],
+"parent": "anchor:warn",
+"depth": 1
+},
+{
+"name": "anchor:backtick",
+"files": [
+"docsv/scripts/generate-rules-docs.py",
+"test/core/rules/docstring_test.py"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:js",
+"files": [
+"test/fixtures/dialects/bigquery/create_js_function_complex_types.sql",
+"test/fixtures/dialects/bigquery/create_js_function_complex_types.yml",
+"test/fixtures/dialects/bigquery/create_js_function_deterministic.sql",
+"test/fixtures/dialects/bigquery/create_js_function_deterministic.yml",
+"test/fixtures/dialects/bigquery/create_js_function_options_library_array.sql",
+"test/fixtures/dialects/bigquery/create_js_function_options_library_array.yml",
+"test/fixtures/dialects/bigquery/create_js_function_quoted_name.sql",
+"test/fixtures/dialects/bigquery/create_js_function_quoted_name.yml",
+"test/fixtures/dialects/bigquery/create_js_function_simple.sql",
+"test/fixtures/dialects/bigquery/create_js_function_simple.yml",
+"test/fixtures/dialects/bigquery/create_js_function_underscore_name.sql",
+"test/fixtures/dialects/bigquery/create_js_function_underscore_name.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:lt12",
+"files": [
+"src/sqlfluff/rules/layout/LT12.py",
+"test/fixtures/rules/std_rule_cases/LT12.yml",
+"test/rules/std_LT12_CV06_test.py"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:cv10",
+"files": [
+"src/sqlfluff/rules/convention/CV10.py",
+"test/fixtures/rules/std_rule_cases/CV10.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:soql",
+"files": [
+"sqlfluffrs/tests/fixture_tests.rs",
+"src/sqlfluff/dialects/dialect_soql.py",
+"test/dialects/soql_test.py",
+"test/fixtures/dialects/soql/.sqlfluff",
+"test/fixtures/dialects/soql/date_literals.sql",
+"test/fixtures/dialects/soql/date_literals.yml",
+"test/fixtures/dialects/soql/select_where_date_literals.sql",
+"test/fixtures/dialects/soql/select_where_date_literals.yml",
+"test/fixtures/dialects/soql/select_where_date_n_literals.sql",
+"test/fixtures/dialects/soql/select_where_date_n_literals.yml",
+"test/fixtures/rules/std_rule_cases/RF01.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:indexes",
+"files": [
+"src/sqlfluff/dialects/dialect_materialize.py",
+"src/sqlfluff/rules/layout/LT09.py"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:commands",
+"files": [
+"src/sqlfluff/cli/commands.py",
+"test/cli/commands_test.py",
+"test/fixtures/dialects/oracle/sqlplus_commands.sql",
+"test/fixtures/dialects/oracle/sqlplus_commands.yml",
+"test/fixtures/dialects/postgres/meta_commands_query_buffer.sql",
+"test/fixtures/dialects/postgres/meta_commands_query_buffer.yml",
+"tox.ini"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:repr",
+"files": [
+"sqlfluffrs/sqlfluffrs_parser/src/parser/arena_py.rs",
+"sqlfluffrs/sqlfluffrs_parser/src/parser/python.rs",
+"sqlfluffrs/sqlfluffrs_python/src/templater/templatefile.rs",
+"sqlfluffrs/sqlfluffrs_python/src/token.rs",
+"sqlfluffrs/sqlfluffrs_types/src/grammar_api.rs",
+"sqlfluffrs/sqlfluffrs_types/src/token/fmt.rs",
+"src/sqlfluff/core/dialects/base.py",
+"src/sqlfluff/core/errors.py",
+"src/sqlfluff/core/linter/linted_file.py",
+"src/sqlfluff/core/parser/grammar/base.py",
+"src/sqlfluff/core/parser/lexer.py",
+"src/sqlfluff/core/parser/parsers.py",
+"src/sqlfluff/core/parser/segments/base.py",
+"src/sqlfluff/core/parser/segments/raw.py",
+"src/sqlfluff/core/rules/base.py",
+"src/sqlfluff/core/rules/fix.py",
+"src/sqlfluff/core/rules/noqa.py",
+"src/sqlfluff/core/templaters/base.py",
+"src/sqlfluff/utils/reflow/reindent.py",
+"test/core/parser/grammar/grammar_ref_test.py",
+"test/core/parser/grammar/grammar_sequence_test.py",
+"test/core/parser/parser_test.py",
+"test/core/rules/rules_test.py",
+"test/fixtures/parity/regressions.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:higher",
+"files": [
+"test/fixtures/dialects/snowflake/select_higher_order_function.sql",
+"test/fixtures/dialects/snowflake/select_higher_order_function.yml",
+"test/fixtures/rules/std_rule_cases/LT15.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:containstable",
+"files": [
+"test/fixtures/dialects/tsql/containstable.sql",
+"test/fixtures/dialects/tsql/containstable.yml",
+"test/fixtures/rules/std_rule_cases/RF01.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:account",
+"files": [
+"test/fixtures/dialects/oracle/raise.sql",
+"test/fixtures/dialects/postgres/create_procedure.sql",
+"test/fixtures/dialects/postgres/create_trigger.sql",
+"test/fixtures/dialects/snowflake/alter_account.sql",
+"test/fixtures/dialects/snowflake/alter_account.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:capitalisation",
+"files": [
+"docs/source/_partials/starter_config.cfg",
+"docsv/scripts/generate-internals-docs.py",
+"pyproject.toml",
+"sqlfluffrs/sqlfluffrs_rules/src/capitalisation.rs",
+"src/sqlfluff/core/default_config.cfg",
+"src/sqlfluff/rules/capitalisation/CP01.py",
+"src/sqlfluff/rules/capitalisation/CP02.py",
+"src/sqlfluff/rules/capitalisation/CP03.py",
+"src/sqlfluff/rules/capitalisation/CP04.py",
+"src/sqlfluff/rules/capitalisation/CP05.py",
+"src/sqlfluff/rules/capitalisation/__init__.py",
+"test/fixtures/config/toml/pyproject.toml",
+"test/fixtures/linter/autofix/ansi/009_keyword_capitalisation/.sqlfluff",
+"test/fixtures/linter/autofix/ansi/009_keyword_capitalisation/after.sql",
+"test/fixtures/linter/autofix/ansi/009_keyword_capitalisation/before.sql",
+"test/fixtures/linter/autofix/ansi/009_keyword_capitalisation/test-config.yml",
+"test/fixtures/linter/identifier_capitalisation.sql",
+"test/fixtures/rules/std_rule_cases/CP01.yml",
+"test/fixtures/rules/std_rule_cases/CP02.yml",
+"test/fixtures/rules/std_rule_cases/CP03.yml",
+"test/fixtures/rules/std_rule_cases/CP04.yml",
+"test/fixtures/rules/std_rule_cases/CP05.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:ignoring",
+"files": [
+"docs/source/configuration/ignoring_configuration.rst",
+"docsv/configuration/ignoring.md"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:structs",
+"files": [
+"test/fixtures/dialects/duckdb/structs.sql",
+"test/fixtures/dialects/duckdb/structs.yml",
+"test/fixtures/rules/std_rule_cases/CP05.yml",
+"test/fixtures/rules/std_rule_cases/LT01-excessive.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:notation",
+"files": [
+"src/sqlfluff/core/templaters/python.py",
+"test/core/templaters/python_test.py"
+],
+"parent": "anchor:coalesce",
+"depth": 1
+},
+{
+"name": "anchor:flink",
+"files": [
+"sqlfluffrs/tests/fixture_tests.rs",
+"src/sqlfluff/dialects/dialect_flink.py",
+"src/sqlfluff/dialects/dialect_flink_keywords.py",
+"test/dialects/flink_test.py",
+"test/fixtures/dialects/flink/create_catalog.sql",
+"test/fixtures/dialects/flink/create_catalog.yml",
+"test/fixtures/dialects/flink/create_database.sql",
+"test/fixtures/dialects/flink/create_database.yml",
+"test/fixtures/dialects/flink/create_table_basic.sql",
+"test/fixtures/dialects/flink/create_table_basic.yml",
+"test/fixtures/dialects/flink/create_table_complex.sql",
+"test/fixtures/dialects/flink/create_table_complex.yml",
+"test/fixtures/dialects/flink/create_table_computed_metadata.sql",
+"test/fixtures/dialects/flink/create_table_computed_metadata.yml",
+"test/fixtures/dialects/flink/create_table_simple.sql",
+"test/fixtures/dialects/flink/create_table_simple.yml",
+"test/fixtures/dialects/flink/create_table_temporary.sql",
+"test/fixtures/dialects/flink/create_table_temporary.yml",
+"test/fixtures/dialects/flink/create_table_timestamp_precision.sql",
+"test/fixtures/dialects/flink/create_table_timestamp_precision.yml",
+"test/fixtures/dialects/flink/create_table_watermark.sql",
+"test/fixtures/dialects/flink/create_table_watermark.yml",
+"test/fixtures/dialects/flink/describe_statement.sql",
+"test/fixtures/dialects/flink/describe_statement.yml",
+"test/fixtures/dialects/flink/explain_statement.sql",
+"test/fixtures/dialects/flink/explain_statement.yml",
+"test/fixtures/dialects/flink/select_basic.sql",
+"test/fixtures/dialects/flink/select_basic.yml",
+"test/fixtures/dialects/flink/set_statement.sql",
+"test/fixtures/dialects/flink/set_statement.yml",
+"test/fixtures/dialects/flink/show_statements.sql",
+"test/fixtures/dialects/flink/show_statements.yml",
+"test/fixtures/dialects/flink/timestamp_diff.sql",
+"test/fixtures/dialects/flink/timestamp_diff.yml",
+"test/fixtures/dialects/flink/tvf_and_temporal_join.sql",
+"test/fixtures/dialects/flink/tvf_and_temporal_join.yml",
+"test/fixtures/dialects/flink/use_statements.sql",
+"test/fixtures/dialects/flink/use_statements.yml",
+"test/fixtures/parity/lexer_cases.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:terminal",
+"files": [
+"sqlfluffrs/sqlfluffrs_parser/src/parser/table_driven/oneof.rs",
+"sqlfluffrs/sqlfluffrs_parser/src/parser/table_driven/ref_grammar.rs",
+"test/dialects/bigquery_test.py"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:domain",
+"files": [
+"docs/source/_ext/sqlfluff_domain.py",
+"test/fixtures/dialects/postgres/alter_domain.sql",
+"test/fixtures/dialects/postgres/alter_domain.yml",
+"test/fixtures/dialects/postgres/create_domain.sql",
+"test/fixtures/dialects/postgres/create_domain.yml",
+"test/fixtures/dialects/postgres/drop_domain.sql",
+"test/fixtures/dialects/postgres/drop_domain.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:node",
+"files": [
+"plugins/sqlfluff-templater-dbt/sqlfluff_templater_dbt/templater.py",
+"plugins/sqlfluff-templater-dbt/test/templater_test.py",
+"sqlfluffrs/sqlfluffrs_parser/src/parser/arena.rs",
+"sqlfluffrs/sqlfluffrs_parser/src/parser/arena_py.rs",
+"sqlfluffrs/sqlfluffrs_parser/src/parser/core.rs",
+"sqlfluffrs/sqlfluffrs_parser/src/parser/match_result.rs",
+"sqlfluffrs/sqlfluffrs_parser/src/parser/python.rs",
+"sqlfluffrs/sqlfluffrs_parser/src/parser/types.rs",
+"sqlfluffrs/src/test_harness.rs",
+"sqlfluffrs/tests/fixture_tests.rs",
+"sqlfluffrs/tests/yaml_compare.rs",
+"test/core/parser/max_parse_nodes_test.py",
+"test/core/parser/rust_parser_test.py",
+"test/fixtures/parity/regressions.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:stack",
+"files": [
+"sqlfluffrs/sqlfluffrs_parser/src/parser/table_driven/frame.rs",
+"src/sqlfluff/core/parser/context.py",
+"src/sqlfluff/utils/functional/context.py",
+"src/sqlfluff/utils/reflow/depthmap.py"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:sqlplus",
+"files": [
+"src/sqlfluff/dialects/dialect_oracle.py",
+"test/fixtures/dialects/oracle/sqlplus_commands.sql",
+"test/fixtures/dialects/oracle/sqlplus_commands.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:dual",
+"files": [
+"test/dialects/dialects_test.py",
+"test/fixtures/dialects/mariadb/select_from_dual.sql",
+"test/fixtures/dialects/mariadb/select_from_dual.yml",
+"test/fixtures/dialects/mysql/select_from_dual.sql",
+"test/fixtures/dialects/mysql/select_from_dual.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:standard",
+"files": [
+"src/sqlfluff/core/rules/__init__.py",
+"src/sqlfluff/core/rules/config_info.py"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:magic",
+"files": [
+"src/sqlfluff/dialects/dialect_databricks.py",
+"test/core/templaters/builtins_test.py",
+"test/core/templaters/jinja_test.py",
+"test/fixtures/dialects/databricks/bare_magic_first_line.sql",
+"test/fixtures/dialects/databricks/bare_magic_first_line.yml",
+"test/fixtures/dialects/databricks/bare_magic_line.sql",
+"test/fixtures/dialects/databricks/bare_magic_line.yml",
+"test/fixtures/dialects/databricks/bare_magic_modulo.sql",
+"test/fixtures/dialects/databricks/bare_magic_modulo.yml",
+"test/fixtures/dialects/databricks/bare_magic_notebook_start.sql",
+"test/fixtures/dialects/databricks/bare_magic_notebook_start.yml",
+"test/fixtures/dialects/databricks/bare_magic_sql.sql",
+"test/fixtures/dialects/databricks/bare_magic_sql.yml",
+"test/fixtures/dialects/databricks/bare_magic_sql_notebook_start.sql",
+"test/fixtures/dialects/databricks/bare_magic_sql_notebook_start.yml",
+"test/fixtures/dialects/databricks/magic_line.sql",
+"test/fixtures/dialects/databricks/magic_line.yml",
+"test/fixtures/dialects/databricks/magic_single_line.sql",
+"test/fixtures/dialects/databricks/magic_single_line.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:cp02",
+"files": [
+"src/sqlfluff/rules/capitalisation/CP02.py",
+"test/fixtures/rules/std_rule_cases/CP02.yml",
+"test/fixtures/rules/std_rule_cases/CP02_LT01.yml",
+"test/rules/std_AL09_CP02_RF06_combo_test.py"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:toml",
+"files": [
+"src/sqlfluff/core/config/toml.py",
+"test/cli/commands_test.py",
+"test/core/config/loader_test.py",
+"test/fixtures/config/toml/pyproject.toml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:blocked",
+"files": [
+"src/sqlfluff/core/default_config.cfg",
+"src/sqlfluff/rules/convention/CV09.py",
+"test/fixtures/dialects/snowflake/create_api_integration.sql"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:cv07",
+"files": [
+"src/sqlfluff/rules/convention/CV07.py",
+"test/fixtures/rules/std_rule_cases/CV07.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:catch",
+"files": [
+"test/core/rules/rules_test.py",
+"test/fixtures/dialects/tsql/try_catch.sql",
+"test/fixtures/dialects/tsql/try_catch.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:connect",
+"files": [
+"plugins/sqlfluff-templater-dbt/test/fixtures/dbt/error_models/exception_connect_database.sql",
+"src/sqlfluff/dialects/dialect_exasol.py",
+"src/sqlfluff/dialects/dialect_oracle.py",
+"test/fixtures/dialects/snowflake/connect_by.sql",
+"test/fixtures/dialects/snowflake/connect_by.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:reindent",
+"files": [
+"src/sqlfluff/utils/reflow/reindent.py",
+"src/sqlfluff/utils/reflow/sequence.py",
+"test/fixtures/rules/std_rule_cases/LT02-indent.yml",
+"test/utils/reflow/reindent_test.py"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:relation",
+"files": [
+"src/sqlfluff/core/templaters/builtins/dbt.py",
+"test/core/templaters/builtins_test.py"
+],
+"parent": "anchor:builtins",
+"depth": 1
+},
+{
+"name": "anchor:setexpressionsegment",
+"files": [
+"src/sqlfluff/dialects/dialect_ansi.py",
+"src/sqlfluff/dialects/dialect_clickhouse.py",
+"src/sqlfluff/dialects/dialect_db2.py",
+"src/sqlfluff/dialects/dialect_hive.py"
+],
+"parent": "anchor:unordered",
+"depth": 2
+},
+{
+"name": "anchor:fluffconfig",
+"files": [
+"sqlfluffrs/sqlfluffrs_types/src/config/fluffconfig.rs",
+"src/sqlfluff/core/config/fluffconfig.py",
+"test/core/config/fluffconfig_test.py"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:parsers",
+"files": [
+"src/sqlfluff/core/parser/parsers.py",
+"utils/build_parsers.py"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:patch",
+"files": [
+"src/sqlfluff/core/dialects/base.py",
+"src/sqlfluff/core/linter/patch.py",
+"test/patch_lcov.py"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:dlt",
+"files": [
+"test/fixtures/dialects/databricks/databricks_dlt_apply_changes_into.sql",
+"test/fixtures/dialects/databricks/databricks_dlt_apply_changes_into.yml",
+"test/fixtures/dialects/sparksql/databricks_dlt_constraint.sql",
+"test/fixtures/dialects/sparksql/databricks_dlt_constraint.yml",
+"test/fixtures/dialects/sparksql/databricks_dlt_create_table.sql",
+"test/fixtures/dialects/sparksql/databricks_dlt_create_table.yml",
+"test/fixtures/dialects/sparksql/databricks_dlt_create_view.sql",
+"test/fixtures/dialects/sparksql/databricks_dlt_create_view.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:notes",
+"files": [
+".github/workflows/add-to-release-notes.yml",
+"docsv/reference/release-notes.md"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:formatter",
+"files": [
+"src/sqlfluff/cli/commands.py",
+"src/sqlfluff/cli/formatters.py",
+"src/sqlfluff/core/formatter.py"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:plugin",
+"files": [
+"plugins/sqlfluff-plugin-example/MANIFEST.in",
+"plugins/sqlfluff-plugin-example/README.md",
+"plugins/sqlfluff-plugin-example/pyproject.toml",
+"plugins/sqlfluff-plugin-example/src/sqlfluff_plugin_example/__init__.py",
+"plugins/sqlfluff-plugin-example/src/sqlfluff_plugin_example/plugin_default_config.cfg",
+"plugins/sqlfluff-plugin-example/src/sqlfluff_plugin_example/rules.py",
+"plugins/sqlfluff-plugin-example/test/rules/rule_test_cases_test.py",
+"plugins/sqlfluff-plugin-example/test/rules/test_cases/Rule_Example_L001.yml",
+"src/sqlfluff/core/plugin/__init__.py",
+"src/sqlfluff/core/plugin/hookspecs.py",
+"src/sqlfluff/core/plugin/host.py",
+"src/sqlfluff/core/plugin/lib.py",
+"src/sqlfluff/diff_quality_plugin.py",
+"test/core/plugin_test.py",
+"test/diff_quality_plugin_test.py"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:export",
+"files": [
+"src/sqlfluff/dialects/dialect_bigquery.py",
+"src/sqlfluff/dialects/dialect_exasol.py",
+"test/fixtures/dialects/bigquery/export_statement.sql",
+"test/fixtures/dialects/bigquery/export_statement.yml",
+"test/fixtures/dialects/exasol/export_statement.sql",
+"test/fixtures/dialects/exasol/export_statement.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:supported",
+"files": [
+"src/sqlfluff/rules/ambiguous/AM08.py",
+"test/fixtures/dialects/sparksql/from_supported_tvf.sql",
+"test/fixtures/dialects/sparksql/from_supported_tvf.yml",
+"test/fixtures/dialects/sparksql/select_lateral_view_supported_tvf.sql",
+"test/fixtures/dialects/sparksql/select_lateral_view_supported_tvf.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:greenplum",
+"files": [
+"sqlfluffrs/tests/fixture_tests.rs",
+"src/sqlfluff/dialects/dialect_greenplum.py",
+"src/sqlfluff/dialects/dialect_greenplum_keywords.py",
+"test/fixtures/dialects/greenplum/.sqlfluff",
+"test/fixtures/dialects/greenplum/analize.sql",
+"test/fixtures/dialects/greenplum/analize.yml",
+"test/fixtures/dialects/greenplum/close.sql",
+"test/fixtures/dialects/greenplum/close.yml",
+"test/fixtures/dialects/greenplum/copy.sql",
+"test/fixtures/dialects/greenplum/copy.yml",
+"test/fixtures/dialects/greenplum/create_external_table.sql",
+"test/fixtures/dialects/greenplum/create_external_table.yml",
+"test/fixtures/dialects/greenplum/create_table.sql",
+"test/fixtures/dialects/greenplum/create_table.yml",
+"test/fixtures/dialects/greenplum/create_table_as.sql",
+"test/fixtures/dialects/greenplum/create_table_as.yml",
+"test/fixtures/dialects/greenplum/declare.sql",
+"test/fixtures/dialects/greenplum/declare.yml",
+"test/fixtures/dialects/greenplum/drop_external_table.sql",
+"test/fixtures/dialects/greenplum/drop_external_table.yml",
+"test/fixtures/dialects/greenplum/fetch.sql",
+"test/fixtures/dialects/greenplum/fetch.yml",
+"test/fixtures/dialects/greenplum/frame_clause.sql",
+"test/fixtures/dialects/greenplum/frame_clause.yml",
+"test/fixtures/dialects/greenplum/set_operators.sql",
+"test/fixtures/dialects/greenplum/set_operators.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:dictionary",
+"files": [
+"src/sqlfluff/dialects/dialect_clickhouse.py",
+"test/fixtures/dialects/clickhouse/create_dictionary.sql",
+"test/fixtures/dialects/clickhouse/create_dictionary.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:consumer",
+"files": [
+"src/sqlfluff/dialects/dialect_exasol.py",
+"test/fixtures/dialects/exasol/alter_consumer_group.sql",
+"test/fixtures/dialects/exasol/alter_consumer_group.yml",
+"test/fixtures/dialects/exasol/create_consumer_group.sql",
+"test/fixtures/dialects/exasol/create_consumer_group.yml",
+"test/fixtures/dialects/exasol/drop_consumer_group.sql",
+"test/fixtures/dialects/exasol/drop_consumer_group.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:lt05",
+"files": [
+"src/sqlfluff/rules/layout/LT05.py",
+"test/fixtures/linter/autofix/ansi/008_looping_rules_LT02_LT04_LT05/after.sql",
+"test/fixtures/linter/autofix/ansi/008_looping_rules_LT02_LT04_LT05/before.sql",
+"test/fixtures/linter/autofix/ansi/008_looping_rules_LT02_LT04_LT05/test-config.yml",
+"test/fixtures/linter/autofix/ansi/023_LT05_confuses_LT10/.sqlfluff",
+"test/fixtures/linter/autofix/ansi/023_LT05_confuses_LT10/after.sql",
+"test/fixtures/linter/autofix/ansi/023_LT05_confuses_LT10/before.sql",
+"test/fixtures/linter/autofix/ansi/023_LT05_confuses_LT10/test-config.yml",
+"test/fixtures/linter/autofix/ansi/026_LT05_line_length_includes_earlier_fixes/.sqlfluff",
+"test/fixtures/linter/autofix/ansi/026_LT05_line_length_includes_earlier_fixes/after.sql",
+"test/fixtures/linter/autofix/ansi/026_LT05_line_length_includes_earlier_fixes/before.sql",
+"test/fixtures/linter/autofix/ansi/026_LT05_line_length_includes_earlier_fixes/test-config.yml",
+"test/fixtures/rules/std_rule_cases/LT05.yml",
+"test/rules/std_LT05_LT09_combo_test.py"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:go",
+"files": [
+"test/fixtures/dialects/tsql/go_delimiters.sql",
+"test/fixtures/dialects/tsql/go_delimiters.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:cycle",
+"files": [
+"test/docsv_redirect_rules_test.py",
+"test/fixtures/rules/std_rule_cases/LT01-missing.yml",
+"test/fixtures/rules/std_rule_cases/LT08.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:foreign",
+"files": [
+"src/sqlfluff/dialects/dialect_exasol.py",
+"test/fixtures/dialects/mariadb/create_table_primary_foreign_keys.sql",
+"test/fixtures/dialects/mariadb/create_table_primary_foreign_keys.yml",
+"test/fixtures/dialects/mysql/create_table_primary_foreign_keys.sql",
+"test/fixtures/dialects/mysql/create_table_primary_foreign_keys.yml",
+"test/fixtures/dialects/postgres/alter_foreign_table.sql",
+"test/fixtures/dialects/postgres/alter_foreign_table.yml",
+"test/fixtures/dialects/postgres/create_foreign_table.sql",
+"test/fixtures/dialects/postgres/create_foreign_table.yml",
+"test/fixtures/dialects/postgres/create_foreign_wrapper.sql",
+"test/fixtures/dialects/postgres/create_foreign_wrapper.yml",
+"test/fixtures/dialects/postgres/drop_foreign_table.sql",
+"test/fixtures/dialects/postgres/drop_foreign_table.yml",
+"test/fixtures/dialects/postgres/import_foreign_schema.sql",
+"test/fixtures/dialects/postgres/import_foreign_schema.yml",
+"test/fixtures/parity/regressions.yml",
+"test/fixtures/rules/std_rule_cases/AM04.yml",
+"test/fixtures/rules/std_rule_cases/PG02.yml",
+"test/fixtures/rules/std_rule_cases/RF01.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:pivot",
+"files": [
+"src/sqlfluff/dialects/dialect_bigquery.py",
+"src/sqlfluff/dialects/dialect_duckdb.py",
+"src/sqlfluff/dialects/dialect_oracle.py",
+"src/sqlfluff/dialects/dialect_redshift.py",
+"src/sqlfluff/dialects/dialect_sparksql.py",
+"src/sqlfluff/utils/analysis/select.py",
+"test/core/parser/rust_parser_test.py",
+"test/fixtures/dialects/bigquery/select_pivot.sql",
+"test/fixtures/dialects/bigquery/select_pivot.yml",
+"test/fixtures/dialects/databricks/pivot.sql",
+"test/fixtures/dialects/databricks/pivot.yml",
+"test/fixtures/dialects/duckdb/pivot.sql",
+"test/fixtures/dialects/duckdb/pivot.yml",
+"test/fixtures/dialects/oracle/pivot_unpivot.sql",
+"test/fixtures/dialects/oracle/pivot_unpivot.yml",
+"test/fixtures/dialects/redshift/pivot.sql",
+"test/fixtures/dialects/redshift/pivot.yml",
+"test/fixtures/dialects/snowflake/pivot.sql",
+"test/fixtures/dialects/snowflake/pivot.yml",
+"test/fixtures/dialects/sparksql/pivot_clause.sql",
+"test/fixtures/dialects/sparksql/pivot_clause.yml",
+"test/fixtures/dialects/tsql/create_view_with_pivot.sql",
+"test/fixtures/dialects/tsql/create_view_with_pivot.yml",
+"test/fixtures/dialects/tsql/select_pivot.sql",
+"test/fixtures/dialects/tsql/select_pivot.yml",
+"test/fixtures/rules/std_rule_cases/RF01.yml",
+"test/fixtures/rules/std_rule_cases/RF03.yml",
+"test/fixtures/rules/std_rule_cases/RF05.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:monitor",
+"files": [
+"test/fixtures/dialects/snowflake/alter_resource_monitor.sql",
+"test/fixtures/dialects/snowflake/alter_resource_monitor.yml",
+"test/fixtures/dialects/snowflake/create_resource_monitor.sql",
+"test/fixtures/dialects/snowflake/create_resource_monitor.yml",
+"test/fixtures/dialects/snowflake/drop_resource_monitor.sql",
+"test/fixtures/dialects/snowflake/drop_resource_monitor.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:deletestatementsegment",
+"files": [
+"src/sqlfluff/dialects/dialect_ansi.py",
+"src/sqlfluff/dialects/dialect_bigquery.py",
+"src/sqlfluff/dialects/dialect_exasol.py",
+"src/sqlfluff/dialects/dialect_mariadb.py",
+"src/sqlfluff/dialects/dialect_mysql.py",
+"src/sqlfluff/dialects/dialect_oracle.py",
+"src/sqlfluff/dialects/dialect_sqlite.py",
+"src/sqlfluff/dialects/dialect_teradata.py"
+],
+"parent": "anchor:unordered",
+"depth": 2
+},
+{
+"name": "anchor:keep",
+"files": [
+"plugins/sqlfluff-templater-sqlmesh/test/tier_mapping_test.py",
+"src/sqlfluff/dialects/dialect_oracle.py",
+"test/fixtures/dialects/oracle/create_table.sql",
+"test/fixtures/dialects/oracle/keep_clause.sql",
+"test/fixtures/dialects/oracle/keep_clause.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:parsed",
+"files": [
+"examples/02_timing_api_steps.py",
+"examples/06_full_parse_api.py",
+"src/sqlfluff/core/linter/common.py",
+"src/sqlfluff/core/linter/linter.py",
+"test/cli/commands_test.py",
+"test/core/linter/linter_test.py",
+"test/core/templaters/jinja_test.py"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:sample",
+"files": [
+"src/sqlfluff/dialects/dialect_duckdb.py",
+"test/fixtures/dialects/ansi/select_sample_bernoulli_10.sql",
+"test/fixtures/dialects/ansi/select_sample_bernoulli_10.yml",
+"test/fixtures/dialects/ansi/select_sample_bernoulli_10_aliased.sql",
+"test/fixtures/dialects/ansi/select_sample_bernoulli_10_aliased.yml",
+"test/fixtures/dialects/ansi/select_sample_bernoulli_10_repeatable.sql",
+"test/fixtures/dialects/ansi/select_sample_bernoulli_10_repeatable.yml",
+"test/fixtures/dialects/ansi/select_sample_bernoulli_order_limit.sql",
+"test/fixtures/dialects/ansi/select_sample_bernoulli_order_limit.yml",
+"test/fixtures/dialects/ansi/select_sample_system_10.sql",
+"test/fixtures/dialects/ansi/select_sample_system_10.yml",
+"test/fixtures/dialects/ansi/select_sample_system_10_aliased.sql",
+"test/fixtures/dialects/ansi/select_sample_system_10_aliased.yml",
+"test/fixtures/dialects/ansi/select_sample_system_10_repeatable.sql",
+"test/fixtures/dialects/ansi/select_sample_system_10_repeatable.yml",
+"test/fixtures/dialects/duckdb/using_sample.sql",
+"test/fixtures/dialects/duckdb/using_sample.yml",
+"test/fixtures/dialects/mariadb/alter_table.sql",
+"test/fixtures/dialects/mysql/alter_table.sql",
+"test/fixtures/dialects/snowflake/sample.sql",
+"test/fixtures/dialects/snowflake/sample.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:mixture",
+"files": [
+"test/fixtures/dialects/bigquery/select_mixture_of_array_literals.sql",
+"test/fixtures/dialects/bigquery/select_mixture_of_array_literals.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:publication",
+"files": [
+"test/fixtures/dialects/postgres/alter_publication.sql",
+"test/fixtures/dialects/postgres/alter_publication.yml",
+"test/fixtures/dialects/postgres/create_publication.sql",
+"test/fixtures/dialects/postgres/create_publication.yml",
+"test/fixtures/dialects/postgres/drop_publication.sql",
+"test/fixtures/dialects/postgres/drop_publication.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:user",
+"files": [
+"src/sqlfluff/cli/commands.py",
+"src/sqlfluff/core/config/loader.py",
+"src/sqlfluff/core/errors.py",
+"src/sqlfluff/dialects/dialect_ansi.py",
+"src/sqlfluff/dialects/dialect_ansi_keywords.py",
+"src/sqlfluff/dialects/dialect_clickhouse.py",
+"src/sqlfluff/dialects/dialect_exasol.py",
+"src/sqlfluff/dialects/dialect_mariadb.py",
+"src/sqlfluff/dialects/dialect_mysql.py",
+"src/sqlfluff/dialects/dialect_oracle.py",
+"src/sqlfluff/dialects/dialect_redshift.py",
+"test/cli/commands_test.py",
+"test/core/config/loader_test.py",
+"test/core/rules/rules_test.py",
+"test/core/templaters/jinja_test.py",
+"test/fixtures/dialects/ansi/create_user.sql",
+"test/fixtures/dialects/ansi/create_user.yml",
+"test/fixtures/dialects/clickhouse/create_user.sql",
+"test/fixtures/dialects/clickhouse/create_user.yml",
+"test/fixtures/dialects/exasol/alter_user.sql",
+"test/fixtures/dialects/exasol/alter_user.yml",
+"test/fixtures/dialects/exasol/create_user.sql",
+"test/fixtures/dialects/exasol/create_user.yml",
+"test/fixtures/dialects/mariadb/create_user.sql",
+"test/fixtures/dialects/mariadb/create_user.yml",
+"test/fixtures/dialects/mysql/create_user.sql",
+"test/fixtures/dialects/mysql/create_user.yml",
+"test/fixtures/dialects/oracle/create_user.sql",
+"test/fixtures/dialects/oracle/create_user.yml",
+"test/fixtures/dialects/oracle/drop_user.sql",
+"test/fixtures/dialects/oracle/drop_user.yml",
+"test/fixtures/dialects/postgres/create_table.sql",
+"test/fixtures/dialects/postgres/create_user_mapping.sql",
+"test/fixtures/dialects/postgres/create_user_mapping.yml",
+"test/fixtures/dialects/redshift/alter_user.sql",
+"test/fixtures/dialects/redshift/alter_user.yml",
+"test/fixtures/dialects/redshift/create_user.sql",
+"test/fixtures/dialects/redshift/create_user.yml",
+"test/fixtures/dialects/snowflake/alter_user_abort_query.sql",
+"test/fixtures/dialects/snowflake/alter_user_abort_query.yml",
+"test/fixtures/dialects/snowflake/alter_user_delegate_auth.sql",
+"test/fixtures/dialects/snowflake/alter_user_delegate_auth.yml",
+"test/fixtures/dialects/snowflake/alter_user_delegate_auth_role.sql",
+"test/fixtures/dialects/snowflake/alter_user_delegate_auth_role.yml",
+"test/fixtures/dialects/snowflake/alter_user_remove_delegate_auth.sql",
+"test/fixtures/dialects/snowflake/alter_user_remove_delegate_auth.yml",
+"test/fixtures/dialects/snowflake/alter_user_rename.sql",
+"test/fixtures/dialects/snowflake/alter_user_rename.yml",
+"test/fixtures/dialects/snowflake/alter_user_reset_password.sql",
+"test/fixtures/dialects/snowflake/alter_user_reset_password.yml",
+"test/fixtures/dialects/snowflake/alter_user_set_values.sql",
+"test/fixtures/dialects/snowflake/alter_user_set_values.yml",
+"test/fixtures/dialects/snowflake/alter_user_unset_values.sql",
+"test/fixtures/dialects/snowflake/alter_user_unset_values.yml",
+"test/fixtures/dialects/snowflake/create_function.sql",
+"test/fixtures/dialects/snowflake/create_user.sql",
+"test/fixtures/dialects/snowflake/create_user.yml",
+"test/fixtures/dialects/snowflake/current_user.sql",
+"test/fixtures/dialects/snowflake/current_user.yml",
+"test/fixtures/dialects/tsql/alter_user.sql",
+"test/fixtures/dialects/tsql/alter_user.yml",
+"test/fixtures/dialects/tsql/create_user.sql",
+"test/fixtures/dialects/tsql/create_user.yml",
+"test/fixtures/dialects/tsql/drop_user.sql",
+"test/fixtures/dialects/tsql/drop_user.yml",
+"test/fixtures/rules/std_rule_cases/RF06.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:postgis",
+"files": [
+"src/sqlfluff/dialects/dialect_postgres_keywords.py",
+"test/fixtures/dialects/postgres/postgis.sql",
+"test/fixtures/dialects/postgres/postgis.yml",
+"test/fixtures/dialects/postgres/postgres_postgis_operators.sql",
+"test/fixtures/dialects/postgres/postgres_postgis_operators.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:map_template_slices",
+"files": [
+"sqlfluffrs/sqlfluffrs_lexer/src/lexer.rs",
+"src/sqlfluff/core/parser/lexer.py"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:dateparts",
+"files": [
+"test/fixtures/dialects/bigquery/dateparts.sql",
+"test/fixtures/dialects/bigquery/dateparts.yml",
+"test/fixtures/dialects/redshift/dateparts.sql",
+"test/fixtures/dialects/redshift/dateparts.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:st02",
+"files": [
+"src/sqlfluff/rules/structure/ST02.py",
+"test/fixtures/linter/autofix/ansi/025_ST02_and_ST01_interaction/after.sql",
+"test/fixtures/linter/autofix/ansi/025_ST02_and_ST01_interaction/before.sql",
+"test/fixtures/linter/autofix/ansi/025_ST02_and_ST01_interaction/test-config.yml",
+"test/fixtures/linter/autofix/snowflake/002_ST02_indexed_expression/after.sql",
+"test/fixtures/linter/autofix/snowflake/002_ST02_indexed_expression/before.sql",
+"test/fixtures/linter/autofix/snowflake/002_ST02_indexed_expression/test-config.yml",
+"test/fixtures/rules/std_rule_cases/ST02.yml",
+"test/rules/std_LT01_ST02_test.py"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:immediate",
+"files": [
+"src/sqlfluff/dialects/dialect_bigquery.py",
+"src/sqlfluff/dialects/dialect_oracle.py",
+"test/fixtures/dialects/bigquery/execute_immediate.sql",
+"test/fixtures/dialects/bigquery/execute_immediate.yml",
+"test/fixtures/dialects/oracle/constraint_modifiers.sql",
+"test/fixtures/dialects/oracle/create_table.sql",
+"test/fixtures/dialects/oracle/execute_immediate_patterns.sql",
+"test/fixtures/dialects/oracle/execute_immediate_patterns.yml",
+"test/fixtures/dialects/snowflake/execute_immediate.sql",
+"test/fixtures/dialects/snowflake/execute_immediate.yml",
+"test/fixtures/linter/autofix/oracle/001_execute_immediate_basic_indentation/after.sql",
+"test/fixtures/linter/autofix/oracle/001_execute_immediate_basic_indentation/before.sql",
+"test/fixtures/linter/autofix/oracle/001_execute_immediate_basic_indentation/test-config.yml",
+"test/fixtures/linter/autofix/oracle/002_execute_immediate_using_indentation/after.sql",
+"test/fixtures/linter/autofix/oracle/002_execute_immediate_using_indentation/before.sql",
+"test/fixtures/linter/autofix/oracle/002_execute_immediate_using_indentation/test-config.yml"
+],
+"parent": "anchor:execute",
+"depth": 1
+},
+{
+"name": "anchor:switch",
+"files": [
+"test/fixtures/dialects/tsql/alter_table_switch.sql",
+"test/fixtures/dialects/tsql/alter_table_switch.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:glob",
+"files": [
+"test/core/config/fluffconfig_test.py",
+"test/fixtures/config/glob_exclude/.sqlfluff",
+"test/fixtures/config/glob_exclude/test.sql",
+"test/fixtures/config/glob_include/.sqlfluff",
+"test/fixtures/config/glob_include/test.sql"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:owned",
+"files": [
+"test/fixtures/dialects/postgres/drop_owned.sql",
+"test/fixtures/dialects/postgres/drop_owned.yml",
+"test/fixtures/dialects/postgres/reassign_owned.sql",
+"test/fixtures/dialects/postgres/reassign_owned.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:define",
+"files": [
+"test/fixtures/dialects/snowflake/define_authentication_policy.sql",
+"test/fixtures/dialects/snowflake/define_authentication_policy.yml",
+"test/fixtures/dialects/snowflake/define_database.sql",
+"test/fixtures/dialects/snowflake/define_database.yml",
+"test/fixtures/dialects/snowflake/define_database_role.sql",
+"test/fixtures/dialects/snowflake/define_database_role.yml",
+"test/fixtures/dialects/snowflake/define_dynamic_table.sql",
+"test/fixtures/dialects/snowflake/define_dynamic_table.yml",
+"test/fixtures/dialects/snowflake/define_function.sql",
+"test/fixtures/dialects/snowflake/define_function.yml",
+"test/fixtures/dialects/snowflake/define_role.sql",
+"test/fixtures/dialects/snowflake/define_role.yml",
+"test/fixtures/dialects/snowflake/define_schema.sql",
+"test/fixtures/dialects/snowflake/define_schema.yml",
+"test/fixtures/dialects/snowflake/define_stage.sql",
+"test/fixtures/dialects/snowflake/define_stage.yml",
+"test/fixtures/dialects/snowflake/define_table.sql",
+"test/fixtures/dialects/snowflake/define_table.yml",
+"test/fixtures/dialects/snowflake/define_tag.sql",
+"test/fixtures/dialects/snowflake/define_tag.yml",
+"test/fixtures/dialects/snowflake/define_task.sql",
+"test/fixtures/dialects/snowflake/define_task.yml",
+"test/fixtures/dialects/snowflake/define_view.sql",
+"test/fixtures/dialects/snowflake/define_view.yml",
+"test/fixtures/dialects/snowflake/define_warehouse.sql",
+"test/fixtures/dialects/snowflake/define_warehouse.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:pytest",
+"files": [
+"plugins/sqlfluff-templater-dbt/test/conftest.py",
+"src/sqlfluff/utils/testing/logging.py",
+"src/sqlfluff/utils/testing/rules.py",
+"test/rules/yaml_test_cases_test.py",
+"test/utils/testing/conditional_imports_test.py"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:insensitive",
+"files": [
+"test/fixtures/dialects/snowflake/copy_into_table.sql",
+"test/fixtures/rules/std_rule_cases/AL05.yml",
+"test/fixtures/rules/std_rule_cases/RF06.yml",
+"test/fixtures/rules/std_rule_cases/RF07.yml",
+"test/fixtures/rules/std_rule_cases/ST03.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:extension",
+"files": [
+"plugins/sqlfluff-templater-dbt/sqlfluff_templater_dbt/templater.py",
+"src/sqlfluff/core/linter/discovery.py",
+"src/sqlfluff/core/templaters/jinja.py",
+"src/sqlfluff/dialects/dialect_ansi.py",
+"test/core/templaters/jinja_test.py",
+"test/fixtures/dialects/postgres/alter_extension.sql",
+"test/fixtures/dialects/postgres/alter_extension.yml",
+"test/fixtures/dialects/postgres/create_extension.sql",
+"test/fixtures/dialects/postgres/create_extension.yml",
+"test/fixtures/linter/passing_cap_extension.SQL",
+"test/fixtures/rules/std_rule_cases/RF05.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:preference",
+"files": [
+"src/sqlfluff/dialects/dialect_exasol.py",
+"src/sqlfluff/rules/structure/ST05.py"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:quality",
+"files": [
+"docs/source/production/diff_quality.rst",
+"docsv/usage/diff-quality.md",
+"sqlfluffrs/sqlfluffrs_parser/src/parser/table_driven/parity.rs",
+"src/sqlfluff/diff_quality_plugin.py",
+"test/diff_quality_plugin_test.py"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:merge",
+"files": [
+"sqlfluffrs/sqlfluffrs_parser/src/parser/types.rs",
+"src/sqlfluff/core/linter/patch.py",
+"src/sqlfluff/dialects/dialect_ansi.py",
+"src/sqlfluff/dialects/dialect_bigquery.py",
+"src/sqlfluff/dialects/dialect_clickhouse.py",
+"src/sqlfluff/dialects/dialect_databricks.py",
+"src/sqlfluff/dialects/dialect_exasol.py",
+"src/sqlfluff/dialects/dialect_oracle.py",
+"src/sqlfluff/dialects/dialect_postgres_keywords.py",
+"src/sqlfluff/dialects/dialect_redshift.py",
+"src/sqlfluff/dialects/dialect_sparksql.py",
+"test/core/linter/fix_test.py",
+"test/dialects/postgres_test.py",
+"test/fixtures/dialects/ansi/merge_into.sql",
+"test/fixtures/dialects/ansi/merge_into.yml",
+"test/fixtures/dialects/bigquery/merge_into.sql",
+"test/fixtures/dialects/bigquery/merge_into.yml",
+"test/fixtures/dialects/databricks/merge_into.sql",
+"test/fixtures/dialects/databricks/merge_into.yml",
+"test/fixtures/dialects/exasol/merge_statement.sql",
+"test/fixtures/dialects/exasol/merge_statement.yml",
+"test/fixtures/dialects/postgres/merge.sql",
+"test/fixtures/dialects/postgres/merge.yml",
+"test/fixtures/dialects/postgres/merge_returning.sql",
+"test/fixtures/dialects/postgres/merge_returning.yml",
+"test/fixtures/dialects/postgres/merge_when_not_matched_by_source.sql",
+"test/fixtures/dialects/postgres/merge_when_not_matched_by_source.yml",
+"test/fixtures/dialects/redshift/merge.sql",
+"test/fixtures/dialects/redshift/merge.yml",
+"test/fixtures/dialects/snowflake/merge_into.sql",
+"test/fixtures/dialects/snowflake/merge_into.yml",
+"test/fixtures/dialects/sparksql/delta_merge.sql",
+"test/fixtures/dialects/sparksql/delta_merge.yml",
+"test/fixtures/dialects/sparksql/merge_into.sql",
+"test/fixtures/dialects/sparksql/merge_into.yml",
+"test/fixtures/dialects/tsql/merge.sql",
+"test/fixtures/dialects/tsql/merge.yml",
+"test/fixtures/linter/autofix/ansi/031_merge_insert_values_indent/after.sql",
+"test/fixtures/linter/autofix/ansi/031_merge_insert_values_indent/before.sql",
+"test/fixtures/linter/autofix/ansi/031_merge_insert_values_indent/test-config.yml",
+"test/fixtures/linter/autofix/bigquery/007_merge_insert_values_indent/after.sql",
+"test/fixtures/linter/autofix/bigquery/007_merge_insert_values_indent/before.sql",
+"test/fixtures/linter/autofix/bigquery/007_merge_insert_values_indent/test-config.yml",
+"test/fixtures/linter/autofix/sparksql/001_merge_insert_values_indent/after.sql",
+"test/fixtures/linter/autofix/sparksql/001_merge_insert_values_indent/before.sql",
+"test/fixtures/linter/autofix/sparksql/001_merge_insert_values_indent/test-config.yml",
+"test/fixtures/rules/std_rule_cases/AL01.yml",
+"test/fixtures/rules/std_rule_cases/LT02-indent.yml",
+"test/fixtures/rules/std_rule_cases/RF01.yml",
+"test/fixtures/rules/std_rule_cases/RF02.yml",
+"test/fixtures/rules/std_rule_cases/RF03.yml",
+"test/fixtures/rules/std_rule_cases/ST06.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:sqlmesh",
+"files": [
+".github/workflows/ci-test-sqlmesh.yml",
+"constraints/sqlmesh.txt",
+"plugins/sqlfluff-templater-sqlmesh/LICENSE.md",
+"plugins/sqlfluff-templater-sqlmesh/README.md",
+"plugins/sqlfluff-templater-sqlmesh/pyproject.toml",
+"plugins/sqlfluff-templater-sqlmesh/sqlfluff_templater_sqlmesh/__init__.py",
+"plugins/sqlfluff-templater-sqlmesh/sqlfluff_templater_sqlmesh/templater.py",
+"plugins/sqlfluff-templater-sqlmesh/test/__init__.py",
+"plugins/sqlfluff-templater-sqlmesh/test/basic_test.py",
+"plugins/sqlfluff-templater-sqlmesh/test/fixtures/sqlmesh/.sqlfluff",
+"plugins/sqlfluff-templater-sqlmesh/test/fixtures/sqlmesh/config.py",
+"plugins/sqlfluff-templater-sqlmesh/test/fixtures/sqlmesh/macros/custom_macros.sql",
+"plugins/sqlfluff-templater-sqlmesh/test/fixtures/sqlmesh/macros/inline_python_macros.py",
+"plugins/sqlfluff-templater-sqlmesh/test/fixtures/sqlmesh/models/incremental_model.sql",
+"plugins/sqlfluff-templater-sqlmesh/test/fixtures/sqlmesh/models/jinja_model.sql",
+"plugins/sqlfluff-templater-sqlmesh/test/fixtures/sqlmesh/models/model_with_macros.sql",
+"plugins/sqlfluff-templater-sqlmesh/test/fixtures/sqlmesh/models/pre_statement_model.sql",
+"plugins/sqlfluff-templater-sqlmesh/test/fixtures/sqlmesh/models/python_macro_model.sql",
+"plugins/sqlfluff-templater-sqlmesh/test/fixtures/sqlmesh/models/python_model.py",
+"plugins/sqlfluff-templater-sqlmesh/test/fixtures/sqlmesh/models/self_alias.sql",
+"plugins/sqlfluff-templater-sqlmesh/test/fixtures/sqlmesh/models/simple_model.sql",
+"plugins/sqlfluff-templater-sqlmesh/test/fixtures/sqlmesh/templated_output/incremental_model.sql",
+"plugins/sqlfluff-templater-sqlmesh/test/fixtures/sqlmesh/templated_output/model_with_macros.sql",
+"plugins/sqlfluff-templater-sqlmesh/test/fixtures/sqlmesh/templated_output/simple_model.sql",
+"plugins/sqlfluff-templater-sqlmesh/test/fixtures_test.py",
+"plugins/sqlfluff-templater-sqlmesh/test/integration_test.py",
+"plugins/sqlfluff-templater-sqlmesh/test/templater_integration_test.py",
+"plugins/sqlfluff-templater-sqlmesh/test/tier_mapping_test.py"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:byte",
+"files": [
+"src/sqlfluff/core/default_config.cfg",
+"test/core/linter/linter_test.py"
+],
+"parent": "anchor:unparsable",
+"depth": 1
+},
+{
+"name": "anchor:unload",
+"files": [
+"src/sqlfluff/dialects/dialect_athena.py",
+"src/sqlfluff/dialects/dialect_redshift.py",
+"test/fixtures/dialects/athena/unload_select.sql",
+"test/fixtures/dialects/athena/unload_select.yml",
+"test/fixtures/dialects/redshift/unload.sql",
+"test/fixtures/dialects/redshift/unload.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:fulltext",
+"files": [
+"test/fixtures/dialects/tsql/alter_fulltext_index.sql",
+"test/fixtures/dialects/tsql/alter_fulltext_index.yml",
+"test/fixtures/dialects/tsql/create_fulltext_catalog.sql",
+"test/fixtures/dialects/tsql/create_fulltext_catalog.yml",
+"test/fixtures/dialects/tsql/create_fulltext_index.sql",
+"test/fixtures/dialects/tsql/create_fulltext_index.yml",
+"test/fixtures/dialects/tsql/create_fulltext_stoplist.sql",
+"test/fixtures/dialects/tsql/create_fulltext_stoplist.yml",
+"test/fixtures/dialects/tsql/drop_fulltext_index.sql",
+"test/fixtures/dialects/tsql/drop_fulltext_index.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:starrocks",
+"files": [
+"sqlfluffrs/tests/fixture_tests.rs",
+"src/sqlfluff/dialects/dialect_starrocks.py",
+"src/sqlfluff/dialects/dialect_starrocks_keywords.py",
+"test/fixtures/dialects/starrocks/.sqlfluff",
+"test/fixtures/dialects/starrocks/create_external_table.sql",
+"test/fixtures/dialects/starrocks/create_external_table.yml",
+"test/fixtures/dialects/starrocks/create_primary_key_table.sql",
+"test/fixtures/dialects/starrocks/create_primary_key_table.yml",
+"test/fixtures/dialects/starrocks/create_routine_load.sql",
+"test/fixtures/dialects/starrocks/create_routine_load.yml",
+"test/fixtures/dialects/starrocks/create_table_aggregate_key.sql",
+"test/fixtures/dialects/starrocks/create_table_aggregate_key.yml",
+"test/fixtures/dialects/starrocks/create_table_complex_types.sql",
+"test/fixtures/dialects/starrocks/create_table_complex_types.yml",
+"test/fixtures/dialects/starrocks/create_table_duplicate_key.sql",
+"test/fixtures/dialects/starrocks/create_table_duplicate_key.yml",
+"test/fixtures/dialects/starrocks/create_table_dynamic_partition.sql",
+"test/fixtures/dialects/starrocks/create_table_dynamic_partition.yml",
+"test/fixtures/dialects/starrocks/create_table_generated_column.sql",
+"test/fixtures/dialects/starrocks/create_table_generated_column.yml",
+"test/fixtures/dialects/starrocks/drop_table.sql",
+"test/fixtures/dialects/starrocks/drop_table.yml",
+"test/fixtures/dialects/starrocks/insert_overwrite.sql",
+"test/fixtures/dialects/starrocks/insert_overwrite.yml",
+"test/fixtures/dialects/starrocks/load_label.sql",
+"test/fixtures/dialects/starrocks/load_label.yml",
+"test/fixtures/dialects/starrocks/pause_routine_load.sql",
+"test/fixtures/dialects/starrocks/pause_routine_load.yml",
+"test/fixtures/dialects/starrocks/resume_routine_load.sql",
+"test/fixtures/dialects/starrocks/resume_routine_load.yml",
+"test/fixtures/dialects/starrocks/select_with_qualify.sql",
+"test/fixtures/dialects/starrocks/select_with_qualify.yml",
+"test/fixtures/dialects/starrocks/stop_routine_load.sql",
+"test/fixtures/dialects/starrocks/stop_routine_load.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:credential",
+"files": [
+"test/fixtures/dialects/tsql/alter_credential.sql",
+"test/fixtures/dialects/tsql/alter_credential.yml",
+"test/fixtures/dialects/tsql/alter_database_scoped_credential.sql",
+"test/fixtures/dialects/tsql/alter_database_scoped_credential.yml",
+"test/fixtures/dialects/tsql/create_credential.sql",
+"test/fixtures/dialects/tsql/create_credential.yml",
+"test/fixtures/dialects/tsql/create_database_scoped_credential.sql",
+"test/fixtures/dialects/tsql/create_database_scoped_credential.yml",
+"test/fixtures/dialects/tsql/create_login.sql",
+"test/fixtures/dialects/tsql/drop_credential.sql",
+"test/fixtures/dialects/tsql/drop_credential.yml",
+"test/fixtures/dialects/tsql/drop_database_scoped_credential.sql",
+"test/fixtures/dialects/tsql/drop_database_scoped_credential.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:text",
+"files": [
+"docsv/scripts/assemble-site.py",
+"src/sqlfluff/utils/testing/logging.py",
+"test/fixtures/dialects/oracle/create_function.sql",
+"test/fixtures/dialects/postgres/alter_text_search_configuration.sql",
+"test/fixtures/dialects/postgres/alter_text_search_configuration.yml",
+"test/fixtures/dialects/postgres/create_text_search_configuration.sql",
+"test/fixtures/dialects/postgres/create_text_search_configuration.yml",
+"test/fixtures/dialects/postgres/drop_text_search_configuration.sql",
+"test/fixtures/dialects/postgres/drop_text_search_configuration.yml",
+"test/fixtures/dialects/postgres/full_text_search.sql",
+"test/fixtures/dialects/postgres/full_text_search.yml",
+"test/fixtures/rules/std_rule_cases/AL05.yml",
+"test/fixtures/rules/std_rule_cases/LT05.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:stored",
+"files": [
+"sqlfluffrs/sqlfluffrs_parser/src/parser/table_driven/sequence.rs",
+"src/sqlfluff/dialects/dialect_db2.py",
+"src/sqlfluff/dialects/dialect_mysql.py",
+"test/fixtures/dialects/db2/call_stored_proc.sql",
+"test/fixtures/dialects/db2/call_stored_proc.yml",
+"test/fixtures/dialects/postgres/create_table.sql",
+"test/fixtures/dialects/tsql/stored_procedure_begin_end.sql",
+"test/fixtures/dialects/tsql/stored_procedure_begin_end.yml",
+"test/fixtures/dialects/tsql/stored_procedure_simple.sql",
+"test/fixtures/dialects/tsql/stored_procedure_simple.yml",
+"test/fixtures/dialects/tsql/stored_procedure_single_statement.sql",
+"test/fixtures/dialects/tsql/stored_procedure_single_statement.yml",
+"test/fixtures/dialects/tsql/stored_procedured_mixed_statements.sql",
+"test/fixtures/dialects/tsql/stored_procedured_mixed_statements.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:governance",
+"files": [
+"test/fixtures/dialects/snowflake/alter_table_governance_policies.sql",
+"test/fixtures/dialects/snowflake/alter_table_governance_policies.yml",
+"test/fixtures/dialects/snowflake/alter_view_governance.sql",
+"test/fixtures/dialects/snowflake/alter_view_governance.yml",
+"test/fixtures/dialects/snowflake/create_data_metric_function.sql",
+"test/fixtures/dialects/snowflake/create_dynamic_table_governance.sql",
+"test/fixtures/dialects/snowflake/create_dynamic_table_governance.yml",
+"test/fixtures/dialects/snowflake/create_table_governance_policies.sql",
+"test/fixtures/dialects/snowflake/create_table_governance_policies.yml",
+"test/fixtures/dialects/snowflake/create_view_governance.sql",
+"test/fixtures/dialects/snowflake/create_view_governance.yml",
+"test/fixtures/dialects/snowflake/grant_revoke.sql"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:openjson",
+"files": [
+"test/fixtures/dialects/tsql/openjson.sql",
+"test/fixtures/dialects/tsql/openjson.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:fill",
+"files": [
+"src/sqlfluff/dialects/dialect_ansi.py",
+"src/sqlfluff/dialects/dialect_clickhouse.py",
+"test/fixtures/dialects/clickhouse/order_by_with_fill.sql",
+"test/fixtures/dialects/clickhouse/order_by_with_fill.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:pipe",
+"files": [
+"src/sqlfluff/dialects/dialect_bigquery.py",
+"test/fixtures/dialects/bigquery/pipe_statement.sql",
+"test/fixtures/dialects/bigquery/pipe_statement.yml",
+"test/fixtures/dialects/snowflake/alter_pipe.sql",
+"test/fixtures/dialects/snowflake/alter_pipe.yml",
+"test/fixtures/dialects/snowflake/create_pipe.sql",
+"test/fixtures/dialects/snowflake/create_pipe.yml",
+"test/fixtures/rules/std_rule_cases/LT02-indent.yml",
+"test/fixtures/rules/std_rule_cases/LT03.yml",
+"test/fixtures/rules/std_rule_cases/LT14.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:colors",
+"files": [
+"test/fixtures/dialects/postgres/alter_type.sql",
+"test/fixtures/dialects/sqlite/create_table_constraint_regexp.sql"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:rls",
+"files": [
+"src/sqlfluff/dialects/dialect_redshift.py",
+"test/fixtures/dialects/redshift/attach_rls_policy.sql",
+"test/fixtures/dialects/redshift/attach_rls_policy.yml",
+"test/fixtures/dialects/redshift/create_rls_policy.sql",
+"test/fixtures/dialects/redshift/create_rls_policy.yml",
+"test/fixtures/dialects/redshift/detach_rls_policy.sql",
+"test/fixtures/dialects/redshift/detach_rls_policy.yml",
+"test/fixtures/dialects/redshift/drop_rls_policy.sql",
+"test/fixtures/dialects/redshift/drop_rls_policy.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:guides",
+"files": [
+"docs/source/guides/contributing/architecture.rst",
+"docs/source/guides/contributing/dialect.rst",
+"docs/source/guides/contributing/docs.rst",
+"docs/source/guides/contributing/git.rst",
+"docs/source/guides/contributing/plugins.rst",
+"docs/source/guides/contributing/rules.rst",
+"docs/source/guides/index.rst",
+"docs/source/guides/setup/developing_custom_rules.rst",
+"docs/source/guides/setup/teamrollout.rst",
+"docs/source/guides/troubleshooting/how_to.rst"
+],
+"parent": "anchor:docs",
+"depth": 1
+},
+{
+"name": "anchor:stream",
+"files": [
+"src/sqlfluff/cli/commands.py",
+"src/sqlfluff/cli/formatters.py",
+"src/sqlfluff/cli/outputstream.py",
+"test/fixtures/dialects/snowflake/alter_stream.sql",
+"test/fixtures/dialects/snowflake/alter_stream.yml",
+"test/fixtures/dialects/snowflake/create_stream.sql",
+"test/fixtures/dialects/snowflake/create_stream.yml",
+"test/fixtures/dialects/snowflake/create_stream_extra.sql",
+"test/fixtures/dialects/snowflake/create_stream_extra.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:constants",
+"files": [
+"test/fixtures/dialects/tsql/binary_constants.sql",
+"test/fixtures/dialects/tsql/binary_constants.yml",
+"test/fixtures/dialects/tsql/binary_constants_functions.sql",
+"test/fixtures/dialects/tsql/binary_constants_functions.yml",
+"test/fixtures/dialects/tsql/binary_constants_variables.sql",
+"test/fixtures/dialects/tsql/binary_constants_variables.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:subscription",
+"files": [
+"src/sqlfluff/dialects/dialect_snowflake_keywords.py",
+"test/fixtures/dialects/postgres/alter_subscription.sql",
+"test/fixtures/dialects/postgres/alter_subscription.yml",
+"test/fixtures/dialects/postgres/create_subscription.sql",
+"test/fixtures/dialects/postgres/create_subscription.yml",
+"test/fixtures/dialects/postgres/drop_subscription.sql",
+"test/fixtures/dialects/postgres/drop_subscription.yml",
+"test/fixtures/dialects/snowflake/create_notification_integration.sql"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:language",
+"files": [
+"test/fixtures/dialects/tsql/set_language.sql",
+"test/fixtures/dialects/tsql/set_language.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:trgm",
+"files": [
+"test/fixtures/dialects/postgres/pg_trgm.sql",
+"test/fixtures/dialects/postgres/pg_trgm.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:ilike",
+"files": [
+"test/fixtures/dialects/snowflake/select_ilike.sql",
+"test/fixtures/dialects/snowflake/select_ilike.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:termination",
+"files": [
+"test/fixtures/dialects/tsql/group_by_termination.sql",
+"test/fixtures/dialects/tsql/group_by_termination.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:columnstore",
+"files": [
+"test/fixtures/dialects/tsql/create_columnstore_index.sql",
+"test/fixtures/dialects/tsql/create_columnstore_index.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:cont",
+"files": [
+"test/fixtures/dialects/redshift/percentile_cont.sql",
+"test/fixtures/dialects/redshift/percentile_cont.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:travel",
+"files": [
+"test/fixtures/dialects/snowflake/at_before_time_travel.sql",
+"test/fixtures/dialects/snowflake/at_before_time_travel.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:dateformat",
+"files": [
+"test/fixtures/dialects/tsql/set_dateformat.sql",
+"test/fixtures/dialects/tsql/set_dateformat.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:accessor",
+"files": [
+"src/sqlfluff/dialects/dialect_ansi.py",
+"src/sqlfluff/dialects/dialect_bigquery.py",
+"src/sqlfluff/dialects/dialect_clickhouse.py",
+"src/sqlfluff/dialects/dialect_redshift.py",
+"src/sqlfluff/dialects/dialect_sparksql.py",
+"src/sqlfluff/dialects/dialect_trino.py",
+"test/fixtures/dialects/snowflake/cast_datatype_accessor.sql",
+"test/fixtures/dialects/snowflake/cast_datatype_accessor.yml",
+"test/fixtures/dialects/sparksql/structure_accessor.sql",
+"test/fixtures/dialects/sparksql/structure_accessor.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:legacy",
+"files": [
+"src/sqlfluff/core/dialects/__init__.py",
+"test/cli/commands_test.py",
+"test/core/rules/rules_test.py",
+"test/fixtures/rules/std_rule_cases/LT02-indent-oracle.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:alert",
+"files": [
+"test/fixtures/dialects/snowflake/alter_alert.sql",
+"test/fixtures/dialects/snowflake/alter_alert.yml",
+"test/fixtures/dialects/snowflake/create_alert.sql",
+"test/fixtures/dialects/snowflake/create_alert.yml",
+"test/fixtures/dialects/snowflake/create_alert_all_options.sql",
+"test/fixtures/dialects/snowflake/create_alert_all_options.yml",
+"test/fixtures/dialects/snowflake/create_alert_condition_variants.sql",
+"test/fixtures/dialects/snowflake/create_alert_condition_variants.yml",
+"test/fixtures/dialects/snowflake/drop_alert.sql",
+"test/fixtures/dialects/snowflake/drop_alert.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:datashare",
+"files": [
+"src/sqlfluff/dialects/dialect_redshift.py",
+"test/fixtures/dialects/redshift/alter_datashare.sql",
+"test/fixtures/dialects/redshift/alter_datashare.yml",
+"test/fixtures/dialects/redshift/create_datashare.sql",
+"test/fixtures/dialects/redshift/create_datashare.yml",
+"test/fixtures/dialects/redshift/desc_datashare.sql",
+"test/fixtures/dialects/redshift/desc_datashare.yml",
+"test/fixtures/dialects/redshift/drop_datashare.sql",
+"test/fixtures/dialects/redshift/drop_datashare.yml",
+"test/fixtures/dialects/redshift/grant_datashare_usage.sql",
+"test/fixtures/dialects/redshift/grant_datashare_usage.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:critical",
+"files": [
+"src/sqlfluff/core/rules/base.py",
+"test/conftest.py",
+"test/fixtures/dialects/oracle/create_table.sql"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:libraries",
+"files": [
+"src/sqlfluff/core/templaters/jinja.py",
+"test/fixtures/templater/jinja_j_libraries/.sqlfluff",
+"test/fixtures/templater/jinja_j_libraries/jinja.sql",
+"test/fixtures/templater/jinja_j_libraries/jinja.yml",
+"test/fixtures/templater/jinja_j_libraries/libs/bar.py",
+"test/fixtures/templater/jinja_j_libraries/libs/foo.py",
+"test/fixtures/templater/jinja_j_libraries/libs/not_python.txt",
+"test/fixtures/templater/jinja_m_libraries_module/.sqlfluff",
+"test/fixtures/templater/jinja_m_libraries_module/jinja.sql",
+"test/fixtures/templater/jinja_m_libraries_module/jinja.yml",
+"test/fixtures/templater/jinja_m_libraries_module/libs/__init__.py",
+"test/fixtures/templater/jinja_m_libraries_module/libs/foo/__init__.py",
+"test/fixtures/templater/jinja_m_libraries_module/libs/foo/bar/__init__.py",
+"test/fixtures/templater/jinja_m_libraries_module/libs/foo/bar/baz.py",
+"test/fixtures/templater/jinja_m_libraries_module/libs/not_python.txt",
+"test/fixtures/templater/jinja_m_libraries_module/other/__init__.py"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:l008",
+"files": [
+"test/fixtures/linter/autofix/ansi/014_looping_interaction_between_l008_and_l030/after.sql",
+"test/fixtures/linter/autofix/ansi/014_looping_interaction_between_l008_and_l030/before.sql",
+"test/fixtures/linter/autofix/ansi/014_looping_interaction_between_l008_and_l030/test-config.yml",
+"test/fixtures/linter/autofix/ansi/020_L008_trailing_comma/after.sql",
+"test/fixtures/linter/autofix/ansi/020_L008_trailing_comma/before.sql",
+"test/fixtures/linter/autofix/ansi/020_L008_trailing_comma/test-config.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:parentheses",
+"files": [
+"test/fixtures/dialects/ansi/create_table_as_select_cte_no_parentheses.sql",
+"test/fixtures/dialects/ansi/create_table_as_select_cte_no_parentheses.yml",
+"test/fixtures/dialects/ansi/create_table_as_select_cte_parentheses.sql",
+"test/fixtures/dialects/ansi/create_table_as_select_cte_parentheses.yml",
+"test/fixtures/dialects/ansi/select_named_window_no_parentheses.sql",
+"test/fixtures/dialects/ansi/select_named_window_no_parentheses.yml",
+"test/fixtures/dialects/ansi/select_named_window_with_parentheses.sql",
+"test/fixtures/dialects/ansi/select_named_window_with_parentheses.yml",
+"test/fixtures/rules/std_rule_cases/AL05.yml",
+"test/fixtures/rules/std_rule_cases/ST05.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:charset",
+"files": [
+"test/fixtures/dialects/mariadb/create_table_column_charset.sql",
+"test/fixtures/dialects/mariadb/create_table_column_charset.yml",
+"test/fixtures/dialects/mysql/create_table_column_charset.sql",
+"test/fixtures/dialects/mysql/create_table_column_charset.yml",
+"test/fixtures/rules/std_rule_cases/RF04.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:behavior",
+"files": [
+"test/cli/commands_test.py",
+"test/fixtures/rules/std_rule_cases/LT09.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:manifest",
+"files": [
+"MANIFEST.in",
+"docsv/scripts/assemble-site.py",
+"docsv/scripts/smoke-check-assembled-site.py",
+"plugins/sqlfluff-plugin-example/MANIFEST.in",
+"plugins/sqlfluff-templater-dbt/sqlfluff_templater_dbt/templater.py",
+"src/sqlfluff/core/rules/base.py",
+"src/sqlfluff/dialects/dialect_sparksql.py",
+"test/fixtures/dialects/sparksql/delta_generate_manifest.sql",
+"test/fixtures/dialects/sparksql/delta_generate_manifest.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:eval",
+"files": [
+"plugins/sqlfluff-plugin-example/src/sqlfluff_plugin_example/rules.py",
+"src/sqlfluff/core/rules/base.py",
+"src/sqlfluff/rules/aliasing/AL01.py",
+"src/sqlfluff/rules/aliasing/AL02.py",
+"src/sqlfluff/rules/aliasing/AL03.py",
+"src/sqlfluff/rules/aliasing/AL04.py",
+"src/sqlfluff/rules/aliasing/AL05.py",
+"src/sqlfluff/rules/aliasing/AL06.py",
+"src/sqlfluff/rules/aliasing/AL07.py",
+"src/sqlfluff/rules/aliasing/AL08.py",
+"src/sqlfluff/rules/aliasing/AL09.py",
+"src/sqlfluff/rules/aliasing/AL10.py",
+"src/sqlfluff/rules/ambiguous/AM01.py",
+"src/sqlfluff/rules/ambiguous/AM02.py",
+"src/sqlfluff/rules/ambiguous/AM03.py",
+"src/sqlfluff/rules/ambiguous/AM04.py",
+"src/sqlfluff/rules/ambiguous/AM05.py",
+"src/sqlfluff/rules/ambiguous/AM06.py",
+"src/sqlfluff/rules/ambiguous/AM07.py",
+"src/sqlfluff/rules/ambiguous/AM08.py",
+"src/sqlfluff/rules/ambiguous/AM09.py",
+"src/sqlfluff/rules/capitalisation/CP01.py",
+"src/sqlfluff/rules/capitalisation/CP02.py",
+"src/sqlfluff/rules/capitalisation/CP03.py",
+"src/sqlfluff/rules/capitalisation/CP04.py",
+"src/sqlfluff/rules/capitalisation/CP05.py",
+"src/sqlfluff/rules/convention/CV01.py",
+"src/sqlfluff/rules/convention/CV02.py",
+"src/sqlfluff/rules/convention/CV03.py",
+"src/sqlfluff/rules/convention/CV04.py",
+"src/sqlfluff/rules/convention/CV05.py",
+"src/sqlfluff/rules/convention/CV06.py",
+"src/sqlfluff/rules/convention/CV07.py",
+"src/sqlfluff/rules/convention/CV08.py",
+"src/sqlfluff/rules/convention/CV09.py",
+"src/sqlfluff/rules/convention/CV10.py",
+"src/sqlfluff/rules/convention/CV11.py",
+"src/sqlfluff/rules/convention/CV12.py",
+"src/sqlfluff/rules/convention/CV13.py",
+"src/sqlfluff/rules/jinja/JJ01.py",
+"src/sqlfluff/rules/layout/LT01.py",
+"src/sqlfluff/rules/layout/LT02.py",
+"src/sqlfluff/rules/layout/LT03.py",
+"src/sqlfluff/rules/layout/LT04.py",
+"src/sqlfluff/rules/layout/LT05.py",
+"src/sqlfluff/rules/layout/LT06.py",
+"src/sqlfluff/rules/layout/LT07.py",
+"src/sqlfluff/rules/layout/LT08.py",
+"src/sqlfluff/rules/layout/LT09.py",
+"src/sqlfluff/rules/layout/LT10.py",
+"src/sqlfluff/rules/layout/LT11.py",
+"src/sqlfluff/rules/layout/LT12.py",
+"src/sqlfluff/rules/layout/LT13.py",
+"src/sqlfluff/rules/layout/LT14.py",
+"src/sqlfluff/rules/layout/LT15.py",
+"src/sqlfluff/rules/oracle/OR01.py",
+"src/sqlfluff/rules/postgres/PG01.py",
+"src/sqlfluff/rules/postgres/PG02.py",
+"src/sqlfluff/rules/references/RF01.py",
+"src/sqlfluff/rules/references/RF03.py",
+"src/sqlfluff/rules/references/RF04.py",
+"src/sqlfluff/rules/references/RF05.py",
+"src/sqlfluff/rules/references/RF06.py",
+"src/sqlfluff/rules/references/RF07.py",
+"src/sqlfluff/rules/structure/ST01.py",
+"src/sqlfluff/rules/structure/ST02.py",
+"src/sqlfluff/rules/structure/ST03.py",
+"src/sqlfluff/rules/structure/ST04.py",
+"src/sqlfluff/rules/structure/ST05.py",
+"src/sqlfluff/rules/structure/ST06.py",
+"src/sqlfluff/rules/structure/ST07.py",
+"src/sqlfluff/rules/structure/ST08.py",
+"src/sqlfluff/rules/structure/ST09.py",
+"src/sqlfluff/rules/structure/ST10.py",
+"src/sqlfluff/rules/structure/ST11.py",
+"src/sqlfluff/rules/structure/ST12.py",
+"src/sqlfluff/rules/tsql/TQ01.py",
+"src/sqlfluff/rules/tsql/TQ02.py",
+"src/sqlfluff/rules/tsql/TQ03.py",
+"src/sqlfluff/rules/tsql/TQ04.py",
+"test/core/errors_test.py",
+"test/core/rules/rules_test.py",
+"test/docs_test.py",
+"test/rules/cp01_rust_dispatch_test.py",
+"test/rules/std_AM09_test.py"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:api",
+"files": [
+"docs/source/reference/api.rst",
+"docsv/scripts/generate-api-docs.py",
+"examples/01_basic_api_usage.py",
+"examples/02_timing_api_steps.py",
+"examples/05_simple_api_config.py",
+"examples/06_full_parse_api.py",
+"sqlfluffrs/sqlfluffrs_types/src/grammar_api.rs",
+"src/sqlfluff/api/__init__.py",
+"src/sqlfluff/api/info.py",
+"src/sqlfluff/api/simple.py",
+"test/api/__init__.py",
+"test/api/classes_test.py",
+"test/api/info_test.py",
+"test/api/simple_test.py",
+"test/core/config/fluffconfig_test.py",
+"test/core/linter/linter_test.py",
+"test/fixtures/api/config_dialect/.sqlfluff",
+"test/fixtures/api/config_dialect/config_dialect.sql",
+"test/fixtures/api/config_dialect/config_dialect_fix.sql",
+"test/fixtures/api/config_dialect/config_dialect_lint_lt01.json",
+"test/fixtures/api/config_dialect/config_dialect_lint_prs.json",
+"test/fixtures/api/config_dialect/config_dialect_parse.json",
+"test/fixtures/api/config_override/.sqlfluff",
+"test/fixtures/api/config_path_test/config_path_test.json",
+"test/fixtures/api/config_path_test/config_path_test.sql",
+"test/fixtures/api/config_path_test/extra_configs/.sqlfluff",
+"test/fixtures/api/parse_test/parse_test.json",
+"test/fixtures/dialects/snowflake/create_api_integration.sql",
+"test/fixtures/dialects/snowflake/create_api_integration.yml",
+"test/fixtures/dialects/snowflake/create_external_function.sql"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:backward",
+"files": [
+"sqlfluffrs/sqlfluffrs_parser/src/parser/core.rs",
+"sqlfluffrs/sqlfluffrs_parser/src/parser/helpers.rs",
+"src/sqlfluff/core/parser/grammar/lookbehind.py",
+"src/sqlfluff/core/parser/match_algorithms.py"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:transactions",
+"files": [
+"test/fixtures/dialects/ansi/transactions.sql",
+"test/fixtures/dialects/ansi/transactions.yml",
+"test/fixtures/dialects/mariadb/create_trigger.sql",
+"test/fixtures/dialects/mysql/create_trigger.sql",
+"test/fixtures/dialects/redshift/transactions.sql",
+"test/fixtures/dialects/redshift/transactions.yml",
+"test/fixtures/dialects/snowflake/transactions.sql",
+"test/fixtures/dialects/snowflake/transactions.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:authorization",
+"files": [
+"src/sqlfluff/dialects/dialect_redshift.py",
+"test/fixtures/dialects/postgres/reset_session_authorization.sql",
+"test/fixtures/dialects/postgres/reset_session_authorization.yml",
+"test/fixtures/dialects/postgres/set_session_authorization.sql",
+"test/fixtures/dialects/postgres/set_session_authorization.yml",
+"test/fixtures/dialects/tsql/alter_authorization.sql",
+"test/fixtures/dialects/tsql/alter_authorization.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:optionally",
+"files": [
+"src/sqlfluff/core/parser/grammar/anyof.py",
+"src/sqlfluff/core/parser/grammar/delimited.py",
+"test/fixtures/dialects/mariadb/select_into_outfile_fields_optionally_enclosed.sql",
+"test/fixtures/dialects/mariadb/select_into_outfile_fields_optionally_enclosed.yml",
+"test/fixtures/dialects/mysql/select_into_outfile_fields_optionally_enclosed.sql",
+"test/fixtures/dialects/mysql/select_into_outfile_fields_optionally_enclosed.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:grant",
+"files": [
+"src/sqlfluff/dialects/dialect_ansi.py",
+"src/sqlfluff/dialects/dialect_bigquery.py",
+"src/sqlfluff/dialects/dialect_exasol.py",
+"src/sqlfluff/dialects/dialect_materialize.py",
+"src/sqlfluff/dialects/dialect_mysql.py",
+"src/sqlfluff/dialects/dialect_oracle.py",
+"src/sqlfluff/dialects/dialect_redshift.py",
+"src/sqlfluff/dialects/dialect_vertica.py",
+"test/fixtures/dialects/ansi/grant_all_on_mytable_to_role.sql",
+"test/fixtures/dialects/ansi/grant_all_on_mytable_to_role.yml",
+"test/fixtures/dialects/ansi/grant_all_on_table_mytable_to_role.sql",
+"test/fixtures/dialects/ansi/grant_all_on_table_mytable_to_role.yml",
+"test/fixtures/dialects/ansi/grant_all_privileges_on_mytable_to_role.sql",
+"test/fixtures/dialects/ansi/grant_all_privileges_on_mytable_to_role.yml",
+"test/fixtures/dialects/ansi/grant_multiple_tables.sql",
+"test/fixtures/dialects/ansi/grant_multiple_tables.yml",
+"test/fixtures/dialects/ansi/grant_select_col1_col2_update_col1_on_mytable_to_public.sql",
+"test/fixtures/dialects/ansi/grant_select_col1_col2_update_col1_on_mytable_to_public.yml",
+"test/fixtures/dialects/ansi/grant_select_on_mytable_to_public.sql",
+"test/fixtures/dialects/ansi/grant_select_on_mytable_to_public.yml",
+"test/fixtures/dialects/ansi/grant_select_on_mytable_to_public_with_grant_option.sql",
+"test/fixtures/dialects/ansi/grant_select_on_mytable_to_public_with_grant_option.yml",
+"test/fixtures/dialects/ansi/grant_select_update_insert_on_mytable_to_public.sql",
+"test/fixtures/dialects/ansi/grant_select_update_insert_on_mytable_to_public.yml",
+"test/fixtures/dialects/ansi/grant_update_on_all_tables_in_schema_a_to_public.sql",
+"test/fixtures/dialects/ansi/grant_update_on_all_tables_in_schema_a_to_public.yml",
+"test/fixtures/dialects/clickhouse/grant.sql",
+"test/fixtures/dialects/clickhouse/grant.yml",
+"test/fixtures/dialects/databricks/grant_permissions.sql",
+"test/fixtures/dialects/databricks/grant_permissions.yml",
+"test/fixtures/dialects/db2/grant.sql",
+"test/fixtures/dialects/db2/grant.yml",
+"test/fixtures/dialects/mariadb/grant.sql",
+"test/fixtures/dialects/mariadb/grant.yml",
+"test/fixtures/dialects/materialize/grant_statements.sql",
+"test/fixtures/dialects/materialize/grant_statements.yml",
+"test/fixtures/dialects/mysql/grant.sql",
+"test/fixtures/dialects/mysql/grant.yml",
+"test/fixtures/dialects/oracle/grant.sql",
+"test/fixtures/dialects/oracle/grant.yml",
+"test/fixtures/dialects/postgres/grant_privileges.sql",
+"test/fixtures/dialects/postgres/grant_privileges.yml",
+"test/fixtures/dialects/redshift/grant.sql",
+"test/fixtures/dialects/redshift/grant.yml",
+"test/fixtures/dialects/redshift/grant_datashare_usage.sql",
+"test/fixtures/dialects/redshift/grant_datashare_usage.yml",
+"test/fixtures/dialects/snowflake/grant_revoke.sql",
+"test/fixtures/dialects/snowflake/grant_revoke.yml",
+"test/fixtures/dialects/tsql/grant.sql",
+"test/fixtures/dialects/tsql/grant.yml",
+"test/fixtures/dialects/vertica/grant_privileges.sql",
+"test/fixtures/dialects/vertica/grant_privileges.yml",
+"test/fixtures/parity/regressions.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:network",
+"files": [
+"test/fixtures/dialects/snowflake/alter_network_policy.sql",
+"test/fixtures/dialects/snowflake/alter_network_policy.yml",
+"test/fixtures/dialects/snowflake/create_network_policy.sql",
+"test/fixtures/dialects/snowflake/create_network_policy.yml",
+"test/fixtures/dialects/snowflake/create_network_rule.sql",
+"test/fixtures/dialects/snowflake/create_network_rule.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:expressions",
+"files": [
+"sqlfluffrs/benches/delimited_performance.rs",
+"src/sqlfluff/dialects/dialect_starrocks.py",
+"src/sqlfluff/rules/aliasing/AL07.py",
+"test/fixtures/dialects/oracle/case_expressions.sql",
+"test/fixtures/dialects/oracle/case_expressions.yml",
+"test/fixtures/dialects/postgres/pattern_match_expressions.sql",
+"test/fixtures/dialects/postgres/pattern_match_expressions.yml",
+"test/fixtures/dialects/redshift/pattern_match_expressions.sql",
+"test/fixtures/dialects/redshift/pattern_match_expressions.yml",
+"test/fixtures/dialects/sparksql/common_table_expressions.sql",
+"test/fixtures/dialects/sparksql/common_table_expressions.yml",
+"test/fixtures/rules/std_rule_cases/LT09.yml",
+"test/fixtures/rules/std_rule_cases/ST04.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:overlaps",
+"files": [
+"src/sqlfluff/core/helpers/slice.py",
+"src/sqlfluff/dialects/dialect_ansi.py",
+"src/sqlfluff/dialects/dialect_trino.py",
+"test/core/helpers/slice_test.py",
+"test/fixtures/dialects/ansi/select_from_where_overlaps.sql",
+"test/fixtures/dialects/ansi/select_from_where_overlaps.yml",
+"test/fixtures/dialects/ansi/select_overlaps.sql",
+"test/fixtures/dialects/ansi/select_overlaps.yml",
+"test/fixtures/dialects/postgres/overlaps.sql",
+"test/fixtures/dialects/postgres/overlaps.yml",
+"test/fixtures/dialects/teradata/select_overlaps.sql",
+"test/fixtures/dialects/teradata/select_overlaps.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:al10",
+"files": [
+"src/sqlfluff/rules/aliasing/AL10.py",
+"test/fixtures/rules/std_rule_cases/AL10.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:reporting",
+"files": [
+"src/sqlfluff/rules/tsql/TQ02.py",
+"test/fixtures/rules/std_rule_cases/TQ02.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:unreserved",
+"files": [
+"src/sqlfluff/dialects/dialect_ansi_keywords.py",
+"src/sqlfluff/dialects/dialect_athena_keywords.py",
+"src/sqlfluff/dialects/dialect_bigquery_keywords.py",
+"src/sqlfluff/dialects/dialect_clickhouse_keywords.py",
+"src/sqlfluff/dialects/dialect_databricks_keywords.py",
+"src/sqlfluff/dialects/dialect_db2_keywords.py",
+"src/sqlfluff/dialects/dialect_doris_keywords.py",
+"src/sqlfluff/dialects/dialect_exasol_keywords.py",
+"src/sqlfluff/dialects/dialect_flink_keywords.py",
+"src/sqlfluff/dialects/dialect_hive_keywords.py",
+"src/sqlfluff/dialects/dialect_impala_keywords.py",
+"src/sqlfluff/dialects/dialect_mariadb_keywords.py",
+"src/sqlfluff/dialects/dialect_materialize_keywords.py",
+"src/sqlfluff/dialects/dialect_mysql_keywords.py",
+"src/sqlfluff/dialects/dialect_oracle_keywords.py",
+"src/sqlfluff/dialects/dialect_redshift_keywords.py",
+"src/sqlfluff/dialects/dialect_snowflake_keywords.py",
+"src/sqlfluff/dialects/dialect_sparksql_keywords.py",
+"src/sqlfluff/dialects/dialect_sqlite_keywords.py",
+"src/sqlfluff/dialects/dialect_starrocks_keywords.py",
+"src/sqlfluff/dialects/dialect_trino_keywords.py",
+"src/sqlfluff/dialects/dialect_tsql_keywords.py",
+"src/sqlfluff/dialects/dialect_vertica_keywords.py",
+"test/fixtures/dialects/redshift/unreserved_keywords.sql",
+"test/fixtures/dialects/redshift/unreserved_keywords.yml"
+],
+"parent": "anchor:dialect",
+"depth": 1
+},
+{
+"name": "anchor:synonym",
+"files": [
+"src/sqlfluff/dialects/dialect_oracle.py",
+"test/fixtures/dialects/oracle/alter_synonym.sql",
+"test/fixtures/dialects/oracle/alter_synonym.yml",
+"test/fixtures/dialects/oracle/create_synonym.sql",
+"test/fixtures/dialects/oracle/create_synonym.yml",
+"test/fixtures/dialects/oracle/drop_synonym.sql",
+"test/fixtures/dialects/oracle/drop_synonym.yml",
+"test/fixtures/dialects/tsql/synonym.sql",
+"test/fixtures/dialects/tsql/synonym.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:whole",
+"files": [
+"test/fixtures/rules/std_rule_cases/AL05.yml",
+"test/fixtures/rules/std_rule_cases/RF02.yml",
+"test/fixtures/rules/std_rule_cases/RF03.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:anything",
+"files": [
+"sqlfluffrs/sqlfluffrs_parser/src/parser/core.rs",
+"src/sqlfluff/core/parser/grammar/base.py",
+"test/core/parser/grammar/grammar_other_test.py",
+"test/fixtures/parity/regressions.yml",
+"utils/build_parsers.py"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:called",
+"files": [
+"test/core/linter/linter_test.py",
+"test/fixtures/dialects/databricks/create_function.sql",
+"test/fixtures/dialects/postgres/alter_function.sql",
+"test/fixtures/dialects/sparksql/create_function.sql"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:struct",
+"files": [
+"src/sqlfluff/dialects/dialect_ansi.py",
+"src/sqlfluff/dialects/dialect_athena.py",
+"src/sqlfluff/dialects/dialect_bigquery.py",
+"src/sqlfluff/dialects/dialect_duckdb.py",
+"src/sqlfluff/dialects/dialect_hive.py",
+"src/sqlfluff/dialects/dialect_sparksql.py",
+"src/sqlfluff/utils/analysis/select.py",
+"test/conftest.py",
+"test/dialects/dialects_test.py",
+"test/fixtures/dialects/athena/create_external_table_struct.sql",
+"test/fixtures/dialects/athena/create_external_table_struct.yml",
+"test/fixtures/dialects/athena/create_struct_table.sql",
+"test/fixtures/dialects/athena/create_struct_table.yml",
+"test/fixtures/dialects/bigquery/alter_table_add_column.yml",
+"test/fixtures/dialects/bigquery/create_aggregate_function.yml",
+"test/fixtures/dialects/bigquery/create_js_function_complex_types.yml",
+"test/fixtures/dialects/bigquery/create_js_function_options_library_array.yml",
+"test/fixtures/dialects/bigquery/create_js_function_quoted_name.yml",
+"test/fixtures/dialects/bigquery/create_js_function_underscore_name.yml",
+"test/fixtures/dialects/bigquery/create_procedure.yml",
+"test/fixtures/dialects/bigquery/create_table_column_options.yml",
+"test/fixtures/dialects/bigquery/declare_variable.yml",
+"test/fixtures/dialects/bigquery/select_mixture_of_array_literals.yml",
+"test/fixtures/dialects/bigquery/select_struct.sql",
+"test/fixtures/dialects/bigquery/select_struct.yml",
+"test/fixtures/dialects/bigquery/select_typeless_struct_inside_function.sql",
+"test/fixtures/dialects/bigquery/select_typeless_struct_inside_function.yml",
+"test/fixtures/dialects/bigquery/typeless_struct.sql",
+"test/fixtures/dialects/bigquery/typeless_struct.yml",
+"test/fixtures/dialects/databricks/alter_table.yml",
+"test/fixtures/dialects/duckdb/create_table.yml",
+"test/fixtures/dialects/duckdb/create_type.yml",
+"test/fixtures/dialects/duckdb/list_struct.sql",
+"test/fixtures/dialects/duckdb/list_struct.yml",
+"test/fixtures/dialects/duckdb/structs.yml",
+"test/fixtures/dialects/hive/create_table_datatypes.yml",
+"test/fixtures/dialects/sparksql/create_table_complex_datatypes.yml",
+"test/fixtures/dialects/sparksql/create_table_hiveformat.yml",
+"test/fixtures/dialects/sparksql/delta_update_table_schema.yml",
+"test/fixtures/dialects/sparksql/iceberg_alter_table.yml",
+"test/fixtures/rules/std_rule_cases/AL05.yml",
+"test/fixtures/rules/std_rule_cases/CP01.yml",
+"test/fixtures/rules/std_rule_cases/CP05.yml",
+"test/fixtures/rules/std_rule_cases/LT01-alignment.yml",
+"test/fixtures/rules/std_rule_cases/LT01-excessive.yml",
+"test/fixtures/rules/std_rule_cases/RF03.yml",
+"test/fixtures/rules/std_rule_cases/ST07.yml",
+"test/fixtures/rules/std_rule_cases/ST11.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:formats",
+"files": [
+".readthedocs.yml",
+"test/fixtures/parity/regressions.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:pk",
+"files": [
+"test/fixtures/dialects/ansi/create_table_a_pk_unique_fk_constraints.sql",
+"test/fixtures/dialects/ansi/create_table_a_pk_unique_fk_constraints.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:conversion",
+"files": [
+"test/fixtures/dialects/oracle/case_expressions.sql",
+"test/fixtures/dialects/redshift/cast_conversion.sql",
+"test/fixtures/dialects/redshift/cast_conversion.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:recognize",
+"files": [
+"test/fixtures/dialects/snowflake/match_recognize.sql",
+"test/fixtures/dialects/snowflake/match_recognize.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:iterator",
+"files": [
+"sqlfluffrs/sqlfluffrs_types/src/grammar_tables.rs",
+"test/core/linter/linter_test.py"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:createprocedurestatementsegment",
+"files": [
+"src/sqlfluff/dialects/dialect_bigquery.py",
+"src/sqlfluff/dialects/dialect_mariadb.py",
+"src/sqlfluff/dialects/dialect_mysql.py",
+"src/sqlfluff/dialects/dialect_oracle.py",
+"src/sqlfluff/dialects/dialect_redshift.py"
+],
+"parent": "anchor:createfunctionstatementsegment",
+"depth": 3
+},
+{
+"name": "anchor:widget",
+"files": [
+"src/sqlfluff/dialects/dialect_sparksql.py",
+"test/fixtures/dialects/sparksql/create_widget.sql",
+"test/fixtures/dialects/sparksql/create_widget.yml",
+"test/fixtures/dialects/sparksql/remove_widget.sql",
+"test/fixtures/dialects/sparksql/remove_widget.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:goto",
+"files": [
+"test/fixtures/dialects/tsql/goto_statement.sql",
+"test/fixtures/dialects/tsql/goto_statement.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:debug",
+"files": [
+"sqlfluffrs/Cargo.toml",
+"sqlfluffrs/sqlfluffrs_parser/Cargo.toml"
+],
+"parent": "anchor:cargo",
+"depth": 1
+},
+{
+"name": "anchor:link",
+"files": [
+"docsv/scripts/generate-dialects-docs.py",
+"docsv/shared/version-picker.js",
+"src/sqlfluff/dialects/dialect_oracle.py",
+"test/fixtures/dialects/oracle/alter_database_link.sql",
+"test/fixtures/dialects/oracle/alter_database_link.yml",
+"test/fixtures/dialects/oracle/create_database_link.sql",
+"test/fixtures/dialects/oracle/create_database_link.yml",
+"test/fixtures/dialects/oracle/database_link.sql",
+"test/fixtures/dialects/oracle/database_link.yml",
+"test/fixtures/dialects/oracle/drop_database_link.sql",
+"test/fixtures/dialects/oracle/drop_database_link.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:bind",
+"files": [
+"src/sqlfluff/dialects/dialect_oracle.py",
+"test/fixtures/dialects/oracle/bind_variables.sql",
+"test/fixtures/dialects/oracle/bind_variables.yml",
+"test/fixtures/dialects/snowflake/snowflake_scripting_bind_variables.sql",
+"test/fixtures/dialects/snowflake/snowflake_scripting_bind_variables.yml",
+"test/fixtures/rules/std_rule_cases/LT01-missing.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:server",
+"files": [
+"test/fixtures/dialects/postgres/create_server.sql",
+"test/fixtures/dialects/postgres/create_server.yml",
+"test/fixtures/dialects/snowflake/create_mcp_server.sql",
+"test/fixtures/dialects/snowflake/create_mcp_server.yml",
+"test/fixtures/dialects/tsql/create_server_role.sql",
+"test/fixtures/dialects/tsql/create_server_role.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:metas",
+"files": [
+"src/sqlfluff/core/parser/grammar/sequence.py",
+"test/fixtures/templater/jinja_l_metas/.sqlfluff",
+"test/fixtures/templater/jinja_l_metas/001.sql",
+"test/fixtures/templater/jinja_l_metas/001.yml",
+"test/fixtures/templater/jinja_l_metas/002.sql",
+"test/fixtures/templater/jinja_l_metas/002.yml",
+"test/fixtures/templater/jinja_l_metas/003.sql",
+"test/fixtures/templater/jinja_l_metas/003.yml",
+"test/fixtures/templater/jinja_l_metas/004.sql",
+"test/fixtures/templater/jinja_l_metas/004.yml",
+"test/fixtures/templater/jinja_l_metas/005.sql",
+"test/fixtures/templater/jinja_l_metas/005.yml",
+"test/fixtures/templater/jinja_l_metas/006.sql",
+"test/fixtures/templater/jinja_l_metas/006.yml",
+"test/fixtures/templater/jinja_l_metas/007.sql",
+"test/fixtures/templater/jinja_l_metas/007.yml",
+"test/fixtures/templater/jinja_l_metas/008.sql",
+"test/fixtures/templater/jinja_l_metas/008.yml",
+"test/fixtures/templater/jinja_l_metas/009.sql",
+"test/fixtures/templater/jinja_l_metas/009.yml",
+"test/fixtures/templater/jinja_l_metas/010.sql",
+"test/fixtures/templater/jinja_l_metas/010.yml",
+"test/fixtures/templater/jinja_l_metas/011.sql",
+"test/fixtures/templater/jinja_l_metas/011.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:pull",
+"files": [
+".github/PULL_REQUEST_TEMPLATE.md",
+".github/workflows/create-release-pull-request.yaml",
+"src/sqlfluff/rules/tsql/TQ01.py",
+"test/fixtures/rules/std_rule_cases/TQ01.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:unicode",
+"files": [
+"sqlfluffrs/Cargo.toml",
+"sqlfluffrs/sqlfluffrs_lexer/Cargo.toml",
+"sqlfluffrs/sqlfluffrs_python/src/templater/templatefile.rs",
+"sqlfluffrs/sqlfluffrs_types/Cargo.toml",
+"sqlfluffrs/sqlfluffrs_types/src/token/fmt.rs",
+"test/core/parser/lexer_test.py",
+"test/fixtures/dialects/postgres/unicode_double_quote.sql",
+"test/fixtures/dialects/postgres/unicode_double_quote.yml",
+"test/fixtures/dialects/postgres/unicode_single_quote.sql",
+"test/fixtures/dialects/postgres/unicode_single_quote.yml",
+"test/fixtures/dialects/tsql/unicode_parameter_names.sql",
+"test/fixtures/dialects/tsql/unicode_parameter_names.yml",
+"test/fixtures/rules/std_rule_cases/LT01-literals.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:structured",
+"files": [
+"src/sqlfluff/dialects/dialect_bigquery.py",
+"src/sqlfluff/dialects/dialect_sparksql.py",
+"src/sqlfluff/dialects/dialect_trino.py",
+"test/dialects/bigquery_test.py",
+"test/fixtures/dialects/snowflake/semi_structured.sql",
+"test/fixtures/dialects/snowflake/semi_structured.yml",
+"test/fixtures/dialects/snowflake/semi_structured_2.sql",
+"test/fixtures/dialects/snowflake/semi_structured_2.yml",
+"test/fixtures/dialects/snowflake/semi_structured_3.sql",
+"test/fixtures/dialects/snowflake/semi_structured_3.yml",
+"test/fixtures/dialects/snowflake/semi_structured_4.sql",
+"test/fixtures/dialects/snowflake/semi_structured_4.yml",
+"test/fixtures/linter/autofix/snowflake/001_semi_structured/.sqlfluff",
+"test/fixtures/linter/autofix/snowflake/001_semi_structured/after.sql",
+"test/fixtures/linter/autofix/snowflake/001_semi_structured/before.sql",
+"test/fixtures/linter/autofix/snowflake/001_semi_structured/test-config.yml",
+"test/fixtures/rules/std_rule_cases/AL05.yml",
+"test/fixtures/rules/std_rule_cases/CV11.yml",
+"test/fixtures/rules/std_rule_cases/LT01-excessive.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:static",
+"files": [
+"docs/source/_static/custom.css",
+"docs/source/conf.py"
+],
+"parent": "anchor:docs",
+"depth": 1
+},
+{
+"name": "anchor:recursion",
+"files": [
+"sqlfluffrs/benches/parser_bench.rs",
+"src/sqlfluff/cli/commands.py",
+"src/sqlfluff/core/default_config.cfg",
+"test/cli/recursion_limit_test.py",
+"test/core/parser/rust_parser_test.py",
+"test/core/parser/segments/segments_base_test.py",
+"test/fixtures/dialects/ansi/expression_recursion.sql",
+"test/fixtures/dialects/ansi/expression_recursion.yml",
+"test/fixtures/dialects/ansi/expression_recursion_2.sql",
+"test/fixtures/dialects/ansi/expression_recursion_2.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:undefined",
+"files": [
+"plugins/sqlfluff-templater-dbt/sqlfluff_templater_dbt/templater.py",
+"src/sqlfluff/core/templaters/jinja.py",
+"test/core/templaters/jinja_test.py",
+"test/fixtures/linter/autofix/ansi/macro_file_jinja_include_undefined_variable/.sqlfluff",
+"test/fixtures/linter/autofix/ansi/macro_file_jinja_include_undefined_variable/after.sql",
+"test/fixtures/linter/autofix/ansi/macro_file_jinja_include_undefined_variable/before.sql",
+"test/fixtures/linter/autofix/ansi/macro_file_jinja_include_undefined_variable/macros/utils.sql",
+"test/fixtures/linter/autofix/ansi/macro_file_jinja_include_undefined_variable/test-config.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:slicers",
+"files": [
+"src/sqlfluff/core/templaters/slicers/__init__.py",
+"src/sqlfluff/core/templaters/slicers/tracer.py"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:streamlit",
+"files": [
+"test/fixtures/dialects/snowflake/alter_streamlit.sql",
+"test/fixtures/dialects/snowflake/alter_streamlit.yml",
+"test/fixtures/dialects/snowflake/create_streamlit.sql",
+"test/fixtures/dialects/snowflake/create_streamlit.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:unparsable",
+"files": [
+"sqlfluffrs/sqlfluffrs_parser/src/parser/match_result.rs",
+"sqlfluffrs/sqlfluffrs_parser/src/parser/types.rs",
+"src/sqlfluff/cli/commands.py",
+"src/sqlfluff/core/default_config.cfg",
+"src/sqlfluff/core/parser/segments/base.py",
+"test/api/simple_test.py",
+"test/cli/commands_test.py",
+"test/core/linter/linter_test.py",
+"test/core/parser/rust_parser_test.py",
+"test/core/rules/rules_test.py",
+"test/dialects/unparsable_test.py",
+"test/rules/std_AM06_test.py"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:indents",
+"files": [
+"docs/source/_partials/starter_config.cfg",
+"src/sqlfluff/core/config/removed.py",
+"src/sqlfluff/core/config/validate.py",
+"src/sqlfluff/core/default_config.cfg",
+"src/sqlfluff/utils/reflow/reindent.py",
+"test/core/config/validate_test.py",
+"test/fixtures/rules/std_rule_cases/LT02-indent.yml",
+"test/fixtures/rules/std_rule_cases/LT05.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:cp03",
+"files": [
+"sqlfluffrs/sqlfluffrs_rules/src/cp03.rs",
+"src/sqlfluff/rules/capitalisation/CP03.py",
+"test/core/parser/rust_cp03_arena_test.py",
+"test/fixtures/rules/std_rule_cases/CP03.yml",
+"test/rules/cp03_rust_dispatch_test.py"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:sampling",
+"files": [
+"src/sqlfluff/dialects/dialect_ansi.py",
+"src/sqlfluff/dialects/dialect_bigquery.py",
+"src/sqlfluff/dialects/dialect_duckdb.py",
+"src/sqlfluff/dialects/dialect_hive.py",
+"src/sqlfluff/dialects/dialect_sparksql.py",
+"test/fixtures/dialects/hive/select_sampling_table.sql",
+"test/fixtures/dialects/hive/select_sampling_table.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:working",
+"files": [
+"sqlfluffrs/sqlfluffrs_python/src/marker.rs",
+"sqlfluffrs/sqlfluffrs_types/src/marker.rs",
+"src/sqlfluff/core/parser/markers.py",
+"test/core/parser/markers_test.py"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:exchange",
+"files": [
+"src/sqlfluff/dialects/dialect_clickhouse.py",
+"test/fixtures/dialects/clickhouse/exchange_dictionaries.sql",
+"test/fixtures/dialects/clickhouse/exchange_dictionaries.yml",
+"test/fixtures/dialects/clickhouse/exchange_tables.sql",
+"test/fixtures/dialects/clickhouse/exchange_tables.yml",
+"test/fixtures/parity/regressions.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:composite",
+"files": [
+"src/sqlfluff/core/parser/segments/common.py",
+"test/fixtures/dialects/postgres/composite_types.sql",
+"test/fixtures/dialects/postgres/composite_types.yml",
+"test/fixtures/dialects/postgres/composite_value_expansion.sql",
+"test/fixtures/dialects/postgres/composite_value_expansion.yml",
+"test/fixtures/rules/std_rule_cases/ST02.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:st05",
+"files": [
+"src/sqlfluff/rules/structure/ST05.py",
+"test/fixtures/linter/autofix/ansi/ST05_subqueries_in_joins/after.sql",
+"test/fixtures/linter/autofix/ansi/ST05_subqueries_in_joins/before.sql",
+"test/fixtures/linter/autofix/ansi/ST05_subqueries_in_joins/test-config.yml",
+"test/fixtures/rules/std_rule_cases/ST05.yml",
+"test/rules/std_ST05_LT08_test.py",
+"test/rules/std_ST05_LT09_test.py"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:units",
+"files": [
+"src/sqlfluff/utils/reflow/reindent.py",
+"test/fixtures/dialects/postgres/datetime_units.sql",
+"test/fixtures/dialects/postgres/datetime_units.yml",
+"test/fixtures/dialects/snowflake/datetime_units.sql",
+"test/fixtures/dialects/snowflake/datetime_units.yml",
+"test/fixtures/dialects/vertica/datetime_units.sql",
+"test/fixtures/dialects/vertica/datetime_units.yml",
+"test/fixtures/rules/std_rule_cases/LT01-literals.yml",
+"test/fixtures/rules/std_rule_cases/LT01-operators.yml",
+"test/utils/reflow/reindent_test.py"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:hierarchical",
+"files": [
+"src/sqlfluff/dialects/dialect_oracle.py",
+"test/fixtures/dialects/oracle/hierarchical_queries.sql",
+"test/fixtures/dialects/oracle/hierarchical_queries.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:band",
+"files": [
+"src/sqlfluff/dialects/dialect_teradata.py",
+"test/fixtures/dialects/teradata/set_query_band.sql",
+"test/fixtures/dialects/teradata/set_query_band.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:ordinality",
+"files": [
+"src/sqlfluff/dialects/dialect_trino.py",
+"test/fixtures/dialects/trino/unnest_with_ordinality.sql",
+"test/fixtures/dialects/trino/unnest_with_ordinality.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:bteq",
+"files": [
+"src/sqlfluff/dialects/dialect_teradata.py",
+"test/fixtures/dialects/teradata/bteq.sql",
+"test/fixtures/dialects/teradata/bteq.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:chained",
+"files": [
+"src/sqlfluff/dialects/dialect_bigquery.py",
+"test/fixtures/dialects/bigquery/chained_function_call.sql",
+"test/fixtures/dialects/bigquery/chained_function_call.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:conflict",
+"files": [
+"src/sqlfluff/core/linter/patch.py",
+"src/sqlfluff/dialects/dialect_sqlite.py",
+"test/fixtures/dialects/sqlite/conflict_clause.sql",
+"test/fixtures/dialects/sqlite/conflict_clause.yml",
+"test/fixtures/rules/std_rule_cases/AL05_CV12.yml",
+"test/fixtures/rules/std_rule_cases/LT02-indent.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:sqlfluffignore",
+"files": [
+"test/core/linter/discovery_test.py",
+"test/fixtures/linter/sqlfluffignore/.sqlfluffignore",
+"test/fixtures/linter/sqlfluffignore/README.md",
+"test/fixtures/linter/sqlfluffignore/path_a/query_a.sql",
+"test/fixtures/linter/sqlfluffignore/path_b/.sqlfluff",
+"test/fixtures/linter/sqlfluffignore/path_b/.sqlfluffignore",
+"test/fixtures/linter/sqlfluffignore/path_b/query_b.sql",
+"test/fixtures/linter/sqlfluffignore/path_b/query_c.sql",
+"test/fixtures/linter/sqlfluffignore/path_b/query_d.sql",
+"test/fixtures/linter/sqlfluffignore/path_c/query_e.sql",
+"test/fixtures/linter/sqlfluffignore/pyproject.toml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:even",
+"files": [
+"src/sqlfluff/core/default_config.cfg",
+"test/api/simple_test.py",
+"test/cli/commands_test.py",
+"test/fixtures/templater/jinja_q_multiple_path_macros/even_more_macros/subdir/subdir_foo.sql",
+"test/fixtures/templater/jinja_q_multiple_path_macros/even_more_macros/ultimate_foo.sql"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:unit",
+"files": [
+"src/sqlfluff/core/default_config.cfg",
+"test/dialects/postgres_test.py",
+"test/fixtures/dialects/db2/day_unit.sql",
+"test/fixtures/dialects/db2/day_unit.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:install",
+"files": [
+"docsv/guide/install.md",
+"src/sqlfluff/dialects/dialect_duckdb.py",
+"test/fixtures/dialects/duckdb/install_and_load.sql",
+"test/fixtures/dialects/duckdb/install_and_load.yml",
+"tox.ini"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:operations",
+"files": [
+"sqlfluffrs/sqlfluffrs_types/src/grammar_inst.rs",
+"test/fixtures/dialects/oracle/interval_operations.sql",
+"test/fixtures/dialects/oracle/interval_operations.yml",
+"test/fixtures/dialects/tsql/arithmetic_operations.sql",
+"test/fixtures/dialects/tsql/arithmetic_operations.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:event",
+"files": [
+"src/sqlfluff/dialects/dialect_mysql.py",
+"src/sqlfluff/dialects/dialect_oracle.py",
+"test/fixtures/dialects/mysql/alter_event.sql",
+"test/fixtures/dialects/mysql/alter_event.yml",
+"test/fixtures/dialects/mysql/create_event.sql",
+"test/fixtures/dialects/mysql/create_event.yml",
+"test/fixtures/dialects/mysql/drop_event.sql",
+"test/fixtures/dialects/mysql/drop_event.yml",
+"test/fixtures/dialects/snowflake/create_event_table.sql",
+"test/fixtures/dialects/snowflake/create_event_table.yml",
+"test/fixtures/dialects/snowflake/create_notification_integration.sql"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:address",
+"files": [
+"test/fixtures/dialects/oracle/create_type.sql",
+"test/fixtures/dialects/sqlite/create_trigger.sql",
+"test/fixtures/dialects/tsql/hints.sql"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:history",
+"files": [
+"src/sqlfluff/dialects/dialect_sparksql.py",
+"test/dialects/dialects_test.py",
+"test/fixtures/dialects/mariadb/delete_history.sql",
+"test/fixtures/dialects/mariadb/delete_history.yml",
+"test/fixtures/dialects/sparksql/delta_describe_history.sql",
+"test/fixtures/dialects/sparksql/delta_describe_history.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:cursor",
+"files": [
+"src/sqlfluff/dialects/dialect_mysql.py",
+"src/sqlfluff/dialects/dialect_oracle.py",
+"src/sqlfluff/dialects/dialect_redshift_keywords.py",
+"test/dialects/dialects_test.py",
+"test/fixtures/dialects/mariadb/declare_cursor.sql",
+"test/fixtures/dialects/mariadb/declare_cursor.yml",
+"test/fixtures/dialects/mysql/declare_cursor.sql",
+"test/fixtures/dialects/mysql/declare_cursor.yml",
+"test/fixtures/dialects/oracle/cursor.sql",
+"test/fixtures/dialects/oracle/cursor.yml",
+"test/fixtures/dialects/oracle/fetch.sql",
+"test/fixtures/dialects/tsql/cursor.sql",
+"test/fixtures/dialects/tsql/cursor.yml",
+"test/fixtures/dialects/tsql/fetch_cursor_statement.sql",
+"test/fixtures/dialects/tsql/fetch_cursor_statement.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:convention",
+"files": [
+"pyproject.toml",
+"src/sqlfluff/rules/convention/CV01.py",
+"src/sqlfluff/rules/convention/CV02.py",
+"src/sqlfluff/rules/convention/CV03.py",
+"src/sqlfluff/rules/convention/CV04.py",
+"src/sqlfluff/rules/convention/CV05.py",
+"src/sqlfluff/rules/convention/CV06.py",
+"src/sqlfluff/rules/convention/CV07.py",
+"src/sqlfluff/rules/convention/CV08.py",
+"src/sqlfluff/rules/convention/CV09.py",
+"src/sqlfluff/rules/convention/CV10.py",
+"src/sqlfluff/rules/convention/CV11.py",
+"src/sqlfluff/rules/convention/CV12.py",
+"src/sqlfluff/rules/convention/CV13.py",
+"src/sqlfluff/rules/convention/__init__.py"
+],
+"parent": "anchor:eval",
+"depth": 1
+},
+{
+"name": "anchor:github",
+"files": [
+".github/FUNDING.yml",
+".github/ISSUE_TEMPLATE/bug-report.yml",
+".github/ISSUE_TEMPLATE/config.yml",
+".github/ISSUE_TEMPLATE/documentation.yml",
+".github/ISSUE_TEMPLATE/enhancement.yml",
+".github/PULL_REQUEST_TEMPLATE.md",
+".github/agents/triage.agent.md",
+".github/dependabot.yml",
+".github/labeler.yml",
+".github/release-drafter.yml",
+".github/workflows/add-issue-labels.yaml",
+".github/workflows/add-to-release-notes.yml",
+".github/workflows/agent-scan.yml",
+".github/workflows/ci-pr-comments.yml",
+".github/workflows/ci-test-dbt.yml",
+".github/workflows/ci-test-python.yml",
+".github/workflows/ci-test-sqlmesh.yml",
+".github/workflows/ci-tests.yml",
+".github/workflows/create-release-pull-request.yaml",
+".github/workflows/pre-commit.yml",
+".github/workflows/publish-dbt-templater-release-to-pypi.yaml",
+".github/workflows/publish-docs.yaml",
+".github/workflows/publish-sqlfluff-docker-image-to-dockerhub.yaml",
+".github/workflows/publish-sqlfluff-release-to-pypi.yaml",
+".github/workflows/publish-sqlfluffrs-release-to-pypi.yaml",
+"docs/source/production/github_actions.rst",
+"test/cli/commands_test.py"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:datepart",
+"files": [
+"test/fixtures/dialects/tsql/datepart.sql",
+"test/fixtures/dialects/tsql/datepart.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:describe",
+"files": [
+"src/sqlfluff/dialects/dialect_ansi.py",
+"src/sqlfluff/dialects/dialect_flink.py",
+"src/sqlfluff/dialects/dialect_sparksql.py",
+"test/dialects/flink_test.py",
+"test/fixtures/dialects/ansi/describe_table.sql",
+"test/fixtures/dialects/ansi/describe_table.yml",
+"test/fixtures/dialects/databricks/describe_volume.sql",
+"test/fixtures/dialects/databricks/describe_volume.yml",
+"test/fixtures/dialects/flink/describe_statement.sql",
+"test/fixtures/dialects/flink/describe_statement.yml",
+"test/fixtures/dialects/oracle/create_package.sql",
+"test/fixtures/dialects/snowflake/describe_statements.sql",
+"test/fixtures/dialects/snowflake/describe_statements.yml",
+"test/fixtures/dialects/sparksql/delta_describe_detail.sql",
+"test/fixtures/dialects/sparksql/delta_describe_detail.yml",
+"test/fixtures/dialects/sparksql/delta_describe_history.sql",
+"test/fixtures/dialects/sparksql/delta_describe_history.yml",
+"test/fixtures/dialects/sparksql/describe_database.sql",
+"test/fixtures/dialects/sparksql/describe_database.yml",
+"test/fixtures/dialects/sparksql/describe_function.sql",
+"test/fixtures/dialects/sparksql/describe_function.yml",
+"test/fixtures/dialects/sparksql/describe_query.sql",
+"test/fixtures/dialects/sparksql/describe_query.yml",
+"test/fixtures/dialects/sparksql/describe_table.sql",
+"test/fixtures/dialects/sparksql/describe_table.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:super",
+"files": [
+"test/fixtures/dialects/redshift/super_data_type.sql",
+"test/fixtures/dialects/redshift/super_data_type.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:zip",
+"files": [
+"test/fixtures/templater/jinja_c_dbt/dbt_builtins_zip.sql",
+"test/fixtures/templater/jinja_c_dbt/dbt_builtins_zip.yml",
+"test/fixtures/templater/jinja_c_dbt/dbt_builtins_zip_strict.sql",
+"test/fixtures/templater/jinja_c_dbt/dbt_builtins_zip_strict.yml"
+],
+"parent": "anchor:builtins",
+"depth": 1
+},
+{
+"name": "anchor:execute",
+"files": [
+"plugins/sqlfluff-templater-sqlmesh/test/fixtures/sqlmesh/models/python_model.py",
+"plugins/sqlfluff-templater-sqlmesh/test/fixtures_test.py",
+"src/sqlfluff/dialects/dialect_athena.py",
+"src/sqlfluff/dialects/dialect_bigquery.py",
+"src/sqlfluff/dialects/dialect_exasol.py",
+"src/sqlfluff/dialects/dialect_mysql.py",
+"src/sqlfluff/dialects/dialect_oracle.py",
+"test/diff_quality_plugin_test.py",
+"test/fixtures/dialects/bigquery/execute_immediate.sql",
+"test/fixtures/dialects/bigquery/execute_immediate.yml",
+"test/fixtures/dialects/exasol/execute_script.sql",
+"test/fixtures/dialects/exasol/execute_script.yml",
+"test/fixtures/dialects/mariadb/execute_prepared_stmt.sql",
+"test/fixtures/dialects/mariadb/execute_prepared_stmt.yml",
+"test/fixtures/dialects/mariadb/execute_prepared_stmt_using.sql",
+"test/fixtures/dialects/mariadb/execute_prepared_stmt_using.yml",
+"test/fixtures/dialects/mariadb/execute_prepared_stmt_using_multiple_variable.sql",
+"test/fixtures/dialects/mariadb/execute_prepared_stmt_using_multiple_variable.yml",
+"test/fixtures/dialects/mysql/execute_prepared_stmt.sql",
+"test/fixtures/dialects/mysql/execute_prepared_stmt.yml",
+"test/fixtures/dialects/mysql/execute_prepared_stmt_using.sql",
+"test/fixtures/dialects/mysql/execute_prepared_stmt_using.yml",
+"test/fixtures/dialects/mysql/execute_prepared_stmt_using_multiple_variable.sql",
+"test/fixtures/dialects/mysql/execute_prepared_stmt_using_multiple_variable.yml",
+"test/fixtures/dialects/oracle/execute_immediate_patterns.sql",
+"test/fixtures/dialects/oracle/execute_immediate_patterns.yml",
+"test/fixtures/dialects/postgres/execute.sql",
+"test/fixtures/dialects/postgres/execute.yml",
+"test/fixtures/dialects/redshift/execute.sql",
+"test/fixtures/dialects/redshift/execute.yml",
+"test/fixtures/dialects/snowflake/execute_immediate.sql",
+"test/fixtures/dialects/snowflake/execute_immediate.yml",
+"test/fixtures/dialects/snowflake/execute_task.sql",
+"test/fixtures/dialects/snowflake/execute_task.yml",
+"test/fixtures/dialects/tsql/execute.sql",
+"test/fixtures/dialects/tsql/execute.yml",
+"test/fixtures/linter/autofix/oracle/001_execute_immediate_basic_indentation/after.sql",
+"test/fixtures/linter/autofix/oracle/001_execute_immediate_basic_indentation/before.sql",
+"test/fixtures/linter/autofix/oracle/001_execute_immediate_basic_indentation/test-config.yml",
+"test/fixtures/linter/autofix/oracle/002_execute_immediate_using_indentation/after.sql",
+"test/fixtures/linter/autofix/oracle/002_execute_immediate_using_indentation/before.sql",
+"test/fixtures/linter/autofix/oracle/002_execute_immediate_using_indentation/test-config.yml",
+"test/fixtures/rules/std_rule_cases/LT01-operators.yml",
+"test/fixtures/rules/std_rule_cases/RF06.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:analysis",
+"files": [
+"src/sqlfluff/utils/analysis/__init__.py",
+"src/sqlfluff/utils/analysis/query.py",
+"src/sqlfluff/utils/analysis/select.py",
+"test/utils/analysis/query_test.py"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:label",
+"files": [
+"src/sqlfluff/dialects/dialect_starrocks.py",
+"test/fixtures/dialects/doris/insert_with_label.sql",
+"test/fixtures/dialects/doris/insert_with_label.yml",
+"test/fixtures/dialects/mariadb/loop_label.sql",
+"test/fixtures/dialects/mariadb/loop_label.yml",
+"test/fixtures/dialects/mariadb/loop_no_label.sql",
+"test/fixtures/dialects/mariadb/loop_no_label.yml",
+"test/fixtures/dialects/mariadb/repeat_label.sql",
+"test/fixtures/dialects/mariadb/repeat_label.yml",
+"test/fixtures/dialects/mariadb/repeat_no_label.sql",
+"test/fixtures/dialects/mariadb/repeat_no_label.yml",
+"test/fixtures/dialects/mariadb/while_label.sql",
+"test/fixtures/dialects/mariadb/while_label.yml",
+"test/fixtures/dialects/mariadb/while_no_label.sql",
+"test/fixtures/dialects/mariadb/while_no_label.yml",
+"test/fixtures/dialects/mysql/loop_label.sql",
+"test/fixtures/dialects/mysql/loop_label.yml",
+"test/fixtures/dialects/mysql/loop_no_label.sql",
+"test/fixtures/dialects/mysql/loop_no_label.yml",
+"test/fixtures/dialects/mysql/repeat_label.sql",
+"test/fixtures/dialects/mysql/repeat_label.yml",
+"test/fixtures/dialects/mysql/repeat_no_label.sql",
+"test/fixtures/dialects/mysql/repeat_no_label.yml",
+"test/fixtures/dialects/mysql/while_label.sql",
+"test/fixtures/dialects/mysql/while_label.yml",
+"test/fixtures/dialects/mysql/while_no_label.sql",
+"test/fixtures/dialects/mysql/while_no_label.yml",
+"test/fixtures/dialects/postgres/security_label.sql",
+"test/fixtures/dialects/postgres/security_label.yml",
+"test/fixtures/dialects/starrocks/load_label.sql",
+"test/fixtures/dialects/starrocks/load_label.yml",
+"test/fixtures/dialects/tsql/select_label_no_semicolon.sql",
+"test/fixtures/dialects/tsql/select_label_no_semicolon.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:builtins",
+"files": [
+"src/sqlfluff/core/default_config.cfg",
+"src/sqlfluff/core/templaters/builtins/__init__.py",
+"src/sqlfluff/core/templaters/builtins/common.py",
+"src/sqlfluff/core/templaters/builtins/dbt.py",
+"src/sqlfluff/core/templaters/jinja.py",
+"test/core/templaters/builtins_test.py",
+"test/fixtures/templater/jinja_c_dbt/dbt_builtins_config.sql",
+"test/fixtures/templater/jinja_c_dbt/dbt_builtins_config.yml",
+"test/fixtures/templater/jinja_c_dbt/dbt_builtins_cross_ref.sql",
+"test/fixtures/templater/jinja_c_dbt/dbt_builtins_cross_ref.yml",
+"test/fixtures/templater/jinja_c_dbt/dbt_builtins_is_incremental.sql",
+"test/fixtures/templater/jinja_c_dbt/dbt_builtins_is_incremental.yml",
+"test/fixtures/templater/jinja_c_dbt/dbt_builtins_ref.sql",
+"test/fixtures/templater/jinja_c_dbt/dbt_builtins_ref.yml",
+"test/fixtures/templater/jinja_c_dbt/dbt_builtins_return.sql",
+"test/fixtures/templater/jinja_c_dbt/dbt_builtins_return.yml",
+"test/fixtures/templater/jinja_c_dbt/dbt_builtins_source.sql",
+"test/fixtures/templater/jinja_c_dbt/dbt_builtins_source.yml",
+"test/fixtures/templater/jinja_c_dbt/dbt_builtins_test.sql",
+"test/fixtures/templater/jinja_c_dbt/dbt_builtins_test.yml",
+"test/fixtures/templater/jinja_c_dbt/dbt_builtins_this.sql",
+"test/fixtures/templater/jinja_c_dbt/dbt_builtins_this.yml",
+"test/fixtures/templater/jinja_c_dbt/dbt_builtins_this_callable.sql",
+"test/fixtures/templater/jinja_c_dbt/dbt_builtins_this_callable.yml",
+"test/fixtures/templater/jinja_c_dbt/dbt_builtins_var_default.sql",
+"test/fixtures/templater/jinja_c_dbt/dbt_builtins_var_default.yml",
+"test/fixtures/templater/jinja_c_dbt/dbt_builtins_zip.sql",
+"test/fixtures/templater/jinja_c_dbt/dbt_builtins_zip.yml",
+"test/fixtures/templater/jinja_c_dbt/dbt_builtins_zip_strict.sql",
+"test/fixtures/templater/jinja_c_dbt/dbt_builtins_zip_strict.yml",
+"test/fixtures/templater/jinja_o_config_override_dbt_builtins/.sqlfluff",
+"test/fixtures/templater/jinja_o_config_override_dbt_builtins/override_dbt_builtins.sql",
+"test/fixtures/templater/jinja_o_config_override_dbt_builtins/override_dbt_builtins.yml",
+"test/fixtures/templater/jinja_p_disable_dbt_builtins/.sqlfluff",
+"test/fixtures/templater/jinja_p_disable_dbt_builtins/disable_dbt_builtins.sql",
+"test/fixtures/templater/jinja_p_disable_dbt_builtins/disable_dbt_builtins.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:iceberg",
+"files": [
+"src/sqlfluff/dialects/dialect_athena.py",
+"src/sqlfluff/dialects/dialect_sparksql.py",
+"test/fixtures/dialects/athena/create_partitioned_table.sql",
+"test/fixtures/dialects/athena/create_table_iceberg.sql",
+"test/fixtures/dialects/athena/create_table_iceberg.yml",
+"test/fixtures/dialects/snowflake/create_dynamic_table_clauses.sql",
+"test/fixtures/dialects/snowflake/create_table_parameters_and_generated_columns.sql",
+"test/fixtures/dialects/snowflake/drop_iceberg_table.sql",
+"test/fixtures/dialects/snowflake/drop_iceberg_table.yml",
+"test/fixtures/dialects/sparksql/iceberg_alter_table.sql",
+"test/fixtures/dialects/sparksql/iceberg_alter_table.yml",
+"test/fixtures/dialects/sparksql/iceberg_create_table.sql",
+"test/fixtures/dialects/sparksql/iceberg_create_table.yml",
+"test/fixtures/dialects/sparksql/iceberg_replace_table.sql",
+"test/fixtures/dialects/sparksql/iceberg_replace_table.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:adapter",
+"files": [
+"docsv/.vitepress/theme/design-adapter.css",
+"src/sqlfluff/core/rules/base.py",
+"src/sqlfluff/dialects/dialect_exasol.py",
+"test/fixtures/dialects/exasol/create_adapter_script_statement.sql",
+"test/fixtures/dialects/exasol/create_adapter_script_statement.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:settings",
+"files": [
+"docsv/pnpm-lock.yaml",
+"src/sqlfluff/dialects/dialect_clickhouse.py",
+"test/fixtures/dialects/clickhouse/select_union_with_settings.sql",
+"test/fixtures/dialects/clickhouse/select_union_with_settings.yml",
+"test/fixtures/dialects/clickhouse/select_with_settings.sql",
+"test/fixtures/dialects/clickhouse/select_with_settings.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:windows",
+"files": [
+"test/fixtures/dialects/ansi/select_multiple_named_windows.sql",
+"test/fixtures/dialects/ansi/select_multiple_named_windows.yml",
+"test/fixtures/dialects/ansi/select_named_windows_each_window_specification.sql",
+"test/fixtures/dialects/ansi/select_named_windows_each_window_specification.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:multiset",
+"files": [
+"src/sqlfluff/dialects/dialect_oracle.py",
+"test/fixtures/dialects/oracle/multiset_operators.sql",
+"test/fixtures/dialects/oracle/multiset_operators.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:token",
+"files": [
+"sqlfluffrs/sqlfluffrs_lexer/src/lexer.rs",
+"sqlfluffrs/sqlfluffrs_parser/src/parser/core.rs",
+"sqlfluffrs/sqlfluffrs_parser/src/parser/match_result.rs",
+"sqlfluffrs/sqlfluffrs_python/src/token.rs",
+"sqlfluffrs/sqlfluffrs_types/src/matcher.rs",
+"sqlfluffrs/sqlfluffrs_types/src/parser.rs",
+"sqlfluffrs/sqlfluffrs_types/src/token/config.rs",
+"sqlfluffrs/sqlfluffrs_types/src/token/construction.rs",
+"sqlfluffrs/sqlfluffrs_types/src/token/eq.rs",
+"sqlfluffrs/sqlfluffrs_types/src/token/fix.rs",
+"sqlfluffrs/sqlfluffrs_types/src/token/fmt.rs",
+"sqlfluffrs/sqlfluffrs_types/src/token/mod.rs",
+"sqlfluffrs/sqlfluffrs_types/src/token/path.rs",
+"sqlfluffrs/sqlfluffrs_types/src/token/raw_string.rs",
+"src/sqlfluff/core/parser/rust_parser.py",
+"test/core/parser/lexer_test.py",
+"test/core/parser/max_parse_nodes_test.py",
+"test/core/parser/parity/compare.py",
+"test/core/parser/rust_parser_test.py",
+"test/fixtures/parity/regressions.yml",
+"utils/build_lexers.py",
+"utils/build_parsers.py",
+"utils/compare_parser_metrics.py"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:round",
+"files": [
+"test/fixtures/dialects/athena/cast_map_round_brackets.sql",
+"test/fixtures/dialects/athena/cast_map_round_brackets.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:dotted",
+"files": [
+"test/core/config/ini_test.py",
+"test/core/templaters/jinja_test.py"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:write",
+"files": [
+"docsv/scripts/assemble-site.py",
+"sqlfluffrs/sqlfluffrs_benchmarks/build.rs",
+"src/sqlfluff/cli/outputstream.py",
+"test/fixtures/dialects/mariadb/alter_table.sql",
+"test/fixtures/dialects/mysql/alter_table.sql",
+"test/fixtures/dialects/sparksql/delta_write_table.sql",
+"test/fixtures/dialects/sparksql/delta_write_table.yml"
+],
+"parent": null,
+"depth": 0
+},
+{
+"name": "anchor:pre",
+"files": [
+".github/workflows/pre-commit.yml",
+".pre-commit-config.yaml",
+".pre-commit-hooks.yaml",
+"docs/source/production/pre_commit.rst",
+"docsv/usage/pre-commit.md",
+"plugins/sqlfluff-templater-sqlmesh/test/fixtures/sqlmesh/models/pre_statement_model.sql",
+"plugins/sqlfluff-templater-sqlmesh/test/tier_mapping_test.py",
+"src/sqlfluff/core/rules/context.py",
+"src/sqlfluff/dialects/dialect_clickhouse.py",
+"src/sqlfluff/utils/functional/context.py",
+"tox.ini"
+],
+"parent": null,
+"depth": 0
+}
+]
+}

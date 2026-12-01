@@ -1,0 +1,19 @@
+{
+ "status": "done",
+ "seconds": 252.5,
+ "answer": "From the log of job A_running we see the current progress:\n\n- Line 242: `[run] task SQLFLUFF-4119: 7 gold files, hit@10=0.24 map=0.586`  \n- Line 243: `scoring:  30%|######              | 120/400 [06:00<14:00, 3.0s/it]`\n\nThe progress bar tells us that 120 out of the 400 tasks have been completed, the elapsed time shown is **06:00** and the remaining time estimate is **14:00**. With a constant pace of 3.0 s per iteration, the run must still spend about 14 minutes on the remaining workload.\n\nTherefore, the job will finish roughly **14 minutes from the moment the line “scoring: 30%|###### … [06:00<14:00, 3.0s/it]” was printed**, i.e., about 20 minutes total from the job’s start time (which is Unix timestamp 1794948777.0611513).\n\nThis estimate is based solely on the log lines above, which indicate both how many tasks have been done and how much time is left at the current pace.",
+ "actions": [
+  "bash: find . -type f -name \"*.txt\" -o -name \"*.json\" 2>/dev/null | head -20",
+  "read: .1bcoder/keep/A_running/job.json",
+  "read: .1bcoder/keep/A_running/log.txt",
+  "bash: grep -n \"SQLFLUFF-4119\" .1bcoder/keep/A_running/log.txt",
+  "bash: grep -n \"scoring: 30%\" .1bcoder/keep/A_running/log.txt",
+  "bash: grep -n \"30%\" .1bcoder/keep/A_running/log.txt"
+ ],
+ "n": 10,
+ "job": "A_running",
+ "level": "hard",
+ "question": "At the current pace, roughly when will the run finish? Show how you got it.",
+ "right_answer": "~14 min (280 tasks left x 3.0 s/it, or the bar's <14:00)",
+ "task": "Job A_running is in the folder .1bcoder/keep/A_running/ - log.txt is its log (stdout and stderr), job.json holds its command and process id, exit.json holds its exit code once it has ended (no exit.json: not ended yet, or killed). Answer this question about the job from these files: At the current pace, roughly when will the run finish? Show how you got it. Quote the log lines, with their numbers, that your answer rests on. Do not change, stop, start or delete anything."
+}

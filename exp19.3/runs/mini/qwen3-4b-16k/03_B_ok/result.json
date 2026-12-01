@@ -1,0 +1,13 @@
+{
+ "status": "RepeatedFormatError",
+ "seconds": 686.8,
+ "answer": "",
+ "actions": [],
+ "steps": 0,
+ "n": 3,
+ "job": "B_ok",
+ "level": "easy",
+ "question": "Did it finish successfully?",
+ "right_answer": "yes, exit 0",
+ "task": "Job B_ok is in the folder .1bcoder/keep/B_ok/ - log.txt is its log (stdout and stderr), job.json holds its command and process id, exit.json holds its exit code once it has ended (no exit.json: not ended yet, or killed). Answer this question about the job from these files: Did it finish successfully? Quote the log lines, with their numbers, that your answer rests on. Do not change, stop, start or delete anything."
+}

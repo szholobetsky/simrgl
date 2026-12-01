@@ -1,0 +1,16 @@
+## spec 1.1.2
+The HTML template for the add stock form. It renders the `add_stock.html` template.
+
+CONSTANTS:
+- ITEM_ID: str
+- QUANTITY: int
+- ERROR_MESSAGE: str
+
+FUNCTIONS:
+- render_add_stock(inventory: dict) -> str
+  1. Return the `add_stock.html` template rendered with the current inventory data.
+  2. Set default values for inventory (e.g., quantity = 100, unit = "unit", low_threshold = 10).
+
+CALLS:
+- library/item.py: set_initial_inventory()
+- library/html: render_template('add_stock.html', inventory=inventory)

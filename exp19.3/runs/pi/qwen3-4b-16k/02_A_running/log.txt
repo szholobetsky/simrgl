@@ -1,0 +1,4 @@
+The job is at **30%** (120 out of 400 tasks completed).  
+
+Relevant log line (line 243):  
+`scoring:  30%|######              | 120/400 [06:00<14:00, 3.0s/it]`
