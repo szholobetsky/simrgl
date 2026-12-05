@@ -1,0 +1,14 @@
+{
+ "model": "LiquidAI/lfm2.5-1.2b-instruct:latest",
+ "lang": "en",
+ "variant": "W",
+ "calls": [
+  {
+   "part": "whole",
+   "text": "# Oksana Lytvynenko  \nZhytomyr · 067 314 25 80 · oksana.lytvynenko@ukr.net  \n\n### Profile  \nSentiment: Professional and detail-oriented individual seeking a data analyst position in the agricultural sector. Background in biology, teaching, and data analysis with hands-on experience in environmental research.  \n\n### Work experience  \n- **Biology Teacher** – Lyceum No. 25 | 2012–2020  \n  - Delivered biology instruction; mentored students in ecological studies.  \n  - Led a young ecologists club; students achieved regional olympiad prizes twice.  \n- **Lab Assistant** – Regional Laboratory Centre | 2020–2022  \n  - Conducted water analyses and maintained detailed logs using Excel.  \n- **Agronomist-Analyst** – Polissia-Agro | 2022–present  \n  - Collects field data, prepares reports in LibreOffice Calc and Python.  \n  - Achieved a 12% reduction in fertilizer costs through data-driven strategies.  \n\n### Skills  \n- Data analysis  \n- Excel  \n- Python  \n- Field data collection  \n- Report writing  \n- Ecological research  \n\n### Languages  \n- Ukrainian (native)  \n- English (B1)  \n- Polish (basic)",
+   "s": 14.9,
+   "tokens": 280
+  }
+ ],
+ "md": "# Oksana Lytvynenko  \nZhytomyr · 067 314 25 80 · oksana.lytvynenko@ukr.net  \n\n### Profile  \nSentiment: Professional and detail-oriented individual seeking a data analyst position in the agricultural sector. Background in biology, teaching, and data analysis with hands-on experience in environmental research.  \n\n### Work experience  \n- **Biology Teacher** – Lyceum No. 25 | 2012–2020  \n  - Delivered biology instruction; mentored students in ecological studies.  \n  - Led a young ecologists club; students achieved regional olympiad prizes twice.  \n- **Lab Assistant** – Regional Laboratory Centre | 2020–2022  \n  - Conducted water analyses and maintained detailed logs using Excel.  \n- **Agronomist-Analyst** – Polissia-Agro | 2022–present  \n  - Collects field data, prepares reports in LibreOffice Calc and Python.  \n  - Achieved a 12% reduction in fertilizer costs through data-driven strategies.  \n\n### Skills  \n- Data analysis  \n- Excel  \n- Python  \n- Field data collection  \n- Report writing  \n- Ecological research  \n\n### Languages  \n- Ukrainian (native)  \n- English (B1)  \n- Polish (basic)"
+}

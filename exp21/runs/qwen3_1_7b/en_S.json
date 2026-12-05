@@ -1,0 +1,44 @@
+{
+ "model": "qwen3:1.7b",
+ "lang": "en",
+ "variant": "S",
+ "calls": [
+  {
+   "part": "head",
+   "text": "# Oksana Lytvynenko  \nZhytomyr · 067 314 25 80 · oksana.lytvynenko@ukr.net",
+   "s": 6.4,
+   "tokens": 42
+  },
+  {
+   "part": "Profile",
+   "text": "Oksana Lytvynenko is a biology graduate from Zhytomyr State University, currently working as an agronomist-analyst at Polissia-Agro, where she collects field data and prepares reports. She has experience in data analysis, water analysis, and Excel, and is looking for a data analyst role in the agricultural sector.",
+   "s": 10.3,
+   "tokens": 73
+  },
+  {
+   "part": "Work experience",
+   "text": "### Biology teacher | 2012 – 2020  \n- Led a young ecologists club  \n- Guided students in regional olympiad competitions  \n\n### Lab assistant | 2020 – 2022  \n- Performed water analyses  \n- Maintained logs in Excel  \n\n### Agronomist-analyst | 2022 – present  \n- Collected field data  \n- Prepared reports in LibreOffice Calc  \n- Performed a bit of Python  \n- Reduced fertilizer costs by 12%",
+   "s": 11.2,
+   "tokens": 112
+  },
+  {
+   "part": "Education",
+   "text": "Degree 1, Zhytomyr State University | 2021  \nData analysis course",
+   "s": 5.0,
+   "tokens": 22
+  },
+  {
+   "part": "Skills",
+   "text": "- skill: Ukrainian native  \n- skill: English B1  \n- skill: Polish a little  \n- skill: data analysis  \n- skill: Excel logging  \n- skill: LibreOffice Calc  \n- skill: Python  \n- skill: agricultural data collection  \n- skill: report writing  \n- skill: fertilizer cost reduction  \n- skill: ecological club leadership  \n- skill: regional olympiad prizes  \n- skill: laboratory analysis  \n- skill: agro company \"Polissia-Agro\"  \n- skill: data analyst job search",
+   "s": 11.4,
+   "tokens": 108
+  },
+  {
+   "part": "Languages",
+   "text": "- Ukrainian native  \n- English B1  \n- Polish a little",
+   "s": 4.6,
+   "tokens": 14
+  }
+ ],
+ "md": "# Oksana Lytvynenko  \nZhytomyr · 067 314 25 80 · oksana.lytvynenko@ukr.net\n\n## Profile\nOksana Lytvynenko is a biology graduate from Zhytomyr State University, currently working as an agronomist-analyst at Polissia-Agro, where she collects field data and prepares reports. She has experience in data analysis, water analysis, and Excel, and is looking for a data analyst role in the agricultural sector.\n\n## Work experience\n### Biology teacher | 2012 – 2020  \n- Led a young ecologists club  \n- Guided students in regional olympiad competitions  \n\n### Lab assistant | 2020 – 2022  \n- Performed water analyses  \n- Maintained logs in Excel  \n\n### Agronomist-analyst | 2022 – present  \n- Collected field data  \n- Prepared reports in LibreOffice Calc  \n- Performed a bit of Python  \n- Reduced fertilizer costs by 12%\n\n## Education\nDegree 1, Zhytomyr State University | 2021  \nData analysis course\n\n## Skills\n- skill: Ukrainian native  \n- skill: English B1  \n- skill: Polish a little  \n- skill: data analysis  \n- skill: Excel logging  \n- skill: LibreOffice Calc  \n- skill: Python  \n- skill: agricultural data collection  \n- skill: report writing  \n- skill: fertilizer cost reduction  \n- skill: ecological club leadership  \n- skill: regional olympiad prizes  \n- skill: laboratory analysis  \n- skill: agro company \"Polissia-Agro\"  \n- skill: data analyst job search\n\n## Languages\n- Ukrainian native  \n- English B1  \n- Polish a little\n"
+}

@@ -1,0 +1,182 @@
+[
+ {
+  "q": "Додай колонку Сума — кількість, помножена на ціну. Покажи перші 3 рядки.",
+  "sql": "SELECT Дата, Регіон, Канал, Товар, Кількість, Ціна, Кількість * Ціна AS Сума\nFROM sales\nLIMIT 3",
+  "s": 12.6,
+  "error": null,
+  "rows": [
+   [
+    "2026-01-05",
+    "Київ",
+    "Магазин",
+    "Какао",
+    4,
+    197.0,
+    788.0
+   ],
+   [
+    "2026-01-05",
+    "Київ",
+    "Магазин",
+    "Цукор",
+    25,
+    35.0,
+    875.0
+   ],
+   [
+    "2026-01-06",
+    "Південь",
+    "Опт",
+    "Цукор",
+    72,
+    42.0,
+    3024.0
+   ]
+  ],
+  "cols": [
+   "Дата",
+   "Регіон",
+   "Канал",
+   "Товар",
+   "Кількість",
+   "Ціна",
+   "Сума"
+  ]
+ },
+ {
+  "q": "Який регіон продав найбільше товарів у штуках?",
+  "sql": "SELECT Регіон, SUM(Кількість) AS TotalQuantity\nFROM sales\nGROUP BY Регіон\nORDER BY TotalQuantity DESC\nLIMIT 1",
+  "s": 3.7,
+  "error": null,
+  "rows": [
+   [
+    "Схід",
+    1565
+   ]
+  ],
+  "cols": [
+   "Регіон",
+   "TotalQuantity"
+  ]
+ },
+ {
+  "q": "Яка середня ціна кожного товару?",
+  "sql": "SELECT Товар, AVG(Ціна) AS СередняЦіна\nFROM sales\nGROUP BY Товар",
+  "s": 2.3,
+  "error": null,
+  "rows": [
+   [
+    "Кава",
+    249.41860465116278
+   ],
+   [
+    "Какао",
+    180.3913043478261
+   ],
+   [
+    "Цукор",
+    40.0
+   ],
+   [
+    "Чай",
+    119.875
+   ]
+  ],
+  "cols": [
+   "Товар",
+   "СередняЦіна"
+  ]
+ },
+ {
+  "q": "Скільки було продажів через інтернет?",
+  "sql": "SELECT SUM(Кількість) FROM sales WHERE Канал = 'Інтернет'",
+  "s": 2.3,
+  "error": null,
+  "rows": [
+   [
+    398
+   ]
+  ],
+  "cols": [
+   "SUM(Кількість)"
+  ]
+ },
+ {
+  "q": "Яка виручка (кількість × ціна) по місяцях?",
+  "sql": "SELECT \n    DATE_FORMAT(Дата, '%Y-%m') AS Місяць,\n    Регіон,\n    Канал,\n    Товар,\n    Кількість * Ціна AS Виручка\nFROM \n    sales\nORDER BY \n    DATE_FORMAT(Дата, '%Y-%m')",
+  "s": 13.2,
+  "error": "OperationalError: no such function: DATE_FORMAT",
+  "rows": null,
+  "cols": null,
+  "retry_sql": "SELECT \n    DATE_FORMAT(Дата, '%Y-%m') AS Місяць,\n    Регіон,\n    Канал,\n    Товар,\n    Кількість * Ціна AS Виручка\nFROM \n    sales\nORDER BY \n    DATE_FORMAT(Дата, '%Y-%m')",
+  "retry_error": "OperationalError: no such function: DATE_FORMAT"
+ },
+ {
+  "q": "Три найбільші продажі за сумою (кількість × ціна).",
+  "sql": "SELECT \n    Date, Region, Channel, Product, Quantity, Price, \n    Quantity * Price AS Total\nFROM sales\nORDER BY Total DESC\nLIMIT 3",
+  "s": 7.9,
+  "error": "OperationalError: no such column: Date",
+  "rows": null,
+  "cols": null,
+  "retry_sql": "SELECT \n    Date, Region, Channel, Product, Quantity, Price, \n    Quantity * Price AS Total\nFROM sales\nORDER BY Total DESC\nLIMIT 3",
+  "retry_error": "OperationalError: no such column: Date"
+ },
+ {
+  "q": "Покажи на діаграмі виручку (кількість × ціна) по каналах продажу.",
+  "sql": "SELECT \n    Канал, \n    SUM(Кількість * Ціна) AS Виручка\nFROM sales\nGROUP BY Канал\nORDER BY Виручка DESC",
+  "s": 4.4,
+  "error": null,
+  "rows": [
+   [
+    "Опт",
+    621455.0
+   ],
+   [
+    "Магазин",
+    139659.0
+   ],
+   [
+    "Інтернет",
+    68242.0
+   ]
+  ],
+  "cols": [
+   "Канал",
+   "Виручка"
+  ]
+ },
+ {
+  "q": "Яка виручка (кількість × ціна) регіону Захід по кожному товару?",
+  "sql": "SELECT \n    Товар, \n    Region, \n    SUM(Кількість * Ціна) AS Виручка\nFROM \n    sales\nWHERE \n    Регіон = 'Захід'\nGROUP BY \n    Товар, Region",
+  "s": 11.3,
+  "error": "OperationalError: no such column: Region",
+  "rows": null,
+  "cols": null,
+  "retry_sql": "SELECT \n    Товар, \n    Region, \n    SUM(Кількість * Ціна) AS Виручка\nFROM \n    sales\nWHERE \n    Регіон = 'Захід'\nGROUP BY \n    Товар, Region",
+  "retry_error": "OperationalError: no such column: Region"
+ },
+ {
+  "q": "Яка найбільша кількість в одному продажу в Києві?",
+  "sql": "SELECT MAX(Кількість) FROM sales WHERE Дата BETWEEN '2026-01-05' AND '2026-06-28' AND Регіон = 'Київ'",
+  "s": 4.5,
+  "error": null,
+  "rows": [
+   [
+    182
+   ]
+  ],
+  "cols": [
+   "MAX(Кількість)"
+  ]
+ },
+ {
+  "q": "Покажи на лінійній діаграмі продажі в штуках по місяцях.",
+  "sql": "SELECT \n    DATE_FORMAT(Дата, '%Y-%m') AS Місяць,\n    Кількість\nFROM sales\nORDER BY Місяць",
+  "s": 8.4,
+  "error": "OperationalError: no such function: DATE_FORMAT",
+  "rows": null,
+  "cols": null,
+  "retry_sql": "SELECT \n    DATE_FORMAT(Дата, '%Y-%m') AS Місяць,\n    Кількість\nFROM sales\nORDER BY Місяць",
+  "retry_error": "OperationalError: no such function: DATE_FORMAT"
+ }
+]

@@ -1,0 +1,30 @@
+UK:
+Голосом слова ми вважаємо кожен список, у якому воно є. Поєднання бере спершу слова з найбільшою кількістю голосів, потім із меншою, аж до двох; слова з однаковою кількістю голосів ідуть у порядку їхнього середнього рангу в цих списках. Решту місць заповнюють по черзі найкращі слова кожного списку, яких ще не взято, поки не набереться N слів.
+
+EN:
+A word's votes are the number of lists that hold it. The combination takes the words with the most votes first, then fewer, down to two; words with the same number of votes are ordered by their mean rank in those lists. The remaining places are filled in turns with the best words of each list not yet taken, until there are N words.
+
+Формула:
+v(w) = |{i : w ∈ Lᵢ}|, r̄(w) = середнє rankᵢ(w) по списках, що містять w; слова з v(w) ≥ 2 впорядковано за (−v(w), r̄(w)).
+
+----------------------------------------
+Міра відновлення
+
+UK:
+Дано програмний проєкт: його код на момент t і минулі задачі до t, кожна пов'язана зі зміненими нею файлами. Нехай P — множина термінів проєкту, O(q) — слова початкового запиту, а q — той самий запит, у якому терміни проєкту замінено іншими словами. Вилучені терміни T(q) = (O(q) ∩ P) \ q — це терміни проєкту з початкового запиту, яких q більше не містить. Джерело пропонує для q список E(q) із K слів (у нас K = 20 і K = 50). Відновлення одного запиту
+
+R(q) = |E(q) ∩ T(q)| / |T(q)|
+
+показує, яку частку вилучених термінів джерело змогло повернути (від 0 до 1). Ми наводимо середнє R(q) за запитами з |T(q)| ≥ 1. Усі джерела отримують однакове K.
+
+EN:
+Given a software project: its code at a moment t and its past tasks before t, each linked to the files it changed. Let P be the set of the project's terms, O(q) the words of the original query, and q the same query in which the project's terms were replaced by other words. The removed terms T(q) = (O(q) ∩ P) \ q are the project's terms of the original query that q no longer contains. A source proposes for q a list E(q) of K words (K = 20 and K = 50 here). The restoration of one query,
+
+R(q) = |E(q) ∩ T(q)| / |T(q)|,
+
+is the share of the removed terms that the source brought back (from 0 to 1). We report the mean R(q) over the queries with |T(q)| >= 1. All sources get the same K.
+
+----------------------------------------
+Your version, corrected:
+
+In other words, let q be a query, O(q) the words of the original query and P the set of the project's terms. The removed terms T(q) = O(q) ∩ P are the project's terms of the original query. The broken query q′ is q in which every word of T(q) is replaced by another word, so it no longer contains them, and we want to restore them. Each source proposes for q′ a list E(q′) of K words (K = 20 and K = 50 here). The restoration of the query, R(q′) = |E(q′) ∩ T(q)| / |T(q)|, is the share of the removed terms that the source brought back (from 0 to 1). We report the mean R(q′) over the queries with |T(q)| ≥ 1. All sources get the same K.

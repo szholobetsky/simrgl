@@ -1,0 +1,44 @@
+{
+ "model": "qwen3.5:2b",
+ "lang": "en",
+ "variant": "S",
+ "calls": [
+  {
+   "part": "head",
+   "text": "Oksana Lytvynenko Zhytomyr · 067 314 25 80 oksana.lytvynenko@ukr.net\nGraduated from Zhytomyr State University, biology. Later a data analysis course on Prometheus in 2021",
+   "s": 13.6,
+   "tokens": 65
+  },
+  {
+   "part": "Profile",
+   "text": "Oksana Lytvynenko is a biology graduate with experience as a teacher, lab assistant, and agronomist-analyst who specializes in data analysis using Python and Excel within the agricultural sector. She seeks a data analyst position that leverages her background in ecology, field data collection, and cost optimization to drive efficiency in farming operations.",
+   "s": 14.1,
+   "tokens": 70
+  },
+  {
+   "part": "Work experience",
+   "text": "### Agro company \"Polissia-Agro\" | 2022 – Present\n- Collect field data\n- Make reports in LibreOffice Calc and Python\n- Cut fertilizer costs by 12%\n\n### Regional laboratory centre | 2020 – 2022\n- Did water analyses\n- Kept logs in Excel\n\n### Lyceum No. 25 | 2012 – 2020\n- Worked as a biology teacher\n- Led a young ecologists club\n- Students twice won prizes at the regional olympiad",
+   "s": 19.5,
+   "tokens": 122
+  },
+  {
+   "part": "Education",
+   "text": "Zhytomyr State University | biology\nPrometheus data analysis course | 2021",
+   "s": 11.8,
+   "tokens": 22
+  },
+  {
+   "part": "Skills",
+   "text": "- Biology teacher\n- Data analysis course\n- Lab assistant\n- Agronomist-analyst\n- Python programming\n- Excel data entry\n- Field data collection\n- Fertilizer cost reduction\n- English language proficiency\n- Polish language proficiency\n- Fishing hobby\n- Photography hobby",
+   "s": 13.6,
+   "tokens": 60
+  },
+  {
+   "part": "Languages",
+   "text": "- Ukrainian native — Native\n- English B1 — Intermediate\n- a little Polish — Elementary",
+   "s": 9.3,
+   "tokens": 20
+  }
+ ],
+ "md": "Oksana Lytvynenko Zhytomyr · 067 314 25 80 oksana.lytvynenko@ukr.net\nGraduated from Zhytomyr State University, biology. Later a data analysis course on Prometheus in 2021\n\n## Profile\nOksana Lytvynenko is a biology graduate with experience as a teacher, lab assistant, and agronomist-analyst who specializes in data analysis using Python and Excel within the agricultural sector. She seeks a data analyst position that leverages her background in ecology, field data collection, and cost optimization to drive efficiency in farming operations.\n\n## Work experience\n### Agro company \"Polissia-Agro\" | 2022 – Present\n- Collect field data\n- Make reports in LibreOffice Calc and Python\n- Cut fertilizer costs by 12%\n\n### Regional laboratory centre | 2020 – 2022\n- Did water analyses\n- Kept logs in Excel\n\n### Lyceum No. 25 | 2012 – 2020\n- Worked as a biology teacher\n- Led a young ecologists club\n- Students twice won prizes at the regional olympiad\n\n## Education\nZhytomyr State University | biology\nPrometheus data analysis course | 2021\n\n## Skills\n- Biology teacher\n- Data analysis course\n- Lab assistant\n- Agronomist-analyst\n- Python programming\n- Excel data entry\n- Field data collection\n- Fertilizer cost reduction\n- English language proficiency\n- Polish language proficiency\n- Fishing hobby\n- Photography hobby\n\n## Languages\n- Ukrainian native — Native\n- English B1 — Intermediate\n- a little Polish — Elementary\n"
+}

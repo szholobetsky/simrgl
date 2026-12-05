@@ -1,0 +1,14 @@
+{
+ "model": "gemma3:1b",
+ "lang": "en",
+ "variant": "W",
+ "calls": [
+  {
+   "part": "whole",
+   "text": "# Oksana Lytvynenko\n\nZhytomyr · 067 314 25 80 · oksana.lytvynenko@ukr.net\n\n## Profile\n\nExperienced agronomist-analyst with a strong background in biology and data analysis. Possessing a proven track record of data collection, report generation, and cost reduction through the implementation of Python and LibreOffice Calc. Seeking a challenging data analyst role within the agricultural sector.\n\n## Work experience\n\n### Agronomist-Analyst\n“Polissia-Agro” | Zhytomyr · 2022 – Present\n- Collected field data and generated reports in LibreOffice Calc and Python.\n- Reduced fertilizer costs by 12% through data-driven analysis and optimization.\n- Managed a young ecologists club, resulting in two regional olympiad awards.\n### Biology Teacher\nLyceum No. 25 | Zhytomyr · 2012 – 2020\n- Led a young ecologists club, fostering scientific curiosity and practical experience.\n- Conducted biology lessons and supervised student projects.\n- Delivered twice-winning regional olympiad presentations.\n\n## Education\n\n### Zhytomyr State University\nBiology | 2012 – 2020\n– Data Analysis Course on Prometheus\n\n## Skills\n\n- LibreOffice Calc\n- Python\n- Data Analysis\n- Report Generation\n- Field Data Collection\n- Ecology\n- Data Management\n- Leadership\n- Communication\n\n## Languages\n\n- Ukrainian – Native\n- English – B1\n- Polish – Limited\n",
+   "s": 24.4,
+   "tokens": 340
+  }
+ ],
+ "md": "# Oksana Lytvynenko\n\nZhytomyr · 067 314 25 80 · oksana.lytvynenko@ukr.net\n\n## Profile\n\nExperienced agronomist-analyst with a strong background in biology and data analysis. Possessing a proven track record of data collection, report generation, and cost reduction through the implementation of Python and LibreOffice Calc. Seeking a challenging data analyst role within the agricultural sector.\n\n## Work experience\n\n### Agronomist-Analyst\n“Polissia-Agro” | Zhytomyr · 2022 – Present\n- Collected field data and generated reports in LibreOffice Calc and Python.\n- Reduced fertilizer costs by 12% through data-driven analysis and optimization.\n- Managed a young ecologists club, resulting in two regional olympiad awards.\n### Biology Teacher\nLyceum No. 25 | Zhytomyr · 2012 – 2020\n- Led a young ecologists club, fostering scientific curiosity and practical experience.\n- Conducted biology lessons and supervised student projects.\n- Delivered twice-winning regional olympiad presentations.\n\n## Education\n\n### Zhytomyr State University\nBiology | 2012 – 2020\n– Data Analysis Course on Prometheus\n\n## Skills\n\n- LibreOffice Calc\n- Python\n- Data Analysis\n- Report Generation\n- Field Data Collection\n- Ecology\n- Data Management\n- Leadership\n- Communication\n\n## Languages\n\n- Ukrainian – Native\n- English – B1\n- Polish – Limited\n"
+}

@@ -1,0 +1,14 @@
+{
+ "model": "qwen3:1.7b",
+ "lang": "en",
+ "variant": "W",
+ "calls": [
+  {
+   "part": "whole",
+   "text": "# Oksana Lytvynenko  \nZhytomyr · 067 314 25 80 · oksana.lytvynenko@ukr.net\n\n## Profile  \nGraduated from Zhytomyr State University with a degree in biology. Has experience in education and data analysis. Fluent in Ukrainian and English, with a basic level of Polish.\n\n## Work experience  \n### Biology Teacher, Lyceum No. 25 | 2012 – 2020  \n- Taught biology to students aged 13–18  \n- Led a young ecologists club  \n- Students won prizes at the regional olympiad twice  \n\n### Lab Assistant, Regional Laboratory Centre | 2020 – 2022  \n- Performed water analyses  \n- Maintained logs in Excel  \n- Supported data collection and reporting  \n\n### Agronomist-Analyst, Agro Company \"Polissia-Agro\" | 2022 – present  \n- Collected field data  \n- Prepared reports in LibreOffice Calc  \n- Performed basic data analysis in Python  \n- Reduced fertilizer costs by 12%  \n\n## Skills  \n- Excel  \n- Python  \n- LibreOffice Calc  \n- Data analysis  \n- Report writing  \n- Basic Polish  \n\n## Languages  \n- Ukrainian (native)  \n- English (B1)  \n- Polish (a little)",
+   "s": 26.8,
+   "tokens": 294
+  }
+ ],
+ "md": "# Oksana Lytvynenko  \nZhytomyr · 067 314 25 80 · oksana.lytvynenko@ukr.net\n\n## Profile  \nGraduated from Zhytomyr State University with a degree in biology. Has experience in education and data analysis. Fluent in Ukrainian and English, with a basic level of Polish.\n\n## Work experience  \n### Biology Teacher, Lyceum No. 25 | 2012 – 2020  \n- Taught biology to students aged 13–18  \n- Led a young ecologists club  \n- Students won prizes at the regional olympiad twice  \n\n### Lab Assistant, Regional Laboratory Centre | 2020 – 2022  \n- Performed water analyses  \n- Maintained logs in Excel  \n- Supported data collection and reporting  \n\n### Agronomist-Analyst, Agro Company \"Polissia-Agro\" | 2022 – present  \n- Collected field data  \n- Prepared reports in LibreOffice Calc  \n- Performed basic data analysis in Python  \n- Reduced fertilizer costs by 12%  \n\n## Skills  \n- Excel  \n- Python  \n- LibreOffice Calc  \n- Data analysis  \n- Report writing  \n- Basic Polish  \n\n## Languages  \n- Ukrainian (native)  \n- English (B1)  \n- Polish (a little)"
+}
