@@ -29,9 +29,13 @@ HERE = Path(__file__).resolve().parent
 NEXTVER = HERE / "nextVer.py"
 DEFAULT_PREFIX = r"C:\Projects"
 
+# in the order of their dependencies: a tool goes up to PyPI after the tools
+# it requires (simargl needs mokosh and magura, vyrii and alkonost need khors,
+# panteon needs all of them)
 PROJECTS = [
-    "1bcoder", "simargl", "svitovyd", "gamayun", "mokosh", "magura", "boyan",
-    "vyrii", "khors", "alkonost", "radogast", "yasna", "syryn", "panteon",
+    "mokosh", "svitovyd", "gamayun", "boyan", "magura", "simargl",
+    "yasna", "radogast", "1bcoder", "khors", "alkonost", "vyrii", "syryn",
+    "panteon",
 ]
 
 _VERSION_RE = re.compile(r'^version\s*=\s*"([^"]+)"', re.MULTILINE)
@@ -182,7 +186,49 @@ class CICDApp(tk.Tk):
         xscroll.pack(side="bottom", fill="x")
         self.output.pack(side="left", fill="both", expand=True)
 
+        self._clipboard_keys()
         self.refresh_cards()
+
+    # ---- буфер обміну ----
+    # Tk ties Ctrl+V to the letter v: with the Ukrainian layout the key gives
+    # Cyrillic_em and nothing is pasted. Read the physical key instead (Windows
+    # keycodes = the Latin letters' codes), and add a right-click menu.
+    _KEYS = {86: "<<Paste>>", 67: "<<Copy>>", 88: "<<Cut>>"}
+
+    def _clipboard_keys(self):
+        for cls in ("TEntry", "Entry", "Text"):
+            self.bind_class(cls, "<Control-KeyPress>", self._on_ctrl_key, add="+")
+            self.bind_class(cls, "<Button-3>", self._context_menu, add="+")
+
+    def _on_ctrl_key(self, event):
+        if event.keysym.lower() in ("v", "c", "x", "a"):
+            return None  # the Latin layout: Tk's own bindings do it
+        if event.keycode in self._KEYS:
+            event.widget.event_generate(self._KEYS[event.keycode])
+            return "break"
+        if event.keycode == 65:  # A
+            self._select_all_text(event.widget)
+            return "break"
+        return None
+
+    @staticmethod
+    def _select_all_text(widget):
+        if isinstance(widget, tk.Text):
+            widget.tag_add("sel", "1.0", "end-1c")
+        else:
+            widget.select_range(0, "end")
+            widget.icursor("end")
+
+    def _context_menu(self, event):
+        w = event.widget
+        w.focus_set()
+        menu = tk.Menu(self, tearoff=0)
+        menu.add_command(label="Cut", command=lambda: w.event_generate("<<Cut>>"))
+        menu.add_command(label="Copy", command=lambda: w.event_generate("<<Copy>>"))
+        menu.add_command(label="Paste", command=lambda: w.event_generate("<<Paste>>"))
+        menu.add_separator()
+        menu.add_command(label="Select all", command=lambda: self._select_all_text(w))
+        menu.tk_popup(event.x_root, event.y_root)
 
     # ---- події ----
     def _on_wheel(self, event):
