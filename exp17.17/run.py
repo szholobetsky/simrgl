@@ -1,154 +1,179 @@
-"""exp17.17 — no agent: the search done by a script, a small model only reads and explains.
+"""exp17.17 — exp17.16 on a second project: SonarQube. Does boyan's vote / 20 (D-masks + rare RM3 words, what
+magura asks for since 2026-12-06) beat its 10 D-masks words in magura's search there too?
 
-The author's idea (2026-11-05): the 1-2B models cannot drive a search (exp17.13, exp17.16), so let a script do
-it — boyan's words into magura with the task, magura's top 5 read (/smartread, no model), then ONE question
-to the model: in which file is the logic this task is about, and how does it work?
+The stand is exp20's SonarQube cut (C:\\Projects\\Data\\exp20\\sonar: the repository at the cut `98894e1b6e6f`,
+past.db, the svitovyd map, boyan's index built 2026-11-28 — tasks.db, D-masks model); the 200 test tasks with the
+latest first commit and their gold (exp20 `sonar/gold.json`: every file the task changed). Built here, on the
+past only: simargl's index of past tasks (granite-embedding:30m) and gamayun's ontology. Three kinds of query
+(exp20 `sonar/queries2.jsonl`, `subst_ministral3b.jsonl`):
+  O         title + description as the developers wrote them (800 characters)
+  G_qwen36  the same retold by qwen3.6:35b-a3b in general words, without the product's terms
+  S_syn     the project's terms of O replaced by a synonym (ministral-3:3b, put in mechanically)
+Variants (magura's fused top 10, simargl + gamayun + svitovyd, boyan's names' files as the fifth list):
+  A     plain magura, no boyan
+  M10   boyan's 10 D-masks words in the query
+  V20   boyan's vote, 20 words (search(words_mode="vote", top_words=20) — the product)
 
-A 1bcoder script per run (`chat.py --scriptapply`, this session's 1bcoder):
-  fixed   /run magura triangulate "<task>" --top-n 5 (boyan's D-masks words go in by magura itself) ->
-          /smartread $ 400 -- <task> -> the question
-  walk    /flow boyan <task> (the same model picks boyan's words) -> /run magura triangulate
-          "<task> {{boyan_words}}" (the words the walk chose + the first words of the files it reached) ->
-          /smartread -> the question
-Models: lfm2.5:8b, lfm3:1.7b, gemma3:1b (the GPU host, `-16k` copies), qwen3:1.7b and LiquidAI lfm2.5-1.2b
-(this machine; not on the GPU host). VibeThinker is on neither. The 6 tasks of exp17.16, on its worktree.
-Measured: gold in magura's top 5 (what the model could see), the file the answer names first (gold?), any
-gold named; the explanation by hand (README). Seconds.
-
-Run:  python run.py --model gemma3:1b-16k --gpu [fixed walk] [--tasks ...]
+Run:  python run.py      (resumable: tasks.jsonl)
 """
 from __future__ import annotations
 
 import json
 import os
-import re
 import subprocess
 import sys
 import time
+from collections import defaultdict
+from math import comb
 
-sys.stdout.reconfigure(encoding="utf-8")
 HERE = os.path.dirname(os.path.abspath(__file__))
-TMP = os.environ.get("TEMP", "/tmp")
-WS = os.path.join(TMP, "exp17_16", "sqlfluff")              # exp17.16's worktree with the past's indexes
-CHAT = r"C:\Projects\1bcoder\chat.py"
-FLOW = r"C:\Projects\1bcoder\_bcoder_data\flows\boyan.py"
-E165 = os.path.join(HERE, "..", "exp16.5", "tasks_paraphrased.jsonl")
-TASKS = ["8659", "8513", "8658", "8647", "8617", "8674"]
-ARMS = ["fixed", "walk"]
-GPU, LOCAL = "http://192.168.0.229:11434", "http://localhost:11434"
-THINK = []                                                   # ["/param think false"] for a model that can think
-READ = 400                                                   # tokens per file for /smartread
-QUESTION = ("Task: {task}\n\nThe files above were found for this task. In which file is the logic this task is "
-            "about? Name that file first (its path as shown), then explain in 3-5 sentences how that logic works "
-            "and what would have to change for the task.")
-PATH_RE = re.compile(r"[\w./\\-]+\.(?:py|sql|yml|yaml|cfg|rs|md|toml|txt|json|ini|rst)\b")
+sys.path[:0] = [r"C:\Projects\boyan", r"C:\Projects\magura"]
+D = r"C:\Projects\Data\exp20\sonar"
+REPO = os.path.join(D, "repo")
+PAST = os.path.join(D, "past.db")
+E20 = os.path.join(HERE, "..", "exp20", "sonar")
+FAKE_HOME = os.path.join(D, "home17")
+GHOME = os.path.join(D, "gamayun_home")
+STORE = os.path.join(D, "simargl")
+MAP = os.path.join(REPO, ".svitovyd", "sonar", "map.txt")
+MODEL = "ollama://granite-embedding:30m"
+OUT = os.path.join(HERE, "tasks.jsonl")
+TOP = 10
+QSETS = [("O", "as written"), ("G_qwen36", "general words (qwen3.6)"), ("S_syn", "terms -> synonyms")]
+VARIANTS = {"M10": ("masks", 10), "V20": ("vote", 20)}
 
 
-def script(task, arm, tid=None):
-    """fixed: the context (magura's top 5 read) is the same for every model — built once per task by
-    `--prepare` (no model call) and loaded here, so every model answers on the very same context."""
-    words = " {{boyan_words}}" if arm == "walk" else ""
-    lines = ["/ctx 16384"] + THINK + ["/param run_timeout 300", "/param timeout 900", "/var set boyan_words="]
-    nl = chr(10)
-    if arm == "fixed" and tid:
-        return nl.join(lines + [f"/ctx load .1bcoder/ctx/exp17_17_{tid}.txt", "<<<",
-                                QUESTION.format(task=task), ">>>", "/save .1bcoder/exp17_17-answer.md"]) + nl
-    if arm == "prepare":
-        return nl.join(lines + [f'/run magura triangulate "{task}" --format paths --top-n 5 --singles 0',
-                                f"/smartread $ {READ} -- {task}", f"/ctx save exp17_17_{tid}"]) + nl
-    if arm == "walk":
-        lines.append(f"/flow boyan {task}")
-    lines += [f'/run magura triangulate "{task}{words}" --format paths --top-n 5 --singles 0',
-              f"/smartread $ {READ} -- {task}",
-              "<<<", QUESTION.format(task=task), ">>>",
-              "/save .1bcoder/exp17_17-answer.md"]
-    return "\n".join(lines) + "\n"
+def log(*a):
+    print(time.strftime("%H:%M:%S"), *a, flush=True)
 
 
-def prep(task, tid, host, model):
-    """The shared context of the fixed arm: magura's top 5 for the task, read by /smartread; no model call."""
-    d = os.path.join(HERE, "runs", "_contexts", tid)
-    os.makedirs(d, exist_ok=True)
-    sp = os.path.join(d, "prepare.txt")
-    open(sp, "w", encoding="utf-8").write(script(task, "prepare", tid))
-    env = dict(os.environ, PYTHONIOENCODING="utf-8", NO_COLOR="1", PYTHONWARNINGS="ignore")
-    with open(os.path.join(d, "log.txt"), "w", encoding="utf-8") as log:
-        subprocess.run([sys.executable, CHAT, "--scriptapply", sp.replace("\\", "/"), "--host", host, "--model", model],
-                       cwd=WS, stdout=log, stderr=subprocess.STDOUT, env=env, timeout=900)
+def sign_p(b, w):
+    n, k = b + w, min(b, w)
+    return min(1.0, 2 * sum(comb(n, i) for i in range(k + 1)) / 2 ** n) if n else 1.0
 
 
-def status():
-    return set(subprocess.run(["git", "-C", WS, "status", "--porcelain", "--untracked-files=all"], capture_output=True,
-                              text=True, encoding="utf-8", errors="replace").stdout.splitlines())
+def env(**extra):
+    return dict(os.environ, USERPROFILE=FAKE_HOME, HOME=FAKE_HOME, PYTHONUTF8="1", **extra)
+
+
+def build():
+    os.makedirs(FAKE_HOME, exist_ok=True)
+    assert os.path.isfile(MAP), MAP
+    gdir = os.path.join(GHOME, "sonar_past")
+    if not os.path.isfile(os.path.join(gdir, "triples.txt")):
+        t = time.time()
+        r = subprocess.run(["gamayun", "index", "--db", PAST, "--repo", REPO, "--project", "sonar_past"],
+                           env=env(GAMAYUN_HOME=GHOME), capture_output=True, text=True, encoding="utf-8")
+        if r.returncode or not os.path.isfile(os.path.join(gdir, "triples.txt")):
+            sys.exit("gamayun failed:\n" + r.stdout[-2000:] + r.stderr[-2000:])
+        log(f"gamayun {time.time() - t:.0f} s")
+    if not os.path.isfile(os.path.join(STORE, "default", "meta.json")):
+        t = time.time()
+        r = subprocess.run(["simargl", "index", "units", PAST, "--project", "default", "--store-dir", STORE,
+                            "--model", MODEL], env=env(), cwd=REPO, capture_output=True, text=True, encoding="utf-8")
+        if r.returncode:
+            sys.exit("simargl index failed:\n" + r.stdout[-2000:] + r.stderr[-2000:])
+        log(f"simargl units {time.time() - t:.0f} s")
+    return {"store": STORE, "project": "default", "gamayun": gdir, "map": MAP, "glossary": None, "notes": []}
+
+
+def queries():
+    q2 = [json.loads(l) for l in open(os.path.join(E20, "queries2.jsonl"), encoding="utf-8")]
+    out = {b: {r["task"]: r["text"] for r in q2 if r["base"] == b} for b in ("O", "G_qwen36")}
+    sub = [json.loads(l) for l in open(os.path.join(E20, "subst_ministral3b.jsonl"), encoding="utf-8")]
+    out["S_syn"] = {r["task"]: r["texts"]["S_syn"] for r in sub if r["texts"].get("S_syn")}
+    return out
 
 
 def main():
-    args = sys.argv[1:]
-    model, host, tasks, wall = None, LOCAL, TASKS, 900
-    if "--model" in args:
-        i = args.index("--model"); model = args[i + 1]; del args[i:i + 2]
-    if "--gpu" in args:
-        args.remove("--gpu"); host = GPU
-    if "--tasks" in args:
-        i = args.index("--tasks"); tasks = args[i + 1].split(","); del args[i:i + 2]
-    arms = args or ARMS
-    global THINK
-    import urllib.request
-    try:                                                     # think off, only where the model has it (a gemma would refuse)
-        caps = json.load(urllib.request.urlopen(urllib.request.Request(f"{host}/api/show", json.dumps(
-            {"model": model}).encode(), {"Content-Type": "application/json"}), timeout=30)).get("capabilities") or []
-    except Exception:
-        caps = []
-    THINK = ["/param think false"] if "thinking" in caps else []
-    print(f"{model}: capabilities {caps} -> {THINK or 'no think param'}", flush=True)
-    os.makedirs(os.path.join(WS, ".1bcoder", "flows"), exist_ok=True)
-    with open(FLOW, encoding="utf-8") as f, open(os.path.join(WS, ".1bcoder", "flows", "boyan.py"), "w", encoding="utf-8") as g:
-        g.write(f.read())
-    prior = {r["task"]: r for r in map(json.loads, open(E165, encoding="utf-8"))}
-    tag = model.replace(":", "-").replace("/", "-")
-    for arm in arms:
-        for t in tasks:
-            r, gold = prior[t], prior[t]["gold"]
-            d = os.path.join(HERE, "runs", tag, f"{arm}__{t}")
-            os.makedirs(d, exist_ok=True)
-            sp = os.path.join(d, "script.txt")
-            if arm == "fixed" and not os.path.isfile(os.path.join(WS, ".1bcoder", "ctx", f"exp17_17_{t}.txt")):
-                prep(r["query"], t, host, model)
-            open(sp, "w", encoding="utf-8").write(script(r["query"], arm, t))
-            ans = os.path.join(WS, ".1bcoder", "exp17_17-answer.md")
-            if os.path.exists(ans):
-                os.remove(ans)
-            before = status()
-            env = dict(os.environ, PYTHONIOENCODING="utf-8", NO_COLOR="1", PYTHONUNBUFFERED="1", PYTHONWARNINGS="ignore")
-            t0, st = time.time(), "done"
-            with open(os.path.join(d, "log.txt"), "w", encoding="utf-8") as log:
-                p = subprocess.Popen([sys.executable, CHAT, "--scriptapply", sp.replace("\\", "/"), "--host", host,
-                                      "--model", model], cwd=WS, stdout=log, stderr=subprocess.STDOUT, env=env)
-                try:
-                    p.wait(timeout=wall)
-                except subprocess.TimeoutExpired:
-                    subprocess.run(["taskkill", "/F", "/T", "/PID", str(p.pid)], capture_output=True)
-                    p.wait()
-                    st = "timeout"
-            secs = int(time.time() - t0)
-            log = open(os.path.join(d, "log.txt"), encoding="utf-8", errors="replace").read()
-            plain = re.sub(r"\x1b\[[0-9;]*m", "", log)
-            if arm == "fixed":                                # the shared context's own log holds magura's list
-                plain = re.sub(r"\x1b\[[0-9;]*m", "", open(os.path.join(HERE, "runs", "_contexts", t, "log.txt"),
-                                                          encoding="utf-8", errors="replace").read())
-            top5 = [l.strip() for l in plain.splitlines() if re.fullmatch(r"[\w./-]+\.\w+", l.strip())][:5]
-            answer = open(ans, encoding="utf-8", errors="replace").read() if os.path.exists(ans) else ""
-            named = list(dict.fromkeys(x.replace("\\", "/").strip("./`'\"") for x in PATH_RE.findall(answer)))
-            hit = lambda p: any(g == p or g.endswith("/" + p) or p.endswith("/" + g) for g in gold)
-            row = {"model": model, "host": host, "arm": arm, "task": t, "gold": gold, "status": st, "seconds": secs,
-                   "top5": top5, "gold_in_top5": [f for f in top5 if hit(f)], "first_named": named[0] if named else None,
-                   "first_is_gold": bool(named) and hit(named[0]), "gold_named": [x for x in named if hit(x)],
-                   "changed_by_agent": sorted(status() - before), "answer": answer[-4000:]}
-            open(os.path.join(d, "check.json"), "w", encoding="utf-8").write(json.dumps(row, indent=1, ensure_ascii=False))
-            with open(os.path.join(HERE, f"runs_{tag}.jsonl"), "a", encoding="utf-8") as f:
+    t0 = time.time()
+    src = build()
+    from boyan.search import Index
+    from magura.triangulate import triangulate
+    ix = Index(os.path.join(D, "boyan"))
+    log("boyan:", ix.meta.get("names"), "names, masks", ix.meta.get("masks"), "tasks.db", ix.has_tasks)
+    gold = json.load(open(os.path.join(E20, "gold.json"), encoding="utf-8"))
+    Q = queries()
+    done = {}
+    if os.path.isfile(OUT):
+        for r in map(json.loads, open(OUT, encoding="utf-8")):
+            done[(r["set"], r["task"])] = r
+
+    def tri(q, files):
+        sources = dict(src)
+        tools = ["simargl", "gamayun", "svitovyd"]
+        if files is not None:
+            sources["remote"] = {"boyan": lambda *a, _l=files: [{"file": f, "score": 1.0, "why": "boyan"} for f in _l]}
+            tools.append("boyan")
+        try:
+            r = triangulate(q, REPO, tools=tools, sources=sources, top=TOP, singles=0, words=False)
+            if r.get("errors"):
+                log("source errors:", r["errors"])
+            return [x["file"] for x in r["fused"] if not x.get("gone")][:TOP]
+        except Exception as e:
+            log("triangulate failed:", e)
+            return []
+
+    with open(OUT, "a", encoding="utf-8") as f:
+        for b, _ in QSETS:
+            tasks = [t for t in gold if t in Q[b] and gold[t]["gold"]]
+            for k, t in enumerate(tasks, 1):
+                if (b, t) in done:
+                    continue
+                q = Q[b][t]
+                s = ix.search(q, k=50, with_words=False)
+                files = [x["file"] for x in s["files"]]
+                row = {"set": b, "task": t, "gold": gold[t]["gold"], "exists": gold[t]["exists"],
+                       "names": [x["name"] for x in s["names"]], "A": tri(q, None)}
+                for v, (mode, n) in VARIANTS.items():
+                    w = ix.expand(q, n, mode)
+                    row[v + "_words"] = w
+                    row[v] = tri(q + "\n" + " ".join(w), files)
                 f.write(json.dumps(row, ensure_ascii=False) + "\n")
-            print(f"{model:28s} {arm:6s} {t} {st:7s} {secs:4d}s  gold in top5 {len(row['gold_in_top5'])}/{len(gold)}  "
-                  f"first named {'GOLD' if row['first_is_gold'] else '-   '} {row['first_named']}", flush=True)
+                f.flush()
+                done[(b, t)] = row
+                if k % 20 == 0:
+                    log(f"{b}: {k}/{len(tasks)}")
+    report(list(done.values()), time.time() - t0)
+
+
+def report(rows, secs):
+    hits = lambda r, v: len(set(r["gold"]) & set(r[v]))
+    vs = ["A"] + list(VARIANTS)
+    by = defaultdict(list)
+    for r in rows:
+        by[r["set"]].append(r)
+    out = ["# exp17.17 — boyan's words on SonarQube: 10 D-masks words vs the vote, 20 words", "",
+           "A plain magura · M10 boyan's 10 D-masks words · V20 boyan's vote (D-masks + rare RM3), 20 words;",
+           "boyan's names' files the fifth list in M10 and V20. Gold = every file the task changed.", "",
+           "## Gold files in the fused top 10 (sum) · tasks with ≥ 1 · mean recall@10", "",
+           "| queries | " + " | ".join(vs) + " |", "|---|" + "---|" * len(vs)]
+    for b, label in QSETS:
+        rs = by[b]
+        cells = []
+        for v in vs:
+            h = [hits(r, v) for r in rs]
+            cells.append(f"{sum(h)} · {sum(1 for x in h if x)} · {sum(x / len(r['gold']) for x, r in zip(h, rs)) / max(len(rs), 1):.3f}")
+        out.append(f"| {label} ({len(rs)}) | " + " | ".join(cells) + " |")
+    pairs = [("M10", "A"), ("V20", "A"), ("V20", "M10")]
+    out += ["", "## Per task: better / worse (sign test p)", "",
+            "| queries | " + " | ".join(f"{x} vs {y}" for x, y in pairs) + " |", "|---|" + "---|" * len(pairs)]
+    allp = defaultdict(lambda: [0, 0])
+    for b, label in QSETS:
+        rs = by[b]
+        cells = []
+        for x, y in pairs:
+            bt = sum(1 for r in rs if hits(r, x) > hits(r, y))
+            w = sum(1 for r in rs if hits(r, x) < hits(r, y))
+            allp[(x, y)][0] += bt
+            allp[(x, y)][1] += w
+            cells.append(f"{bt} / {w} (p = {sign_p(bt, w):.3f})")
+        out.append(f"| {label} | " + " | ".join(cells) + " |")
+    out.append("| all | " + " | ".join(f"{bt} / {w} (p = {sign_p(bt, w):.3f})" for bt, w in (allp[p] for p in pairs)) + " |")
+    out += ["", f"total {secs:.0f} s"]
+    text = "\n".join(out)
+    open(os.path.join(HERE, "results.md"), "w", encoding="utf-8").write(text + "\n")
+    print(text)
 
 
 if __name__ == "__main__":

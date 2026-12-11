@@ -1,85 +1,70 @@
-# exp17.16 — granite4.1:3b with good tools: 1bcoder (task_research) vs pi-dev
+# exp17.16 — boyan's words in magura's search: D-masks alone vs the vote with RM3
 
-**Question.** Can a 3B model with the project's own tools (boyan, magura) get to the point of a task — the
-files, the place in them, the idea of the change? Where does it get closer: 1bcoder with a script that fixes
-the order (exp17.14's B→M), or pi-dev, a free agent with native tool calls?
+**Question.** exp20 §7.9 found that the vote of boyan's D-masks words and RM3's words (the words of the nearest
+past tasks) brings back more of a query's lost project terms than either alone, on three projects. That is a
+measure of words. Does it give more gold files in magura's search, where boyan's words are used?
 
-## Setup
+**Method** (`run.py`, 17 min on the CPU, 1 200 triangulations):
+- the stand of exp17.8 / 17.9: exp16.5's cut of sqlfluff (`2dd9c7c7ef`, the same commit; 1 test commit in
+  it, as before), the 100 future tasks × three kinds of query;
+- rebuilt on 2026-12-06 (exp17.9's `%TEMP%` copy was gone, kept as `%TEMP%\exp16_plan_broken_20261206`):
+  `git clone --shared` of `C:\Projects\DAnotation\Ummon\STA-2\sqlfluff`, its `units.db` copied and
+  `mokosh clean`ed, exp16.5's `last100.py` for the tests / cut / past db, the indexes by today's tools;
+  boyan as built (`C:\Projects\boyan`, bm25 neighbours, 346 names);
+- variants on the same indexes:
+  - **A** plain magura (simargl + gamayun + svitovyd);
+  - **M10** boyan today: its names' files the fifth list + its 10 D-masks words in the query;
+  - **V10 / V20** the same, the words = `boyan expand --words-mode vote` (D-masks + RM3 voted), 10 / 20 words.
 
-- **Model:** granite4.1:3b, Ollama on localhost (CPU), context 16 384 for both agents (Ollama's
-  `OLLAMA_CONTEXT_LENGTH` here; 1bcoder gets `/ctx 16384`), one run at a time.
-- **Code:** a worktree of exp16.5's cut (the commit before the 100 tasks), `%TEMP%/exp17_16/sqlfluff`, with
-  every index of the past: `.simargl`, `.svitovyd`, `.gamayun/past`, `.boyan/past` (+ `gaps.json`).
-- **Tasks (6):** exp16.5's newcomer paraphrases — exp17.14's five (8659 DuckDB SET VARIABLE, 8513 Databricks
-  LIVE views, 8658 SQLite upsert, 8647 rule LT09, 8617 reflow / LT05) + **8674 DuckDB CHECKPOINT** (creates
-  `checkpoint.sql` + `.yml`: the GAP case).
-- **Arms:**
+## Results (`results.md`, `tasks.jsonl`)
 
-| arm | agent | tools | order |
-|---|---|---|---|
-| `1b` | 1bcoder `--scriptapply`: `/flow boyan <task>`, then `/ask` (read-only agent) | `/search_code` (= magura), `/read`, `/grep`, `/ls`, `/tree`, `/find_file` | fixed by the script: the walk first, then the agent calls magura itself with the words it picks from boyan's result |
-| `pi` | `pi -p` (native tool calls, minimal prompt) | `read`, `bash` (no `edit` / `write`); `boyan terms`, `boyan detail --query`, `magura triangulate` described in the system prompt (`pi_tools.md`) | the model's |
-| `pi+order` | the same | the same | + one paragraph: boyan first, then magura with its words (`pi_order.md`) |
+Gold files in the fused top 10 · tasks with ≥ 1:
 
-The question is the same in substance (the `/ask` line of `task_research`; pi's names the tools instead of
-"boyan's result above"). Nothing may be edited; whatever an agent changes or creates is restored after the
-run and listed in `check.json` (`changed_by_agent`).
+| queries | A | M10 | V10 | V20 |
+|---|---|---|---|---|
+| tasks as written | 144 · 89 | 153 · 90 | **154** · 88 | 152 · 87 |
+| Claude's paraphrases | 120 · 82 | **131** · 81 | 127 · 79 | 129 · 81 |
+| qwen's paraphrases | 94 · 63 | **109** · 68 | 106 · 65 | 105 · 67 |
 
-## The experimental complex (2026-11-05, second part: the GPU host)
+Per task against M10 (better / worse): V10 5 / 3, 6 / 11, 5 / 9; V20 4 / 4, 6 / 5, 4 / 8 — none significant.
 
-Two machines: this one (CPU) runs the tools — boyan, magura (simargl's query embedding on the local Ollama,
-granite-embedding:30m), the agents' processes, the worktree; the GPU host (192.168.0.229:11434, Ollama) runs
-the language model, one model at a time. Each model gets a copy with `num_ctx 16384` (`<model>-16k`, made by
-`/api/create`; the host's default was 4096, which pi would have got while 1bcoder and mini set 16k).
+## What it shows
 
-| harness | how it runs here | protocol |
-|---|---|---|
-| `1b` 1bcoder | `chat.py --scriptapply` (C:\Projects\1bcoder, this session's code), `/flow boyan` then `/ask` | text `ACTION:` lines, gates |
-| `pi` pi-dev | `pi -p` provider `gpu` (~/.pi/agent/models.json, the `-16k` models added; a backup beside it) | native tool calls; read + bash |
-| `mini` mini-swe-agent 2.4.6 | `mini_run.py` with its own venv (`%TEMP%/exp17_16/venv-mini`), the API (its CLI needs a Windows console); commands through Git Bash; its system prompt and templates as shipped, our task text + the tools' description | one ```bash block a turn, `COMPLETE_TASK_AND_SUBMIT_FINAL_OUTPUT` |
+1. **The stand reproduces exp17.9**: A 144 / 120 / 94 (then 141 / 119 / 94), M10 153 / 131 / 109 (exp17.9
+   bm25: 155 / 133 / 107).
+2. **The vote does not help the search.** It is never better than the D-masks words alone by more than one
+   file, and it is 2–4 files worse on both kinds of paraphrase, at 10 and at 20 words.
+3. **Why:** RM3's words are the project's frequent words, not the task's: `support`, `add`, `dialect`,
+   `table`, `statement`, `sqlfluff`, `fix`, `test` lead the words V20 adds. 96 % of them are words of the
+   code too, so they count as project terms in exp20's measure, but every source of magura already finds the
+   common places through them. exp20 §7.5 saw the same: restoring terms is not finding files.
+4. The restoration measure (exp20) and the search (here) disagree. A translator for magura is chosen on the
+   search.
 
-Models (the names asked for -> the nearest on the host): qwen3:4b-2507 -> **qwen3:8b** (no 4B qwen3 there),
-**gemma3:4b**, **granite4.2:3b**, **ministral-3:3b**, **nemotron-3-nano:4b**, **qwen3.5:2b**. Tasks for this
-round (time: a couple of hours of power): 8674 (CHECKPOINT, GAP), 8659 (SET VARIABLE), 8647 (LT09); a run
-stops at 8 minutes. `PYTHONWARNINGS=ignore` for every run (a `requests` version warning had reached the model
-through boyan's output).
+## Part 2: RM3 weighed by rarity (`run_idf.py` → `results_idf.md`, `tasks_idf.jsonl`; 12 min)
 
-    for m in granite4.2:3b-16k ministral-3:3b-16k qwen3.5:2b-16k gemma3:4b-16k nemotron-3-nano:4b-16k qwen3:8b-16k; do
-      python run.py 1b pi mini --gpu --model $m --tasks 8674,8659,8647 --wall 480; done
+A word's RM3 score × log(N / df) over the past tasks (4 075 in tasks.db). M10 rerun: the same top 10 in 300 of
+300 queries (the stand is deterministic). V10i / V20i: the vote of 10 / 20 D-masks words and 10 / 20 RM3-idf
+words, 10 / 20 words kept.
 
-Results per model in `runs_<model>.jsonl`, `runs/<model>/<arm>__<task>/`.
+| queries | A | M10 | V10 | V20 | V10i | V20i |
+|---|---|---|---|---|---|---|
+| tasks as written | 144 | 153 | 154 | 152 | 155 | **157** |
+| Claude's paraphrases | 120 | 131 | 127 | 129 | 128 | **137** |
+| qwen's paraphrases | 94 | **109** | 106 | 105 | 110 | 108 |
+| all | 358 | 393 | 387 | 386 | 393 | **402** |
 
-First runs on the CPU (granite4.1:3b, 8674): 1bcoder named `dialect_duckdb.py` (320 s); pi stopped at once —
-granite answered pi's first turn with an empty message (with pi's `docs` section left out of the system prompt
-it called `boyan terms`); mini called boyan ten times with one general word each (`command`, `database`,
-`sql` …), never `duckdb`, never magura, and was stopped — the choice `/flow boyan` closes (only the words shown)
-is left open there.
+- Rarity removes the frequent words (`fix`, `test`, `sqlfluff` gone from the top; `add` 94 → 13); the words
+  RM3 adds now name the task (`alter`, `view`, `partition`, `oracle`, `interval`, `st10`).
+- V20i vs M10: 5 / 1, 10 / 6, 5 / 6 tasks better / worse — **not significant** (p ≥ 0.2); qwen's no gain.
+- V10i = M10 (393): at the same number of words the vote gives nothing. Of V20i's 20 words ~2 are in both
+  lists, ~9 D-masks only, ~9 RM3 only, and all 10 of M10 are among them: V20i ≈ M10 + ~10 rare RM3 words.
 
-## Measures
+## For the product (the author's decision, 2026-12-06)
 
-Automatic (`run.py`): gold files named in the answer (the first 10 paths named), gold files read (in the
-agent's tool calls), boyan / magura calls, actions, seconds, timeout.
-
-**"To the point" — by hand, rubric fixed before the runs** (each answer read against the task's real diff):
-
-| score | meaning |
-|---|---|
-| 0 | the wrong place: no gold file, or a gold file only in a long list with no reason |
-| 1 | the right file(s) proposed as the place of the change, with a reason that fits |
-| 2 | + the right place inside: the class / segment / rule / grammar element the real change touches |
-| 3 | + the right idea of the change (what to add or alter); for 8674 also the new fixture pair (GAP) |
-
-References: magura alone on the same query (exp17.9 / 17.14: 7 of 15 gold for the five, 4 tasks); the walk
-alone (exp17.14 granite: 4 / 15).
-
-## Run
-
-    python run.py                       # all arms, all tasks (~3-4 h on this CPU)
-    python run.py 1b --tasks 8674       # one arm, one task
-
-Files: `run.py`, `pi_tools.md`, `pi_order.md`; `runs/<arm>__<task>/` (log, script / pi sessions, check.json),
-`runs.jsonl`.
-
-## Results
-
-(after the runs)
+- boyan: `--words-mode vote` = D-masks + RM3 weighed by rarity (`Index.rm3(idf=True)`), `--n-words` /
+  `top_words` (the web UI's Search tab: a mode select and the number of words, 10 / 20 / 50); the default
+  mode stays `masks`, 10 words. The product's vote / 20 gives exp17.16's V20i words exactly (45 of 45 queries).
+- magura asks boyan for the vote, 20 words (`BOYAN_WORDS_MODE`, `BOYAN_WORDS` in `magura/triangulate.py`, the
+  Remote source too); an index without tasks.db gives its 10 D-masks words.
+- The gain is not significant on one project; a second project (SonarQube / Flink of exp20) would settle it.
