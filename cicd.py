@@ -30,12 +30,12 @@ NEXTVER = HERE / "nextVer.py"
 DEFAULT_PREFIX = r"C:\Projects"
 
 # in the order of their dependencies: a tool goes up to PyPI after the tools
-# it requires (simargl needs mokosh and magura, vyrii and alkonost need khors,
-# panteon needs all of them)
+# it requires (simargl needs mokosh and magura, vyrii, alkonost and chur need
+# khors, panteon needs all of them)
 PROJECTS = [
     "mokosh", "svitovyd", "gamayun", "boyan", "magura", "simargl",
-    "yasna", "radogast", "1bcoder", "khors", "alkonost", "vyrii", "syryn",
-    "panteon",
+    "yasna", "radogast", "1bcoder", "khors", "chur", "alkonost", "vyrii",
+    "syryn", "panteon",
 ]
 
 _VERSION_RE = re.compile(r'^version\s*=\s*"([^"]+)"', re.MULTILINE)
