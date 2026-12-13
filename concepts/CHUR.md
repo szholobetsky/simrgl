@@ -16,6 +16,9 @@
 > `## PLAN`, `## LOG`; see AGENTS.md's tool table. The rest of this document (index.db, integrations) stays a
 > concept.
 >
+> **Status (2026-12-13, evening): in the pantheon** — built minimal the same day (`C:\Projects\chur`, no
+> database at all, stores by folder), liked in use, added to panteon. The note that follows is the morning's.
+>
 > **Status (2026-12-13, the author): parked — not in the pantheon for now.** The author showed PEA
 > (the OpenOffice Base one) to ~50 developers: finding old tasks fast pleased everyone, motivated
 > no one — a local Jira and each one's own habits were enough. Decided: a project = a folder with
