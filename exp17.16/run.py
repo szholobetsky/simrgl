@@ -85,7 +85,7 @@ def main():
     t0 = time.time()
     src, bdir = build()
     from boyan.search import Index
-    from magura.triangulate import triangulate
+    from magura.consensus import consensus
     import sqlite3
     ix = Index(bdir)
     log("boyan:", ix.meta.get("names"), "names, masks", ix.meta.get("masks"), "neighbours", ix.meta.get("neighbours"))
@@ -102,12 +102,12 @@ def main():
             sources["remote"] = {"boyan": lambda *a, _l=files: [{"file": f, "score": 1.0, "why": "boyan"} for f in _l]}
             tools.append("boyan")
         try:
-            r = triangulate(q, L.WT, tools=tools, sources=sources, top=TOP, singles=0, words=False)
+            r = consensus(q, L.WT, tools=tools, sources=sources, top=TOP, singles=0, words=False)
             if r.get("errors"):
                 log("source errors:", r["errors"])
             return [x["file"] for x in r["fused"] if not x.get("gone")][:TOP]
         except Exception as e:
-            log("triangulate failed:", e)
+            log("consensus failed:", e)
             return []
 
     with open(OUT, "a", encoding="utf-8") as f:

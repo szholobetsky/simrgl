@@ -52,7 +52,7 @@ print(f"{'gold':22} {'bm25':>5} {'magura':>7} {'compass':>8}   task")
 hits = {"bm25": 0, "magura": 0, "compass": 0}
 for q, gold in TASKS:
     b = pos(bm25(q), gold)
-    m = pos([l.strip() for l in run(["magura", "triangulate", q, "--top-n", "10", "--singles", "3",
+    m = pos([l.strip() for l in run(["magura", "consensus", q, "--top-n", "10", "--singles", "3",
                                      "--format", "paths"]).splitlines() if l.strip()], gold)
     c_out = run(["gamayun", "compass", "--project", "sqlfluff", "--repo", ".", "--k", "10", q])
     c = pos(re.findall(r"^\s+\d+\.\s+(\S+)", c_out, re.M), gold)

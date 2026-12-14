@@ -11,7 +11,7 @@ The vocabulary, the translator and the fifth source are exp17.6's (anchors; 30 n
 similarity x Dice; the top-3 names' files ranked by the neighbours' votes). Measured: gold files in the fused
 top 10, tasks with >= 1, mean recall@10; better / worse per task against A, and D against B and C (sign test).
 
-Run:  python combine.py      (~1 h on the CPU: 600 live triangulations)
+Run:  python combine.py      (~1 h on the CPU: 600 live consensus runs)
 """
 from __future__ import annotations
 
@@ -55,7 +55,7 @@ def main():
     sys.path.insert(0, r"C:\Projects\magura")
     sys.path.insert(0, r"C:\Projects\simargl")
     from simargl.searcher import search
-    from magura.triangulate import triangulate
+    from magura.consensus import consensus
 
     vfiles = {v["name"]: set(v["files"]) for v in json.load(open(VOCAB, encoding="utf-8"))["names"]}
     pdb = sqlite3.connect(PAST_DB)
@@ -90,7 +90,7 @@ def main():
     def fused(q, vfiles_ranked):
         runner = lambda *a, _l=vfiles_ranked: [{"file": f, "score": 1.0, "why": "vocab"} for f in _l]
         src = dict(src_base, remote={"vocab": runner})
-        tri = triangulate(q, WT, sources=src, tools=["simargl", "gamayun", "svitovyd", "vocab"], top=TOP, singles=0)
+        tri = consensus(q, WT, sources=src, tools=["simargl", "gamayun", "svitovyd", "vocab"], top=TOP, singles=0)
         return [x["file"] for x in tri["fused"] if not x.get("gone")][:TOP]
 
     c17 = {(r["set"], r["task"]): r for r in map(json.loads, open(E176, encoding="utf-8"))}
@@ -108,7 +108,7 @@ def main():
             try:
                 d1, d2 = fused(qt, v_raw), fused(qt, v_tr)
             except Exception as e:
-                log("triangulate failed:", e)
+                log("consensus failed:", e)
                 d1 = d2 = []
             rows.append({"set": label, "task": r["task"], "gold": r["gold"], "A": r["raw"]["fused"],
                          "B": r["translated"]["fused"], "C": c17[(label, r["task"])]["magura5"], "D1": d1, "D2": d2})

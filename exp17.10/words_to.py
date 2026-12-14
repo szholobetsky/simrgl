@@ -10,7 +10,7 @@ its files as the fifth source).
   W  words to every source (exp17.9 bm25, read from its tasks.jsonl)
   A  plain magura (exp16.5)
 
-100 live triangulations: the first 50 of the 100 future tasks x two kinds of query — the developers'
+100 live consensus runs: the first 50 of the 100 future tasks x two kinds of query — the developers'
 text (where simargl lost) and Claude's newcomer paraphrases (where the words helped most).
 The routing is done in this script (simargl answers through a runner given the raw query); magura's
 code is not changed.
@@ -51,7 +51,7 @@ def main():
     t0 = time.time()
     sys.path[:0] = [r"C:\Projects\boyan", r"C:\Projects\magura", r"C:\Projects\simargl"]
     from boyan.search import Index
-    from magura import triangulate as T
+    from magura import consensus as T
     import sqlite3
     ix = Index(IDX)
     ix.meta = copy.deepcopy(ix.meta)
@@ -79,11 +79,11 @@ def main():
                 "simargl": lambda *a, _q=q: T._simargl(_q, store, "default", 50),   # the query as typed
             }
             try:
-                tri = T.triangulate(q + "\n" + " ".join(s["words"]), WT, sources=dict(base, remote=runners),
+                tri = T.consensus(q + "\n" + " ".join(s["words"]), WT, sources=dict(base, remote=runners),
                                     tools=["simargl", "gamayun", "svitovyd", "boyan"], top=TOP, singles=0)
                 b = [x["file"] for x in tri["fused"] if not x.get("gone")][:TOP]
             except Exception as e:
-                log("triangulate failed:", e)
+                log("consensus failed:", e)
                 b = []
             rows.append({"set": label, "task": r["task"], "gold": r["gold"], "A": old["A"], "W": old["bm25"],
                          "B": b, "words": s["words"], "names": [x["name"] for x in s["names"]],

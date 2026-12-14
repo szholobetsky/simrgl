@@ -40,8 +40,8 @@ def sign_p(b, w):
 def main():
     t0 = time.time()
     sys.path[:0] = [r"C:\Projects\magura", r"C:\Projects\simargl"]
-    from magura import triangulate as T
-    from magura.triangulate import triangulate
+    from magura import consensus as T
+    from magura.consensus import consensus
     T.hidden = lambda path: False      # exp17.9 ran before the dot-path rule (2026-11-05): compare like with like
     db = sqlite3.connect(os.path.join(TMP, "exp16_plan", "units.db"))
     base = {"store": os.path.join(WT, ".simargl"), "project": "default", "gamayun": os.path.join(CUT, "gamayun_home", "past"),
@@ -63,11 +63,11 @@ def main():
         q = queries[(r["set"], r["task"])]
         runner = lambda *a, _l=r["G3"]: [{"file": f, "score": 1.0, "why": "boyan"} for f in _l]
         try:
-            tri = triangulate(q + "\n" + " ".join(old["words"]), WT, sources=dict(base, remote={"boyan": runner}),
+            tri = consensus(q + "\n" + " ".join(old["words"]), WT, sources=dict(base, remote={"boyan": runner}),
                               tools=["simargl", "gamayun", "svitovyd", "boyan"], top=TOP, singles=0)
             g3 = [x["file"] for x in tri["fused"] if not x.get("gone")][:TOP]
         except Exception as e:
-            log("triangulate failed:", e)
+            log("consensus failed:", e)
             g3 = []
         rows.append({"set": r["set"], "task": r["task"], "groups": r["groups"], "gold": r["gold"],
                      "A": old["A"], "B0": old["bm25"], "G3": g3})

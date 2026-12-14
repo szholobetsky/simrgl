@@ -6,7 +6,7 @@ Step 1: the 10 code words nearest to a paraphrase by granite (GW-10, each word e
   GW       the query + granite's 10 code words instead of the D-masks words
   D+GW     the query + both (20 words)
 boyan's files are the fifth source in all three (bm25 neighbours, recomputed — identical to exp17.9's).
-Claude's and qwen's paraphrases of the 100 future tasks (400 live triangulations). The dot-path filter
+Claude's and qwen's paraphrases of the 100 future tasks (400 live consensus runs). The dot-path filter
 of 2026-11-05 is off, as exp17.9 ran before it.
 
 Run:  python step2.py      (~25 min on the CPU)
@@ -44,7 +44,7 @@ def main():
     t0 = time.time()
     sys.path[:0] = [r"C:\Projects\boyan", r"C:\Projects\magura", r"C:\Projects\simargl"]
     from boyan.search import Index
-    from magura import triangulate as T
+    from magura import consensus as T
     T.hidden = lambda path: False
     ix = Index(os.path.join(WT, ".boyan", "past"))
     ix.meta = copy.deepcopy(ix.meta)
@@ -65,11 +65,11 @@ def main():
                "gw_words": r["add"]["GW-10"]}
         for v, extra in (("GW", r["add"]["GW-10"]), ("D+GW", old["words"] + r["add"]["GW-10"])):
             try:
-                tri = T.triangulate(q + "\n" + " ".join(extra), WT, sources=dict(base, remote={"boyan": runner}),
+                tri = T.consensus(q + "\n" + " ".join(extra), WT, sources=dict(base, remote={"boyan": runner}),
                                     tools=["simargl", "gamayun", "svitovyd", "boyan"], top=TOP, singles=0)
                 row[v] = [x["file"] for x in tri["fused"] if not x.get("gone")][:TOP]
             except Exception as e:
-                log("triangulate failed:", e)
+                log("consensus failed:", e)
                 row[v] = []
         rows.append(row)
         if i % 20 == 0:

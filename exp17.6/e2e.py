@@ -14,10 +14,10 @@ Measured on the 100 future tasks:
                    the vocabulary for those files — the ceiling of exp17.5) and how often the oracle's name is
                    chosen
   2  files         the top 10 files of the chosen names alone vs plain magura (exp16.5, same indexes)
-  3  fifth source  magura triangulate with a fifth list "vocab" (the chosen names' files) in its fusion, live,
+  3  fifth source  magura consensus with a fifth list "vocab" (the chosen names' files) in its fusion, live,
                    vs plain magura: gold files in the fused top 10, better / worse per task, sign test
 
-Run:  python e2e.py      (~30 min on the CPU: 300 live triangulations)
+Run:  python e2e.py      (~30 min on the CPU: 300 live consensus runs)
 """
 from __future__ import annotations
 
@@ -71,7 +71,7 @@ def main():
     sys.path.insert(0, r"C:\Projects\magura")
     sys.path.insert(0, r"C:\Projects\simargl")
     from simargl.searcher import search
-    from magura.triangulate import triangulate
+    from magura.consensus import consensus
 
     vocab = json.load(open(VOCAB, encoding="utf-8"))["names"]
     vfiles = {v["name"]: set(v["files"]) for v in vocab}
@@ -122,11 +122,11 @@ def main():
                 return [{"file": f, "score": round(_v.get(f, 0), 4), "why": "vocab"} for f in _nf]
             src = dict(src_base, remote={"vocab": vocab_runner})
             try:
-                tri = triangulate(q, WT, sources=src, tools=["simargl", "gamayun", "svitovyd", "vocab"], top=TOP, singles=0)
+                tri = consensus(q, WT, sources=src, tools=["simargl", "gamayun", "svitovyd", "vocab"], top=TOP, singles=0)
                 fused5 = [x["file"] for x in tri["fused"] if not x.get("gone")][:TOP]
             except Exception as e:
                 fused5 = []
-                log("triangulate failed:", e)
+                log("consensus failed:", e)
             rows.append({"set": label, "task": task, "gold": sorted(gold), "names": names, "oracle": oracle,
                          "dice_top1": dice(vfiles[names[0]], gold) if names else 0.0,
                          "dice_top3": max((dice(vfiles[n], gold) for n in names), default=0.0),

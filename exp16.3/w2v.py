@@ -201,7 +201,7 @@ def expand(model, q, how, side, vocab, topn):
 
 def search_tools(vocab_map):
     sys.path.insert(0, r"C:\Projects\magura")
-    from magura.triangulate import _gamayun, _svitovyd
+    from magura.consensus import _gamayun, _svitovyd
     gdir = os.path.join(ARGS.clone, ".gamayun", "sqlfluff")
 
     def run(q):

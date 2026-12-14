@@ -4,7 +4,7 @@ boyan's index of the cut (`boyan index <worktree> --db past.db --simargl <worktr
 the vocabulary (anchors, greedy facility location) and the D-masks model, both rebuilt by the package
 — the model now on every non-binary tracked file (exp16.5's on a list of extensions <= 300 KB).
 Per query: boyan.search(query) -> names (from the query as is), their files, the D-masks words; then
-magura triangulate on query + words with boyan's files as the fifth source — exp17.8's D1, every part
+magura consensus on query + words with boyan's files as the fifth source — exp17.8's D1, every part
 from the package. Two ways to find the neighbour tasks that vote for the names:
   simargl   simargl's index of past tasks (as measured in exp17.6 / 17.8)
   bm25      boyan's own word index (FTS5), no embedding model
@@ -47,7 +47,7 @@ def main():
     t0 = time.time()
     sys.path[:0] = [r"C:\Projects\boyan", r"C:\Projects\magura", r"C:\Projects\simargl"]
     from boyan.search import Index
-    from magura.triangulate import triangulate
+    from magura.consensus import consensus
     import sqlite3
     ix = {"simargl": Index(IDX)}
     ix["bm25"] = Index(IDX)
@@ -77,11 +77,11 @@ def main():
                 files = [x["file"] for x in s["files"]]
                 runner = lambda *a, _l=files: [{"file": f, "score": 1.0, "why": "boyan"} for f in _l]
                 try:
-                    tri = triangulate(q + "\n" + " ".join(words), WT, sources=dict(src_base, remote={"boyan": runner}),
+                    tri = consensus(q + "\n" + " ".join(words), WT, sources=dict(src_base, remote={"boyan": runner}),
                                       tools=["simargl", "gamayun", "svitovyd", "boyan"], top=TOP, singles=0)
                     row[how] = [x["file"] for x in tri["fused"] if not x.get("gone")][:TOP]
                 except Exception as e:
-                    log("triangulate failed:", e)
+                    log("consensus failed:", e)
                     row[how] = []
                 row[how + "_names"] = [x["name"] for x in s["names"]]
             row["words"] = words

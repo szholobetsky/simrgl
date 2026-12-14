@@ -68,7 +68,7 @@ class Chat:
 def main():
     from boyan.search import Index
     from boyan.text import path_words
-    from magura import triangulate as T
+    from magura import consensus as T
     T.hidden = lambda path: False
     os.chdir(WT)
     ix = Index(os.path.join(WT, ".boyan", "past"))
@@ -85,7 +85,7 @@ def main():
         if flow_files:
             runners["flow"] = lambda *a, _l=flow_files: [{"file": f, "score": 1.0, "why": "flow"} for f in _l]
             tools.append("flow")
-        tri = T.triangulate(q + "\n" + " ".join(extra_words), WT, sources=dict(base, remote=runners),
+        tri = T.consensus(q + "\n" + " ".join(extra_words), WT, sources=dict(base, remote=runners),
                             tools=tools, top=TOP, singles=0)
         return [x["file"] for x in tri["fused"] if not x.get("gone")][:TOP]
 

@@ -2,7 +2,7 @@
 
     python search_queries.py
 
-The same triangulation the agent's /search_code runs (simargl triangulate), on the
+The same consensus the agent's /search_code runs (magura consensus), on the
 sqlfluff copy, for: the whole agent task, its first sentence (the "what", no
 instructions to the agent), and a small model's rewrite as an issue title. Printed:
 where the files a rule needs land in the top 20.
@@ -53,12 +53,12 @@ def show(label, paths):
 
 if __name__ == "__main__":
     for name, q in QUERIES.items():
-        tri = paths_of(["simargl", "triangulate", q, "--top-n", "20", "--format", "paths"])
+        tri = paths_of(["magura", "consensus", q, "--top-n", "20", "--format", "paths"])
         mag = paths_of(["magura", "search", q, "--glossary", GLOSSARY, "--top", "20", "--format", "paths"])
         print(f"== {name}: {q[:70]}{'…' if len(q) > 70 else ''}")
-        show("triangulate", tri)
+        show("consensus", tri)
         show("magura", mag)
         union = set(tri[:10]) | set(mag[:10])
-        print(f"   needed files in the top 10: triangulate {sum(f in tri[:10] for f in NEEDED)}, "
+        print(f"   needed files in the top 10: consensus {sum(f in tri[:10] for f in NEEDED)}, "
               f"magura {sum(f in mag[:10] for f in NEEDED)}, both lists together {sum(f in union for f in NEEDED)} "
               f"of {len(NEEDED)} ({len(union)} files to look at)\n")

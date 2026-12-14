@@ -12,7 +12,7 @@ Nothing is written into the person's registries: svitovyd / simargl run with a t
 gamayun with GAMAYUN_HOME.
 
 Per test task: raw = TITLE + DESCRIPTION_CLEAN; translated = raw + the 10 D-masks guesses for
-its first 40 words. magura triangulate (simargl + gamayun + svitovyd, RRF) on each; the files the
+its first 40 words. magura consensus (simargl + gamayun + svitovyd, RRF) on each; the files the
 task really changed are the gold. Measured: gold files in the fused top 10, a task with at least
 one, recall@10 — also per source (each tool's own top 10), and over the gold files that existed at
 the cut (a file the task created cannot be found).
@@ -169,7 +169,7 @@ def main():
         own = {j["task"]: j["text"] for j in map(json.loads, open(a.queries, encoding="utf-8"))}
     suffix = f"_{a.name}" if a.name else ""
     sys.path.insert(0, r"C:\Projects\magura")
-    from magura.triangulate import triangulate
+    from magura.consensus import consensus
     info, cut_date = test_tasks()
     log(f"{len(info)} test tasks, first commit from {cut_date}")
     head, leaked = make_cut(cut_date, info)
@@ -194,7 +194,7 @@ def main():
         res = {}
         for kind, q in (("raw", raw), ("translated", raw + "\n" + " ".join(ex))):
             try:
-                r = triangulate(q, WT, sources=dict(src), top=TOP, singles=0)
+                r = consensus(q, WT, sources=dict(src), top=TOP, singles=0)
             except Exception as e:
                 res[kind] = {"error": str(e)}
                 continue

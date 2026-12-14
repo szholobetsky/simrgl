@@ -282,7 +282,7 @@ def emb_index(docs):
 def main():
     from gensim.models import Word2Vec
     sys.path.insert(0, r"C:\Projects\magura")
-    from magura.triangulate import _gamayun, _svitovyd
+    from magura.consensus import _gamayun, _svitovyd
     t0 = time.time()
     files = code_files()
     now = renames()

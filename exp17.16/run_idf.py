@@ -78,14 +78,14 @@ def main():
         sources = dict(src)
         sources["remote"] = {"boyan": lambda *a, _l=files: [{"file": f, "score": 1.0, "why": "boyan"} for f in _l]}
         try:
-            from magura.triangulate import triangulate
-            r = triangulate(q, R.L.WT, tools=["simargl", "gamayun", "svitovyd", "boyan"], sources=sources,
+            from magura.consensus import consensus
+            r = consensus(q, R.L.WT, tools=["simargl", "gamayun", "svitovyd", "boyan"], sources=sources,
                               top=R.TOP, singles=0, words=False)
             if r.get("errors"):
                 log("source errors:", r["errors"])
             return [x["file"] for x in r["fused"] if not x.get("gone")][:R.TOP]
         except Exception as e:
-            log("triangulate failed:", e)
+            log("consensus failed:", e)
             return []
 
     variants = {"M10": ("masks", 10), "V10i": ("vote", 10), "V20i": ("vote", 20)}
