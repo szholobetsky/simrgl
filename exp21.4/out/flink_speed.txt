@@ -1,0 +1,8 @@
+# flink
+## Indexing
+svitovyd index: the map from the code                        185.35 s
+BM25: read the same files + index, names split                38.06 s
+
+## Once per start (a command line pays it every time)
+svitovyd search: load the map                                  0.00 s
+svitovyd search: split every name of the map into words        1.63 s

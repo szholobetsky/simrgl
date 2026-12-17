@@ -1,0 +1,11 @@
+# sqlfluff: 97 tasks; hit@10 for title | title+description | newcomer | qwen
+find                 [81, 71, 62, 49] sum 263 | gold files 325 | MRR 0.405 | against BM25: 30 better / 35 worse, p=0.6201
+BM25 split           [72, 81, 60, 51] sum 264 | gold files 408 | MRR 0.421
+BM25 + find          [82, 85, 71, 56] sum 294 | gold files 430 | MRR 0.550 | against BM25: 30 better / 10 worse, p=0.0022
+BM25 + search        [75, 81, 70, 59] sum 285 | gold files 388 | MRR 0.524 | against BM25: 25 better / 15 worse, p=0.1539
+map + text (frozen)  [82, 80, 73, 61] sum 296 | gold files 397 | MRR 0.538 | against BM25: 28 better / 15 worse, p=0.0660
+   BM25 -> BM25 + find | title: found or not 11 better / 1 worse, p=0.0063; gold files 31 better / 10 worse, p=0.0015
+   BM25 -> BM25 + find | title+description: found or not 6 better / 2 worse, p=0.2891; gold files 10 better / 16 worse, p=0.3269
+   BM25 -> BM25 + find | newcomer: found or not 16 better / 5 worse, p=0.0266; gold files 19 better / 11 worse, p=0.2005
+   BM25 -> BM25 + find | qwen: found or not 10 better / 5 worse, p=0.3018; gold files 13 better / 11 worse, p=0.8388
+frozen -> BM25 + find: 12 better / 13 worse, p=1.0000

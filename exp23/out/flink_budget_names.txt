@@ -1,0 +1,102 @@
+# used by many
+flink-python/pyflink/table/types.py: all, data_type, atomic_type, null_type, numeric_type, integral_type, fractional_type, char_type
+flink-core/src/main/java/org/apache/flink/types/SerializableOptional.java: serializable_optional
+flink-core/src/main/java/org/apache/flink/util/CollectionUtil.java: collection_util
+flink-table/flink-table-api-java/src/main/java/org/apache/flink/table/catalog/CatalogManager.java: catalog_manager
+flink-python/pyflink/datastream/functions.py: all, keyed_state_store, runtime_context, map_function, co_map_function, flat_map_function, co_flat_map_function, reduce_function
+flink-table/flink-table-api-java/src/main/java/org/apache/flink/table/api/internal/BaseExpressions.java: base_expressions
+flink-table/flink-table-planner/src/main/java/org/apache/calcite/tools/RelBuilder.java: rel_builder
+flink-table/flink-table-common/src/main/java/org/apache/flink/table/utils/DateTimeUtils.java: date_time_utils
+flink-core/src/main/java/org/apache/flink/configuration/ConfigOption.java: config_option
+flink-python/pyflink/table/expression.py: all, aggregation_doc, math_log_doc, math_trigonometric_doc, string_doc_seealso, temporal_doc_seealso, time_doc, hash_doc
+flink-table/flink-table-planner/src/main/java/org/apache/flink/table/planner/plan/nodes/exec/InputProperty.java: input_property
+flink-table/flink-sql-client/src/main/java/org/apache/flink/table/client/gateway/Executor.java: executor
+flink-table/flink-table-api-java/src/main/java/org/apache/flink/table/delegation/Executor.java: executor
+flink-table/flink-table-planner/src/main/scala/org/apache/flink/table/planner/calcite/FlinkTypeFactory.scala: flink_type_factory
+flink-python/pyflink/table/udf.py: all, function_context, user_defined_function, scalar_function, table_function, imperative_aggregate_function, aggregate_function, table_aggregate_function
+flink-core/src/main/java/org/apache/flink/util/ExceptionUtils.java: exception_utils
+flink-table/flink-table-common/src/main/java/org/apache/flink/table/data/binary/BinaryStringData.java: binary_string_data
+flink-table/flink-table-planner/src/main/java/org/apache/flink/table/planner/plan/nodes/exec/ExecNode.java: exec_node
+flink-python/pyflink/common/config_options.py: all, config_options, config_option
+flink-core/src/main/java/org/apache/flink/api/dag/Transformation.java: transformation
+flink-table/flink-table-api-java/src/main/java/org/apache/flink/table/functions/DeclarativeAggregateFunction.java: extends, declarative_aggregate_function
+flink-table/flink-table-planner/src/main/java/org/apache/flink/table/planner/utils/ShortcutUtils.java: shortcut_utils
+flink-annotations/src/main/java/org/apache/flink/annotation/Experimental.java: experimental
+flink-core/src/main/java/org/apache/flink/util/concurrent/FutureUtils.java: future_utils
+flink-table/flink-table-common/src/main/java/org/apache/flink/table/catalog/CatalogStoreHolder.java: catalog_store_holder
+flink-core/src/main/java/org/apache/flink/util/StringUtils.java: string_utils
+flink-table/flink-table-common/src/main/java/org/apache/flink/table/api/DataTypes.java: data_types
+flink-table/flink-table-common/src/main/java/org/apache/flink/table/expressions/Expression.java: expression
+flink-python/pyflink/metrics/metricbase.py: metric_group, metric, counter, meter, distribution
+flink-table/flink-table-common/src/main/java/org/apache/flink/table/types/logical/utils/LogicalTypeChecks.java: logical_type_checks
+flink-table/flink-table-common/src/main/java/org/apache/flink/table/types/logical/LogicalType.java: logical_type
+flink-core/src/main/java/org/apache/flink/util/FlinkRuntimeException.java: flink_runtime_exception
+flink-table/flink-sql-gateway/src/main/java/org/apache/flink/table/gateway/service/operation/OperationExecutor.java: operation_executor
+flink-table/flink-table-planner/src/main/scala/org/apache/flink/table/planner/codegen/CodeGenUtils.scala: 
+flink-runtime/src/main/java/org/apache/flink/runtime/rest/messages/EmptyRequestBody.java: empty_request_body
+flink-core/src/main/java/org/apache/flink/configuration/description/TextElement.java: text_element
+flink-runtime/src/main/java/org/apache/flink/runtime/checkpoint/MasterState.java: master_state
+flink-core/src/main/java/org/apache/flink/core/fs/FileSystem.java: file_system
+flink-formats/flink-orc/src/main/java/org/apache/flink/orc/OrcFilters.java: orc_filters
+flink-runtime/src/main/java/org/apache/flink/runtime/jobgraph/JobVertexID.java: job_vertex_id
+flink-core/src/main/java/org/apache/flink/api/common/typeutils/TypeComparator.java: type_comparator
+flink-core/src/main/java/org/apache/flink/api/common/typeutils/TypeSerializerSnapshot.java: type_serializer_snapshot
+flink-core/src/main/java/org/apache/flink/util/FlinkException.java: flink_exception
+flink-python/pyflink/__init__.py: path, keyword, add_version_doc
+flink-table/flink-table-common/src/main/java/org/apache/flink/table/catalog/ObjectIdentifier.java: object_identifier
+flink-table/flink-table-common/src/main/java/org/apache/flink/table/catalog/ResolvedSchema.java: resolved_schema
+flink-runtime/src/main/java/org/apache/flink/runtime/clusterframework/types/ResourceID.java: resource_id
+flink-table/flink-table-runtime/src/main/java/org/apache/flink/table/runtime/typeutils/InternalTypeInfo.java: internal_type_info
+flink-core/src/main/java/org/apache/flink/core/state/StateFutureUtils.java: state_future_utils
+flink-python/pyflink/table/catalog.py: all, catalog, catalog_database, catalog_base_table, catalog_partition, catalog_function, procedure, object_path
+flink-table/flink-table-common/src/main/java/org/apache/flink/table/types/logical/LogicalTypeRoot.java: logical_type_root
+flink-runtime/src/main/java/org/apache/flink/runtime/io/network/buffer/NetworkBuffer.java: network_buffer
+flink-metrics/flink-metrics-core/src/main/java/org/apache/flink/metrics/MetricGroup.java: metric_group
+flink-core/src/main/java/org/apache/flink/util/OptionalConsumer.java: optional_consumer
+
+# uses many: where things are put together
+flink-table/flink-table-planner/src/main/java/org/apache/flink/table/planner/operations/SqlNodeToOperationConversion.java: sql_node_to_operation_conversion
+flink-yarn/src/main/java/org/apache/flink/yarn/YarnClusterDescriptor.java: yarn_cluster_descriptor
+flink-table/flink-table-planner/src/main/java/org/apache/flink/table/planner/plan/QueryOperationConverter.java: query_operation_converter
+flink-optimizer/src/main/java/org/apache/flink/optimizer/plantranslate/JobGraphGenerator.java: job_graph_generator
+flink-table/flink-sql-client/src/main/java/org/apache/flink/table/client/gateway/ExecutorImpl.java: executor_impl
+flink-runtime/src/main/java/org/apache/flink/runtime/scheduler/adaptivebatch/AdaptiveBatchSchedulerFactory.java: adaptive_batch_scheduler_factory
+flink-table/flink-sql-gateway/src/main/java/org/apache/flink/table/gateway/service/materializedtable/MaterializedTableManager.java: materialized_table_manager
+flink-streaming-java/src/main/java/org/apache/flink/streaming/api/datastream/KeyedStream.java: keyed_stream
+flink-connectors/flink-connector-hive/src/main/java/org/apache/flink/table/planner/delegation/hive/HiveParser.java: hive_parser
+flink-table/flink-table-planner/src/main/java/org/apache/flink/table/planner/calcite/RelTimeIndicatorConverter.java: rel_time_indicator_converter
+flink-optimizer/src/main/java/org/apache/flink/optimizer/traversals/GraphCreatingVisitor.java: graph_creating_visitor
+flink-python/pyflink/table/__init__.py: 
+flink-table/flink-table-planner/src/main/java/org/apache/flink/table/planner/plan/nodes/exec/stream/StreamExecOverAggregate.java: stream_exec_over_aggregate
+flink-connectors/flink-connector-hive/src/main/java/org/apache/flink/table/endpoint/hive/HiveServer2Endpoint.java: hive_server2_endpoint
+flink-table/flink-table-planner/src/main/java/org/apache/flink/table/planner/plan/nodes/exec/batch/BatchExecOverAggregate.java: batch_exec_over_aggregate
+flink-table/flink-table-planner/src/main/scala/org/apache/flink/table/planner/codegen/LookupJoinCodeGenerator.scala: 
+flink-runtime/src/main/java/org/apache/flink/runtime/io/network/partition/consumer/SingleInputGateFactory.java: single_input_gate_factory
+flink-table/flink-table-api-java/src/main/java/org/apache/flink/table/operations/utils/AggregateOperationFactory.java: aggregate_operation_factory
+flink-core/src/main/java/org/apache/flink/api/common/operators/CollectionExecutor.java: collection_executor
+flink-runtime/src/main/java/org/apache/flink/runtime/executiongraph/DefaultExecutionGraphBuilder.java: default_execution_graph_builder
+flink-optimizer/src/main/java/org/apache/flink/optimizer/traversals/RangePartitionRewriter.java: range_partition_rewriter
+flink-connectors/flink-connector-hive/src/main/java/org/apache/flink/table/endpoint/hive/util/OperationExecutorFactory.java: operation_executor_factory
+flink-optimizer/src/main/java/org/apache/flink/optimizer/postpass/JavaApiPostPass.java: java_api_post_pass
+flink-python/pyflink/datastream/__init__.py: all
+flink-state-backends/flink-statebackend-rocksdb/src/main/java/org/apache/flink/contrib/streaming/state/restore/RocksDBIncrementalRestoreOperation.java: rocks_db_incremental_restore_operation
+flink-table/flink-table-planner/src/main/java/org/apache/flink/table/planner/plan/nodes/exec/stream/StreamExecRank.java: stream_exec_rank
+flink-table/flink-table-planner/src/main/java/org/apache/flink/table/planner/plan/nodes/exec/stream/StreamExecWindowAggregate.java: stream_exec_window_aggregate
+flink-python/pyflink/datastream/stream_execution_environment.py: all, stream_execution_environment
+flink-table/flink-table-planner/src/main/java/org/apache/flink/table/planner/plan/nodes/exec/common/CommonExecMatch.java: common_exec_match
+flink-connectors/flink-connector-files/src/main/java/org/apache/flink/connector/file/table/FileSystemTableSource.java: file_system_table_source
+flink-table/flink-table-planner/src/main/java/org/apache/flink/table/planner/plan/nodes/exec/stream/StreamExecLocalWindowAggregate.java: stream_exec_local_window_aggregate
+flink-table/flink-table-runtime/src/main/java/org/apache/flink/table/runtime/operators/window/groupwindow/operator/WindowOperator.java: window_operator
+flink-kubernetes/src/main/java/org/apache/flink/kubernetes/KubernetesResourceManagerDriver.java: kubernetes_resource_manager_driver
+flink-state-backends/flink-statebackend-forst/src/main/java/org/apache/flink/state/forst/ForStStateBackend.java: for_st_state_backend
+flink-table/flink-table-planner/src/main/scala/org/apache/flink/table/planner/codegen/agg/batch/HashWindowCodeGenerator.scala: hash_window_code_generator
+flink-runtime-web/src/main/java/org/apache/flink/runtime/webmonitor/history/HistoryServer.java: history_server
+flink-scala/src/main/scala/org/apache/flink/api/scala/ExecutionEnvironment.scala: execution_environment
+flink-table/flink-table-planner/src/main/java/org/apache/flink/table/planner/plan/nodes/exec/stream/StreamExecWindowRank.java: stream_exec_window_rank
+flink-streaming-java/src/main/java/org/apache/flink/streaming/runtime/tasks/MultipleInputStreamTask.java: multiple_input_stream_task
+flink-streaming-java/src/main/java/org/apache/flink/streaming/runtime/tasks/SourceStreamTask.java: source_stream_task
+flink-yarn/src/main/java/org/apache/flink/yarn/YarnResourceManagerDriver.java: yarn_resource_manager_driver
+flink-streaming-java/src/main/java/org/apache/flink/streaming/runtime/io/StreamMultipleInputProcessorFactory.java: stream_multiple_input_processor_factory
+flink-table/flink-table-runtime/src/main/java/org/apache/flink/table/runtime/operators/sort/BinaryExternalSorter.java: binary_external_sorter
+flink-python/src/main/java/org/apache/flink/table/runtime/operators/python/aggregate/PythonStreamGroupWindowAggregateOperator.java: python_stream_group_window_aggregate_operator
+flink-runtime/src/main/java/org/apache/flink/runtime/scheduler/DefaultSchedulerFactory.java: default_scheduler_factory

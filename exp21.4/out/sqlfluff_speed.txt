@@ -1,0 +1,21 @@
+# sqlfluff
+## Indexing
+svitovyd index: the map from the code                         24.33 s
+BM25: read the same files + index, names split                 6.09 s
+
+## Once per start (a command line pays it every time)
+svitovyd search: load the map                                  0.00 s
+svitovyd search: split every name of the map into words        0.19 s
+svitovyd find: read the map                                    0.74 s
+
+## One query, median of 40, everything loaded
+title             svitovyd search: keyword extraction only                 0.1 ms
+title             svitovyd search: whole                                   0.1 ms
+title             svitovyd find: as shipped                              570.6 ms
+title             svitovyd find: with an inverted index (fast.py)         25.9 ms
+title             BM25: names split                                       11.3 ms
+title + 60 words  svitovyd search: keyword extraction only                 1.0 ms
+title + 60 words  svitovyd search: whole                                   1.2 ms
+title + 60 words  svitovyd find: as shipped                             2787.4 ms
+title + 60 words  svitovyd find: with an inverted index (fast.py)        105.7 ms
+title + 60 words  BM25: names split                                       40.3 ms

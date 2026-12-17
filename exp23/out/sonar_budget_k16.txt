@@ -1,0 +1,94 @@
+# used by many (<- by how many files)
+server/sonar-db-dao/src/main/java/org/sonar/db/
+  DbClient.java <-463: userDao, branchDao, componentDao, projectDao, snapshotDao, almSettingDao, ruleDao, propertiesDao, entityDao, qualityProfileDao, liveMeasureDao, activeRuleDao, issueDao, metricDao, almPatDao, groupDao
+sonar-ws/src/main/java/org/sonarqube/ws/client/
+  DefaultWsClient.java <-397: wsConnector, authentication, plugins, monitoring, permissions, qualityprofiles, qualitygates, batch, hotspots, notifications, duplications, server, sources, system, favorites, updatecenter
+server/sonar-web/src/main/js/types/
+  types.ts <-413: RuleType, Paging, IdentityProvider, ComponentMeasure, MeasureEnhanced, RuleDetails, SourceLine, Extension, PermissionTemplate, RuleActivation, FlowLocation, SourceViewerFile, LinearIssueLocation, Permission, ComponentMeasureEnhanced, FlowType
+  users.ts <-120: CurrentUser, LoggedInUser, UserBase, NoticeType, RestUserDetailed, HomePage, RestUser, isUserActive, ChangePasswordResults, RestUserBase, UserActive
+  alm-settings.ts <-81: AlmKeys, AlmSettingsInstance, ProjectAlmBindingResponse, AlmInstanceBase, AlmBindingDefinitionBase, AlmSettingsBindingStatus, BitbucketCloudBindingDefinition, BitbucketServerBindingDefinition, ProjectAlmBindingConfigurationErrors, AlmBindingDefinition, AzureBindingDefinition, GithubBindingDefinition, GitlabBindingDefinition, AlmSettingsBindingDefinitions, AlmSettingsBindingStatusType, isBitbucketCloudBindingDefinition
+server/sonar-telemetry/src/main/java/org/sonar/telemetry/legacy/
+  TelemetryData.java <-194: Database, QualityProfile, CloudUsage, ManagedInstanceInformation, ProjectStatistics, getCloudUsage, getSecurityHotspots, isMonorepo, setCreationMethod, setEdition, setQualityGates, setServerId, setUsers, Branch, QualityGate, getBranchCount
+server/sonar-web/src/main/js/helpers/
+  l10n.ts <-202: translateWithParameters, getLocalizedMetricName, getLocalizedMetricDomain, getLocalizedCategoryMetricName
+server/sonar-web/design-system/src/helpers/
+  theme.ts <-134: themeBorder, themeContrast, themeShadow, getProp, themeAvatarColor
+sonar-core/src/main/java/org/sonar/core/issue/
+  DefaultIssue.java <-188: componentKey, changes, assignee, effort, setUpdateDate, assigneeLogin, checksum, currentChange, getRuleDescriptionContextKey, isCopied, attributes, authorLogin, isFromExternalRuleEngine, setBeingClosed, attribute, closeDate
+server/sonar-web/src/main/js/components/common/
+  Link.tsx <-143: LinkProps
+server/sonar-web/design-system/src/components/icons/
+  Icon.tsx <-96: IconProps, CustomIcon, OcticonHoc
+sonar-core/src/main/java/org/sonar/core/platform/
+  Module.java <-84: configure
+server/sonar-web/src/main/js/apps/quality-gates/components/
+  EditConditionModal.tsx <-112: error
+sonar-core/src/main/java/org/sonar/core/util/
+  Slug.java <-113: toLowerCase, replaceAll, slugify
+server/sonar-web/design-system/src/sonar-aligned/components/buttons/
+  Button.tsx <-123: ButtonProps
+server/sonar-ce-task-projectanalysis/src/main/java/org/sonar/ce/task/projectanalysis/component/
+  PathAwareVisitor.java <-87: Path
+server/sonar-db-migration/src/main/java/org/sonar/server/platform/db/migration/history/
+  MigrationHistoryImpl.java <-69: done, getLastMigrationNumber
+server/sonar-db-core/src/main/java/org/sonar/db/
+  DatabaseUtils.java <-129: executeLargeInputs, tableColumnExists, executeLargeUpdates, closeQuietly, findIndex, indexExistsIgnoreCase, executeLargeInputsWithoutOutput, tableExists, executeLargeInputsIntoSet, getDriver, getString, toUniqueAndSortedPartitions, checkThatNotTooManyConditions, findExistingIndex, getColumnMetadata, getLong
+server/sonar-webserver/src/main/java/org/sonar/server/platform/platformlevel/
+  PlatformLevel.java <-106: addAll, getContainer, addIfStartupLeader, getOptional, getWebServer, addIfCluster, configure, ifAdd, otherwiseAdd
+sonar-plugin-api-impl/src/main/java/org/sonar/api/config/internal/
+  Settings.java <-102: getBoolean, getEncryption, hasKey, getString, getStringArray, addProperties, getInt, getDefinition, getDefinitions, getDouble, getKeysStartingWith, getRawString, getStringArrayBySeparator
+server/sonar-webserver-ws/src/main/java/org/sonar/server/ws/
+  ServletResponse.java <-150: noContent, newJsonWriter, setHeader, setCharacterEncoding, flushBuffer
+  WsAction.java <-45
+sonar-plugin-api-impl/src/main/java/org/sonar/api/batch/fs/internal/
+  DefaultInputFile.java <-72: selectLine, newRange, getProjectRelativePath, oldRelativePath, setPublished, getModuleRelativePath, newPointer, contents, setCharset, setMarkedAsUnchanged, isMarkedAsUnchanged, lineLength, setIgnoreAllIssues, addIgnoreIssuesOnLineRanges, checkMetadata, getExecutableLines
+sonar-ws/src/main/java/org/sonarqube/ws/client/system/
+  SystemService.java <-51: health, logs, upgrades, restart
+server/sonar-ce-task-projectanalysis/src/main/java/org/sonar/ce/task/projectanalysis/measure/
+  Measure.java <-59: newMeasureBuilder, ValueType, toLevel, getBooleanValue, createNoValue, hasQualityGateStatus, scale, getLevelValue, MeasureImpl, updatedMeasureBuilder
+sonar-core/src/main/java/org/sonar/core/i18n/
+  DefaultI18n.java <-95: formatMessage, formatDate, ageFromNow, formatDouble, getEffectiveLocale, getPropertyKeys
+sonar-duplications/src/main/java/org/sonar/duplications/detector/suffixtree/
+  Search.java <-50: report, Collector, perform
+server/sonar-web/design-system/src/components/
+  Spinner.tsx <-141
+server/sonar-process/src/main/java/org/sonar/process/
+  MessageException.java <-56
+  ProcessId.java <-44: getHumanReadableName, getIpcIndex, getLogFilenamePrefix, fromKey
+server/sonar-web/src/main/js/components/tutorials/
+  types.ts <-39: BuildTools, TutorialConfig, Arch, TutorialModes, AutoConfig, GradleBuildDSL
+sonar-scanner-protocol/src/main/java/org/sonar/scanner/protocol/input/
+  FileData.java <-33: revision
+server/sonar-web/src/main/js/sonar-aligned/types/
+  metrics.ts <-103: MetricKey, MetricType
+
+# put together here (-> how many files it uses)
+server/sonar-webserver/src/main/java/org/sonar/server/platform/platformlevel/
+  PlatformLevel4.java ->279: ActionDeprecationLoggerInterceptor, ActiveRuleIndexer, AddTagsAction, AlmIntegrationsWSModule, AlmSettingsWsModule, AnalysisCacheWsModule, AsyncIssueIndexingImpl, AuditPurgeTaskProcessor, AuthenticationModule, AuthenticationWsModule, AvailableAction, AzureDevOpsHttpClient, AzureDevOpsProjectCreatorFactory, AzureDevOpsValidator, AzureMetricsTask, BatchWsModule
+  PlatformLevel1.java ->50: AuditPersister, Clock, ConfigurationProvider, ContainerSupportImpl, CoreExtensionRepositoryImpl, CoreExtensionsLoader, CorePropertyDefinitions, DBSessionsImpl, DaoModule, DefaultDatabase, DefaultNodeInformation, EmbeddedDatabaseFactory, EsModule, GlobalLockManagerImpl, IssueIndex, IssueIndexSyncProgressChecker
+server/sonar-ce-task-projectanalysis/src/main/java/org/sonar/ce/task/projectanalysis/container/
+  ProjectAnalysisTaskContainerPopulator.java ->136: ActiveRulesHolderImpl, AddedFileRepositoryImpl, AnalysisFromSonarQube94Visitor, AnalysisMetadataHolderImpl, AnticipatedTransitionRepositoryImpl, BaseIssuesLoader, BatchReportDirectoryHolderImpl, BatchReportReaderImpl, BranchLoader, BranchPersisterImpl, CeTask, CeTaskMessagesImpl, ChangedIssuesRepository, CloseIssuesOnRemovedComponentsVisitor, ClosedIssuesInputFactory, ComponentIssuesLoader
+sonar-scanner-engine/src/main/java/org/sonar/scanner/bootstrap/
+  SpringScannerContainer.java ->112: ActiveRulesProvider, ActiveRulesPublisher, AnalysisCacheEnabled, AnalysisCacheMemoryStorage, AnalysisCacheProvider, AnalysisCachePublisher, AnalysisContextReportPublisher, AnalysisTempFolderProvider, AnalysisWarningsPublisher, AppVeyor, AwsCodeBuild, AzureDevops, Bamboo, BitbucketPipelines, Bitrise, BranchConfiguration
+server/sonar-db-dao/src/main/java/org/sonar/db/
+  DaoModule.java ->85: ActiveRuleDao, AlmPatDao, AlmSettingDao, AnalysisPropertiesDao, AnticipatedTransitionDao, ApplicationProjectsDao, AuditDao, AuthorizationDao, BranchDao, CeActivityDao, CeQueueDao, CeScannerContextDao, CeTaskCharacteristicDao, CeTaskInputDao, CeTaskMessageDao, ComponentDao
+plugins/sonar-xoo-plugin/src/main/java/org/sonar/xoo/
+  XooPlugin.java ->70: AnalysisErrorSensor, ChecksSensor, CpdTokenizerSensor, CreateIssueByInternalKeySensor, CustomMessageSensor, DeprecatedGlobalSensor, GlobalProjectSensor, HasTagSensor, HotspotWithCodeVariantsSensor, HotspotWithContextsSensor, HotspotWithSingleContextSensor, HotspotWithoutContextSensor, IssueWithCodeVariantsSensor, ItCoverageSensor, LineMeasureSensor, MarkAsUnchangedSensor
+sonar-ws/src/main/java/org/sonarqube/ws/client/
+  WsClient.java ->64: AlmIntegrationsService, AlmSettingsService, AnalysisCacheService, AnalysisReportsService, ApplicationsService, AuthenticationService, BatchService, CeService, ComponentsService, DevelopersService, DuplicationsService, EditionsService, EmailsService, FavoritesService, GithubConfigurationService, GithubPermissionsService
+server/sonar-webserver-webapi-v2/src/main/java/org/sonar/server/v2/config/
+  PlatformLevel4WebConfig.java ->65: Bean, BoundProjectsController, CeStatusNodeCheck, CommonWebConfig, Database, DatabaseMigrationState, DatabaseMigrationsController, DatabaseVersion, DbConnectionNodeCheck, DefaultBoundProjectsController, DefaultDopSettingsController, DefaultGithubConfigurationController, DefaultGitlabConfigurationController, DefaultGroupController, DefaultGroupMembershipController, DefaultJresController
+server/sonar-web/design-system/src/components/icons/
+  index.ts ->50: AddNewIcon, BranchIcon, BugIcon, CheckIcon, ChevronDownIcon, ChevronLeftIcon, ChevronRightIcon, CodeSmellIcon, CollapseIcon, DraggableIcon, ExecutionFlowIcon, ExpandIcon, FlagErrorIcon, FlagInfoIcon, FlagSuccessIcon, FlagWarningIcon
+server/sonar-webserver-webapi/src/main/java/org/sonar/server/measure/ws/
+  ComponentTreeAction.java ->45: Change, ComponentFinder, ComponentTreeData, ComponentTreeQuery, ComponentTreeRequest, ComponentsWsParameters, HasMeasure, I18n, LiveMeasureDto, MeasureTreeQuery, Measures, MetricDto, MetricDtoFunctions, MetricDtoWithBestValue, Paging, SnapshotDto
+server/sonar-web/src/main/js/app/utils/
+  startReactApp.tsx ->37: AdminContainer, AppState, AppStateContextProvider, ChangeAdminPasswordApp, ComponentContainer, CurrentUser, CurrentUserContextProvider, DocumentationRedirect, Feature, FormattingHelp, GlobalAdminPageExtension, GlobalContainer, GlobalPageExtension, GlobalStyles, Landing, MigrationContainer
+server/sonar-web/src/main/js/apps/coding-rules/components/
+  CodingRulesApp.tsx ->37: A11ySkipTarget, Actives, BulkChange, CurrentUser, DocLink, FacetKey, FacetsList, FiltersHeader, InputSearch, KeyboardKeys, ListFooter, OpenFacets, Paging, RawQuery, Router, RuleActivation
+server/sonar-web/src/main/js/apps/issues/sidebar/
+  Sidebar.tsx ->34: AssigneeFacet, AttributeCategoryFacet, AuthorFacet, BranchLike, ComponentQualifier, DirectoryFacet, Feature, FileFacet, FlagMessage, GlobalSettingKeys, IssueStatusFacet, Link, PeriodFilter, PrioritizedRuleFacet, ProjectFacet, ReferencedComponent
+server/sonar-webserver-es/src/main/java/org/sonar/server/measure/index/
+  ProjectMeasuresIndex.java ->28: AllFilters, DefaultIndexSettingsElement, EsClient, FilterScope, MetricCriterion, NestedFieldFilterScope, NestedFieldTopAggregationDefinition, ProjectMeasuresStatistics, RequestFiltersComputer, SearchIdResult, SearchOptions, SearchResponse, SimpleFieldFilterScope, SimpleFieldTopAggregationDefinition, SubAggregationHelper, TYPE_PROJECT_MEASURES
+server/sonar-webserver-core/src/main/java/org/sonar/server/rule/registration/
+  RulesRegistrant.java ->36: ActiveRuleChange, ActiveRuleIndexer, ImpactDto, MetadataIndex, PluginRuleUpdate, Profiler, QProfileChangeDto, QProfileRules, RuleDefinitionsLoader, RuleDescriptionSectionDto, RuleDto, RuleIndexer, RuleRepositoryDto, RuleStatus, SonarQubeVersion, WebServerRuleFinder

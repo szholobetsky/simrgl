@@ -1,0 +1,97 @@
+# used by many (<- by how many files)
+src/sqlfluff/core/rules/
+  base.py <-106: BaseRule, LintResult, EvalResultType, register, get_rulepack, RuleGhost, RuleSet, _choose_anchor_segment
+src/sqlfluff/core/parser/grammar/
+  sequence.py <-67: Sequence, Bracketed, get_bracket_from_dialect
+sqlfluffrs/sqlfluffrs_lexer/src/
+  lexer.rs <-48: warning, Lexer, LexInput, exit, is_zero_slice, PyLexer, RsLexer, SQLLexError
+sqlfluffrs/sqlfluffrs_parser/src/parser/table_driven/
+  frame.rs <-38: iter, push, TableParseFrame, TableFrameResult, TableParseFrameStack, complete_frame_empty, new_child, push_child_and_wait
+src/sqlfluff/core/templaters/
+  base.py <-35: TemplatedFile, RawFileSlice, TemplatedFileSlice, RawTemplater, large_file_check, raw_slices_spanning_source_slice, is_source_only_slice, templated_slice_to_source_slice
+sqlfluffrs/sqlfluffrs_python/src/
+  token.rs <-48: upper, lower, RsToken, block_type, PyToken, trim_start, PyCaseFold, _source_fixes
+src/sqlfluff/core/
+  errors.py <-35: SQLFluffUserError, SQLParseError, SQLTemplaterError, SQLBaseError, SQLLintError, SQLFluffSkipFile, SQLLexError, CheckTuple
+sqlfluffrs/sqlfluffrs_types/src/token/
+  mod.rs <-22: Token, CaseFold, block_type, TupleSerialisedSegment, preface, class_types, get_type, is_code
+src/sqlfluff/utils/functional/
+  segments.py <-60: Segments, reversed, first, find, last, children, iterate_segments, raw_slices
+src/sqlfluff/core/config/
+  fluffconfig.py <-30: FluffConfig, get_section, from_kwargs, from_root, make_child_from_path, process_raw_file_for_config, diff_to, get_templater
+sqlfluffrs/sqlfluffrs_parser/src/parser/
+  arena.rs <-11: Arena, node, NodeId, children, from_node, get_type, is_implicit, is_templated
+  match_result.rs <-42: MatchResult, empty_at, MetaSegment, start, MatchedClass, unparsable, SegmentKwargs, append_into
+  arena_py.rs <-5: PyTree, PyHandle, is_implicit, py_children, with_arena
+src/sqlfluff/core/parser/segments/
+  raw.py <-26: RawSegment, __setattr__, from_rstoken
+  base.py <-27: SourceFix, UnparsableSegment, iter_segments, select_children, TupleSerialisedSegment, __setattr__, _position_segments, SegmentMetaclass
+src/sqlfluff/cli/
+  commands.py <-43: dialects, render
+  outputstream.py <-14: write, close, OutputStream, make_output_stream
+src/sqlfluff/api/
+  info.py <-4: list_dialects, list_rules
+sqlfluffrs/sqlfluffrs_types/src/
+  slice.rs <-9: Slice
+  grammar_tables.rs <-38: next, SimpleHintData, get_inst, get_string, GrammarTables, TableMemoryStats, TerminatorsIter, children_iter
+src/sqlfluff/core/parser/
+  types.py <-38: ParseMode, SimpleHintType, BracketPairTuple, DialectElementType
+  matchable.py <-37: Matchable
+src/sqlfluff/utils/reflow/
+  sequence.py <-31: insert, ReflowSequence, get_results, from_around_target, rebreak, from_root, respace, get_fixes
+src/sqlfluff/core/templaters/builtins/
+  common.py <-1: FunctionWrapper
+src/sqlfluff/core/plugin/
+  host.py <-8: get_plugin_manager, is_main_process, _plugin_manager, plugins_loaded
+  __init__.py <-16: hookimpl, plugin_base_name, project_name
+src/sqlfluff/core/linter/
+  linting_result.py <-4: LintingResult, as_records, count_tmp_prs_errors, discard_fixes_for_lint_errors_in_files_with_tmp_or_prs_errors, persist_changes, persist_timing_records, stop_timer, timing_summary
+src/sqlfluff/core/helpers/
+  dict.py <-6: records_to_nested_dict, NestedDictRecord, NestedStringDict, iter_records_from_nested_dict, nested_combine, dict_diff, nested_dict_get, nested_dict_set
+sqlfluffrs/sqlfluffrs_rules/src/
+  capitalisation.rs <-6: detect, walk
+sqlfluffrs/sqlfluffrs_dialects/src/
+  block_comment.rs <-1: extract_nested_block_comment
+docs/
+  generate-auto-docs.py <-1: rule_list
+
+# put together here (-> how many files it uses)
+sqlfluffrs/sqlfluffrs_parser/src/parser/table_driven/
+  sequence.rs ->25: FrameState, GrammarId, GrammarVariant, MatchResult, MatchedClass, MetaSegment, ParseError, ParseMode
+src/sqlfluff/rules/layout/
+  __init__.py ->18: BaseRule, ConfigInfo, Rule_LT01, Rule_LT02, Rule_LT03, Rule_LT04, Rule_LT05, Rule_LT06
+  LT12.py ->13: BaseRule, FunctionalContext, LintFix, LintResult, NewlineSegment, RootOnlyCrawler, Segments, SourceFix
+src/sqlfluff/dialects/
+  dialect_postgres.py ->21: AliasExpressionSegment, AlterSequenceOptionsSegment, AlterSequenceStatementSegment, AlterTableStatementSegment, AnyNumberOf, AnySetOf, Anything, ArrayAccessorSegment
+src/sqlfluff/utils/reflow/
+  reindent.py ->18: IndentStats, LintFix, LintResult, MetaSegment, NewlineSegment, RawSegment, ReflowBlock, ReflowPoint
+src/sqlfluff/rules/structure/
+  __init__.py ->15: BaseRule, ConfigInfo, Rule_ST01, Rule_ST02, Rule_ST03, Rule_ST04, Rule_ST05, Rule_ST06
+  ST05.py ->18: AliasInfo, BaseRule, CodeSegment, Dialect, EvalResultType, FunctionalContext, IdentifierSegment, KeywordSegment
+src/sqlfluff/rules/convention/
+  __init__.py ->15: BaseRule, ConfigInfo, Rule_CV01, Rule_CV02, Rule_CV03, Rule_CV04, Rule_CV05, Rule_CV06
+sqlfluffrs/sqlfluffrs_types/src/
+  lib.rs ->17: FluffConfig, GrammarContext, GrammarFlags, GrammarId, GrammarInst, GrammarTables, GrammarVariant, LexMatcher
+src/sqlfluff/rules/aliasing/
+  __init__.py ->13: BaseRule, ConfigInfo, Rule_AL01, Rule_AL02, Rule_AL03, Rule_AL04, Rule_AL05, Rule_AL06
+src/sqlfluff/rules/ambiguous/
+  __init__.py ->12: BaseRule, ConfigInfo, Rule_AM01, Rule_AM02, Rule_AM03, Rule_AM04, Rule_AM05, Rule_AM06
+src/sqlfluff/rules/references/
+  __init__.py ->10: BaseRule, ConfigInfo, Rule_RF01, Rule_RF02, Rule_RF03, Rule_RF04, Rule_RF05, Rule_RF06
+src/sqlfluff/core/linter/
+  runner.py ->13: DeferredRenderTask, FluffConfig, LintedFile, Linter, RenderedFile, SQLFluffSkipFile
+  discovery.py ->7: SQLFluffUserError, Sequence
+src/sqlfluff/rules/capitalisation/
+  __init__.py ->8: BaseRule, ConfigInfo, Rule_CP01, Rule_CP02, Rule_CP03, Rule_CP04, Rule_CP05
+src/sqlfluff/rules/tsql/
+  __init__.py ->6: BaseRule, Rule_TQ01, Rule_TQ02, Rule_TQ03, Rule_TQ04
+sqlfluffrs/src/
+  python.rs ->9: PyCaseFold, PyHandle, PyLexer, PyMatchResult, PyNode, PyParser, PyPositionMarker, PyRawFileSlice
+docsv/scripts/
+  generate-api-docs.py ->10: Lexer, Linter, Parser
+src/sqlfluff/core/templaters/
+  __init__.py ->6: JinjaTemplater, PlaceholderTemplater, PythonTemplater, RawFileSlice, RawTemplater, TemplatedFile
+src/sqlfluff/core/plugin/
+  lib.py ->7: BaseRule, ConfigInfo, RawTemplater, STANDARD_CONFIG_INFO_DICT
+src/sqlfluff/core/config/
+  removed.py ->5: ConfigMappingType, ConfigValueOrListType, NestedStringDict, SQLFluffUserError

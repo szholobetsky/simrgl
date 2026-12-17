@@ -1,0 +1,21 @@
+
+### sqlfluff: 5522 files, text 21.3 M characters, index 9.8 MB, built in 67 s
+the same files in the two top 10s: 8.7 of 10; a question 282 ms (median)
+alone     as typed       memory 288 | disk 294 | 12 better / 8 worse, p=0.5034
+alone     + boyan words  memory 330 | disk 331 | 10 better / 10 worse, p=1.0000
+in magura as typed       memory 364 | disk 369 | 10 better / 4 worse, p=0.1796
+in magura + boyan words  memory 353 | disk 359 | 6 better / 1 worse, p=0.1250
+
+### sonar: 10424 files, text 44.5 M characters, index 21.6 MB, built in 40 s
+the same files in the two top 10s: 9.2 of 10; a question 362 ms (median)
+alone     as typed       memory 181 | disk 180 | 3 better / 5 worse, p=0.7266
+alone     + boyan words  memory 211 | disk 208 | 4 better / 6 worse, p=0.7539
+in magura as typed       memory 189 | disk 192 | 8 better / 4 worse, p=0.3877
+in magura + boyan words  memory 196 | disk 191 | 1 better / 6 worse, p=0.1250
+
+### flink: 17143 files, text 132.3 M characters, index 43.3 MB, built in 370 s
+the same files in the two top 10s: 9.2 of 10; a question 501 ms (median)
+alone     as typed       memory 176 | disk 179 | 6 better / 4 worse, p=0.7539
+alone     + boyan words  memory 188 | disk 193 | 8 better / 4 worse, p=0.3877
+in magura as typed       memory 194 | disk 194 | 1 better / 1 worse, p=1.0000
+in magura + boyan words  memory 191 | disk 194 | 5 better / 2 worse, p=0.4531

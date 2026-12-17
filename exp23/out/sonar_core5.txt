@@ -1,0 +1,41 @@
+sonar: 6467 program files without tests, 29360 linked pairs
+## the foundation
+ 1 server/sonar-db-dao/src/main/java/org/sonar/db/DbClient.java                                     463 | sum   5670 | userDao 61, branchDao 59, componentDao 52, projectDao 49
+ 2 server/sonar-web/src/main/js/types/types.ts                                                      413 | sum   9180 | RuleType 85, Paging 81, IdentityProvider 30, ComponentMeasure 27
+ 3 sonar-ws/src/main/java/org/sonarqube/ws/client/DefaultWsClient.java                              397 | sum  12836 | wsConnector 59, authentication 51, plugins 39, monitoring 38
+ 4 server/sonar-web/src/main/js/helpers/l10n.ts                                                     202 | sum  13281 | translateWithParameters 189, getLocalizedMetricName 15, getLocalizedMetricDomain 3, getLocalizedCategoryMetricName 1
+ 5 server/sonar-telemetry/src/main/java/org/sonar/telemetry/legacy/TelemetryData.java               194 | sum  17181 | Database 160, QualityProfile 21, TelemetryData 4, CloudUsage 3
+ 6 sonar-core/src/main/java/org/sonar/core/issue/DefaultIssue.java                                  188 | sum  22156 | DefaultIssue 100, componentKey 50, changes 20, assignee 19
+ 7 -common/src/main/java/org/sonar/server/issue/notification/IssuesChangesNotificationBuilder.java  161 | sum  23497 | Change 153, ChangedIssue 12, UserChange 5, IssuesChangesNotificationBuilder 4
+ 8 server/sonar-db-core/src/main/java/org/sonar/db/Database.java                                    160 | sum  23637 | Database 160
+ 9 server/sonar-web/design-system/src/sonar-aligned/components/FlagMessage.tsx                      153 | sum  24042 | FlagMessage 151, DismissableFlagMessage 3
+10 server/sonar-webserver-ws/src/main/java/org/sonar/server/ws/ServletResponse.java                 150 | sum  24639 | noContent 94, newJsonWriter 37, ServletResponse 15, setHeader 7
+11 server/sonar-web/src/main/js/components/common/Link.tsx                                          143 | sum  24772 | Link 140, LinkProps 4
+12 server/sonar-web/design-system/src/components/Spinner.tsx                                        141 | sum  24924 | Spinner 141
+13 server/sonar-web/design-system/src/helpers/theme.ts                                              134 | sum  25546 | themeBorder 97, themeContrast 68, themeShadow 10, getProp 2
+14 sonar-plugin-api-impl/src/main/java/org/sonar/api/batch/sensor/issue/internal/DefaultIssue.java  133 | sum  26449 | DefaultIssue 100, forRule 25, overrideSeverity 4, ruleDescriptionContextKey 4
+15 server/sonar-db-core/src/main/java/org/sonar/db/DatabaseUtils.java                               129 | sum  28971 | DatabaseUtils 73, executeLargeInputs 38, tableColumnExists 25, executeLargeUpdates 17
+16 server/sonar-webserver-ws/src/main/java/org/sonar/server/ws/WsUtils.java                         128 | sum  29235 | writeProtobuf 125, WsUtils 7, createHtmlExternalLink 5
+17 server/sonar-web/design-system/src/sonar-aligned/components/buttons/Button.tsx                   123 | sum  29518 | Button 120, ButtonProps 5
+18 server/sonar-web/src/main/js/types/users.ts                                                      120 | sum  30109 | CurrentUser 43, LoggedInUser 31, UserBase 18, NoticeType 13
+19 sonar-core/src/main/java/org/sonar/core/util/Slug.java                                           113 | sum  30692 | toLowerCase 90, replaceAll 18, slugify 5
+20 server/sonar-web/src/main/js/apps/quality-gates/components/AddConditionModal.tsx                 112 | sum  31169 | error 111, AddConditionModal 1
+21 server/sonar-web/src/main/js/apps/quality-gates/components/EditConditionModal.tsx                112 | sum  31550 | error 111, EditConditionModal 1
+22 server/sonar-web/src/main/js/helpers/urls.ts                                                     106 | sum  34408 | getProjectUrl 17, getRulesUrl 10, getComponentDrilldownUrl 9, CodeScope 8
+23 server/sonar-webserver/src/main/java/org/sonar/server/platform/platformlevel/PlatformLevel.java  106 | sum  35482 | addAll 93, getContainer 11, addIfStartupLeader 5, PlatformLevel 4
+24 server/sonar-web/src/main/js/sonar-aligned/types/component.ts                                    104 | sum  35757 | ComponentQualifier 75, Visibility 29, Breadcrumb 6, LightComponent 2
+25 server/sonar-web/src/main/js/sonar-aligned/types/metrics.ts                                      103 | sum  36025 | MetricKey 75, MetricType 57
+   first 20: 31169 characters; 2301/6447 other files use it directly
+## the assembly (used by <= 2)
+   erver/sonar-webserver/src/main/java/org/sonar/server/platform/platformlevel/PlatformLevel4.java uses  279
+   ain/java/org/sonar/ce/task/projectanalysis/container/ProjectAnalysisTaskContainerPopulator.java uses  136
+   sonar-scanner-engine/src/main/java/org/sonar/scanner/bootstrap/SpringScannerContainer.java      uses  112
+   server/sonar-db-dao/src/main/java/org/sonar/db/DaoModule.java                                   uses   85
+   plugins/sonar-xoo-plugin/src/main/java/org/sonar/xoo/XooPlugin.java                             uses   70
+   sonar-webserver-webapi-v2/src/main/java/org/sonar/server/v2/config/PlatformLevel4WebConfig.java uses   65
+   sonar-ws/src/main/java/org/sonarqube/ws/client/WsClient.java                                    uses   64
+   server/sonar-web/design-system/src/components/icons/index.ts                                    uses   50
+   erver/sonar-webserver/src/main/java/org/sonar/server/platform/platformlevel/PlatformLevel1.java uses   50
+   erver/sonar-webserver-webapi/src/main/java/org/sonar/server/measure/ws/ComponentTreeAction.java uses   45
+   server/sonar-webserver-webapi/src/main/java/org/sonar/server/issue/ws/SearchAction.java         uses   38
+   server/sonar-web/src/main/js/app/utils/startReactApp.tsx                                        uses   37

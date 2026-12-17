@@ -1,0 +1,60 @@
+
+### sqlfluff: 2490 rules, 735 files with rules
+title+description: 44 tasks create 158 of their 679 files (23%; 1 in folders that did not exist), 56 tasks create nothing
+  boyan   2 folders | created files in a proposed folder  104 (66%; of the reachable 66%) | tasks  28 of 44 | extension right 104/104 | shown: creating tasks 39/44, others 37/56 | proposed folders right 29/128
+  boyan   3 folders | created files in a proposed folder  104 (66%; of the reachable 66%) | tasks  28 of 44 | extension right 104/104 | shown: creating tasks 39/44, others 37/56 | proposed folders right 29/153
+  magura  2 folders | created files in a proposed folder  122 (77%; of the reachable 78%) | tasks  34 of 44 | extension right 122/122 | shown: creating tasks 38/44, others 34/56 | proposed folders right 35/123
+  magura  3 folders | created files in a proposed folder  124 (78%; of the reachable 79%) | tasks  35 of 44 | extension right 124/124 | shown: creating tasks 38/44, others 34/56 | proposed folders right 36/144
+  boyan -> magura, 2 folders, created files reached per task: 7 better / 1 worse, p=0.0703
+newcomer: 43 tasks create 156 of their 674 files (23%; 1 in folders that did not exist), 55 tasks create nothing
+  boyan   2 folders | created files in a proposed folder  123 (79%; of the reachable 79%) | tasks  31 of 43 | extension right 123/123 | shown: creating tasks 36/43, others 34/55 | proposed folders right 33/116
+  boyan   3 folders | created files in a proposed folder  123 (79%; of the reachable 79%) | tasks  31 of 43 | extension right 123/123 | shown: creating tasks 36/43, others 34/55 | proposed folders right 33/133
+  magura  2 folders | created files in a proposed folder   90 (58%; of the reachable 58%) | tasks  29 of 43 | extension right 90/90 | shown: creating tasks 37/43, others 38/55 | proposed folders right 30/121
+  magura  3 folders | created files in a proposed folder  125 (80%; of the reachable 81%) | tasks  32 of 43 | extension right 125/125 | shown: creating tasks 37/43, others 38/55 | proposed folders right 33/137
+  boyan -> magura, 2 folders, created files reached per task: 2 better / 5 worse, p=0.4531
+qwen2.5-coder:3b: 43 tasks create 156 of their 674 files (23%; 1 in folders that did not exist), 55 tasks create nothing
+  boyan   2 folders | created files in a proposed folder   70 (45%; of the reachable 45%) | tasks  23 of 43 | extension right 70/70 | shown: creating tasks 35/43, others 33/55 | proposed folders right 23/111
+  boyan   3 folders | created files in a proposed folder   70 (45%; of the reachable 45%) | tasks  23 of 43 | extension right 70/70 | shown: creating tasks 35/43, others 33/55 | proposed folders right 23/132
+  magura  2 folders | created files in a proposed folder   72 (46%; of the reachable 46%) | tasks  24 of 43 | extension right 72/72 | shown: creating tasks 34/43, others 35/55 | proposed folders right 24/112
+  magura  3 folders | created files in a proposed folder   76 (49%; of the reachable 49%) | tasks  26 of 43 | extension right 76/76 | shown: creating tasks 34/43, others 35/55 | proposed folders right 26/132
+  boyan -> magura, 2 folders, created files reached per task: 2 better / 1 worse, p=1.0000
+
+### sonar: 70394 rules, 7637 files with rules
+title+description: 42 tasks create 727 of their 3990 files (18%; 511 in folders that did not exist), 58 tasks create nothing
+  boyan   2 folders | created files in a proposed folder    8 (1%; of the reachable 4%) | tasks   6 of 42 | extension right 8/8 | shown: creating tasks 39/42, others 39/58 | proposed folders right 6/129
+  boyan   3 folders | created files in a proposed folder    9 (1%; of the reachable 4%) | tasks   7 of 42 | extension right 9/9 | shown: creating tasks 39/42, others 39/58 | proposed folders right 7/168
+  magura  2 folders | created files in a proposed folder   13 (2%; of the reachable 6%) | tasks   7 of 42 | extension right 13/13 | shown: creating tasks 39/42, others 45/58 | proposed folders right 7/145
+  magura  3 folders | created files in a proposed folder   13 (2%; of the reachable 6%) | tasks   7 of 42 | extension right 13/13 | shown: creating tasks 39/42, others 45/58 | proposed folders right 7/194
+  boyan -> magura, 2 folders, created files reached per task: 2 better / 1 worse, p=1.0000
+general (qwen3.6): 42 tasks create 727 of their 3990 files (18%; 511 in folders that did not exist), 58 tasks create nothing
+  boyan   2 folders | created files in a proposed folder    5 (1%; of the reachable 2%) | tasks   3 of 42 | extension right 5/5 | shown: creating tasks 34/42, others 40/58 | proposed folders right 3/128
+  boyan   3 folders | created files in a proposed folder    5 (1%; of the reachable 2%) | tasks   3 of 42 | extension right 5/5 | shown: creating tasks 34/42, others 40/58 | proposed folders right 3/172
+  magura  2 folders | created files in a proposed folder    6 (1%; of the reachable 3%) | tasks   3 of 42 | extension right 6/6 | shown: creating tasks 39/42, others 43/58 | proposed folders right 4/144
+  magura  3 folders | created files in a proposed folder    6 (1%; of the reachable 3%) | tasks   3 of 42 | extension right 6/6 | shown: creating tasks 39/42, others 43/58 | proposed folders right 4/194
+  boyan -> magura, 2 folders, created files reached per task: 2 better / 1 worse, p=1.0000
+general (ministral3b): 42 tasks create 727 of their 3990 files (18%; 511 in folders that did not exist), 58 tasks create nothing
+  boyan   2 folders | created files in a proposed folder    2 (0%; of the reachable 1%) | tasks   2 of 42 | extension right 2/2 | shown: creating tasks 31/42, others 42/58 | proposed folders right 2/129
+  boyan   3 folders | created files in a proposed folder    2 (0%; of the reachable 1%) | tasks   2 of 42 | extension right 2/2 | shown: creating tasks 31/42, others 42/58 | proposed folders right 2/167
+  magura  2 folders | created files in a proposed folder    5 (1%; of the reachable 2%) | tasks   3 of 42 | extension right 5/5 | shown: creating tasks 37/42, others 44/58 | proposed folders right 3/140
+  magura  3 folders | created files in a proposed folder    5 (1%; of the reachable 2%) | tasks   3 of 42 | extension right 5/5 | shown: creating tasks 37/42, others 44/58 | proposed folders right 3/180
+  boyan -> magura, 2 folders, created files reached per task: 1 better / 0 worse, p=1.0000
+
+### flink: 36877 rules, 7065 files with rules
+title+description: 48 tasks create 631 of their 2615 files (24%; 516 in folders that did not exist), 52 tasks create nothing
+  boyan   2 folders | created files in a proposed folder    8 (1%; of the reachable 7%) | tasks   4 of 48 | extension right 8/8 | shown: creating tasks 34/48, others 23/52 | proposed folders right 4/94
+  boyan   3 folders | created files in a proposed folder   10 (2%; of the reachable 9%) | tasks   4 of 48 | extension right 10/10 | shown: creating tasks 34/48, others 23/52 | proposed folders right 5/123
+  magura  2 folders | created files in a proposed folder   10 (2%; of the reachable 9%) | tasks   5 of 48 | extension right 10/10 | shown: creating tasks 38/48, others 30/52 | proposed folders right 6/124
+  magura  3 folders | created files in a proposed folder   13 (2%; of the reachable 11%) | tasks   7 of 48 | extension right 13/13 | shown: creating tasks 38/48, others 30/52 | proposed folders right 9/167
+  boyan -> magura, 2 folders, created files reached per task: 3 better / 1 worse, p=0.6250
+general (qwen3.6): 48 tasks create 631 of their 2615 files (24%; 516 in folders that did not exist), 52 tasks create nothing
+  boyan   2 folders | created files in a proposed folder    2 (0%; of the reachable 2%) | tasks   1 of 48 | extension right 2/2 | shown: creating tasks 30/48, others 29/52 | proposed folders right 1/97
+  boyan   3 folders | created files in a proposed folder    2 (0%; of the reachable 2%) | tasks   1 of 48 | extension right 2/2 | shown: creating tasks 30/48, others 29/52 | proposed folders right 1/122
+  magura  2 folders | created files in a proposed folder    5 (1%; of the reachable 4%) | tasks   4 of 48 | extension right 5/5 | shown: creating tasks 35/48, others 34/52 | proposed folders right 4/122
+  magura  3 folders | created files in a proposed folder    6 (1%; of the reachable 5%) | tasks   4 of 48 | extension right 6/6 | shown: creating tasks 35/48, others 34/52 | proposed folders right 5/160
+  boyan -> magura, 2 folders, created files reached per task: 3 better / 0 worse, p=0.2500
+general (ministral3b): 48 tasks create 631 of their 2615 files (24%; 516 in folders that did not exist), 52 tasks create nothing
+  boyan   2 folders | created files in a proposed folder    1 (0%; of the reachable 1%) | tasks   1 of 48 | extension right 1/1 | shown: creating tasks 29/48, others 20/52 | proposed folders right 1/82
+  boyan   3 folders | created files in a proposed folder    1 (0%; of the reachable 1%) | tasks   1 of 48 | extension right 1/1 | shown: creating tasks 29/48, others 20/52 | proposed folders right 1/96
+  magura  2 folders | created files in a proposed folder    1 (0%; of the reachable 1%) | tasks   1 of 48 | extension right 1/1 | shown: creating tasks 31/48, others 26/52 | proposed folders right 1/95
+  magura  3 folders | created files in a proposed folder    1 (0%; of the reachable 1%) | tasks   1 of 48 | extension right 1/1 | shown: creating tasks 31/48, others 26/52 | proposed folders right 1/113
+  boyan -> magura, 2 folders, created files reached per task: 1 better / 1 worse, p=1.0000

@@ -2,7 +2,7 @@
 
 > **Status (2026-11-28, running):** SonarQube is in progress and Flink is queued.
 > The generalizer runs on panteon, one process at a time, sonar then flink.
-> **Results: not yet** (§7 is to be filled from `sonar/results.md` / `flink/results.md`).
+> **Results: `results.md`** (2026-12-17). Its §6 lists where the wording below is too strong or differs from the raw files; the raw files are right.
 > This README is written so that another session can write the paper's *Evaluation* section from it
 > without re-deriving anything. The paper draft is `article_v4.md` (section "Planned evaluation" is
 > to be replaced). The plan with the hypotheses is in `PLAN.md`. This file is what was actually done.

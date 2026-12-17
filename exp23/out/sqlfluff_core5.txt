@@ -1,0 +1,41 @@
+sqlfluff: 359 program files without tests, 2458 linked pairs
+## the foundation
+ 1 src/sqlfluff/core/rules/base.py                                                                  106 | sum   2291 | BaseRule 89, LintResult 85, EvalResultType 14, register 4
+ 2 src/sqlfluff/core/rules/crawlers.py                                                               78 | sum   2800 | SegmentSeekerCrawler 66, RootOnlyCrawler 10, crawl 1, BaseCrawler 1
+ 3 src/sqlfluff/core/parser/grammar/sequence.py                                                      67 | sum   3995 | Sequence 66, Bracketed 35, get_bracket_from_dialect 1
+ 4 src/sqlfluff/core/dialects/base.py                                                                62 | sum   4840 | sets 33, copy_as 27, Dialect 25, get_grammar 18
+ 5 src/sqlfluff/core/parser/segments/common.py                                                       61 | sum   5335 | SymbolSegment 33, CodeSegment 27, IdentifierSegment 27, WhitespaceSegment 24
+ 6 src/sqlfluff/utils/functional/segments.py                                                         60 | sum   6080 | reversed 19, Segments 19, first 18, last 15
+ 7 src/sqlfluff/core/rules/fix.py                                                                    54 | sum   7407 | LintFix 53, delete 26, create_before 13, create_after 13
+ 8 src/sqlfluff/core/parser/segments/meta.py                                                         49 | sum   8526 | Indent 31, Dedent 29, ImplicitIndent 17, MetaSegment 13
+ 9 sqlfluffrs/sqlfluffrs_lexer/src/lexer.rs                                                          48 | sum  11504 | warning 20, Lexer 10, LexInput 7, exit 5
+10 sqlfluffrs/sqlfluffrs_python/src/token.rs                                                         48 | sum  14022 | upper 23, lower 19, block_type 4, RsToken 4
+11 src/sqlfluff/cli/commands.py                                                                      43 | sum  18772 | dialects 42, render 1
+12 sqlfluffrs/sqlfluffrs_parser/src/parser/match_result.rs                                           42 | sum  22678 | MatchResult 29, empty_at 19, MetaSegment 13, start 8
+13 src/sqlfluff/core/dialects/__init__.py                                                            39 | sum  22978 | load_raw_dialect 27, dialect_readout 8, dialect_selector 7, DialectTuple 1
+14 sqlfluffrs/sqlfluffrs_parser/src/parser/table_driven/frame.rs                                     38 | sum  24374 | iter 31, push 23, TableParseFrame 9, TableFrameResult 7
+15 sqlfluffrs/sqlfluffrs_types/src/grammar_tables.rs                                                 38 | sum  26045 | next 35, get_string 3, get_inst 3, SimpleHintData 3
+16 src/sqlfluff/core/parser/types.py                                                                 38 | sum  26190 | ParseMode 32, SimpleHintType 8, BracketPairTuple 1, DialectElementType 1
+17 src/sqlfluff/core/parser/grammar/anyof.py                                                         37 | sum  27398 | OneOf 36, AnyNumberOf 29, OptionallyBracketed 27, AnySetOf 19
+18 src/sqlfluff/core/parser/matchable.py                                                             37 | sum  27567 | Matchable 37
+19 src/sqlfluff/core/errors.py                                                                       35 | sum  29077 | SQLFluffUserError 15, SQLTemplaterError 11, SQLParseError 11, SQLBaseError 10
+20 src/sqlfluff/core/templaters/base.py                                                              35 | sum  30894 | TemplatedFile 26, RawFileSlice 13, TemplatedFileSlice 11, RawTemplater 6
+21 src/sqlfluff/core/parser/grammar/delimited.py                                                     34 | sum  31384 | Delimited 34, OptionallyDelimited 6
+22 src/sqlfluff/core/parser/lexer.py                                                                 34 | sum  34353 | RegexLexer 23, StringLexer 17, exit 5, PyLexer 4
+23 src/sqlfluff/dialects/dialect_ansi.py                                                             34 | sum  47982 | StatementSegment 19, UnorderedSelectStatementSegment 14, SelectStatementSegment 13, CreateTableStatementSegment 10
+24 sqlfluffrs/sqlfluffrs_types/src/parser.rs                                                         33 | sum  48379 | ParseMode 32, union 2, RootGrammar 1, SimpleHint 1
+25 sqlfluffrs/sqlfluffrs_parser/src/parser/cache.rs                                                  32 | sum  48804 | iter 31, with_capacity 7, TableParseCache 1, TableCacheKey 1
+   first 20: 30894 characters; 255/339 other files use it directly
+## the assembly (used by <= 2)
+   sqlfluffrs/sqlfluffrs_parser/src/parser/table_driven/sequence.rs                                uses   25
+   src/sqlfluff/dialects/dialect_bigquery.py                                                       uses   21
+   src/sqlfluff/dialects/dialect_oracle.py                                                         uses   21
+   src/sqlfluff/dialects/dialect_postgres.py                                                       uses   21
+   src/sqlfluff/dialects/dialect_exasol.py                                                         uses   19
+   src/sqlfluff/dialects/dialect_snowflake.py                                                      uses   19
+   src/sqlfluff/dialects/dialect_tsql.py                                                           uses   19
+   sqlfluffrs/sqlfluffrs_parser/src/parser/table_driven/bracketed.rs                               uses   18
+   src/sqlfluff/dialects/dialect_clickhouse.py                                                     uses   18
+   src/sqlfluff/dialects/dialect_sparksql.py                                                       uses   18
+   src/sqlfluff/dialects/dialect_vertica.py                                                        uses   18
+   src/sqlfluff/rules/layout/__init__.py                                                           uses   18

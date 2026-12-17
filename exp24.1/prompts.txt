@@ -1,0 +1,12 @@
+# One universal prompt a line: name | text. It goes after the information and "Task: ...". No word about files, code or folders.
+main | What is the most important in this information for the task? Write out up to 5 points.
+exact | What is the most important in this information for the task? Write out up to 5 points. Copy the names exactly as they are written in the information.
+forget | In a moment you will forget all this information and will have only your own notes. Write down up to 5 points you must remember to do the task.
+colleague | A colleague will do the task and will not see this information. Write out for them up to 5 points from it that they cannot do without.
+first | Where in this information would you look first to do the task? Name up to 5 places, the most likely first.
+why | Write out up to 5 points of this information that the task needs. After each one say in a few words why it is needed.
+about | First say in one sentence what the task is about. Then write out up to 5 points of this information that are about exactly that.
+words | The task and the information may call the same thing by different words. Write out up to 5 points of the information that mean what the task speaks about.
+drop | Most of this information is not needed for the task. Throw away everything that is not needed and write out what is left, up to 5 points.
+none | Write out up to 5 points of this information that help to do the task. If nothing in it helps, answer with one word: NOTHING.
+check | Choose up to 5 points of this information for the task. Before you answer, check each one: can the task be done without it? If it can, leave it out.

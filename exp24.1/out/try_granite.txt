@@ -1,0 +1,87 @@
+TASK fix: map deprecated semicolon_newline onto CV06 multiline_newline
+Brief summary Map the deprecated L052 semicolon_newline config onto multiline_newline under [sqlfluff:rules:convention.terminator], with a warning so existing configs keep working. Changelog & Docs This PR does not include a changelog entry (legacy config mapping) Docs not required (current option is already documented; historical rename notes omitted per review) Testing pytest test/core/config/validate_test.py test/rules/yaml_test_cases_test.py -k 'CV06 or validate_configs or semicolon' -q (75 passed) AI assistance disclosure AI tooling helped locate the L052→CV06 rename. I reviewed the change against removed.py / validate.py and 
+GOLD ['src/sqlfluff/core/config/removed.py']
+
+== main | read 11.0 s, wrote 150 tokens in 3.7 s
+1. The task involves mapping the deprecated configuration `semicolon_newline` (L052) to `multiline_newline` under the configuration `[sqlfluff:rules:convention.terminator]`.
+
+2. The mapping should include a warning to ensure that existing configurations continue to work as expected.
+
+3. No changelog entry is required for this update, as it pertains to a legacy configuration mapping.
+
+4. Documentation updates are not necessary, as the current option is already documented, and historical rename notes are omitted per review.
+
+5. The task includes testing via pytest with specific test cases (`test
+
+== exact | read 0.2 s, wrote 21 tokens in 0.5 s
+1. src
+2. cli
+3. core
+4. dialects
+5. rules
+
+== forget | read 0.3 s, wrote 196 tokens in 4.9 s
+1. Update the configuration mapping in the `validate.py` file to map the deprecated `semicolon_newline` (L052) to `multiline_newline` under the `[sqlfluff:rules:convention.terminator]` section.  
+2. Add a warning or deprecation notice in the configuration validation process to ensure that existing configurations continue to work without breaking existing setups.  
+3. Ensure that the change is reflected in the relevant documentation or comments, noting that the historical rename is omitted per review.  
+4. Run the provided pytest tests (`test/core/config/validate_test.py` and `test/rules/yaml_t
+
+== colleague | read 0.3 s, wrote 308 tokens in 7.7 s
+1. **Configuration Mapping**: The task involves mapping the deprecated configuration `semicolon_newline` (L052) to the new configuration `multiline_newline` under the section `[sqlfluff:rules:convention.terminator]`. This requires understanding how the configuration options are structured within the SQLFluff configuration files.
+
+2. **Warning Implementation**: When making the mapping, a warning needs to be implemented to ensure that existing configurations continue to work without breaking existing setups. This involves adding a deprecation warning or similar mechanism to alert users of the ch
+
+== first | read 0.3 s, wrote 241 tokens in 6.0 s
+1. **core/config/validate.py** – This file contains the logic for validating configuration settings, including the mapping of deprecated options like `semicolon_newline` to new ones such as `multiline_newline`.
+
+2. **core/config/removed.py** – This file likely lists deprecated configuration options that need to be migrated, helping to identify which settings (e.g., `semicolon_newline`) should be updated.
+
+3. **rules/convention/terminator** – Since the task involves mapping `semicolon_newline` onto `multiline_newline` under the specific rule `[sqlfluff:rules:convention.terminator]`, the relevan
+
+== why | read 0.3 s, wrote 226 tokens in 5.6 s
+1. **Mapping Deprecated Config**: It is needed to map the deprecated `semicolon_newline` (L052) configuration onto `multiline_newline` under `[sqlfluff:rules:convention.terminator]` to ensure backward compatibility with existing configurations.
+
+2. **Adding a Warning**: Including a warning is necessary to inform users that the new configuration (`multiline_newline`) is the preferred option, while still allowing existing `semicolon_newline` configs to function without breaking changes.
+
+3. **Maintaining Documentation**: Although the docs are not required for this specific change (as the current
+
+== about | read 0.3 s, wrote 178 tokens in 4.4 s
+The task is about mapping the deprecated configuration option semicolon_newline (L052) to multiline_newline under the convention rule for terminator in sqlfluff. 
+
+1. The mapping involves updating the configuration from semicolon_newline to multiline_newline within the [sqlfluff:rules:convention.terminator] section.
+2. A warning should be implemented to ensure that existing configurations continue to work without breaking existing setups.
+3. The change does not require a changelog entry due to its nature as a legacy config mapping.
+4. Documentation is not required as the current option is alre
+
+== words | read 0.3 s, wrote 175 tokens in 4.3 s
+1. The task involves mapping the deprecated configuration option `semicolon_newline` (L052) to the new option `multiline_newline` under the configuration section `[sqlfluff:rules:convention.terminator]`.
+
+2. This mapping should include a warning to ensure that existing configurations continue to work without issues.
+
+3. The change does not require a new changelog entry due to it being a legacy config mapping.
+
+4. Documentation updates are not necessary as the current option is already documented; historical rename notes are omitted per review.
+
+5. Testing for this change should be performed us
+
+== drop | read 0.3 s, wrote 137 tokens in 3.4 s
+1. Map the deprecated `semicolon_newline` (L052) configuration onto `multiline_newline` under `[sqlfluff:rules:convention.terminator]`.
+2. Include a warning to ensure existing configurations continue to work.
+3. No changelog entry is required for this migration (legacy config mapping).
+4. Documentation updates are not necessary as the current option is already documented; historical rename notes are omitted per review.
+5. Testing should be performed using `pytest` with the following tests: `test/core/config/validate_test.py`, `test/rules/yaml_test_cases_test.py` with the keyword `'CV06 or vali
+
+== none | read 0.3 s, wrote 86 tokens in 2.1 s
+1. Rename deprecated config L052 semicolon_newline to CV06 multiline_newline under [sqlfluff:rules:convention.terminator].
+2. Add a warning to ensure existing configs continue to work.
+3. Update validation in removed.py and validate.py to reflect the change.
+4. Ensure documentation remains current; no new changelog entry required.
+5. Implement testing with pytest to verify functionality and compatibility.
+
+== check | read 0.3 s, wrote 200 tokens in 5.0 s
+1. **Mapping Configuration**: The task involves mapping the deprecated configuration `semicolon_newline` (L052) to the new `multiline_newline` under the section `[sqlfluff:rules:convention.terminator]`.
+
+2. **Warning Implementation**: A warning mechanism must be implemented to ensure that existing configurations continue to work seamlessly after the change.
+
+3. **Testing Coverage**: The change must be validated through testing, specifically using `pytest` with the test files `test/core/config/validate_test.py` and `test/rules/yaml_test_cases_test.py`, focusing on tests related to `CV06` or `va
+END

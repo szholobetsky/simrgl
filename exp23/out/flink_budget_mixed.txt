@@ -1,0 +1,70 @@
+# used by many
+flink-core/src/main/java/org/apache/flink/types/SerializableOptional.java: ofNullable, ifPresent, SerializableOptional, toOptional
+flink-python/pyflink/table/expression.py: Expression, cardinality, then, JsonOnNull, sqrt, millis, printf
+flink-python/pyflink/datastream/functions.py: KeySelector, ReduceFunction, Partitioner, FlatMapFunction, MapFunction, KeyedStateStore, KeyedProcessFunction, WindowFunction
+flink-table/flink-sql-client/src/main/java/org/apache/flink/table/client/gateway/Executor.java: Executor
+flink-python/pyflink/__init__.py: keyword, wrapper, add_version_doc
+flink-annotations/src/main/java/org/apache/flink/annotation/Experimental.java: Experimental
+flink-python/pyflink/table/types.py: ArrayType, DecimalType, TimestampType, MapType, FIELD, unit, AtomicType, RawType, VarCharType, SMALLINT, RowField
+flink-table/flink-table-planner/src/main/java/org/apache/flink/table/planner/plan/nodes/exec/ExecNode.java: ExecNode
+flink-python/pyflink/metrics/metricbase.py: MetricGroup, Meter, Distribution, gauge
+flink-python/pyflink/common/config_options.py: ConfigOption, ConfigOptions, default_value, string_type
+flink-runtime/src/main/java/org/apache/flink/runtime/checkpoint/MasterState.java: bytes, MasterState
+flink-python/pyflink/common/job_status.py: JobStatus
+flink-python/pyflink/table/udf.py: gateway, UserDefinedFunction, TableFunction, FunctionContext, ScalarFunction
+flink-table/flink-table-planner/src/main/java/org/apache/calcite/tools/RelBuilder.java: push, RelBuilder, Field, hints, collation, cursor, currentRow, correlate
+flink-core/src/main/java/org/apache/flink/api/common/typeutils/TypeComparator.java: TypeComparator
+flink-core/src/main/java/org/apache/flink/util/FlinkException.java: FlinkException
+flink-python/pyflink/fn_execution/stream_slow.py: InputStream, OutputStream, write_double, read_float
+flink-runtime/src/main/java/org/apache/flink/runtime/rest/messages/EmptyRequestBody.java: EmptyRequestBody
+flink-core/src/main/java/org/apache/flink/util/FlinkRuntimeException.java: FlinkRuntimeException
+flink-table/flink-table-common/src/main/java/org/apache/flink/table/utils/DateTimeUtils.java: toMillis, Pair, DateTimeUtils, toLocalDate, fraction
+flink-core/src/main/java/org/apache/flink/api/common/eventtime/Watermark.java: Watermark, getTimestamp
+flink-runtime/src/main/java/org/apache/flink/runtime/io/network/buffer/Buffer.java: Buffer, isBuffer, getDataType, toDebugString
+flink-python/pyflink/table/catalog.py: ObjectPath, Catalog, CatalogPartitionSpec, CatalogBaseTable, Procedure
+flink-runtime/src/main/java/org/apache/flink/runtime/jobgraph/JobVertexID.java: JobVertexID, fromHexString, writeTo, fromByteBuf
+flink-core/src/main/java/org/apache/flink/api/common/typeutils/TypeSerializerSnapshot.java: TypeSerializerSnapshot, writeVersionedSnapshot, readVersionedSnapshot
+flink-core/src/main/java/org/apache/flink/configuration/description/TextElement.java: code, text, TextElement, getStyles
+flink-core/src/main/java/org/apache/flink/core/fs/Path.java: toUri, getParent, suffix, isAbsolute
+flink-formats/flink-orc/src/main/java/org/apache/flink/orc/OrcFilters.java: child, Predicate, children, OrcFilters
+flink-core/src/main/java/org/apache/flink/api/dag/Transformation.java: Transformation, getTransitivePredecessors, getId, getOutputType
+flink-table/flink-table-api-java/src/main/java/org/apache/flink/table/catalog/CatalogManager.java: classLoader, executionConfig, CatalogManager, qualifyIdentifier
+flink-core/src/main/java/org/apache/flink/api/common/functions/OpenContext.java: OpenContext
+flink-core/src/main/java/org/apache/flink/util/StringUtils.java: StringUtils, arrayAwareToString, isNullOrWhitespaceOnly, hexStringToByte
+flink-table/flink-table-common/src/main/java/org/apache/flink/table/types/inference/CallContext.java: CallContext, newValidationError
+flink-scala/src/main/scala/org/apache/flink/runtime/types/JavaIterableWrapperSerializer.scala: Some
+flink-runtime/src/main/java/org/apache/flink/runtime/clusterframework/types/ResourceID.java: ResourceID, getStringWithMetadata, getResourceIdString, generate
+flink-core/src/main/java/org/apache/flink/core/io/SimpleVersionedSerializer.java: SimpleVersionedSerializer
+flink-core/src/main/java/org/apache/flink/util/MutableObjectIterator.java: MutableObjectIterator
+flink-core/src/main/java/org/apache/flink/util/ExceptionUtils.java: ExceptionUtils, rethrow, firstOrSuppressed, stringifyException
+flink-runtime/src/main/java/org/apache/flink/runtime/rest/HttpMethodWrapper.java: HttpMethodWrapper, getNettyHttpMethod
+flink-table/flink-table-common/src/main/java/org/apache/flink/table/data/binary/BinaryStringData.java: toLowerCase, toUpperCase, BinaryStringData, endsWith
+flink-runtime/src/main/java/org/apache/flink/runtime/operators/DriverStrategy.java: DriverStrategy, firstDam, secondDam, isMaterializing
+flink-table/flink-table-planner/src/main/scala/org/apache/flink/table/planner/plan/rules/physical/batch/BatchPhysicalSingleRowJoinRule.scala: ConverterRule
+flink-table/flink-table-api-java/src/main/java/org/apache/flink/table/functions/DeclarativeAggregateFunction.java: operand, getKind, DeclarativeAggregateFunction, mergeOperand
+flink-runtime/src/main/java/org/apache/flink/runtime/rest/messages/ResponseBody.java: ResponseBody
+flink-core/src/main/java/org/apache/flink/core/fs/FileSystem.java: FileSystem, WriteMode, initialize, createRecoverableWriter
+flink-table/flink-table-api-java/src/main/java/org/apache/flink/table/api/internal/TableResultInternal.java: TableResultInternal
+flink-python/pyflink/table/table_result.py: wait, TableResult
+flink-core/src/main/java/org/apache/flink/api/common/serialization/SerializerConfig.java: SerializerConfig
+flink-runtime/src/main/java/org/apache/flink/runtime/io/network/buffer/NetworkBuffer.java: order, capacity, arrayOffset, alloc
+flink-python/pyflink/common/types.py: RowKind, get_row_kind, set_field_names, set_row_kind
+flink-python/pyflink/common/io.py: InputFormat
+
+# uses many: where things are put together
+flink-python/pyflink/table/__init__.py: TableEnvironment, TableResult, TableFunction, Expression, Module, RowKind, MapView, ListView, DataView, WriteMode, TableSink, SqlDialect, ResultKind, TableSource, TableSchema, TableConfig, ModuleEntry, sinks, StatementSet, GroupedTable, CsvTableSink, ExplainDetail, ChangelogMode, ScalarFunction, CsvTableSource, UserDefinedType, TableDescriptor, FunctionContext, sources, FormatDescriptor, OverWindowedTable, GroupWindowedTable, EnvironmentSettings, StreamTableEnvironment
+flink-runtime/src/main/java/org/apache/flink/runtime/scheduler/adaptivebatch/AdaptiveBatchSchedulerFactory.java: Factory, executionConfig, Executor, getProducedDataSets, JobType, getJobID, castInto, SlotPool, JobGraph, JobVertex, getJobType, BlobWriter, orElseThrow, getVertices, SchedulerNG, JobVertexID, ForwardGroup, getSerializedExecutionConfig, ShuffleMaster, SchedulerType, SlotPoolService, JobEventManager, FailureEnricher, ExecutionOptions, BatchShuffleMode
+flink-scala/src/main/scala/org/apache/flink/api/scala/codegen/TypeInformationGen.scala: getInfoFor, EitherTypeInfo, Field, PojoTypeInfo, desc, Some, mkSeq, Value, mkList, mkCall, PojoField, TryTypeInfo, UnitTypeInfo, mkAsInstanceOf, createTypeInfo, OptionTypeInfo, GenericTypeInfo, getUDTDescriptor, SerializerConfig
+flink-yarn/src/main/java/org/apache/flink/yarn/YarnClusterDescriptor.java: ifPresent, getCredentials, getTokens, setString, token, printf, addToken, Resource, MemorySize, toLowerCase, ConfigUtils, toUri, isRemotePath, ConfigOption, tokens, getenv, getResourceKey, getUserArtifacts, isPython, endsWith, JobGraph, getProgramArguments, setAclsFor, isNullOrWhitespaceOnly, getTaskManagerMemoryMB, getRpcPort, getHomeDir, fromConfig, FileSystem, FileStatus, ofMebiBytes, getUserName, getUserJars, generateJvmParametersStr, decodedPath, StringUtils, RestOptions, PluginUtils, CoreOptions, generateDynamicConfigsStr, getPythonJar, getMaxVcores, PluginConfig, makeQualified, isNullOrEmpty, getPluginsDir, useTicketCache, FlinkException, CollectionUtil, BootstrapTools, uploadFlinkDist, isLoginPossible, getStartCommand, addShutdownHook, SecurityOptions, PipelineOptions, ConfigConstants, getApplicationId, ShutdownHookUtil, DistributedCache, uncheckedFunction, setMasterMemoryMB, getMasterMemoryMB, getApplicationDir, YarnLogConfigUtil
+flink-python/pyflink/common/__init__.py: RestartStrategyConfiguration, JobClient, ConfigOption, AvroRowSerializationSchema, RowKind, JobStatus, ConfigOptions, Instant, RestartStrategies, JobExecutionResult, InputDependencyConstraint, CsvRowSerializationSchema, JsonRowSerializationSchema, CsvRowDeserializationSchema, JsonRowDeserializationSchema, AvroRowDeserializationSchema
+flink-connectors/flink-connector-hive/src/main/java/org/apache/flink/connectors/hive/HiveSource.java: ObjectPath, splits, getLimit, conf, BulkFormat, infer, toMillis, Provider, getNumFiles, getFullName, Boundedness, JobConfWrapper, FileEnumerator, SplitEnumerator, HiveSourceSplit
+flink-runtime/src/main/java/org/apache/flink/runtime/taskmanager/RuntimeEnvironment.java: Environment, TaskInfo, executionConfig, JobInfo, JobType, IOManager, taskmanager, executionId, JobVertexID, MemoryManager, TaskMetricGroup, SharedResources, MailboxExecutor, TaskStateManager, IndexedInputGate
+flink-formats/flink-orc/src/main/java/org/apache/flink/orc/OrcFileFormatFactory.java: ConfigOption, Expression, ChangelogMode, BulkFormat, Predicate, OrcShim, insertOnly, TableStats, BulkWriter, defaultShim, toOrcPredicate, EncodingFormat, FileSourceSplit, DynamicTableSink
+flink-python/src/main/java/org/apache/flink/client/python/PythonFunctionFactory.java: classLoader, getPythonFunction, TableConfig, moduleName, splitIndex, merge, FileUtils, Executors, maximumSize, lastIndexOf, CacheLoader, PythonFunction, addShutdownHook, RemovalListener, getGatewayServer
+flink-runtime/src/main/java/org/apache/flink/runtime/taskexecutor/DefaultJobLeaderService.java: ifPresent, Executor, fromUuidOrNull, exception, ofNullable, toUUID, location, rejection, RpcService, JobMasterId, tryReconnect, getTargetGateway, JobMasterGateway
+flink-runtime/src/main/java/org/apache/flink/runtime/rest/handler/job/JobSubmitHandler.java: Executor, ClientUtils, fileName, getUploadedFiles, supplyAsync, gateway, getJobID, JobGraph, BlobClient, Acknowledge, getRequestBody, HandlerRequest, FlinkException, JobSubmitHeaders, GatewayRetriever
+flink-formats/flink-csv/src/main/java/org/apache/flink/formats/csv/CsvFileFormatFactory.java: ifPresent, converter, ConfigOption, ChangelogMode, forSchema, BulkFormat, charAt, rebuild, convert, CsvSchema, Converter, insertOnly, TableStats, BulkWriter, forwardOptions, EncodingFormat, optionalOptions, createCsvMapper, FileSourceSplit, createObjectNode, DynamicTableSink
+flink-clients/src/main/java/org/apache/flink/client/program/StreamContextEnvironment.java: JobExecutionResult, ClientUtils, JobClient, removeKey, toMillis, jobClient, difference, StreamGraph, JobListener, ClientOptions, ExceptionUtils, addShutdownHook, rethrowException, ShutdownHookUtil
+flink-yarn/src/main/java/org/apache/flink/yarn/YarnResourceManagerDriver.java: rethrow, supplyAsync, assertNoException, resource, Resource, exception, status, toMillis, groupingBy, ResourceID, FutureUtils, getYarnFiles, getTaskExecutorProcessSpec, getRpcAddress, getCurrentDir, YarnWorkerNode, ExceptionUtils, BootstrapTools
+flink-java/src/main/java/org/apache/flink/api/java/operators/ProjectOperator.java: TupleTypeInfo, MapFunction, Operator, Tuple11, Tuple9, Tuple8, Tuple7, Tuple6, Tuple5, Tuple4, Tuple3, Tuple1, Tuple25, Tuple24, Tuple23, Tuple22, Tuple21, Tuple20, Tuple19, Tuple18, Tuple17, Tuple16, Tuple15, Tuple14, Tuple13, Tuple12, Tuple10, CompositeType, SemanticPropUtil
+flink-java/src/main/java/org/apache/flink/api/java/operators/AggregateOperator.java: addForwardedField, AggregationFunction, setCombinable, Operator, Keys, setLength, OpenContext, Aggregations, getInputDataSet, getFieldNotNull

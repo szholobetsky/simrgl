@@ -1,0 +1,50 @@
+
+### sqlfluff: 99 tasks; texts: title+description · newcomer · qwen2.5-coder:3b   (tasks with a right file in the top 10 | right files | MRR | right files per task against M)
+M                        87 · 80 · 65    = 232 | 149 · 116 · 100 = 365 | 0.592
+M + F                    92 · 82 · 66    = 240 | 141 · 111 · 91  = 343 | 0.600 | 14 better / 13 worse, p=1.0000
+M + boyan → F            90 · 80 · 67    = 237 | 140 · 112 · 95  = 347 | 0.589 | 11 better / 14 worse, p=0.6900
+M + boyan → keyword → F  89 · 80 · 65    = 234 | 136 · 103 · 88  = 327 | 0.579 | 10 better / 17 worse, p=0.2478
+M + magura → F           89 · 78 · 66    = 233 | 136 · 103 · 89  = 328 | 0.582 | 8 better / 15 worse, p=0.2100
+F                        89 · 66 · 58    = 213 | 129 · 81 · 76   = 286 | 0.481 | 22 better / 40 worse, p=0.0300
+boyan → F                86 · 74 · 66    = 226 | 129 · 106 · 92  = 327 | 0.545 | 22 better / 35 worse, p=0.1112
+boyan → keyword → F      78 · 70 · 58    = 206 | 109 · 80 · 73   = 262 | 0.418 | 11 better / 42 worse, p=0.0000
+magura → F               83 · 64 · 62    = 209 | 119 · 81 · 73   = 273 | 0.509 | 8 better / 38 worse, p=0.0000
+   the chain in magura, M + F -> M + boyan → F: 10 better / 9 worse, p=1.0000; BM25F alone, F -> boyan → F: 32 better / 19 worse, p=0.0919
+
+### sonar: 72 tasks; texts: title+description · general (qwen3.6) · general (ministral3b)   (tasks with a right file in the top 10 | right files | MRR | right files per task against M)
+M                        37 · 30 · 18    =  85 | 76 · 62 · 27    = 165 | 0.161
+M + F                    43 · 31 · 21    =  95 | 101 · 62 · 33   = 196 | 0.190 | 24 better / 9 worse, p=0.0135
+M + boyan → F            43 · 32 · 20    =  95 | 98 · 72 · 32    = 202 | 0.191 | 27 better / 8 worse, p=0.0019
+M + boyan → keyword → F  40 · 32 · 19    =  91 | 87 · 61 · 28    = 176 | 0.178 | 18 better / 12 worse, p=0.3616
+M + magura → F           40 · 33 · 18    =  91 | 98 · 68 · 33    = 199 | 0.167 | 25 better / 7 worse, p=0.0021
+F                        43 · 33 · 12    =  88 | 96 · 67 · 23    = 186 | 0.193 | 26 better / 23 worse, p=0.7754
+boyan → F                43 · 35 · 13    =  91 | 94 · 90 · 28    = 212 | 0.202 | 30 better / 17 worse, p=0.0789
+boyan → keyword → F      37 · 31 · 15    =  83 | 81 · 70 · 25    = 176 | 0.151 | 23 better / 26 worse, p=0.7754
+magura → F               37 · 26 · 10    =  73 | 97 · 69 · 28    = 194 | 0.176 | 26 better / 18 worse, p=0.2912
+   the chain in magura, M + F -> M + boyan → F: 13 better / 10 worse, p=0.6776; BM25F alone, F -> boyan → F: 24 better / 17 worse, p=0.3489
+
+### flink: 93 tasks; texts: title+description · general (qwen3.6) · general (ministral3b)   (tasks with a right file in the top 10 | right files | MRR | right files per task against M)
+M                        50 · 30 · 19    =  99 | 91 · 55 · 21    = 167 | 0.191
+M + F                    60 · 34 · 19    = 113 | 117 · 55 · 21   = 193 | 0.234 | 29 better / 10 worse, p=0.0034
+M + boyan → F            58 · 33 · 19    = 110 | 113 · 57 · 24   = 194 | 0.227 | 28 better / 7 worse, p=0.0005
+M + boyan → keyword → F  59 · 31 · 19    = 109 | 108 · 53 · 21   = 182 | 0.217 | 22 better / 10 worse, p=0.0501
+M + magura → F           53 · 29 · 18    = 100 | 100 · 56 · 23   = 179 | 0.198 | 19 better / 12 worse, p=0.2810
+F                        66 · 26 · 17    = 109 | 119 · 31 · 19   = 169 | 0.211 | 35 better / 20 worse, p=0.0581
+boyan → F                69 · 32 · 14    = 115 | 120 · 45 · 18   = 183 | 0.246 | 34 better / 18 worse, p=0.0365
+boyan → keyword → F      62 · 29 · 13    = 104 | 100 · 44 · 14   = 158 | 0.166 | 32 better / 28 worse, p=0.6989
+magura → F               50 · 25 · 17    =  92 | 90 · 47 · 23    = 160 | 0.176 | 22 better / 25 worse, p=0.7709
+   the chain in magura, M + F -> M + boyan → F: 12 better / 11 worse, p=1.0000; BM25F alone, F -> boyan → F: 31 better / 24 worse, p=0.4188
+
+### All projects, one number per task
+M -> M + F: 697 -> 732 files; 67 better / 32 worse, p=0.0006
+M -> M + boyan → F: 697 -> 743 files; 66 better / 29 worse, p=0.0002
+M -> M + boyan → keyword → F: 697 -> 685 files; 50 better / 39 worse, p=0.2891
+M -> M + magura → F: 697 -> 706 files; 52 better / 34 worse, p=0.0662
+M + F -> M + boyan → F: 732 -> 743 files; 35 better / 30 worse, p=0.6201
+M + F -> M + boyan → keyword → F: 732 -> 685 files; 28 better / 57 worse, p=0.0022
+M + F -> M + magura → F: 732 -> 706 files; 32 better / 59 worse, p=0.0061
+F -> boyan → F: 641 -> 722 files; 87 better / 60 worse, p=0.0316
+F -> boyan → keyword → F: 641 -> 596 files; 64 better / 88 worse, p=0.0617
+F -> magura → F: 641 -> 627 files; 67 better / 88 worse, p=0.1079
+M -> F: 697 -> 641 files; 83 better / 83 worse, p=1.0000
+M -> boyan → F: 697 -> 722 files; 86 better / 70 worse, p=0.2297

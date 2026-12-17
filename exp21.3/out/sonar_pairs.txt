@@ -1,0 +1,11 @@
+# sonar: 146 tasks; hit@10 for title | title+description | general (qwen3.6) | general (ministral3b)
+find                 [52, 32, 29, 9] sum 122 | gold files 202 | MRR 0.087 | against BM25: 18 better / 73 worse, p=0.0000
+BM25 split           [63, 81, 60, 27] sum 231 | gold files 456 | MRR 0.210
+BM25 + find          [70, 74, 46, 17] sum 207 | gold files 371 | MRR 0.159 | against BM25: 22 better / 35 worse, p=0.1112
+BM25 + search        [65, 73, 49, 17] sum 204 | gold files 331 | MRR 0.145 | against BM25: 19 better / 40 worse, p=0.0086
+map + text (frozen)  [67, 58, 37, 13] sum 175 | gold files 295 | MRR 0.121 | against BM25: 21 better / 52 worse, p=0.0004
+   BM25 -> BM25 + find | title: found or not 11 better / 4 worse, p=0.1185; gold files 21 better / 18 worse, p=0.7493
+   BM25 -> BM25 + find | title+description: found or not 8 better / 15 worse, p=0.2100; gold files 16 better / 39 worse, p=0.0027
+   BM25 -> BM25 + find | general (qwen3.6): found or not 4 better / 18 worse, p=0.0043; gold files 13 better / 33 worse, p=0.0045
+   BM25 -> BM25 + find | general (ministral3b): found or not 4 better / 14 worse, p=0.0309; gold files 4 better / 19 worse, p=0.0026
+frozen -> BM25 + find: 39 better / 17 worse, p=0.0046

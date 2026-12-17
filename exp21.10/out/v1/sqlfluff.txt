@@ -1,0 +1,8 @@
+# sqlfluff: 5522 files
+size, M characters: whole text 21.3 | digest 1.6 (8 %) | today's map 1.6 | comments 2.7
+top 10, 191 tasks; texts: title · title+description   (queries with a right file | right files | right files per task against the whole text)
+whole text                   150 · 157 = 307 | 254 · 243 = 497
+digest                       75 · 109 = 184 | 144 · 189 = 333 | 28 better / 112 worse, p=0.0000
+digest + comments            137 · 153 = 290 | 222 · 229 = 451 | 24 better / 55 worse, p=0.0006
+digest + comments + strings  138 · 153 = 291 | 236 · 229 = 465 | 22 better / 43 worse, p=0.0125
+today's map, names           77 · 108 = 185 | 142 · 177 = 319 | 30 better / 116 worse, p=0.0000

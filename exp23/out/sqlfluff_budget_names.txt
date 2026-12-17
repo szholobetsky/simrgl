@@ -1,0 +1,91 @@
+# used by many
+src/sqlfluff/core/rules/base.py: rule_ghost, rules_logger, linter_logger, rule_logging_adapter, lint_result, eval_result_type, rule_metaclass, base_rule
+src/sqlfluff/core/rules/crawlers.py: base_crawler, root_only_crawler, segment_seeker_crawler, parent_of_segment_crawler
+src/sqlfluff/core/parser/grammar/sequence.py: flush_metas, sequence, bracketed
+src/sqlfluff/core/dialects/base.py: dialect
+src/sqlfluff/core/parser/segments/common.py: code_segment, unlexable_segment, comment_segment, whitespace_segment, newline_segment, symbol_segment, identifier_segment, literal_segment
+src/sqlfluff/utils/functional/segments.py: predicate_type, segments
+src/sqlfluff/core/rules/fix.py: rules_logger, lint_fix
+src/sqlfluff/core/parser/segments/meta.py: meta_segment, end_of_file, template_loop, indent, implicit_indent, dedent, template_segment
+sqlfluffrs/sqlfluffrs_lexer/src/lexer.rs: block_tracker, template_element, sql_lex_error, lexer, truncate_like_python, python_repr_str, iter_tokens, handle_zero_length_slice
+sqlfluffrs/sqlfluffrs_python/src/token.rs: py_case_fold, py_source_fix, py_path_step, py_tuple_serialised_segment, py_token, py_sql_fluff_token
+src/sqlfluff/cli/commands.py: apply_recursion_limit, stream_handler_tqdm, get_filtered_parse_violations, set_logging_level, path_and_user_error_handler, common_options, core_options, lint_options
+sqlfluffrs/sqlfluffrs_parser/src/parser/match_result.rs: meta_segment, segment_kwargs, matched_class, match_result, segment_kwargs_from_token, trigger_item, get_point_pos_at_token_idx, node_pos_marker
+src/sqlfluff/core/dialects/__init__.py: dialect_lookup, legacy_dialects, load_raw_dialect, dialect_tuple, dialect_readout, dialect_selector, all
+sqlfluffrs/sqlfluffrs_parser/src/parser/table_driven/frame.rs: table_frame_result, table_parse_frame_stack, table_parse_frame
+sqlfluffrs/sqlfluffrs_types/src/grammar_tables.rs: grammar_tables, table_memory_stats, simple_hint_data, children_iter, terminators_iter
+src/sqlfluff/core/parser/types.py: dialect_element_type, simple_hint_type, bracket_pair_tuple, parse_mode
+src/sqlfluff/core/parser/grammar/anyof.py: parse_mode_match_result, any_number_of, one_of, optionally_bracketed, any_set_of
+src/sqlfluff/core/parser/matchable.py: matchable
+src/sqlfluff/core/errors.py: check_tuple, serialized_object, extract_position, sql_base_error, sql_templater_error, sql_fluff_skip_file, sql_lex_error, sql_parse_error
+src/sqlfluff/core/templaters/base.py: templater_logger, iter_indices_of_newlines, large_file_check, raw_file_slice, templated_file_slice, raw_slice_block_info, templated_file, raw_templater
+src/sqlfluff/core/parser/grammar/delimited.py: delimited, optionally_delimited
+src/sqlfluff/core/parser/lexer.py: lexer_logger, block_tracker, lexed_element, template_element, lex_match, lexer_type, string_lexer, regex_lexer
+src/sqlfluff/dialects/dialect_ansi.py: ansi_dialect, file_segment, interval_expression_segment, tuple_segment, array_type_segment, sized_array_type_segment, array_literal_segment, typed_array_literal_segment
+sqlfluffrs/sqlfluffrs_types/src/parser.rs: simple_hint, parse_mode, root_grammar
+sqlfluffrs/sqlfluffrs_parser/src/parser/cache.rs: table_cache_key, table_cache_value, table_parse_cache
+src/sqlfluff/core/parser/parsers.py: base_parser, typed_parser, string_parser, multi_string_parser, regex_parser
+src/sqlfluff/utils/reflow/sequence.py: reflow_logger, reflow_sequence
+sqlfluffrs/sqlfluffrs_types/src/config/fluffconfig.rs: fluff_config
+src/sqlfluff/core/config/fluffconfig.py: config_logger, fluff_config
+src/sqlfluff/core/parser/match_result.py: get_point_pos_at_idx, match_result
+src/sqlfluff/core/parser/grammar/base.py: cached_method_for_parse_context, base_grammar, anything, nothing
+src/sqlfluff/core/parser/segments/keyword.py: keyword_segment, literal_keyword_segment
+sqlfluffrs/sqlfluffrs_types/src/grammar_api.rs: grammar_context
+src/sqlfluff/core/parser/context.py: parser_logger, parse_context
+src/sqlfluff/core/parser/segments/base.py: linter_logger, tuple_serialised_segment, record_serialised_segment, source_fix, path_step, iter_base_types, segment_metaclass, base_segment
+sqlfluffrs/sqlfluffrs_parser/src/parser/core.rs: read_string_ids_from_aux, aux_block_bounds, parser_metrics, parser
+sqlfluffrs/sqlfluffrs_types/src/templater/templatefile.rs: templated_file, iter_codepoint_indices_of_newlines
+src/sqlfluff/core/parser/segments/raw.py: raw_segment, all
+src/sqlfluff/utils/functional/context.py: functional_context
+src/sqlfluff/core/parser/markers.py: position_marker
+sqlfluffrs/sqlfluffrs_types/src/marker.rs: position_marker, slice_is_point
+sqlfluffrs/sqlfluffrs_types/src/token/raw_string.rs: normalize_spec, raw_string
+sqlfluffrs/sqlfluffrs_types/src/grammar_inst.rs: grammar_variant, grammar_flags, grammar_inst, grammar_id
+sqlfluffrs/sqlfluffrs_types/src/token/mod.rs: case_fold, tuple_serialised_segment, token
+src/sqlfluff/core/parser/parser.py: parser
+src/sqlfluff/core/parser/segments/generator.py: segment_generator
+sqlfluffrs/sqlfluffrs_types/src/token/fix.rs: source_fix
+sqlfluffrs/sqlfluffrs_types/src/templater/fileslice.rs: raw_file_slice, templated_file_slice
+sqlfluffrs/sqlfluffrs_parser/src/parser/helpers.rs: 
+sqlfluffrs/sqlfluffrs_parser/src/parser/types.rs: node_tuple_value, meta_type, raw_segment_kwargs, node, parse_error, parse_error_type
+src/sqlfluff/core/plugin/__init__.py: project_name, plugin_base_name, hookimpl
+src/sqlfluff/core/helpers/string.py: curtail_string, findall, split_colon_separated_string, should_split_on_colon, split_comma_separated_string, get_trailing_whitespace_from_string
+src/sqlfluff/cli/outputstream.py: output_stream, tqdm_output, file_output, make_output_stream
+src/sqlfluff/core/dialects/common.py: alias_info, column_alias_info, object_reference_part, supports_iter_raw_references, object_reference_level, level_to_int, deprecated_segment_method, iter_raw_references_default
+
+# uses many: where things are put together
+sqlfluffrs/sqlfluffrs_parser/src/parser/table_driven/sequence.rs: 
+src/sqlfluff/dialects/dialect_bigquery.py: ansi_dialect, bigquery_dialect, array_type_segment, for_system_time_as_of_segment, qualify_clause_segment, set_operator_segment, unordered_select_statement_segment, select_statement_segment
+src/sqlfluff/dialects/dialect_oracle.py: ansi_dialect, oracle_dialect, interval_data_type_segment, datatype_segment, multiset_operator_segment, alter_index_statement_segment, alter_table_statement_segment, alter_table_properties_segment
+src/sqlfluff/dialects/dialect_postgres.py: ansi_dialect, postgres_dialect, qualified_operator_segment, overlap_segment, not_extend_right_segment, not_extend_left_segment, adjacent_segment, psql_variable_grammar
+src/sqlfluff/dialects/dialect_exasol.py: ansi_dialect, exasol_dialect, unordered_select_statement_segment, select_statement_segment, select_clause_segment, with_invalid_unique_pk_segment, with_invalid_foreign_key_segment, referencing_clause_segment
+src/sqlfluff/dialects/dialect_snowflake.py: ansi_dialect, snowflake_dialect, function_name_segment, database_role_reference_segment, external_volume_reference_segment, drop_external_volume_statement_segment, create_external_volume_statement_segment, alter_external_volume_statement_segment
+src/sqlfluff/dialects/dialect_tsql.py: ansi_dialect, tsql_dialect, file_segment, batch_segment, go_statement_segment, statement_segment, create_database_statement_segment, restore_database_statement_segment
+sqlfluffrs/sqlfluffrs_parser/src/parser/table_driven/bracketed.rs: initialize_bracketed_frame, create_child_frame
+src/sqlfluff/dialects/dialect_clickhouse.py: ansi_dialect, clickhouse_dialect, double_equals_segment, access_permission_segment, into_outfile_clause_segment, format_clause_segment, merge_trees_order_by_clause_segment, pre_where_clause_segment
+src/sqlfluff/dialects/dialect_sparksql.py: ansi_dialect, hive_dialect, sparksql_dialect, sql_conf_properties_segment, div_binary_operator_segment, qualify_clause_segment, row_format_clause_segment, skewed_by_clause_segment
+src/sqlfluff/dialects/dialect_vertica.py: ansi_dialect, vertica_dialect, shorthand_cast_segment, statement_segment, array_type_segment, limit_clause_segment, column_encoding_segment, table_constraint_segment
+src/sqlfluff/rules/layout/__init__.py: get_configs_info, get_rules
+src/sqlfluff/rules/structure/ST05.py: select_types, nested_sub_query_summary, rule_st05, get_first_select_statement_descendant, is_correlated_subquery, cte_builder, is_child, get_seg
+src/sqlfluff/utils/reflow/reindent.py: reflow_logger, has_untemplated_newline, indent_point, revise_templated_lines, revise_loop_repeated_lines, revise_skipped_source_lines, revise_comment_lines, construct_single_indent
+sqlfluffrs/sqlfluffrs_parser/src/parser/table_driven/anynumberof.rs: 
+sqlfluffrs/sqlfluffrs_parser/src/parser/table_driven/ref_grammar.rs: 
+sqlfluffrs/sqlfluffrs_types/src/lib.rs: 
+src/sqlfluff/dialects/dialect_athena.py: ansi_dialect, athena_dialect, ctas_common_property_names, ctas_property_names, ctas_iceberg_property_names, unload_property_names, within_group_clause_segment, listagg_overflow_clause_segment
+src/sqlfluff/dialects/dialect_hive.py: ansi_dialect, hive_dialect, array_type_segment, equals_segment, group_by_clause_segment, struct_type_segment, struct_type_schema_segment, hive_object_reference_segment
+sqlfluffrs/sqlfluffrs_parser/src/parser/table_driven/delimited.rs: delimited_frame_config
+src/sqlfluff/core/parser/rust_parser.py: parser_logger, profile_enabled, parse_profile, set_profiling, reset_parse_profile, get_parse_profile, native_ast_enabled, set_native_ast
+src/sqlfluff/dialects/dialect_redshift.py: postgres_dialect, ansi_dialect, redshift_dialect, from_integration_clause_segment, iam_role_clause_segment, isolation_level_clause_segment, collation_clause_segment, connection_limit_segment
+src/sqlfluff/dialects/dialect_sqlite.py: ansi_dialect, sqlite_dialect, frame_clause_segment, parameterized_segment, set_operator_segment, column_reference_segment, table_reference_segment, datatype_segment
+src/sqlfluff/dialects/dialect_db2.py: ansi_dialect, db2_dialect, bare_function_segment, call_stored_procedure_segment, copy_options_segment, declare_global_temp_table_segment, declare_distribution_clause_segment, index_column_definition_segment
+src/sqlfluff/dialects/dialect_duckdb.py: ansi_dialect, postgres_dialect, duckdb_dialect, interval_expression_segment, column_index_segment, struct_type_segment, struct_type_schema_segment, map_type_segment
+src/sqlfluff/dialects/dialect_trino.py: ansi_dialect, trino_dialect, primitive_type_segment, datatype_segment, row_type_segment, row_type_schema_segment, semi_structured_accessor_segment, overlaps_clause_segment
+src/sqlfluff/rules/convention/__init__.py: get_configs_info, get_rules
+src/sqlfluff/rules/structure/__init__.py: get_configs_info, get_rules
+src/sqlfluff/dialects/dialect_starrocks.py: mysql_dialect, starrocks_dialect, array_type_segment, datatype_segment, create_table_statement_segment, column_constraint_segment, partition_segment, distribution_segment
+sqlfluffrs/sqlfluffrs_types/src/token/construction.rs: make_class_types
+sqlfluffrs/src/test_harness.rs: fixture_test, test_result, node_to_yaml_via_as_record, compare_yaml
+src/sqlfluff/core/linter/runner.py: linter_logger, partial_lint_callable, base_runner, sequential_runner, parallel_runner, multi_process_runner, multi_thread_runner, delayed_exception
+src/sqlfluff/core/templaters/python.py: intermediate_file_slice, python_templater
+src/sqlfluff/dialects/dialect_databricks.py: sparksql_dialect, databricks_dialect, within_group_clause_segment, shorthand_cast_segment, identifier_clause_segment, object_reference_segment, database_reference_segment, table_reference_segment

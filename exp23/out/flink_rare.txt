@@ -1,0 +1,49 @@
+flink: a name in more than 343 of 17143 files links nothing; file pairs 125895 -> 78984
+## the foundation
+ 1 ble/flink-table-api-java/src/main/java/org/apache/flink/table/api/internal/BaseExpressions.java  390 | sum  15878 | charset 80, starting 73, regex 66, character 32
+ 2 flink-python/pyflink/table/types.py                                                              361 | sum  28131 | DecimalType 81, ArrayType 72, TimestampType 69, FIELD 64
+ 3 flink-core/src/main/java/org/apache/flink/types/SerializableOptional.java                        336 | sum  28341 | ofNullable 231, ifPresent 131, SerializableOptional 3, toOptional 1
+ 4 flink-core/src/main/java/org/apache/flink/util/CollectionUtil.java                               335 | sum  29315 | ofNullable 231, CollectionUtil 111, newHashMapWithExpectedSize 73, newHashSetWithExpectedSize 16
+ 5 ink-table/flink-table-api-java/src/main/java/org/apache/flink/table/catalog/CatalogManager.java  328 | sum  40654 | classLoader 162, executionConfig 66, CatalogManager 46, qualifyIdentifier 28
+ 6 flink-python/pyflink/datastream/functions.py                                                     323 | sum  46104 | KeySelector 105, ReduceFunction 65, Partitioner 44, MapFunction 28
+ 7 ble-planner/src/main/java/org/apache/flink/table/planner/calcite/RelTimeIndicatorConverter.java  287 | sum  52973 | RexNode 286, callType 1, RelTimeIndicatorConverter 1
+ 8 flink-table/flink-table-planner/src/main/java/org/apache/calcite/tools/RelBuilder.java           275 | sum  65961 | push 84, RelBuilder 72, unique 50, exchange 24
+ 9 flink-table/flink-table-common/src/main/java/org/apache/flink/table/utils/DateTimeUtils.java     268 | sum  72132 | toMillis 171, Pair 38, DateTimeUtils 33, toLocalDate 15
+10 k-table/flink-table-planner/src/main/java/org/apache/calcite/sql/validate/SqlValidatorImpl.java  251 | sum 104257 | SqlNode 148, Target 28, exclusive 24, inferred 18
+11 flink-core/src/main/java/org/apache/flink/configuration/ConfigOption.java                        248 | sum 105158 | ConfigOption 192, withDescription 127, withDeprecatedKeys 34, withFallbackKeys 9
+12 flink-core/src/main/java/org/apache/flink/api/java/typeutils/TypeExtractor.java                  233 | sum 114202 | TypeExtractor 68, assigned 36, most 35, getDeclaredField 34
+13 k-table-planner/src/main/java/org/apache/flink/table/planner/plan/nodes/exec/InputProperty.java  228 | sum 115289 | InputProperty 190, requiredDistribution 53, damBehavior 21, hashDistribution 13
+14 flink-table/flink-sql-client/src/main/java/org/apache/flink/table/client/gateway/Executor.java   226 | sum 115611 | Executor 226
+15 flink-table/flink-table-api-java/src/main/java/org/apache/flink/table/delegation/Executor.java   226 | sum 115909 | Executor 226
+16 flink-python/pyflink/common/config_options.py                                                    225 | sum 116678 | ConfigOption 192, ConfigOptions 128, default_value 3, no_default_value 1
+17 nk-table-common/src/main/java/org/apache/flink/table/types/logical/utils/LogicalTypeChecks.java  225 | sum 122259 | child 91, LogicalTypeChecks 90, casting 48, isCompositeType 18
+18 link-table-planner/src/main/scala/org/apache/flink/table/planner/calcite/FlinkTypeFactory.scala  212 | sum 128193 | toLogicalRowType 110, createFieldTypeFromLogicalType 43, createTypeWithNullability 28, buildRelNodeRowType 17
+19 table/flink-table-common/src/main/java/org/apache/flink/table/data/binary/BinaryStringData.java  207 | sum 131548 | toLowerCase 93, toUpperCase 50, endsWith 45, BinaryStringData 33
+20 flink-core/src/main/java/org/apache/flink/util/ExceptionUtils.java                               199 | sum 133751 | ExceptionUtils 185, rethrow 60, firstOrSuppressed 59, findThrowable 21
+21 /flink-table-planner/src/main/java/org/apache/flink/table/planner/plan/nodes/exec/ExecNode.java  199 | sum 134112 | ExecNode 199
+22 flink-core/src/main/java/org/apache/flink/api/dag/Transformation.java                            190 | sum 136092 | Transformation 178, getTransitivePredecessors 18, getId 14, getOutputType 11
+23 table-api-java/src/main/java/org/apache/flink/table/functions/DeclarativeAggregateFunction.java  190 | sum 137133 | operand 170, DeclarativeAggregateFunction 29, mergeOperand 15, getKind 6
+24 flink-python/pyflink/table/udf.py                                                                189 | sum 140746 | UserDefinedFunction 58, TableFunction 41, representation 36, FunctionContext 36
+25 flink-annotations/src/main/java/org/apache/flink/annotation/Experimental.java                    181 | sum 140855 | Experimental 181
+26 k-table/flink-table-common/src/main/java/org/apache/flink/table/catalog/CatalogStoreHolder.java  181 | sum 141335 | classLoader 163, classloader 27, catalogStore 6, CatalogStoreHolder 3
+27 table/flink-table-planner/src/main/java/org/apache/flink/table/planner/utils/ShortcutUtils.java  181 | sum 142280 | ShortcutUtils 181, unwrapTableConfig 126, unwrapContext 38, unwrapTypeFactory 38
+28 flink-core/src/main/java/org/apache/flink/util/concurrent/FutureUtils.java                       170 | sum 146437 | FutureUtils 139, completedExceptionally 45, completedVoidFuture 38, assertNoException 29
+29 r/src/main/scala/org/apache/flink/table/planner/plan/rules/logical/PruneAggregateCallRule.scala  170 | sum 148008 | operand 170
+30 able/flink-table-common/src/main/java/org/apache/flink/table/types/logical/LogicalTypeRoot.java  166 | sum 148346 | LogicalTypeRoot 162, getFamilies 10
+   first 20: 133751 characters; 3088/9673 other files use it directly
+## the assembly (used by <= 2)
+   anner/src/main/java/org/apache/flink/table/planner/operations/SqlNodeToOperationConversion.java uses  185
+   nk-table-planner/src/main/java/org/apache/flink/table/planner/plan/QueryOperationConverter.java uses   88
+   flink-optimizer/src/main/java/org/apache/flink/optimizer/plantranslate/JobGraphGenerator.java   uses   85
+   ain/java/org/apache/flink/table/gateway/service/materializedtable/MaterializedTableManager.java uses   73
+   nk-table/flink-sql-client/src/main/java/org/apache/flink/table/client/gateway/ExecutorImpl.java uses   70
+   c/main/java/org/apache/flink/runtime/scheduler/adaptivebatch/AdaptiveBatchSchedulerFactory.java uses   66
+   ink-connector-hive/src/main/java/org/apache/flink/table/planner/delegation/hive/HiveParser.java uses   65
+   flink-optimizer/src/main/java/org/apache/flink/optimizer/traversals/GraphCreatingVisitor.java   uses   59
+   link-connector-hive/src/main/java/org/apache/flink/table/endpoint/hive/HiveServer2Endpoint.java uses   57
+   ctor-hive/src/main/java/org/apache/flink/table/endpoint/hive/util/OperationExecutorFactory.java uses   54
+   ble-planner/src/main/scala/org/apache/flink/table/planner/codegen/LookupJoinCodeGenerator.scala uses   53
+   /src/main/java/org/apache/flink/table/planner/plan/nodes/exec/batch/BatchExecOverAggregate.java uses   52
+   flink-python/pyflink/table/__init__.py                                                          uses   51
+   e-api-java/src/main/java/org/apache/flink/table/operations/utils/AggregateOperationFactory.java uses   51
+   flink-core/src/main/java/org/apache/flink/api/common/operators/CollectionExecutor.java          uses   50

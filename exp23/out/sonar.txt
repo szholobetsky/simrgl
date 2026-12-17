@@ -1,0 +1,144 @@
+sonar: 10424 files on the map, 6467 program files without tests; compact: all 7313818, these 2992315 characters
+
+## plain: the foundation
+ 1 sonar-scanner-engine/src/main/java/org/sonar/scanner/bootstrap/ScannerMain.java                           used by 2581 |    704 | sum 704
+ 2 sonar-ws/src/main/java/org/sonarqube/ws/client/DefaultWsClient.java                                       used by 2796 |   3656 | sum 4360
+ 3 server/sonar-ce/src/main/java/org/sonar/ce/taskprocessor/CeWorkerImpl.java                                used by  692 |   1651 | sum 6011
+ 4 server/sonar-webserver-webapi/src/main/java/org/sonar/server/issue/ws/SearchResponseLoader.java           used by  492 |   3946 | sum 9957
+ 5 sonar-ws/src/main/java/org/sonarqube/ws/WsUtils.java                                                      used by  425 |    137 | sum 10094
+ 6 server/sonar-web/src/main/js/apps/quality-gates/components/EditConditionModal.tsx                         used by  171 |    381 | sum 10475
+ 7 server/sonar-web/src/main/js/apps/quality-gates/components/AddConditionModal.tsx                          used by  171 |    477 | sum 10952
+ 8 server/sonar-main/src/main/java/org/sonar/application/es/EsSettings.java                                  used by  350 |    763 | sum 11715
+ 9 server/sonar-webserver-webapi/src/main/java/org/sonar/server/measure/ws/SearchHistoryAction.java          used by  286 |   2383 | sum 14098
+10 sonar-core/src/main/java/org/sonar/core/issue/tracking/LineHashSequence.java                              used by  127 |    346 | sum 14444
+11 sonar-duplications/src/main/java/org/sonar/duplications/detector/suffixtree/AbstractText.java             used by  120 |    173 | sum 14617
+12 sonar-scanner-engine/src/main/java/org/sonar/batch/bootstrapper/LogOutput.java                            used by    3 |    104 | sum 14721
+13 server/sonar-web/design-system/src/helpers/theme.ts                                                       used by  248 |    622 | sum 15343
+14 server/sonar-web/design-system/src/types/theme.ts                                                         used by   28 |    241 | sum 15584
+15 server/sonar-web/src/main/js/types/types.ts                                                               used by  506 |   3510 | sum 19094
+16 server/sonar-web/src/main/js/helpers/l10n.ts                                                              used by  776 |    445 | sum 19539
+17 server/sonar-webserver-webapi/src/main/java/org/sonar/server/hotspot/ws/HotspotWsResponseFormatter.java   used by  217 |   2116 | sum 21655
+18 server/sonar-process/src/main/java/org/sonar/process/MessageException.java                                used by   56 |    131 | sum 21786
+19 sonar-scanner-engine/src/main/java/org/sonar/batch/bootstrapper/LoggingConfiguration.java                 used by    4 |    591 | sum 22377
+20 sonar-core/src/main/java/org/sonar/core/util/logs/DefaultProfiler.java                                    used by   60 |   1175 | sum 23552
+21 sonar-core/src/main/java/org/sonar/core/util/logs/NullProfiler.java                                       used by   59 |    409 | sum 23961
+22 sonar-scanner-engine/src/main/java/org/sonar/batch/bootstrapper/LogCallbackAppender.java                  used by  746 |    321 | sum 24282
+23 server/sonar-web/src/main/js/apps/system/components/PageHeader.tsx                                        used by  207 |    321 | sum 24603
+24 server/sonar-server-common/src/main/java/org/sonar/server/qualityprofile/QPMeasureData.java               used by   43 |    655 | sum 25258
+25 onar-webserver-auth/src/main/java/org/sonar/server/authentication/OAuth2AuthenticationParametersImpl.java used by   44 |    767 | sum 26025
+   first 20: 23552 characters; 4416/6447 other files use it directly
+   first 50: 51207 characters; 4547/6417 other files use it directly
+   first 100: 103239 characters; 4684/6367 other files use it directly
+## plain: the assembly (used by <= 2)
+   server/sonar-webserver/src/main/java/org/sonar/server/platform/platformlevel/PlatformLevel4.java          uses  291 | used by 1 | 7197
+   ysis/src/main/java/org/sonar/ce/task/projectanalysis/container/ProjectAnalysisTaskContainerPopulator.java uses  139 | used by 1 | 4102
+   sonar-scanner-engine/src/main/java/org/sonar/scanner/bootstrap/SpringScannerContainer.java                uses  120 | used by 1 | 3341
+   server/sonar-webserver-webapi-v2/src/main/java/org/sonar/server/v2/config/PlatformLevel4WebConfig.java    uses   75 | used by 1 | 2499
+   server/sonar-webserver-webapi/src/main/java/org/sonar/server/measure/ws/ComponentTreeAction.java          uses   73 | used by 2 | 6315
+   plugins/sonar-xoo-plugin/src/main/java/org/sonar/xoo/XooPlugin.java                                       uses   70 | used by 0 | 2054
+   sonar-ws/src/main/java/org/sonarqube/ws/client/WsClient.java                                              uses   67 | used by 1 | 1943
+   server/sonar-webserver-webapi/src/main/java/org/sonar/server/issue/ws/SearchAction.java                   uses   66 | used by 0 | 3707
+   server/sonar-web/design-system/src/components/index.ts                                                    uses   65 | used by 0 | 319
+   server/sonar-webserver-webapi/src/main/java/org/sonar/server/hotspot/ws/SearchAction.java                 uses   62 | used by 1 | 5752
+   server/sonar-webserver/src/main/java/org/sonar/server/platform/platformlevel/PlatformLevel1.java          uses   55 | used by 2 | 1315
+   server/sonar-webserver-webapi/src/main/java/org/sonar/server/rule/ws/SearchAction.java                    uses   51 | used by 1 | 5366
+   server/sonar-web/design-system/src/components/icons/index.ts                                              uses   50 | used by 0 | 1058
+   server/sonar-web/src/main/js/app/utils/startReactApp.tsx                                                  uses   48 | used by 1 | 950
+   server/sonar-webserver-webapi/src/main/java/org/sonar/server/ce/ws/ActivityAction.java                    uses   48 | used by 1 | 3183
+   names that link most to the first 20: java 2581, server 1385, system 886, l10n 770, translate 743, Optional 687, checkArgument 572, collect 490, sonarqube 349, error 340, batch 280, length 234, themeColor 225, isPresent 201, translateWithParameters 189, WsUtils 138, Param 133, themeBorder 97, RuleType 92, authentication 77, Paging 75, notifications 74, isNullOrEmpty 69, plugins 68, themeContrast 68
+
+## compound: the foundation
+ 1 sonar-ws/src/main/java/org/sonarqube/ws/WsUtils.java                                                      used by  425 |    137 | sum 137
+ 2 server/sonar-web/design-system/src/types/theme.ts                                                         used by   28 |    241 | sum 378
+ 3 server/sonar-web/design-system/src/helpers/theme.ts                                                       used by  248 |    622 | sum 1000
+ 4 server/sonar-webserver-webapi/src/main/java/org/sonar/server/measure/ws/SearchHistoryAction.java          used by  286 |   2383 | sum 3383
+ 5 server/sonar-db-dao/src/main/java/org/sonar/db/DbSession.java                                             used by  640 |     92 | sum 3475
+ 6 sonar-core/src/main/java/org/sonar/core/util/Slug.java                                                    used by  109 |    583 | sum 4058
+ 7 server/sonar-webserver-common/src/main/java/org/sonar/server/common/UpdatedValue.java                     used by  328 |    419 | sum 4477
+ 8 server/sonar-web/src/main/js/types/types.ts                                                               used by  309 |   3510 | sum 7987
+ 9 server/sonar-db-dao/src/main/java/org/sonar/db/DbClient.java                                              used by  535 |   5670 | sum 13657
+10 server/sonar-webserver-webapi-v2/src/main/java/org/sonar/server/v2/common/model/UpdateField.java          used by  331 |    489 | sum 14146
+11 server/sonar-db-dao/src/main/java/org/sonar/db/DbSessionImpl.java                                         used by    3 |    478 | sum 14624
+12 server/sonar-db-dao/src/main/java/org/sonar/db/DelegatingDbSession.java                                   used by    2 |    518 | sum 15142
+13 server/sonar-web/src/main/js/types/users.ts                                                               used by  120 |    591 | sum 15733
+14 server/sonar-db-core/src/main/java/org/sonar/db/DatabaseUtils.java                                        used by  131 |   2522 | sum 18255
+15 server/sonar-web/design-system/src/components/icons/Icon.tsx                                              used by   90 |    311 | sum 18566
+16 server/sonar-web/design-system/src/helpers/colors.ts                                                      used by    3 |    181 | sum 18747
+17 sonar-ws/src/main/java/org/sonarqube/ws/client/qualityprofiles/ChangelogRequest.java                      used by  340 |    444 | sum 19191
+18 server/sonar-web/src/main/js/types/alm-settings.ts                                                        used by   68 |   1509 | sum 20700
+19 server/sonar-web/src/main/js/sonar-aligned/types/component.ts                                             used by   77 |    275 | sum 20975
+20 server/sonar-webserver-webapi/src/main/java/org/sonar/server/hotspot/ws/HotspotWsResponseFormatter.java   used by  217 |   2116 | sum 23091
+21 server/sonar-process/src/main/java/org/sonar/process/MessageException.java                                used by   56 |    131 | sum 23222
+22 server/sonar-web/src/main/js/helpers/request.ts                                                           used by   58 |   1373 | sum 24595
+23 server/sonar-web/src/main/js/helpers/l10n.ts                                                              used by  208 |    445 | sum 25040
+24 sonar-ws-generator/src/main/java/org/sonarqube/wsgenerator/Helper.java                                    used by   68 |   1418 | sum 26458
+25 server/sonar-webserver-common/src/main/java/org/sonar/server/common/NonNullUpdatedValue.java              used by    3 |    185 | sum 26643
+   first 20: 23091 characters; 2016/6447 other files use it directly
+   first 50: 49199 characters; 2713/6417 other files use it directly
+   first 100: 97077 characters; 3095/6367 other files use it directly
+## compound: the assembly (used by <= 2)
+   server/sonar-webserver/src/main/java/org/sonar/server/platform/platformlevel/PlatformLevel4.java          uses  279 | used by 1 | 7197
+   ysis/src/main/java/org/sonar/ce/task/projectanalysis/container/ProjectAnalysisTaskContainerPopulator.java uses  133 | used by 1 | 4102
+   sonar-scanner-engine/src/main/java/org/sonar/scanner/bootstrap/SpringScannerContainer.java                uses  108 | used by 1 | 3341
+   server/sonar-db-dao/src/main/java/org/sonar/db/DaoModule.java                                             uses   84 | used by 2 | 1852
+   plugins/sonar-xoo-plugin/src/main/java/org/sonar/xoo/XooPlugin.java                                       uses   69 | used by 0 | 2054
+   sonar-ws/src/main/java/org/sonarqube/ws/client/WsClient.java                                              uses   65 | used by 1 | 1943
+   server/sonar-webserver-webapi-v2/src/main/java/org/sonar/server/v2/config/PlatformLevel4WebConfig.java    uses   64 | used by 1 | 2499
+   server/sonar-webserver-webapi/src/main/java/org/sonar/server/measure/ws/ComponentTreeAction.java          uses   51 | used by 2 | 6315
+   server/sonar-web/design-system/src/components/icons/index.ts                                              uses   50 | used by 0 | 1058
+   server/sonar-web/design-system/src/components/index.ts                                                    uses   48 | used by 0 | 319
+   server/sonar-webserver/src/main/java/org/sonar/server/platform/platformlevel/PlatformLevel1.java          uses   47 | used by 2 | 1315
+   server/sonar-webserver-webapi/src/main/java/org/sonar/server/issue/ws/SearchAction.java                   uses   46 | used by 0 | 3707
+   server/sonar-webserver-webapi/src/main/java/org/sonar/server/hotspot/ws/SearchAction.java                 uses   42 | used by 1 | 5752
+   server/sonar-webserver-webapi/src/main/java/org/sonar/server/hotspot/ws/ShowAction.java                   uses   41 | used by 2 | 3471
+   server/sonar-web/src/main/js/app/utils/startReactApp.tsx                                                  uses   36 | used by 1 | 950
+   names that link most to the first 20: orElse 652, DbSession 640, checkArgument 572, DbClient 534, openSession 426, setSince 339, themeColor 225, isPresent 201, WsUtils 138, Param 133, DatabaseUtils 112, themeBorder 97, RuleType 92, toLowerCase 90, Paging 75, ComponentQualifier 75, isNullOrEmpty 69, themeContrast 68, userDao 61, branchDao 59, IconProps 55, componentDao 52, projectDao 49, CustomIcon 47, AlmKeys 47
+
+## types: the foundation
+ 1 server/sonar-db-dao/src/main/java/org/sonar/db/DbSession.java                                             used by  640 |     92 | sum 92
+ 2 server/sonar-db-dao/src/main/java/org/sonar/db/DbClient.java                                              used by  534 |   5670 | sum 5762
+ 3 server/sonar-webserver-auth/src/main/java/org/sonar/server/user/UserSession.java                          used by  318 |    904 | sum 6666
+ 4 server/sonar-web/src/main/js/types/types.ts                                                               used by  309 |   3510 | sum 10176
+ 5 server/sonar-webserver-ws/src/main/java/org/sonar/server/ws/WsUtils.java                                  used by  138 |    264 | sum 10440
+ 6 sonar-ws/src/main/java/org/sonarqube/ws/WsUtils.java                                                      used by  138 |    137 | sum 10577
+ 7 server/sonar-db-dao/src/main/java/org/sonar/db/project/ProjectDto.java                                    used by  131 |    635 | sum 11212
+ 8 server/sonar-web/src/main/js/types/users.ts                                                               used by  120 |    591 | sum 11803
+ 9 server/sonar-db-core/src/main/java/org/sonar/db/DatabaseUtils.java                                        used by  112 |   2522 | sum 14325
+10 server/sonar-db-dao/src/main/java/org/sonar/db/user/UserDto.java                                          used by  111 |   1540 | sum 15865
+11 server/sonar-webserver-api/src/main/java/org/sonar/server/exceptions/NotFoundException.java               used by  111 |    229 | sum 16094
+12 server/sonar-db-dao/src/main/java/org/sonar/db/component/ComponentDto.java                                used by  105 |   1410 | sum 17504
+13 server/sonar-web/src/main/js/sonar-aligned/types/metrics.ts                                               used by  104 |    268 | sum 17772
+14 server/sonar-db-dao/src/main/java/org/sonar/db/component/BranchDto.java                                   used by  103 |   1117 | sum 18889
+15 server/sonar-web/design-system/src/sonar-aligned/components/FlagMessage.tsx                               used by  103 |    405 | sum 19294
+16 server/sonar-web/src/main/js/helpers/doc-links.ts                                                         used by  100 |    164 | sum 19458
+17 server/sonar-web/src/main/js/types/branch-like.ts                                                         used by   94 |    350 | sum 19808
+18 server/sonar-ce-task/src/main/java/org/sonar/ce/task/step/ComputationStep.java                            used by   91 |    179 | sum 19987
+19 server/sonar-web/design-system/src/components/icons/Icon.tsx                                              used by   90 |    311 | sum 20298
+20 server/sonar-db-dao/src/main/java/org/sonar/db/permission/GlobalPermission.java                           used by   81 |    157 | sum 20455
+21 server/sonar-web/src/main/js/types/clean-code-taxonomy.ts                                                 used by   81 |    240 | sum 20695
+22 sonar-core/src/main/java/org/sonar/core/util/UuidFactory.java                                             used by   81 |     78 | sum 20773
+23 server/sonar-web/src/main/js/sonar-aligned/types/component.ts                                             used by   77 |    275 | sum 21048
+24 server/sonar-webserver-api/src/main/java/org/sonar/server/exceptions/BadRequestException.java             used by   74 |    341 | sum 21389
+25 sonar-ws/src/main/java/org/sonarqube/ws/MediaTypes.java                                                   used by   73 |    176 | sum 21565
+   first 20: 20455 characters; 1617/6447 other files use it directly
+   first 50: 49344 characters; 2174/6417 other files use it directly
+   first 100: 80111 characters; 2583/6367 other files use it directly
+## types: the assembly (used by <= 2)
+   server/sonar-webserver/src/main/java/org/sonar/server/platform/platformlevel/PlatformLevel4.java          uses  276 | used by 1 | 7197
+   ysis/src/main/java/org/sonar/ce/task/projectanalysis/container/ProjectAnalysisTaskContainerPopulator.java uses  133 | used by 1 | 4102
+   server/sonar-ce/src/main/java/org/sonar/ce/container/ComputeEngineContainerImpl.java                      uses  117 | used by 1 | 4614
+   sonar-scanner-engine/src/main/java/org/sonar/scanner/bootstrap/SpringScannerContainer.java                uses  106 | used by 1 | 3341
+   server/sonar-db-dao/src/main/java/org/sonar/db/DaoModule.java                                             uses   84 | used by 2 | 1852
+   plugins/sonar-xoo-plugin/src/main/java/org/sonar/xoo/XooPlugin.java                                       uses   66 | used by 0 | 2054
+   server/sonar-webserver-webapi-v2/src/main/java/org/sonar/server/v2/config/PlatformLevel4WebConfig.java    uses   63 | used by 1 | 2499
+   sonar-ws/src/main/java/org/sonarqube/ws/client/WsClient.java                                              uses   60 | used by 1 | 1943
+   sonar-ws/src/main/java/org/sonarqube/ws/client/DefaultWsClient.java                                       uses   60 | used by 1 | 3656
+   server/sonar-web/design-system/src/components/icons/index.ts                                              uses   50 | used by 0 | 1058
+   server/sonar-web/design-system/src/components/index.ts                                                    uses   48 | used by 0 | 319
+   server/sonar-webserver/src/main/java/org/sonar/server/platform/platformlevel/PlatformLevel1.java          uses   44 | used by 2 | 1315
+   server/sonar-webserver/src/main/java/org/sonar/server/platform/platformlevel/PlatformLevelStartup.java    uses   34 | used by 1 | 1569
+   server/sonar-webserver-webapi/src/main/java/org/sonar/server/measure/ws/ComponentTreeAction.java          uses   33 | used by 1 | 6315
+   server/sonar-web/src/main/js/app/utils/startReactApp.tsx                                                  uses   32 | used by 0 | 950
+   names that link most to the first 20: DbSession 640, DbClient 534, openSession 426, UserSession 288, checkArgument 286, WsUtils 276, Param 133, ProjectDto 131, writeProtobuf 125, DatabaseUtils 112, NotFoundException 111, UserDto 111, ComponentDto 105, BranchDto 103, FlagMessage 102, DocLink 96, RuleType 92, ComputationStep 91, BranchLike 83, GlobalPermission 81, Paging 75, MetricKey 75, isNullOrEmpty 69, userDao 61, IdentityProvider 60
+
+plain and compound: 6 of the first 20 in common; 4 s

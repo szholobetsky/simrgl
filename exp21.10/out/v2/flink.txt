@@ -1,0 +1,8 @@
+# flink: 17143 files
+size, M characters: whole text 132.3 | digest 22.7 (17 %) | today's map 43.4 | comments 27.6
+top 10, 185 tasks; texts: title · title+description · general (qwen3.6) · general (ministral3b)   (queries with a right file | right files | right files per task against the whole text)
+whole text                   115 · 129 · 50 · 34 = 328 | 257 · 274 · 73 · 45 = 649
+digest                       100 · 113 · 46 · 21 = 280 | 209 · 217 · 65 · 34 = 525 | 44 better / 76 worse, p=0.0045
+digest + comments            107 · 125 · 49 · 28 = 309 | 240 · 238 · 66 · 35 = 579 | 32 better / 60 worse, p=0.0046
+digest + comments + strings  107 · 128 · 51 · 30 = 316 | 240 · 254 · 69 · 37 = 600 | 31 better / 57 worse, p=0.0073
+today's map, names           93 · 107 · 41 · 18 = 259 | 205 · 225 · 57 · 24 = 511 | 45 better / 85 worse, p=0.0006

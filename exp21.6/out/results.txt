@@ -1,0 +1,26 @@
+sqlfluff, 97 tasks, 5685 files. Fields: text: 5685 files, 22.72 M characters; defs: 3488 files, 0.31 M characters; names: 338 files, 0.13 M characters; lines: 327 files, 0.99 M characters
+
+hit@10 for title | title+description | newcomer | qwen
+
+## Main run
+A  BM25: text                                [72, 81, 60, 51] sum 264 | gold files 408 | MRR 0.421
+B  + definitions x3                          [72, 81, 59, 54] sum 266 | gold files 412 | MRR 0.436 | against A, tasks: 5 better / 3 worse, p=0.727; files: 10 better / 5 worse, p=0.302
+C1 + definitions x3 + callers names x1       [72, 81, 60, 52] sum 265 | gold files 410 | MRR 0.430 | against A, tasks: 7 better / 5 worse, p=0.774; files: 14 better / 10 worse, p=0.541
+      against B, tasks: 3 better / 5 worse, p=0.727; files: 5 better / 8 worse, p=0.581
+C2 + definitions x3 + callers lines x1       [75, 77, 65, 46] sum 263 | gold files 395 | MRR 0.423 | against A, tasks: 14 better / 16 worse, p=0.856; files: 20 better / 31 worse, p=0.161
+      against B, tasks: 12 better / 17 worse, p=0.458; files: 15 better / 33 worse, p=0.013
+
+## Weights (a look, not a choice)
+definitions x1                               [72, 80, 60, 52] sum 264 | gold files 410 | MRR 0.428 | against A, tasks: 2 better / 2 worse, p=1.000; files: 6 better / 3 worse, p=0.508
+definitions x3                               [72, 81, 59, 54] sum 266 | gold files 412 | MRR 0.436 | against A, tasks: 5 better / 3 worse, p=0.727; files: 10 better / 5 worse, p=0.302
+definitions x10                              [75, 82, 59, 55] sum 271 | gold files 418 | MRR 0.462 | against A, tasks: 11 better / 4 worse, p=0.118; files: 19 better / 10 worse, p=0.136
+callers names x0.3, no definitions           [71, 81, 60, 50] sum 262 | gold files 406 | MRR 0.426 | against A, tasks: 1 better / 3 worse, p=0.625; files: 4 better / 6 worse, p=0.754
+callers names x1, no definitions             [71, 80, 58, 51] sum 260 | gold files 402 | MRR 0.418 | against A, tasks: 3 better / 6 worse, p=0.508; files: 8 better / 12 worse, p=0.503
+callers names x3, no definitions             [71, 80, 58, 50] sum 259 | gold files 399 | MRR 0.406 | against A, tasks: 4 better / 8 worse, p=0.388; files: 11 better / 17 worse, p=0.345
+definitions x3 + callers names x0.3          [73, 82, 59, 53] sum 267 | gold files 412 | MRR 0.434 | against A, tasks: 6 better / 3 worse, p=0.508; files: 12 better / 7 worse, p=0.359
+definitions x3 + callers names x3            [71, 80, 59, 52] sum 262 | gold files 402 | MRR 0.420 | against A, tasks: 6 better / 7 worse, p=1.000; files: 14 better / 17 worse, p=0.720
+callers lines x0.3, no definitions           [73, 82, 62, 50] sum 267 | gold files 411 | MRR 0.432 | against A, tasks: 8 better / 6 worse, p=0.791; files: 13 better / 11 worse, p=0.839
+callers lines x1, no definitions             [75, 75, 64, 44] sum 258 | gold files 388 | MRR 0.409 | against A, tasks: 11 better / 19 worse, p=0.200; files: 16 better / 32 worse, p=0.029
+callers lines x3, no definitions             [73, 65, 58, 40] sum 236 | gold files 336 | MRR 0.365 | against A, tasks: 13 better / 33 worse, p=0.005; files: 14 better / 45 worse, p=0.000
+definitions x3 + callers lines x0.3          [73, 82, 66, 53] sum 274 | gold files 416 | MRR 0.445 | against A, tasks: 13 better / 4 worse, p=0.049; files: 20 better / 12 worse, p=0.215
+definitions x3 + callers lines x3            [74, 68, 59, 40] sum 241 | gold files 345 | MRR 0.382 | against A, tasks: 14 better / 32 worse, p=0.011; files: 16 better / 45 worse, p=0.000

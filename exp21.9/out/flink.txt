@@ -1,0 +1,151 @@
+# flink: 185 tasks, 17143 files on the map; texts: title · title+description · general (qwen3.6) · general (ministral3b); changed files on the map 3789 (and 3964 more the map does not hold: created by the task, or not read by svitovyd)
+
+## all texts: 740 queries, 15156 right files
+top 10
+  search                           files     9.7 | right files   197 =   1.3 % | a right file in  20.1 % | all of them in   5.9 %
+  find                             files    10.0 | right files   403 =   2.7 % | a right file in  30.8 % | all of them in   8.1 %
+  BM25                             files    10.0 | right files   649 =   4.3 % | a right file in  44.3 % | all of them in  14.5 %
+  UNION of the three               files    25.9 | right files   876 =   5.8 % | a right file in  52.4 % | all of them in  16.6 % | against BM25 of the same size, right files per task: 28 better / 90 worse, p=0.0000
+  BM25 alone, as many files        files    25.9 | right files  1112 =   7.3 % | a right file in  56.5 % | all of them in  18.8 %
+  the vote (RRF), as many files    files    25.9 | right files   798 =   5.3 % | a right file in  47.2 % | all of them in  13.5 % | against BM25 of the same size, right files per task: 38 better / 104 worse, p=0.0000
+  right files only one of them has: {'search': 46, 'find': 148, 'BM25': 405}
+top 50
+  search                           files    45.2 | right files   437 =   2.9 % | a right file in  31.2 % | all of them in   7.6 %
+  find                             files    49.4 | right files   942 =   6.2 % | a right file in  48.9 % | all of them in  11.2 %
+  BM25                             files    50.0 | right files  1569 =  10.4 % | a right file in  63.8 % | all of them in  21.1 %
+  UNION of the three               files   123.1 | right files  2026 =  13.4 % | a right file in  71.8 % | all of them in  22.7 % | against BM25 of the same size, right files per task: 27 better / 89 worse, p=0.0000
+  BM25 alone, as many files        files   123.1 | right files  2352 =  15.5 % | a right file in  72.6 % | all of them in  25.7 %
+  the vote (RRF), as many files    files   123.1 | right files  2058 =  13.6 % | a right file in  71.2 % | all of them in  22.6 % | against BM25 of the same size, right files per task: 32 better / 80 worse, p=0.0000
+top 200
+  search                           files   159.3 | right files   872 =   5.8 % | a right file in  41.2 % | all of them in   9.3 %
+  find                             files   196.1 | right files  2207 =  14.6 % | a right file in  65.3 % | all of them in  16.9 %
+  BM25                             files   200.0 | right files  2915 =  19.2 % | a right file in  77.7 % | all of them in  28.2 %
+  UNION of the three               files   450.6 | right files  3889 =  25.7 % | a right file in  83.8 % | all of them in  30.7 % | against BM25 of the same size, right files per task: 33 better / 82 worse, p=0.0000
+  BM25 alone, as many files        files   450.6 | right files  4343 =  28.7 % | a right file in  84.9 % | all of them in  33.9 %
+  the vote (RRF), as many files    files   450.6 | right files  3889 =  25.7 % | a right file in  83.8 % | all of them in  30.7 % | against BM25 of the same size, right files per task: 33 better / 82 worse, p=0.0000
+top without a limit
+  search                           files   385.0 | right files  1431 =   9.4 % | a right file in  49.7 % | all of them in  11.6 %
+  find                             files 10882.7 | right files 13443 =  88.7 % | a right file in  95.7 % | all of them in  72.4 %
+  BM25                             files 16411.8 | right files 15081 =  99.5 % | a right file in 100.0 % | all of them in  98.9 %
+  UNION of the three               files 16442.3 | right files 15081 =  99.5 % | a right file in 100.0 % | all of them in  98.9 % | against BM25 of the same size, right files per task: 0 better / 0 worse, p=1.0000
+  BM25 alone, as many files        files 16411.8 | right files 15081 =  99.5 % | a right file in 100.0 % | all of them in  98.9 %
+
+## title: 185 queries, 3789 right files
+top 10
+  search                           files     9.0 | right files    70 =   1.8 % | a right file in  29.2 % | all of them in   9.7 %
+  find                             files     9.8 | right files   167 =   4.4 % | a right file in  46.5 % | all of them in  15.1 %
+  BM25                             files    10.0 | right files   257 =   6.8 % | a right file in  62.2 % | all of them in  23.2 %
+  UNION of the three               files    24.8 | right files   332 =   8.8 % | a right file in  69.7 % | all of them in  26.5 % | against BM25 of the same size, right files per task: 14 better / 55 worse, p=0.0000
+  BM25 alone, as many files        files    24.8 | right files   445 =  11.7 % | a right file in  75.1 % | all of them in  28.6 %
+  the vote (RRF), as many files    files    24.8 | right files   320 =   8.4 % | a right file in  64.9 % | all of them in  21.1 % | against BM25 of the same size, right files per task: 24 better / 65 worse, p=0.0000
+  right files only one of them has: {'search': 14, 'find': 49, 'BM25': 146}
+top 50
+  search                           files    36.5 | right files   156 =   4.1 % | a right file in  40.0 % | all of them in  11.4 %
+  find                             files    48.2 | right files   350 =   9.2 % | a right file in  60.5 % | all of them in  18.4 %
+  BM25                             files    50.0 | right files   642 =  16.9 % | a right file in  80.5 % | all of them in  31.4 %
+  UNION of the three               files   112.6 | right files   776 =  20.5 % | a right file in  84.3 % | all of them in  33.5 % | against BM25 of the same size, right files per task: 13 better / 51 worse, p=0.0000
+  BM25 alone, as many files        files   112.6 | right files   938 =  24.8 % | a right file in  84.9 % | all of them in  35.1 %
+  the vote (RRF), as many files    files   112.6 | right files   784 =  20.7 % | a right file in  83.8 % | all of them in  33.0 % | against BM25 of the same size, right files per task: 15 better / 53 worse, p=0.0000
+top 200
+  search                           files   104.2 | right files   284 =   7.5 % | a right file in  45.4 % | all of them in  11.9 %
+  find                             files   188.8 | right files   788 =  20.8 % | a right file in  75.1 % | all of them in  23.2 %
+  BM25                             files   200.0 | right files  1156 =  30.5 % | a right file in  88.6 % | all of them in  38.9 %
+  UNION of the three               files   393.5 | right files  1411 =  37.2 % | a right file in  91.9 % | all of them in  40.0 % | against BM25 of the same size, right files per task: 18 better / 52 worse, p=0.0001
+  BM25 alone, as many files        files   393.5 | right files  1569 =  41.4 % | a right file in  93.0 % | all of them in  43.8 %
+  the vote (RRF), as many files    files   393.5 | right files  1411 =  37.2 % | a right file in  91.9 % | all of them in  40.0 % | against BM25 of the same size, right files per task: 18 better / 52 worse, p=0.0001
+top without a limit
+  search                           files   159.3 | right files   341 =   9.0 % | a right file in  47.6 % | all of them in  11.9 %
+  find                             files  7126.3 | right files  3391 =  89.5 % | a right file in  93.0 % | all of them in  65.4 %
+  BM25                             files 15021.0 | right files  3749 =  98.9 % | a right file in 100.0 % | all of them in  96.8 %
+  UNION of the three               files 15108.6 | right files  3749 =  98.9 % | a right file in 100.0 % | all of them in  96.8 % | against BM25 of the same size, right files per task: 0 better / 0 worse, p=1.0000
+  BM25 alone, as many files        files 15021.0 | right files  3749 =  98.9 % | a right file in 100.0 % | all of them in  96.8 %
+
+## title+description: 185 queries, 3789 right files
+top 10
+  search                           files     9.8 | right files    82 =   2.2 % | a right file in  35.1 % | all of them in  11.4 %
+  find                             files    10.0 | right files   150 =   4.0 % | a right file in  44.3 % | all of them in  13.5 %
+  BM25                             files    10.0 | right files   274 =   7.2 % | a right file in  69.7 % | all of them in  25.9 %
+  UNION of the three               files    25.5 | right files   348 =   9.2 % | a right file in  76.2 % | all of them in  28.6 % | against BM25 of the same size, right files per task: 13 better / 69 worse, p=0.0000
+  BM25 alone, as many files        files    25.5 | right files   460 =  12.1 % | a right file in  83.2 % | all of them in  31.4 %
+  the vote (RRF), as many files    files    25.5 | right files   309 =   8.2 % | a right file in  69.7 % | all of them in  21.6 % | against BM25 of the same size, right files per task: 19 better / 84 worse, p=0.0000
+  right files only one of them has: {'search': 14, 'find': 50, 'BM25': 173}
+top 50
+  search                           files    46.4 | right files   168 =   4.4 % | a right file in  49.7 % | all of them in  13.5 %
+  find                             files    49.5 | right files   338 =   8.9 % | a right file in  65.4 % | all of them in  16.8 %
+  BM25                             files    50.0 | right files   613 =  16.2 % | a right file in  87.6 % | all of them in  33.0 %
+  UNION of the three               files   122.6 | right files   734 =  19.4 % | a right file in  90.3 % | all of them in  33.0 % | against BM25 of the same size, right files per task: 11 better / 62 worse, p=0.0000
+  BM25 alone, as many files        files   122.6 | right files   850 =  22.4 % | a right file in  91.4 % | all of them in  38.4 %
+  the vote (RRF), as many files    files   122.6 | right files   753 =  19.9 % | a right file in  90.3 % | all of them in  33.0 % | against BM25 of the same size, right files per task: 15 better / 60 worse, p=0.0000
+top 200
+  search                           files   164.7 | right files   347 =   9.2 % | a right file in  60.0 % | all of them in  15.7 %
+  find                             files   196.4 | right files   740 =  19.5 % | a right file in  78.4 % | all of them in  23.8 %
+  BM25                             files   200.0 | right files  1037 =  27.4 % | a right file in  93.0 % | all of them in  40.5 %
+  UNION of the three               files   451.6 | right files  1305 =  34.4 % | a right file in  94.6 % | all of them in  42.2 % | against BM25 of the same size, right files per task: 14 better / 60 worse, p=0.0000
+  BM25 alone, as many files        files   451.6 | right files  1516 =  40.0 % | a right file in  96.2 % | all of them in  46.5 %
+  the vote (RRF), as many files    files   451.6 | right files  1305 =  34.4 % | a right file in  94.6 % | all of them in  42.2 % | against BM25 of the same size, right files per task: 14 better / 60 worse, p=0.0000
+top without a limit
+  search                           files   381.2 | right files   514 =  13.6 % | a right file in  65.9 % | all of them in  17.3 %
+  find                             files 12534.5 | right files  3532 =  93.2 % | a right file in  96.8 % | all of them in  82.7 %
+  BM25                             files 16573.8 | right files  3769 =  99.5 % | a right file in 100.0 % | all of them in  99.5 %
+  UNION of the three               files 16596.0 | right files  3769 =  99.5 % | a right file in 100.0 % | all of them in  99.5 % | against BM25 of the same size, right files per task: 0 better / 0 worse, p=1.0000
+  BM25 alone, as many files        files 16573.8 | right files  3769 =  99.5 % | a right file in 100.0 % | all of them in  99.5 %
+
+## general (qwen3.6): 185 queries, 3789 right files
+top 10
+  search                           files    10.0 | right files    34 =   0.9 % | a right file in  10.8 % | all of them in   2.7 %
+  find                             files    10.0 | right files    50 =   1.3 % | a right file in  17.8 % | all of them in   2.7 %
+  BM25                             files    10.0 | right files    73 =   1.9 % | a right file in  27.0 % | all of them in   5.9 %
+  UNION of the three               files    26.3 | right files   117 =   3.1 % | a right file in  35.1 % | all of them in   7.6 % | against BM25 of the same size, right files per task: 15 better / 25 worse, p=0.1539
+  BM25 alone, as many files        files    26.3 | right files   123 =   3.2 % | a right file in  40.0 % | all of them in  10.3 %
+  the vote (RRF), as many files    files    26.3 | right files   100 =   2.6 % | a right file in  30.3 % | all of them in   7.6 % | against BM25 of the same size, right files per task: 16 better / 35 worse, p=0.0110
+  right files only one of them has: {'search': 13, 'find': 24, 'BM25': 49}
+top 50
+  search                           files    48.7 | right files    67 =   1.8 % | a right file in  17.3 % | all of them in   4.3 %
+  find                             files    50.0 | right files   145 =   3.8 % | a right file in  39.5 % | all of them in   6.5 %
+  BM25                             files    50.0 | right files   184 =   4.9 % | a right file in  49.7 % | all of them in  12.4 %
+  UNION of the three               files   126.7 | right files   285 =   7.5 % | a right file in  59.5 % | all of them in  15.1 % | against BM25 of the same size, right files per task: 16 better / 49 worse, p=0.0001
+  BM25 alone, as many files        files   126.7 | right files   344 =   9.1 % | a right file in  65.9 % | all of them in  16.8 %
+  the vote (RRF), as many files    files   126.7 | right files   301 =   7.9 % | a right file in  59.5 % | all of them in  15.1 % | against BM25 of the same size, right files per task: 16 better / 45 worse, p=0.0003
+top 200
+  search                           files   183.0 | right files   138 =   3.6 % | a right file in  33.0 % | all of them in   6.5 %
+  find                             files   200.0 | right files   411 =  10.8 % | a right file in  60.5 % | all of them in  14.1 %
+  BM25                             files   200.0 | right files   421 =  11.1 % | a right file in  70.3 % | all of them in  18.9 %
+  UNION of the three               files   470.4 | right files   677 =  17.9 % | a right file in  79.5 % | all of them in  23.8 % | against BM25 of the same size, right files per task: 32 better / 47 worse, p=0.1147
+  BM25 alone, as many files        files   470.4 | right files   731 =  19.3 % | a right file in  80.5 % | all of them in  25.9 %
+  the vote (RRF), as many files    files   470.4 | right files   677 =  17.9 % | a right file in  79.5 % | all of them in  23.8 % | against BM25 of the same size, right files per task: 32 better / 47 worse, p=0.1147
+top without a limit
+  search                           files   512.3 | right files   346 =   9.1 % | a right file in  47.0 % | all of them in  10.3 %
+  find                             files 11265.3 | right files  3350 =  88.4 % | a right file in  97.8 % | all of them in  70.8 %
+  BM25                             files 16997.6 | right files  3774 =  99.6 % | a right file in 100.0 % | all of them in  99.5 %
+  UNION of the three               files 17004.5 | right files  3774 =  99.6 % | a right file in 100.0 % | all of them in  99.5 % | against BM25 of the same size, right files per task: 0 better / 0 worse, p=1.0000
+  BM25 alone, as many files        files 16997.6 | right files  3774 =  99.6 % | a right file in 100.0 % | all of them in  99.5 %
+
+## general (ministral3b): 185 queries, 3789 right files
+top 10
+  search                           files    10.0 | right files    11 =   0.3 % | a right file in   5.4 % | all of them in   0.0 %
+  find                             files    10.0 | right files    36 =   1.0 % | a right file in  14.6 % | all of them in   1.1 %
+  BM25                             files    10.0 | right files    45 =   1.2 % | a right file in  18.4 % | all of them in   2.7 %
+  UNION of the three               files    27.1 | right files    79 =   2.1 % | a right file in  28.6 % | all of them in   3.8 % | against BM25 of the same size, right files per task: 21 better / 20 worse, p=1.0000
+  BM25 alone, as many files        files    27.1 | right files    84 =   2.2 % | a right file in  27.6 % | all of them in   4.9 %
+  the vote (RRF), as many files    files    27.1 | right files    69 =   1.8 % | a right file in  23.8 % | all of them in   3.8 % | against BM25 of the same size, right files per task: 25 better / 28 worse, p=0.7838
+  right files only one of them has: {'search': 5, 'find': 25, 'BM25': 37}
+top 50
+  search                           files    49.2 | right files    46 =   1.2 % | a right file in  17.8 % | all of them in   1.1 %
+  find                             files    49.9 | right files   109 =   2.9 % | a right file in  30.3 % | all of them in   3.2 %
+  BM25                             files    50.0 | right files   130 =   3.4 % | a right file in  37.3 % | all of them in   7.6 %
+  UNION of the three               files   130.5 | right files   231 =   6.1 % | a right file in  53.0 % | all of them in   9.2 % | against BM25 of the same size, right files per task: 33 better / 31 worse, p=0.9007
+  BM25 alone, as many files        files   130.5 | right files   220 =   5.8 % | a right file in  48.1 % | all of them in  12.4 %
+  the vote (RRF), as many files    files   130.5 | right files   220 =   5.8 % | a right file in  51.4 % | all of them in   9.2 % | against BM25 of the same size, right files per task: 31 better / 28 worse, p=0.7948
+top 200
+  search                           files   185.2 | right files   103 =   2.7 % | a right file in  26.5 % | all of them in   3.2 %
+  find                             files   199.1 | right files   268 =   7.1 % | a right file in  47.0 % | all of them in   6.5 %
+  BM25                             files   200.0 | right files   301 =   7.9 % | a right file in  58.9 % | all of them in  14.6 %
+  UNION of the three               files   486.9 | right files   496 =  13.1 % | a right file in  69.2 % | all of them in  16.8 % | against BM25 of the same size, right files per task: 35 better / 47 worse, p=0.2242
+  BM25 alone, as many files        files   486.9 | right files   527 =  13.9 % | a right file in  69.7 % | all of them in  19.5 %
+  the vote (RRF), as many files    files   486.9 | right files   496 =  13.1 % | a right file in  69.2 % | all of them in  16.8 % | against BM25 of the same size, right files per task: 35 better / 47 worse, p=0.2242
+top without a limit
+  search                           files   487.5 | right files   230 =   6.1 % | a right file in  38.4 % | all of them in   7.0 %
+  find                             files 12604.7 | right files  3170 =  83.7 % | a right file in  95.1 % | all of them in  70.8 %
+  BM25                             files 17054.8 | right files  3789 = 100.0 % | a right file in 100.0 % | all of them in 100.0 %
+  UNION of the three               files 17060.2 | right files  3789 = 100.0 % | a right file in 100.0 % | all of them in 100.0 % | against BM25 of the same size, right files per task: 0 better / 0 worse, p=1.0000
+  BM25 alone, as many files        files 17054.8 | right files  3789 = 100.0 % | a right file in 100.0 % | all of them in 100.0 %

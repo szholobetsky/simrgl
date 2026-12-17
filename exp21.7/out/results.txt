@@ -1,0 +1,321 @@
+## sqlfluff: 5522 files, tasks with a file on the map: older 92, newer 99
+   older tasks, AP 0.4559  path 30, definitions 30, callers 0, b 0.4   <- chosen
+   older tasks, AP 0.4553  path 10, definitions 10, callers 0, b 0.4
+   older tasks, AP 0.4553  path 30, definitions 10, callers 0, b 0.4
+   older tasks, AP 0.4541  path 10, definitions 3, callers 0, b 0.4
+   older tasks, AP 0.4530  path 10, definitions 30, callers 0, b 0.4
+   older tasks, AP 0.4521  path 3, definitions 10, callers 0, b 0.4
+   older tasks, AP 0.4501  path 30, definitions 3, callers 0, b 0.4
+   older tasks, AP 0.4494  path 30, definitions 30, callers 0, b 0.75
+   older tasks, AP 0.4470  path 10, definitions 30, callers 0, b 0.75
+   older tasks, AP 0.4464  path 30, definitions 10, callers 0.3, b 0.4
+   older tasks, AP 0.4462  path 30, definitions 30, callers 0.3, b 0.4
+   older tasks, AP 0.4455  path 3, definitions 30, callers 0, b 0.4
+   older tasks, AP 0.4448  path 3, definitions 3, callers 0, b 0.4
+   older tasks, AP 0.4444  path 3, definitions 30, callers 0, b 0.75
+   older tasks, AP 0.4444  path 10, definitions 10, callers 0.3, b 0.4
+   older tasks, AP 0.4439  path 30, definitions 30, callers 0, b 0.2
+   older tasks, AP 0.4435  path 10, definitions 30, callers 0.3, b 0.4
+   older tasks, AP 0.4433  path 30, definitions 10, callers 0, b 0.2
+   older tasks, AP 0.4433  path 10, definitions 3, callers 0.3, b 0.4
+   older tasks, AP 0.4425  path 30, definitions 0, callers 0, b 0.4
+   older tasks, AP 0.4424  path 10, definitions 3, callers 0, b 0.2
+   older tasks, AP 0.4423  path 10, definitions 30, callers 0, b 0.2
+   older tasks, AP 0.4421  path 30, definitions 3, callers 0, b 0.2
+   older tasks, AP 0.4420  path 10, definitions 0, callers 0, b 0.4
+   older tasks, AP 0.4412  path 10, definitions 10, callers 0, b 0.75
+   older tasks, AP 0.4402  path 30, definitions 10, callers 0, b 0.75
+   older tasks, AP 0.4397  path 3, definitions 3, callers 0, b 0.2
+   older tasks, AP 0.4396  path 10, definitions 10, callers 0, b 0.2
+   older tasks, AP 0.4395  path 3, definitions 10, callers 0.3, b 0.4
+   older tasks, AP 0.4395  path 30, definitions 3, callers 0.3, b 0.4
+   older tasks, AP 0.4370  path 30, definitions 30, callers 0.3, b 0.75
+   older tasks, AP 0.4370  path 3, definitions 10, callers 0, b 0.75
+   older tasks, AP 0.4367  path 3, definitions 30, callers 0.3, b 0.75
+   older tasks, AP 0.4363  path 3, definitions 30, callers 0.3, b 0.4
+   older tasks, AP 0.4355  path 10, definitions 30, callers 0.3, b 0.75
+   older tasks, AP 0.4353  path 30, definitions 10, callers 0.3, b 0.2
+   older tasks, AP 0.4353  path 3, definitions 10, callers 0, b 0.2
+   older tasks, AP 0.4349  path 30, definitions 30, callers 0.3, b 0.2
+   older tasks, AP 0.4342  path 10, definitions 3, callers 0.3, b 0.2
+   older tasks, AP 0.4341  path 30, definitions 0, callers 0, b 0.2
+   older tasks, AP 0.4341  path 0, definitions 10, callers 0, b 0.4
+   older tasks, AP 0.4338  path 3, definitions 0, callers 0, b 0.4
+   older tasks, AP 0.4335  path 10, definitions 10, callers 0.3, b 0.2
+   older tasks, AP 0.4334  path 3, definitions 3, callers 0.3, b 0.4
+   older tasks, AP 0.4331  path 0, definitions 3, callers 0, b 0.4
+   older tasks, AP 0.4328  path 30, definitions 3, callers 0.3, b 0.2
+   older tasks, AP 0.4326  path 30, definitions 10, callers 0.3, b 0.75
+   older tasks, AP 0.4324  path 10, definitions 30, callers 0.3, b 0.2
+   older tasks, AP 0.4320  path 10, definitions 0, callers 0, b 0.2
+   older tasks, AP 0.4317  path 10, definitions 10, callers 0.3, b 0.75
+   older tasks, AP 0.4304  path 3, definitions 30, callers 0, b 0.2
+   older tasks, AP 0.4301  path 3, definitions 0, callers 0, b 0.2
+   older tasks, AP 0.4296  path 0, definitions 30, callers 0, b 0.4
+   older tasks, AP 0.4293  path 30, definitions 0, callers 0.3, b 0.4
+   older tasks, AP 0.4286  path 10, definitions 0, callers 0.3, b 0.4
+   older tasks, AP 0.4280  path 3, definitions 10, callers 0.3, b 0.75
+   older tasks, AP 0.4273  path 3, definitions 10, callers 0.3, b 0.2
+   older tasks, AP 0.4252  path 3, definitions 3, callers 0.3, b 0.2
+   older tasks, AP 0.4239  path 30, definitions 0, callers 0.3, b 0.2
+   older tasks, AP 0.4238  path 0, definitions 3, callers 0, b 0.2
+   older tasks, AP 0.4233  path 0, definitions 30, callers 0, b 0.75
+   older tasks, AP 0.4233  path 30, definitions 3, callers 0, b 0.75
+   older tasks, AP 0.4231  path 0, definitions 10, callers 0, b 0.2
+   older tasks, AP 0.4221  path 3, definitions 30, callers 0.3, b 0.2
+   older tasks, AP 0.4221  path 10, definitions 3, callers 0, b 0.75
+   older tasks, AP 0.4221  path 0, definitions 0, callers 0, b 0.4
+   older tasks, AP 0.4214  path 10, definitions 0, callers 0.3, b 0.2
+   older tasks, AP 0.4213  path 0, definitions 10, callers 0.3, b 0.4
+   older tasks, AP 0.4211  path 3, definitions 0, callers 0.3, b 0.4
+   older tasks, AP 0.4209  path 0, definitions 0, callers 0, b 0.2
+   older tasks, AP 0.4206  path 0, definitions 30, callers 0.3, b 0.4
+   older tasks, AP 0.4201  path 0, definitions 30, callers 0, b 0.2
+   older tasks, AP 0.4197  path 0, definitions 10, callers 0, b 0.75
+   older tasks, AP 0.4182  path 0, definitions 3, callers 0.3, b 0.4
+   older tasks, AP 0.4163  path 30, definitions 3, callers 0.3, b 0.75
+   older tasks, AP 0.4162  path 3, definitions 3, callers 0, b 0.75
+   older tasks, AP 0.4157  path 3, definitions 0, callers 0.3, b 0.2
+   older tasks, AP 0.4143  path 0, definitions 10, callers 0.3, b 0.2
+   older tasks, AP 0.4133  path 10, definitions 3, callers 0.3, b 0.75
+   older tasks, AP 0.4114  path 0, definitions 30, callers 0.3, b 0.75
+   older tasks, AP 0.4098  path 0, definitions 10, callers 0.3, b 0.75
+   older tasks, AP 0.4091  path 0, definitions 30, callers 0.3, b 0.2
+   older tasks, AP 0.4090  path 0, definitions 0, callers 0.3, b 0.4
+   older tasks, AP 0.4086  path 0, definitions 3, callers 0.3, b 0.2
+   older tasks, AP 0.4060  path 30, definitions 0, callers 0, b 0.75
+   older tasks, AP 0.4050  path 0, definitions 0, callers 0.3, b 0.2
+   older tasks, AP 0.4050  path 3, definitions 3, callers 0.3, b 0.75
+   older tasks, AP 0.4023  path 10, definitions 0, callers 0, b 0.75
+   older tasks, AP 0.4001  path 30, definitions 0, callers 0.3, b 0.75
+   older tasks, AP 0.3980  path 0, definitions 3, callers 0, b 0.75
+   older tasks, AP 0.3955  path 3, definitions 0, callers 0, b 0.75
+   older tasks, AP 0.3938  path 10, definitions 0, callers 0.3, b 0.75
+   older tasks, AP 0.3878  path 3, definitions 0, callers 0.3, b 0.75
+   older tasks, AP 0.3829  path 0, definitions 3, callers 0.3, b 0.75
+   older tasks, AP 0.3807  path 0, definitions 0, callers 0, b 0.75   <- plain BM25
+   older tasks, AP 0.3685  path 0, definitions 0, callers 0.3, b 0.75
+## sonar: 10424 files, tasks with a file on the map: older 74, newer 72
+   older tasks, AP 0.1620  path 10, definitions 0, callers 0, b 0.75   <- chosen
+   older tasks, AP 0.1599  path 3, definitions 0, callers 0, b 0.75
+   older tasks, AP 0.1593  path 30, definitions 0, callers 0, b 0.75
+   older tasks, AP 0.1588  path 0, definitions 0, callers 0, b 0.75   <- plain BM25
+   older tasks, AP 0.1554  path 0, definitions 3, callers 0, b 0.75
+   older tasks, AP 0.1551  path 3, definitions 3, callers 0, b 0.75
+   older tasks, AP 0.1543  path 10, definitions 3, callers 0, b 0.75
+   older tasks, AP 0.1532  path 30, definitions 3, callers 0, b 0.75
+   older tasks, AP 0.1512  path 3, definitions 0, callers 0.3, b 0.75
+   older tasks, AP 0.1507  path 30, definitions 0, callers 0.3, b 0.75
+   older tasks, AP 0.1505  path 10, definitions 0, callers 0.3, b 0.75
+   older tasks, AP 0.1501  path 3, definitions 10, callers 0, b 0.75
+   older tasks, AP 0.1499  path 10, definitions 10, callers 0, b 0.75
+   older tasks, AP 0.1499  path 30, definitions 10, callers 0, b 0.75
+   older tasks, AP 0.1486  path 0, definitions 0, callers 0.3, b 0.75
+   older tasks, AP 0.1481  path 0, definitions 10, callers 0, b 0.75
+   older tasks, AP 0.1468  path 0, definitions 3, callers 0.3, b 0.75
+   older tasks, AP 0.1456  path 3, definitions 3, callers 0.3, b 0.75
+   older tasks, AP 0.1455  path 10, definitions 3, callers 0.3, b 0.75
+   older tasks, AP 0.1451  path 30, definitions 3, callers 0.3, b 0.75
+   older tasks, AP 0.1444  path 3, definitions 30, callers 0, b 0.75
+   older tasks, AP 0.1441  path 0, definitions 30, callers 0, b 0.75
+   older tasks, AP 0.1432  path 10, definitions 30, callers 0, b 0.75
+   older tasks, AP 0.1432  path 30, definitions 30, callers 0, b 0.75
+   older tasks, AP 0.1424  path 30, definitions 10, callers 0.3, b 0.75
+   older tasks, AP 0.1410  path 30, definitions 0, callers 0, b 0.4
+   older tasks, AP 0.1396  path 10, definitions 0, callers 0, b 0.4
+   older tasks, AP 0.1392  path 10, definitions 10, callers 0.3, b 0.75
+   older tasks, AP 0.1389  path 3, definitions 0, callers 0, b 0.4
+   older tasks, AP 0.1387  path 3, definitions 10, callers 0.3, b 0.75
+   older tasks, AP 0.1382  path 30, definitions 0, callers 0.3, b 0.4
+   older tasks, AP 0.1374  path 0, definitions 10, callers 0.3, b 0.75
+   older tasks, AP 0.1371  path 10, definitions 3, callers 0, b 0.4
+   older tasks, AP 0.1360  path 0, definitions 0, callers 0, b 0.4
+   older tasks, AP 0.1358  path 30, definitions 3, callers 0, b 0.4
+   older tasks, AP 0.1358  path 3, definitions 3, callers 0, b 0.4
+   older tasks, AP 0.1357  path 10, definitions 0, callers 0.3, b 0.4
+   older tasks, AP 0.1353  path 3, definitions 0, callers 0.3, b 0.4
+   older tasks, AP 0.1351  path 30, definitions 30, callers 0.3, b 0.75
+   older tasks, AP 0.1345  path 3, definitions 30, callers 0.3, b 0.75
+   older tasks, AP 0.1342  path 0, definitions 30, callers 0.3, b 0.75
+   older tasks, AP 0.1341  path 10, definitions 10, callers 0, b 0.4
+   older tasks, AP 0.1338  path 30, definitions 10, callers 0, b 0.4
+   older tasks, AP 0.1337  path 3, definitions 10, callers 0, b 0.4
+   older tasks, AP 0.1337  path 10, definitions 3, callers 0.3, b 0.4
+   older tasks, AP 0.1335  path 10, definitions 30, callers 0.3, b 0.75
+   older tasks, AP 0.1330  path 0, definitions 3, callers 0, b 0.4
+   older tasks, AP 0.1324  path 0, definitions 0, callers 0.3, b 0.4
+   older tasks, AP 0.1318  path 3, definitions 3, callers 0.3, b 0.4
+   older tasks, AP 0.1312  path 30, definitions 3, callers 0.3, b 0.4
+   older tasks, AP 0.1307  path 0, definitions 10, callers 0, b 0.4
+   older tasks, AP 0.1297  path 3, definitions 10, callers 0.3, b 0.4
+   older tasks, AP 0.1296  path 0, definitions 3, callers 0.3, b 0.4
+   older tasks, AP 0.1295  path 10, definitions 10, callers 0.3, b 0.4
+   older tasks, AP 0.1294  path 30, definitions 10, callers 0.3, b 0.4
+   older tasks, AP 0.1269  path 0, definitions 10, callers 0.3, b 0.4
+   older tasks, AP 0.1264  path 30, definitions 30, callers 0.3, b 0.4
+   older tasks, AP 0.1264  path 3, definitions 30, callers 0, b 0.4
+   older tasks, AP 0.1262  path 10, definitions 30, callers 0.3, b 0.4
+   older tasks, AP 0.1262  path 30, definitions 30, callers 0, b 0.4
+   older tasks, AP 0.1261  path 10, definitions 30, callers 0, b 0.4
+   older tasks, AP 0.1254  path 3, definitions 30, callers 0.3, b 0.4
+   older tasks, AP 0.1237  path 30, definitions 0, callers 0, b 0.2
+   older tasks, AP 0.1231  path 0, definitions 30, callers 0.3, b 0.4
+   older tasks, AP 0.1231  path 0, definitions 30, callers 0, b 0.4
+   older tasks, AP 0.1223  path 30, definitions 3, callers 0, b 0.2
+   older tasks, AP 0.1221  path 10, definitions 0, callers 0, b 0.2
+   older tasks, AP 0.1197  path 3, definitions 0, callers 0, b 0.2
+   older tasks, AP 0.1189  path 0, definitions 0, callers 0, b 0.2
+   older tasks, AP 0.1188  path 10, definitions 3, callers 0, b 0.2
+   older tasks, AP 0.1176  path 3, definitions 3, callers 0, b 0.2
+   older tasks, AP 0.1167  path 30, definitions 0, callers 0.3, b 0.2
+   older tasks, AP 0.1152  path 0, definitions 3, callers 0, b 0.2
+   older tasks, AP 0.1142  path 10, definitions 0, callers 0.3, b 0.2
+   older tasks, AP 0.1131  path 30, definitions 3, callers 0.3, b 0.2
+   older tasks, AP 0.1128  path 30, definitions 10, callers 0, b 0.2
+   older tasks, AP 0.1121  path 3, definitions 0, callers 0.3, b 0.2
+   older tasks, AP 0.1116  path 10, definitions 3, callers 0.3, b 0.2
+   older tasks, AP 0.1114  path 30, definitions 30, callers 0, b 0.2
+   older tasks, AP 0.1112  path 0, definitions 0, callers 0.3, b 0.2
+   older tasks, AP 0.1103  path 3, definitions 3, callers 0.3, b 0.2
+   older tasks, AP 0.1102  path 10, definitions 30, callers 0, b 0.2
+   older tasks, AP 0.1100  path 30, definitions 10, callers 0.3, b 0.2
+   older tasks, AP 0.1096  path 10, definitions 10, callers 0, b 0.2
+   older tasks, AP 0.1087  path 0, definitions 3, callers 0.3, b 0.2
+   older tasks, AP 0.1087  path 3, definitions 10, callers 0, b 0.2
+   older tasks, AP 0.1087  path 3, definitions 30, callers 0, b 0.2
+   older tasks, AP 0.1076  path 0, definitions 10, callers 0, b 0.2
+   older tasks, AP 0.1075  path 0, definitions 30, callers 0, b 0.2
+   older tasks, AP 0.1059  path 10, definitions 10, callers 0.3, b 0.2
+   older tasks, AP 0.1047  path 30, definitions 30, callers 0.3, b 0.2
+   older tasks, AP 0.1045  path 10, definitions 30, callers 0.3, b 0.2
+   older tasks, AP 0.1039  path 3, definitions 10, callers 0.3, b 0.2
+   older tasks, AP 0.1039  path 3, definitions 30, callers 0.3, b 0.2
+   older tasks, AP 0.1019  path 0, definitions 30, callers 0.3, b 0.2
+   older tasks, AP 0.1008  path 0, definitions 10, callers 0.3, b 0.2
+## flink: 17143 files, tasks with a file on the map: older 92, newer 93
+   older tasks, AP 0.2869  path 30, definitions 0, callers 0, b 0.4
+   older tasks, AP 0.2862  path 3, definitions 0, callers 0, b 0.4   <- chosen
+   older tasks, AP 0.2859  path 10, definitions 0, callers 0, b 0.4
+   older tasks, AP 0.2854  path 0, definitions 0, callers 0, b 0.4
+   older tasks, AP 0.2845  path 30, definitions 3, callers 0, b 0.4
+   older tasks, AP 0.2838  path 10, definitions 3, callers 0, b 0.4
+   older tasks, AP 0.2834  path 3, definitions 3, callers 0, b 0.4
+   older tasks, AP 0.2830  path 30, definitions 0, callers 0.3, b 0.4
+   older tasks, AP 0.2830  path 30, definitions 3, callers 0.3, b 0.4
+   older tasks, AP 0.2826  path 3, definitions 3, callers 0.3, b 0.4
+   older tasks, AP 0.2825  path 0, definitions 3, callers 0, b 0.4
+   older tasks, AP 0.2820  path 10, definitions 3, callers 0.3, b 0.4
+   older tasks, AP 0.2819  path 10, definitions 0, callers 0.3, b 0.4
+   older tasks, AP 0.2819  path 30, definitions 10, callers 0.3, b 0.4
+   older tasks, AP 0.2819  path 10, definitions 10, callers 0, b 0.4
+   older tasks, AP 0.2817  path 0, definitions 3, callers 0.3, b 0.4
+   older tasks, AP 0.2815  path 30, definitions 10, callers 0, b 0.4
+   older tasks, AP 0.2815  path 3, definitions 0, callers 0.3, b 0.4
+   older tasks, AP 0.2814  path 0, definitions 0, callers 0.3, b 0.4
+   older tasks, AP 0.2814  path 0, definitions 10, callers 0.3, b 0.4
+   older tasks, AP 0.2812  path 3, definitions 0, callers 0, b 0.75
+   older tasks, AP 0.2812  path 30, definitions 0, callers 0, b 0.75
+   older tasks, AP 0.2811  path 10, definitions 10, callers 0.3, b 0.4
+   older tasks, AP 0.2811  path 3, definitions 10, callers 0.3, b 0.4
+   older tasks, AP 0.2811  path 10, definitions 0, callers 0, b 0.75
+   older tasks, AP 0.2806  path 30, definitions 0, callers 0, b 0.2
+   older tasks, AP 0.2806  path 3, definitions 10, callers 0, b 0.4
+   older tasks, AP 0.2801  path 0, definitions 10, callers 0, b 0.4
+   older tasks, AP 0.2795  path 30, definitions 0, callers 0.3, b 0.75
+   older tasks, AP 0.2793  path 10, definitions 0, callers 0.3, b 0.75
+   older tasks, AP 0.2787  path 30, definitions 3, callers 0.3, b 0.75
+   older tasks, AP 0.2786  path 3, definitions 10, callers 0.3, b 0.75
+   older tasks, AP 0.2786  path 30, definitions 10, callers 0.3, b 0.75
+   older tasks, AP 0.2786  path 3, definitions 0, callers 0.3, b 0.75
+   older tasks, AP 0.2785  path 10, definitions 10, callers 0.3, b 0.75
+   older tasks, AP 0.2785  path 0, definitions 3, callers 0, b 0.75
+   older tasks, AP 0.2782  path 3, definitions 10, callers 0, b 0.75
+   older tasks, AP 0.2781  path 0, definitions 0, callers 0, b 0.75   <- plain BM25
+   older tasks, AP 0.2780  path 30, definitions 10, callers 0, b 0.75
+   older tasks, AP 0.2777  path 30, definitions 3, callers 0, b 0.75
+   older tasks, AP 0.2777  path 10, definitions 10, callers 0, b 0.75
+   older tasks, AP 0.2777  path 30, definitions 30, callers 0.3, b 0.4
+   older tasks, AP 0.2775  path 10, definitions 0, callers 0, b 0.2
+   older tasks, AP 0.2774  path 10, definitions 30, callers 0.3, b 0.4
+   older tasks, AP 0.2774  path 10, definitions 30, callers 0, b 0.4
+   older tasks, AP 0.2774  path 30, definitions 30, callers 0, b 0.4
+   older tasks, AP 0.2774  path 0, definitions 0, callers 0.3, b 0.75
+   older tasks, AP 0.2774  path 10, definitions 3, callers 0, b 0.75
+   older tasks, AP 0.2773  path 3, definitions 3, callers 0, b 0.2
+   older tasks, AP 0.2772  path 10, definitions 3, callers 0.3, b 0.75
+   older tasks, AP 0.2770  path 0, definitions 30, callers 0.3, b 0.4
+   older tasks, AP 0.2769  path 3, definitions 3, callers 0, b 0.75
+   older tasks, AP 0.2769  path 10, definitions 3, callers 0, b 0.2
+   older tasks, AP 0.2768  path 3, definitions 3, callers 0.3, b 0.2
+   older tasks, AP 0.2767  path 3, definitions 30, callers 0.3, b 0.4
+   older tasks, AP 0.2765  path 3, definitions 30, callers 0, b 0.4
+   older tasks, AP 0.2764  path 30, definitions 3, callers 0.3, b 0.2
+   older tasks, AP 0.2762  path 3, definitions 0, callers 0, b 0.2
+   older tasks, AP 0.2762  path 0, definitions 30, callers 0, b 0.4
+   older tasks, AP 0.2761  path 10, definitions 3, callers 0.3, b 0.2
+   older tasks, AP 0.2761  path 3, definitions 3, callers 0.3, b 0.75
+   older tasks, AP 0.2759  path 0, definitions 3, callers 0.3, b 0.2
+   older tasks, AP 0.2759  path 0, definitions 10, callers 0, b 0.75
+   older tasks, AP 0.2756  path 3, definitions 10, callers 0, b 0.2
+   older tasks, AP 0.2755  path 0, definitions 10, callers 0.3, b 0.75
+   older tasks, AP 0.2755  path 3, definitions 30, callers 0.3, b 0.75
+   older tasks, AP 0.2754  path 30, definitions 30, callers 0.3, b 0.75
+   older tasks, AP 0.2754  path 10, definitions 10, callers 0, b 0.2
+   older tasks, AP 0.2754  path 10, definitions 30, callers 0.3, b 0.75
+   older tasks, AP 0.2751  path 0, definitions 10, callers 0, b 0.2
+   older tasks, AP 0.2750  path 30, definitions 10, callers 0, b 0.2
+   older tasks, AP 0.2748  path 0, definitions 30, callers 0.3, b 0.75
+   older tasks, AP 0.2747  path 3, definitions 30, callers 0, b 0.75
+   older tasks, AP 0.2747  path 0, definitions 3, callers 0.3, b 0.75
+   older tasks, AP 0.2746  path 10, definitions 30, callers 0, b 0.75
+   older tasks, AP 0.2746  path 30, definitions 30, callers 0, b 0.75
+   older tasks, AP 0.2745  path 30, definitions 3, callers 0, b 0.2
+   older tasks, AP 0.2745  path 0, definitions 0, callers 0, b 0.2
+   older tasks, AP 0.2744  path 30, definitions 0, callers 0.3, b 0.2
+   older tasks, AP 0.2744  path 0, definitions 30, callers 0, b 0.75
+   older tasks, AP 0.2740  path 3, definitions 0, callers 0.3, b 0.2
+   older tasks, AP 0.2740  path 30, definitions 10, callers 0.3, b 0.2
+   older tasks, AP 0.2738  path 10, definitions 10, callers 0.3, b 0.2
+   older tasks, AP 0.2738  path 10, definitions 0, callers 0.3, b 0.2
+   older tasks, AP 0.2737  path 3, definitions 10, callers 0.3, b 0.2
+   older tasks, AP 0.2734  path 0, definitions 30, callers 0, b 0.2
+   older tasks, AP 0.2734  path 3, definitions 30, callers 0, b 0.2
+   older tasks, AP 0.2734  path 0, definitions 10, callers 0.3, b 0.2
+   older tasks, AP 0.2734  path 10, definitions 30, callers 0, b 0.2
+   older tasks, AP 0.2731  path 0, definitions 0, callers 0.3, b 0.2
+   older tasks, AP 0.2728  path 10, definitions 30, callers 0.3, b 0.2
+   older tasks, AP 0.2728  path 3, definitions 30, callers 0.3, b 0.2
+   older tasks, AP 0.2726  path 0, definitions 30, callers 0.3, b 0.2
+   older tasks, AP 0.2725  path 0, definitions 3, callers 0, b 0.2
+   older tasks, AP 0.2724  path 30, definitions 30, callers 0, b 0.2
+   older tasks, AP 0.2721  path 30, definitions 30, callers 0.3, b 0.2
+
+## The newer tasks
+
+### sqlfluff
+plain    AP 0.3687 | MRR 0.531 | hit@10 of 99: 74 · 81 | right files 240 | path 0, definitions 0, callers 0, b 0.75
+own      AP 0.4823 | MRR 0.663 | hit@10 of 99: 86 · 89 | right files 268 | path 30, definitions 30, callers 0, b 0.4 | against plain: 73 better / 19 worse, p=0.0000
+foreign  AP 0.4231 | MRR 0.576 | hit@10 of 99: 77 · 85 | right files 256 | path 10, definitions 0, callers 0, b 0.75 | against plain: 59 better / 26 worse, p=0.0004
+ceiling  AP 0.4935 | MRR 0.689 | hit@10 of 99: 86 · 87 | right files 257 | path 30, definitions 10, callers 0, b 0.2 | against plain: 70 better / 23 worse, p=0.0000
+own against foreign: 54 better / 32 worse, p=0.0230
+
+### sonar
+plain    AP 0.1332 | MRR 0.301 | hit@10 of 72: 34 · 42 · 33 · 13 | right files 159 | path 0, definitions 0, callers 0, b 0.75
+own      AP 0.1378 | MRR 0.301 | hit@10 of 72: 38 · 43 · 33 · 12 | right files 175 | path 10, definitions 0, callers 0, b 0.75 | against plain: 28 better / 26 worse, p=0.8919
+foreign  AP 0.1476 | MRR 0.320 | hit@10 of 72: 36 · 43 · 32 · 16 | right files 168 | path 10, definitions 3, callers 0, b 0.4 | against plain: 38 better / 23 worse, p=0.0722
+ceiling  AP 0.1499 | MRR 0.329 | hit@10 of 72: 38 · 43 · 30 · 12 | right files 174 | path 30, definitions 3, callers 0, b 0.75 | against plain: 33 better / 23 worse, p=0.2288
+own against foreign: 27 better / 34 worse, p=0.4426
+   general (qwen3.6): own against plain, AP 19 better / 21 worse, p=0.8746
+   general (ministral3b): own against plain, AP 10 better / 24 worse, p=0.0243
+
+### flink
+plain    AP 0.2788 | MRR 0.407 | hit@10 of 93: 54 · 64 · 28 · 17 | right files 225 | path 0, definitions 0, callers 0, b 0.75
+own      AP 0.3018 | MRR 0.433 | hit@10 of 93: 60 · 66 · 26 · 17 | right files 231 | path 3, definitions 0, callers 0, b 0.4 | against plain: 38 better / 32 worse, p=0.5504
+foreign  AP 0.2921 | MRR 0.407 | hit@10 of 93: 54 · 65 · 28 · 15 | right files 231 | path 10, definitions 10, callers 0, b 0.75 | against plain: 36 better / 33 worse, p=0.8099
+ceiling  AP 0.3145 | MRR 0.453 | hit@10 of 93: 59 · 68 · 27 · 17 | right files 232 | path 30, definitions 0, callers 0.3, b 0.4 | against plain: 43 better / 30 worse, p=0.1597
+own against foreign: 39 better / 34 worse, p=0.6400
+   general (qwen3.6): own against plain, AP 25 better / 31 worse, p=0.5044
+   general (ministral3b): own against plain, AP 22 better / 20 worse, p=0.8776
+
+## 1. All projects, own weights against plain BM25: 139 better / 77 worse, p=0.0000
+## 2. All projects, own weights against foreign: 120 better / 100 worse, p=0.2001

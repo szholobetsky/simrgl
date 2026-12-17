@@ -1,0 +1,81 @@
+# exp21 part 2 - flink
+
+## Time (one process, this laptop, i5-1135G7)
+svitovyd: build the map: 492.95 s
+  map 167.5 M characters
+svitovyd search: load the map: 17.94 s
+svitovyd find: read the map: 10.33 s
+BM25: read the files: 5.39 s
+  17143 files, 134.1 M characters
+BM25 names split: build the index: 37.58 s
+BM25 words as they are: build the index: 15.53 s
+one query, title: svitovyd search: 1 ms
+one query, title: svitovyd find (as shipped): 4041 ms
+one query, title: svitovyd find (inverted, fast.py): 171 ms
+one query, title: BM25 names split: 92 ms
+one query, title: BM25 words: 76 ms
+one query, title+description: svitovyd search: 6 ms
+one query, title+description: svitovyd find (as shipped): 10810 ms
+one query, title+description: svitovyd find (inverted, fast.py): 495 ms
+one query, title+description: BM25 names split: 148 ms
+one query, title+description: BM25 words: 142 ms
+
+## Top 10: 185 of 200 tasks have a changed file on the map (17143 files)
+title                 | search     | hit@1  31 | hit@10  54 | gold files   70 | MRR 0.209
+title                 | find       | hit@1  43 | hit@10  88 | gold files  171 | MRR 0.302
+title                 | dvozir     | hit@1  39 | hit@10  72 | gold files  117 | MRR 0.262
+title                 | BM25 words | hit@1  41 | hit@10 108 | gold files  217 | MRR 0.326
+title                 | BM25 split | hit@1  55 | hit@10 115 | gold files  257 | MRR 0.396
+title                 | map + text | hit@1  51 | hit@10 102 | gold files  214 | MRR 0.350
+title+description     | search     | hit@1  25 | hit@10  65 | gold files   82 | MRR 0.194
+title+description     | find       | hit@1  45 | hit@10  84 | gold files  149 | MRR 0.305
+title+description     | dvozir     | hit@1  34 | hit@10  82 | gold files  118 | MRR 0.266
+title+description     | BM25 words | hit@1  53 | hit@10 117 | gold files  218 | MRR 0.389
+title+description     | BM25 split | hit@1  62 | hit@10 129 | gold files  274 | MRR 0.444
+title+description     | map + text | hit@1  57 | hit@10 106 | gold files  187 | MRR 0.388
+general (qwen3.6)     | search     | hit@1   5 | hit@10  20 | gold files   34 | MRR 0.044
+general (qwen3.6)     | find       | hit@1   8 | hit@10  34 | gold files   49 | MRR 0.081
+general (qwen3.6)     | dvozir     | hit@1   9 | hit@10  26 | gold files   37 | MRR 0.071
+general (qwen3.6)     | BM25 words | hit@1  12 | hit@10  38 | gold files   51 | MRR 0.100
+general (qwen3.6)     | BM25 split | hit@1  19 | hit@10  50 | gold files   73 | MRR 0.149
+general (qwen3.6)     | map + text | hit@1  13 | hit@10  33 | gold files   52 | MRR 0.097
+general (ministral3b) | search     | hit@1   1 | hit@10  10 | gold files   11 | MRR 0.017
+general (ministral3b) | find       | hit@1   4 | hit@10  28 | gold files   37 | MRR 0.052
+general (ministral3b) | dvozir     | hit@1   3 | hit@10  17 | gold files   21 | MRR 0.034
+general (ministral3b) | BM25 words | hit@1   6 | hit@10  27 | gold files   34 | MRR 0.063
+general (ministral3b) | BM25 split | hit@1   8 | hit@10  34 | gold files   45 | MRR 0.077
+general (ministral3b) | map + text | hit@1   4 | hit@10  26 | gold files   32 | MRR 0.047
+
+## hit@10 over the texts
+search     [54, 65, 20, 10] sum 149 | behind the best single [-61, -64, -30, -24]
+find       [88, 84, 34, 28] sum 234 | behind the best single [-27, -45, -16, -6]
+dvozir     [72, 82, 26, 17] sum 197 | behind the best single [-43, -47, -24, -17]
+BM25 words [108, 117, 38, 27] sum 290 | behind the best single [-7, -12, -12, -7]
+BM25 split [115, 129, 50, 34] sum 328 | behind the best single [0, 0, 0, 0]
+map + text [102, 106, 33, 26] sum 267 | behind the best single [-13, -23, -17, -8]
+
+## MAIN: BM25 split -> map + text, one value per task: 21 better / 64 worse, p=0.0000
+   BM25 split -> map + text | title | found or not 12 better / 25 worse, p=0.0470 | gold files 25 better / 48 worse, p=0.0095
+   BM25 split -> map + text | title+description | found or not 10 better / 33 worse, p=0.0006 | gold files 20 better / 71 worse, p=0.0000
+   BM25 split -> map + text | general (qwen3.6) | found or not 7 better / 24 worse, p=0.0033 | gold files 12 better / 28 worse, p=0.0166
+   BM25 split -> map + text | general (ministral3b) | found or not 9 better / 17 worse, p=0.1686 | gold files 11 better / 22 worse, p=0.0801
+BM25 split -> dvozir | one value per task: 17 better / 92 worse, p=0.0000
+   BM25 split -> dvozir | title | found or not 13 better / 56 worse, p=0.0000 | gold files 21 better / 84 worse, p=0.0000
+   BM25 split -> dvozir | title+description | found or not 11 better / 58 worse, p=0.0000 | gold files 16 better / 92 worse, p=0.0000
+   BM25 split -> dvozir | general (qwen3.6) | found or not 8 better / 32 worse, p=0.0002 | gold files 10 better / 36 worse, p=0.0002
+   BM25 split -> dvozir | general (ministral3b) | found or not 10 better / 27 worse, p=0.0076 | gold files 11 better / 29 worse, p=0.0064
+dvozir -> map + text | one value per task: 58 better / 10 worse, p=0.0000
+   dvozir -> map + text | title | found or not 33 better / 3 worse, p=0.0000 | gold files 60 better / 6 worse, p=0.0000
+   dvozir -> map + text | title+description | found or not 27 better / 3 worse, p=0.0000 | gold files 50 better / 6 worse, p=0.0000
+   dvozir -> map + text | general (qwen3.6) | found or not 10 better / 3 worse, p=0.0923 | gold files 15 better / 4 worse, p=0.0192
+   dvozir -> map + text | general (ministral3b) | found or not 13 better / 4 worse, p=0.0490 | gold files 14 better / 4 worse, p=0.0309
+search -> dvozir | one value per task: 46 better / 8 worse, p=0.0000
+   search -> dvozir | title | found or not 21 better / 3 worse, p=0.0003 | gold files 34 better / 6 worse, p=0.0000
+   search -> dvozir | title+description | found or not 21 better / 4 worse, p=0.0009 | gold files 35 better / 8 worse, p=0.0000
+   search -> dvozir | general (qwen3.6) | found or not 8 better / 2 worse, p=0.1094 | gold files 9 better / 6 worse, p=0.6072
+   search -> dvozir | general (ministral3b) | found or not 10 better / 3 worse, p=0.0923 | gold files 13 better / 3 worse, p=0.0213
+find -> dvozir | one value per task: 17 better / 35 worse, p=0.0175
+   find -> dvozir | title | found or not 4 better / 20 worse, p=0.0015 | gold files 10 better / 38 worse, p=0.0001
+   find -> dvozir | title+description | found or not 9 better / 11 worse, p=0.8238 | gold files 14 better / 27 worse, p=0.0596
+   find -> dvozir | general (qwen3.6) | found or not 5 better / 13 worse, p=0.0963 | gold files 6 better / 16 worse, p=0.0525
+   find -> dvozir | general (ministral3b) | found or not 4 better / 15 worse, p=0.0192 | gold files 4 better / 18 worse, p=0.0043

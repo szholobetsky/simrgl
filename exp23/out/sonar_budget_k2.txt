@@ -1,0 +1,206 @@
+# used by many (<- by how many files)
+server/sonar-db-dao/src/main/java/org/sonar/db/
+  DbClient.java <-463: userDao, branchDao
+  Pagination.java <-56: andSize, forPage
+sonar-ws/src/main/java/org/sonarqube/ws/client/
+  DefaultWsClient.java <-397: wsConnector, authentication
+server/sonar-web/src/main/js/types/
+  types.ts <-413: RuleType, Paging
+  users.ts <-120: CurrentUser, LoggedInUser
+  alm-settings.ts <-81: AlmKeys, AlmSettingsInstance
+  clean-code-taxonomy.ts <-92: SoftwareQuality, CleanCodeAttribute
+  plugins.ts <-61: Plugin, PluginType
+  settings.ts <-51: ExtendedSettingDefinition, SettingType
+  notifications.ts <-40: Notification, NotificationProjectType
+  branch-like.ts <-94: BranchLike, PullRequest
+server/sonar-telemetry/src/main/java/org/sonar/telemetry/legacy/
+  TelemetryData.java <-194: Database, QualityProfile
+server/sonar-web/src/main/js/helpers/
+  l10n.ts <-202: translateWithParameters, getLocalizedMetricName
+  request.ts <-58: HttpStatus, postJSON
+server/sonar-web/design-system/src/helpers/
+  theme.ts <-134: themeBorder, themeContrast
+sonar-core/src/main/java/org/sonar/core/issue/
+  DefaultIssue.java <-188: componentKey, changes
+server/sonar-web/src/main/js/components/common/
+  Link.tsx <-143: LinkProps
+server/sonar-web/design-system/src/components/icons/
+  Icon.tsx <-96: IconProps, CustomIcon
+sonar-core/src/main/java/org/sonar/core/platform/
+  Module.java <-84: configure
+  PriorityBeanFactory.java <-37: Bean
+server/sonar-web/src/main/js/apps/quality-gates/components/
+  EditConditionModal.tsx <-112: error
+sonar-core/src/main/java/org/sonar/core/util/
+  Slug.java <-113: toLowerCase, replaceAll
+  UuidFactory.java <-81
+  CloseableIterator.java <-44: wrap, emptyCloseableIterator
+server/sonar-web/design-system/src/sonar-aligned/components/buttons/
+  Button.tsx <-123: ButtonProps
+server/sonar-ce-task-projectanalysis/src/main/java/org/sonar/ce/task/projectanalysis/component/
+  PathAwareVisitor.java <-87: Path
+  ComponentTreeBuilder.java <-53: children, Node
+server/sonar-db-migration/src/main/java/org/sonar/server/platform/db/migration/history/
+  MigrationHistoryImpl.java <-69: done, getLastMigrationNumber
+server/sonar-db-core/src/main/java/org/sonar/db/
+  DatabaseUtils.java <-129: executeLargeInputs, tableColumnExists
+server/sonar-webserver/src/main/java/org/sonar/server/platform/platformlevel/
+  PlatformLevel.java <-106: addAll, getContainer
+sonar-plugin-api-impl/src/main/java/org/sonar/api/config/internal/
+  Settings.java <-102: getBoolean, getEncryption
+server/sonar-webserver-ws/src/main/java/org/sonar/server/ws/
+  ServletResponse.java <-150: noContent, newJsonWriter
+  WsAction.java <-45
+sonar-plugin-api-impl/src/main/java/org/sonar/api/batch/fs/internal/
+  DefaultInputFile.java <-72: selectLine, newRange
+sonar-ws/src/main/java/org/sonarqube/ws/client/system/
+  SystemService.java <-51: health, logs
+server/sonar-ce-task-projectanalysis/src/main/java/org/sonar/ce/task/projectanalysis/measure/
+  Measure.java <-59: newMeasureBuilder, ValueType
+sonar-core/src/main/java/org/sonar/core/i18n/
+  DefaultI18n.java <-95: formatMessage, formatDate
+sonar-duplications/src/main/java/org/sonar/duplications/detector/suffixtree/
+  Search.java <-50: report, Collector
+server/sonar-web/design-system/src/components/
+  Spinner.tsx <-141
+server/sonar-process/src/main/java/org/sonar/process/
+  MessageException.java <-56
+  ProcessId.java <-44: getHumanReadableName, getIpcIndex
+server/sonar-web/src/main/js/components/tutorials/
+  types.ts <-39: BuildTools, TutorialConfig
+sonar-scanner-protocol/src/main/java/org/sonar/scanner/protocol/input/
+  FileData.java <-33: revision
+server/sonar-web/src/main/js/sonar-aligned/types/
+  metrics.ts <-103: MetricKey, MetricType
+  router.ts <-67: RawQuery, Router
+  component.ts <-104: ComponentQualifier, Visibility
+server/sonar-server-common/src/main/java/org/sonar/server/issue/notification/
+  IssuesChangesNotificationBuilder.java <-161: Change, ChangedIssue
+server/sonar-ce-task/src/main/java/org/sonar/ce/task/step/
+  ComputationStep.java <-92: Statistics
+server/sonar-main/src/main/java/org/sonar/application/
+  FileSystem.java <-52
+server/sonar-web/src/main/js/components/controls/
+  Tooltip.tsx <-89: Placement
+server/sonar-webserver-auth/src/main/java/org/sonar/server/authentication/
+  OAuth2AuthenticationParametersImpl.java <-44: fromJson, getReturnTo
+sonar-ws/src/main/java/org/sonarqube/ws/client/ce/
+  CeService.java <-43: task, dismissAnalysisWarning
+server/sonar-web/design-system/src/sonar-aligned/components/
+  Table.tsx <-86: ContentCell, ActionCell
+  FlagMessage.tsx <-153: DismissableFlagMessage
+server/sonar-db-core/src/main/java/org/sonar/db/dialect/
+  Dialect.java <-33: getScrollDefaultFetchSize
+sonar-plugin-api-impl/src/main/java/org/sonar/api/impl/ws/
+  ValidatingRequest.java <-82: trim, paramAsStrings
+server/sonar-server-common/src/main/java/org/sonar/server/es/
+  Index.java <-24: acceptsRelations, withRelations
+server/sonar-main/src/main/java/org/sonar/application/process/
+  ManagedProcessHandler.java <-63: addEventListener, interrupt
+sonar-ws/src/main/java/org/sonarqube/ws/
+  WsUtils.java <-76: isNullOrEmpty
+server/sonar-webserver-es/src/main/java/org/sonar/server/issue/index/
+  IssueQuery.java <-103: projectUuids, ruleUuids
+server/sonar-webserver-auth/src/main/java/org/sonar/server/authentication/event/
+  AuthenticationEvent.java <-44: Source, Method
+server/sonar-server-common/src/main/java/org/sonar/server/webhook/
+  CeTask.java <-40
+server/sonar-webserver-webapi/src/main/java/org/sonar/server/setting/ws/
+  ListDefinitionsAction.java <-18: addField
+server/sonar-server-common/src/main/java/org/sonar/server/security/
+  SecurityStandards.java <-46: category, getSqCategory
+server/sonar-web/src/main/js/sonar-aligned/helpers/
+  request.ts <-42: getJSON, RequestOptions
+server/sonar-db-dao/src/main/java/org/sonar/db/rule/
+  RuleDto.java <-69: getSystemTags, getRuleDescriptionSectionDtos
+sonar-duplications/src/main/java/org/sonar/duplications/statement/
+  StatementChunker.java <-18: statement, ignore
+
+# put together here (-> how many files it uses)
+server/sonar-webserver/src/main/java/org/sonar/server/platform/platformlevel/
+  PlatformLevel4.java ->279: ActionDeprecationLoggerInterceptor, ActiveRuleIndexer
+  PlatformLevel1.java ->50: AuditPersister, Clock
+  PlatformLevel2.java ->29: CheckDatabaseCharsetAtStartup, CoreExtensionsInstaller
+server/sonar-ce-task-projectanalysis/src/main/java/org/sonar/ce/task/projectanalysis/container/
+  ProjectAnalysisTaskContainerPopulator.java ->136: ActiveRulesHolderImpl, AddedFileRepositoryImpl
+sonar-scanner-engine/src/main/java/org/sonar/scanner/bootstrap/
+  SpringScannerContainer.java ->112: ActiveRulesProvider, ActiveRulesPublisher
+  BatchComponents.java ->18: CorePropertyDefinitions, DefaultResourceTypes
+server/sonar-db-dao/src/main/java/org/sonar/db/
+  DaoModule.java ->85: ActiveRuleDao, AlmPatDao
+plugins/sonar-xoo-plugin/src/main/java/org/sonar/xoo/
+  XooPlugin.java ->70: AnalysisErrorSensor, ChecksSensor
+sonar-ws/src/main/java/org/sonarqube/ws/client/
+  WsClient.java ->64: AlmIntegrationsService, AlmSettingsService
+server/sonar-webserver-webapi-v2/src/main/java/org/sonar/server/v2/config/
+  PlatformLevel4WebConfig.java ->65: Bean, BoundProjectsController
+server/sonar-web/design-system/src/components/icons/
+  index.ts ->50: AddNewIcon, BranchIcon
+server/sonar-webserver-webapi/src/main/java/org/sonar/server/measure/ws/
+  ComponentTreeAction.java ->45: Change, ComponentFinder
+server/sonar-web/src/main/js/app/utils/
+  startReactApp.tsx ->37: AdminContainer, AppState
+server/sonar-web/src/main/js/apps/coding-rules/components/
+  CodingRulesApp.tsx ->37: A11ySkipTarget, Actives
+server/sonar-web/src/main/js/apps/issues/sidebar/
+  Sidebar.tsx ->34: AssigneeFacet, AttributeCategoryFacet
+server/sonar-webserver-es/src/main/java/org/sonar/server/measure/index/
+  ProjectMeasuresIndex.java ->28: AllFilters, DefaultIndexSettingsElement
+server/sonar-webserver-core/src/main/java/org/sonar/server/rule/registration/
+  RulesRegistrant.java ->36: ActiveRuleChange, ActiveRuleIndexer
+server/sonar-ce-task-projectanalysis/src/main/java/org/sonar/ce/task/projectanalysis/step/
+  CoverageMeasuresStep.java ->25: BatchReportReader, CloseableIterator
+sonar-application/src/main/java/org/sonar/application/
+  App.java ->23: AppFileSystem, AppLogging
+server/sonar-webserver-webapi-v2/src/main/java/org/sonar/server/v2/api/user/controller/
+  DefaultUserController.java ->26: PaginationInformation, RestPage
+server/sonar-webserver-core/src/main/java/org/sonar/server/platform/
+  SystemInfoWriterModule.java ->24: AlmConfigurationSection, AppNodesInfoLoaderImpl
+server/sonar-web/src/main/js/apps/overview/branches/
+  NewCodeMeasuresPanel.tsx ->29: ApplicationPeriod, CaycStatus
+  BranchOverviewRenderer.tsx ->26: A11ySkipTarget, ActivityPanel
+server/sonar-web/src/main/js/apps/projects/components/
+  PageSidebar.tsx ->21: Button, CoverageFilter
+server/sonar-ce-task-projectanalysis/src/main/java/org/sonar/ce/task/projectexport/
+  ProjectExportComputationSteps.java ->22: AbstractComputationSteps, ComputationStep
+server/sonar-ce-task-projectanalysis/src/main/java/org/sonar/ce/task/projectanalysis/issue/
+  TrackerRawInputFactory.java ->30: ActiveRulesHolder, BatchReportReader
+server/sonar-webserver-common/src/main/java/org/sonar/server/common/almsettings/github/
+  GithubProjectCreatorFactory.java ->27: AlmSettingDto, AppInstallationToken
+server/sonar-webserver-webapi/src/main/java/org/sonar/server/issue/ws/
+  IssueWsModule.java ->22: AnticipatedTransitionHandler, AnticipatedTransitionParser
+  SearchAction.java ->38: Change, CleanCodeAttributeCategory
+server/sonar-webserver-auth/src/main/java/org/sonar/server/authentication/
+  LdapCredentialsAuthentication.java ->24: AuthenticationEvent, AuthenticationException
+sonar-scanner-engine/src/main/java/org/sonar/scanner/scan/filesystem/
+  ProjectFileIndexer.java ->23: DefaultInputModule, DirectoryFileVisitor
+server/sonar-webserver-webapi/src/main/java/org/sonar/server/permission/ws/
+  PermissionsWsModule.java ->18: AddGroupToTemplateAction, AddProjectCreatorToTemplateAction
+server/sonar-web/src/main/js/components/tutorials/other/
+  TokenStep.tsx ->23: DocHelpTooltip, DocLink
+server/sonar-server-common/src/main/java/org/sonar/server/measure/index/
+  ProjectMeasuresIndexer.java ->23: AnalysisIndexer, AuthorizationDoc
+server/sonar-webserver-webapi/src/main/java/org/sonar/server/almintegration/ws/
+  AlmIntegrationsWSModule.java ->17: CheckAction, GetGithubClientIdAction
+server/sonar-webserver-webapi-v2/src/main/java/org/sonar/server/v2/api/rule/converter/
+  RuleRestResponseGenerator.java ->25: CleanCodeAttribute, CleanCodeAttributeCategoryRestEnum
+server/sonar-web/src/main/js/apps/settings/components/authentication/
+  GitHubAuthenticationTab.tsx ->22: AuthenticationFormField, AutoProvisioningConsent
+server/sonar-web/src/main/js/apps/component-measures/components/
+  MeasureContent.tsx ->36: A11ySkipTarget, BranchLike
+server/sonar-web/src/main/js/app/components/
+  GlobalContainer.tsx ->17: A11yProvider, A11ySkipLinks
+server/sonar-db-migration/src/main/java/org/sonar/server/platform/db/migration/
+  MigrationConfigurationModule.java ->17: DbPrimaryKeyConstraintFinder, DbVersion00
+sonar-scanner-engine/src/main/java/org/sonar/scanner/qualitygate/
+  QualityGateCheck.java ->21: CeTaskReportDataHolder, DefaultScannerWsClient
+server/sonar-webserver-webapi/src/main/java/org/sonar/server/permission/ws/template/
+  BulkApplyTemplateAction.java ->26: CeTaskQuery, Change
+server/sonar-web/src/main/js/components/tutorials/gitlabci/
+  YmlFileStep.tsx ->19: Arch, BuildConfigSelection
+server/sonar-webserver-webapi/src/main/java/org/sonar/server/qualityprofile/builtin/
+  BuiltInQProfileInsertImpl.java ->31: ActiveRule, ActiveRuleChange
+server/sonar-web/src/main/js/app/components/global-search/
+  GlobalSearch.tsx ->29: ComponentQualifier, ComponentResult
+server/sonar-main/src/main/java/org/sonar/application/
+  AppStateFactory.java ->17: AppNodesClusterHostsConsistency, AppSettings

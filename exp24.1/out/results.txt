@@ -1,0 +1,10 @@
+60 texts; words of the task, 5 files: 38; newcomer 11 of 30
+
+a needed file named, texts
+model (texts) | main | exact | forget | colleague | first | why | about | words | drop | none | check
+
+a needed place named, texts
+model (texts) | main | exact | forget | colleague | first | why | about | words | drop | none | check
+
+by prompt, small models: a needed file, first half | second half | newcomer, both | invented names | tokens written | seconds
+exp24 two steps -> main here: 0 -> 0 | 0 / 0, p=1.000

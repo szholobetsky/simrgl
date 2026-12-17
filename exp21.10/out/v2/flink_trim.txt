@@ -1,0 +1,7 @@
+# flink: 17143 files, 185 tasks; the most used names (files): extends 7969, throws 6220, boolean 5640, long 5264, implements 5063, throw 3801, test 3540, assert_that 2647, internal 2454, name 2362, size 2362, configuration 2310, value 2278, build 2198, array_list 2094, length 1969, is_equal_to 1957, check_not_null 1883, instance 1793, to_string 1767, stream 1714, collect 1710, equals 1708, format 1616, instanceof 1487, close 1471, context 1453, is_empty 1446, byte 1356, get_class 1352, while 1322, path 1310, builder 1301, as_list 1273, hash_map 1230, default 1225, get_name 1205, result 1194, throwable 1168, optional 1160
+everything kept              dropped names     0 |  22.7 M characters | queries 280 | right files 525
+used in <= 5 % of files      dropped names    64 |  19.6 M characters | queries 282 | right files 521 | 24 better / 23 worse, p=1.0000
+used in <= 2 % of files      dropped names   205 |  17.3 M characters | queries 285 | right files 519 | 28 better / 31 worse, p=0.7948
+used in <= 1 % of files      dropped names   416 |  15.6 M characters | queries 281 | right files 496 | 28 better / 40 worse, p=0.1818
+used in <= 0.5 % of files    dropped names   821 |  14.0 M characters | queries 269 | right files 487 | 32 better / 49 worse, p=0.0748
+used in <= 0.2 % of files    dropped names  1940 |  12.0 M characters | queries 262 | right files 491 | 30 better / 55 worse, p=0.0088

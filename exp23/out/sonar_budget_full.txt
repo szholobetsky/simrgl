@@ -1,0 +1,96 @@
+# used by many
+server/sonar-db-dao/src/main/java/org/sonar/db/DbClient.java
+server/sonar-db-dao/src/main/java/org/sonar/db/DbClient.java
+db_client:109 my_batis, db_sessions, schema_migration_dao, authorization_dao, quality_profile_dao, quality_profile_export_dao, properties_dao, alm_setting_dao, alm_pat_dao, audit_dao, project_alm_setting_dao, internal_component_properties_dao, internal_properties_dao, snapshot_dao, component_dao, component_key_updater_dao, measure_dao, user_dao, user_group_dao, user_token_dao, group_membership_dao, role_dao, group_permission_dao, permission_template_dao, permission_template_characteristic_dao, issue_dao, regulatory_report_dao, issue_change_dao, ce_activity_dao, ce_queue_dao, ce_task_input_dao, ce_task_characteristic_dao, ce_scanner_context_dao, ce_task_message_dao, file_source_dao, project_link_dao, event_dao, event_component_change_dao, push_event_dao, purge_dao, quality_gate_dao, quality_gate_condition_dao, quality_gate_group_permissions_dao, quality_gate_user_permissions_dao, project_qgate_association_dao, duplication_dao, notification_queue_dao, metric_dao, group_dao, external_group_dao, rule_dao, rule_repository_dao, active_rule_dao, q_profile_change_dao, user_permission_dao, default_q_profile_dao, es_queue_dao, plugin_dao, branch_dao, analysis_properties_dao, q_profile_edit_users_dao, q_profile_edit_groups_dao, live_measure_dao, webhook_dao, webhook_delivery_dao, new_code_period_dao, project_dao, portfolio_dao, session_tokens_dao, saml_message_id_dao, user_dismissed_messages_dao, application_projects_dao, project_badge_token_dao, scanner_analysis_cache_dao, scim_user_dao, scim_group_dao, entity_dao, anticipated_transition_dao, report_schedule_dao, report_subscription_dao, github_organization_group_dao, github_permissions_mapping_dao, rule_change_dao, project_export_dao, issue_fixed_dao, telemetry_metrics_sent_dao, get_dao
+  open_session:296 batch
+  get_database:300
+  alm_setting_dao:304 alm_setting_dao
+  alm_pat_dao:308 alm_pat_dao
+  application_projects_dao:312 application_projects_dao
+  audit_dao:316 audit_dao
+  project_alm_setting_dao:320 project_alm_setting_dao
+  schema_migration_dao:324 schema_migration_dao
+  authorization_dao:328 authorization_dao
+  issue_dao:332 issue_dao
+  regulatory_report_dao:336 regulatory_report_dao
+  issue_change_dao:340 issue_change_dao
+  issue_fixed_dao:344 issue_fixed_dao
+  telemetry_metrics_sent_dao:348 telemetry_metrics_sent_dao
+  quality_profile_dao:352 quality_profile_dao
+  quality_profile_export_dao:356 quality_profile_export_dao
+  properties_dao:360 properties_dao
+  internal_properties_dao:364 internal_properties_dao
+  snapshot_dao:368 snapshot_dao
+  analysis_properties_dao:372 analysis_properties_dao
+  component_dao:376 component_dao
+  project_dao:380 project_dao
+  portfolio_dao:384 portfolio_dao
+  component_key_updater_dao:388 component_key_updater_dao
+  measure_dao:392 measure_dao
+  user_dao:396 user_dao
+  user_group_dao:400 user_group_dao
+  user_token_dao:404 user_token_dao
+  group_membership_dao:408 group_membership_dao
+  role_dao:412 role_dao
+  group_permission_dao:416 group_permission_dao
+  permission_template_dao:420 permission_template_dao
+  permission_template_characteristic_dao:424 permission_template_characteristic_dao
+  ce_activity_dao:428 ce_activity_dao
+  ce_queue_dao:432 ce_queue_dao
+  ce_task_input_dao:436 ce_task_input_dao
+  ce_task_characteristics_dao:440 ce_task_characteristic_dao
+  ce_scanner_context_dao:444 ce_scanner_context_dao
+  ce_task_message_dao:448 ce_task_message_dao
+  file_source_dao:452 file_source_dao
+  project_link_dao:456 project_link_dao
+  event_dao:460 event_dao
+  event_component_change_dao:464 event_component_change_dao
+  push_event_dao:468 push_event_dao
+  purge_dao:472 purge_dao
+  quality_gate_dao:476 quality_gate_dao
+  gate_condition_dao:480 quality_gate_condition_dao
+  quality_gate_user_permission_dao:484 quality_gate_user_permissions_dao
+  quality_gate_group_permissions_dao:488 quality_gate_group_permissions_dao
+  project_qgate_association_dao:492 project_qgate_association_dao
+  duplication_dao:496 duplication_dao
+  notification_queue_dao:500 notification_queue_dao
+  metric_dao:504 metric_dao
+  group_dao:508 group_dao
+  github_organization_group_dao:512 github_organization_group_dao
+  github_permissions_mapping_dao:516 github_permissions_mapping_dao
+  external_group_dao:520 external_group_dao
+  rule_dao:524 rule_dao
+  rule_repository_dao:528 rule_repository_dao
+  active_rule_dao:532 active_rule_dao
+  q_profile_change_dao:536 q_profile_change_dao
+  user_permission_dao:540 user_permission_dao
+  default_q_profile_dao:544 default_q_profile_dao
+  es_queue_dao:548 es_queue_dao
+  plugin_dao:552 plugin_dao
+  branch_dao:556 branch_dao
+  q_profile_edit_users_dao:560 q_profile_edit_users_dao
+  q_profile_edit_groups_dao:564 q_profile_edit_groups_dao
+  live_measure_dao:568 live_measure_dao
+  get_dao:572 map, clazz
+  get_my_batis:578 my_batis
+  webhook_dao:582 webhook_dao
+  webhook_delivery_dao:586 webhook_delivery_dao
+  internal_component_properties_dao:590 internal_component_properties_dao
+  new_code_period_dao:594 new_code_period_dao
+  session_tokens_dao:598 session_tokens_dao
+  saml_message_id_dao:602 saml_message_id_dao
+  user_dismissed_messages_dao:606 user_dismissed_messages_dao
+  project_badge_token_dao:610 project_badge_token_dao
+  scanner_analysis_cache_dao:614 scanner_analysis_cache_dao
+  scim_user_dao:618 scim_user_dao
+  scim_group_dao:622 scim_group_dao
+  entity_dao:626 entity_dao
+  report_schedule_dao:630 report_schedule_dao
+  report_subscription_dao:634 report_subscription_dao
+  anticipated_transition_dao:638 anticipated_transition_dao
+  rule_change_dao:642 rule_change_dao
+  project_export_dao:646 project_export_dao
+
+
+# uses many: where things are put together
+

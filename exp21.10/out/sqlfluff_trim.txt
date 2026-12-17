@@ -1,0 +1,7 @@
+# sqlfluff: 5522 files, 191 tasks; the most used names (files): select 2816, keyword 2287, statement 2259, statement_terminator 1936, bracketed 1338, end_bracket 1296, select_clause_element 1203, create 1171, comma 1163, table 1016, from_clause 979, expression 972, comparison_operator 848, where 745, function_name 658, name 643, alias_expression 532, function_contents 529, data_type 526, star 465, test 462, join 456, object_reference 420, alter 417, default 379, table1 375, drop 366, binary_operator 360, where_clause 315, comment 273, my_table 267, varchar 264, rules 250, parameter 247, partition 246, dialect 245, assert 238, index 232, group 225, count 222
+everything kept              dropped names     0 |   1.6 M characters | queries 178 | right files 320
+used in <= 5 % of files      dropped names    29 |   1.3 M characters | queries 181 | right files 328 | 19 better / 13 worse, p=0.3771
+used in <= 2 % of files      dropped names    72 |   1.1 M characters | queries 184 | right files 327 | 27 better / 16 worse, p=0.1263
+used in <= 1 % of files      dropped names   133 |   1.0 M characters | queries 181 | right files 317 | 30 better / 25 worse, p=0.5901
+used in <= 0.5 % of files    dropped names   249 |   0.9 M characters | queries 174 | right files 312 | 30 better / 30 worse, p=1.0000
+used in <= 0.2 % of files    dropped names   464 |   0.8 M characters | queries 169 | right files 310 | 36 better / 36 worse, p=1.0000

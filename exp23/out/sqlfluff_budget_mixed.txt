@@ -1,0 +1,68 @@
+# used by many
+src/sqlfluff/core/rules/base.py: BaseRule, LintResult, EvalResultType, register
+src/sqlfluff/cli/commands.py: dialects, render
+src/sqlfluff/core/parser/parser.py: Parser, parse
+src/sqlfluff/core/parser/grammar/sequence.py: Sequence, Bracketed, get_bracket_from_dialect
+src/sqlfluff/utils/functional/segments.py: find, last, first, Segments, raw_slices
+src/sqlfluff/core/errors.py: SQLFluffUserError, SQLBaseError, SQLTemplaterError, SQLParseError
+sqlfluffrs/sqlfluffrs_python/src/token.rs: upper, lower, block_type, block_uuid
+sqlfluffrs/sqlfluffrs_types/src/config/fluffconfig.rs: FluffConfig, with_parser_limits
+sqlfluffrs/sqlfluffrs_types/src/slice.rs: Slice
+sqlfluffrs/sqlfluffrs_parser/src/parser/arena.rs: Arena, NodeId, node, uuid
+src/sqlfluff/core/templaters/base.py: TemplatedFile, RawFileSlice, TemplatedFileSlice, raw_slices_spanning_source_slice
+sqlfluffrs/sqlfluffrs_types/src/token/mod.rs: Token, CaseFold, normalize, is_code
+sqlfluffrs/sqlfluffrs_parser/src/parser/table_driven/frame.rs: iter, push, TableParseFrame, new_child
+src/sqlfluff/api/info.py: list_dialects, list_rules
+src/sqlfluff/core/parser/segments/raw.py: RawSegment, from_rstoken, __setattr__
+src/sqlfluff/core/parser/matchable.py: Matchable
+docs/generate-auto-docs.py: rule_list
+sqlfluffrs/sqlfluffrs_lexer/src/lexer.rs: exit, Lexer, LexInput, PySQLLexError, warning
+src/sqlfluff/core/parser/markers.py: PositionMarker, from_point, from_child_markers, from_points
+sqlfluffrs/sqlfluffrs_benchmarks/build.rs: write
+sqlfluffrs/sqlfluffrs_rules/src/capitalisation.rs: detect, walk
+src/sqlfluff/core/templaters/builtins/common.py: FunctionWrapper
+src/sqlfluff/core/plugin/__init__.py: hookimpl, plugin_base_name, project_name
+sqlfluffrs/sqlfluffrs_dialects/src/block_comment.rs: extract_nested_block_comment
+sqlfluffrs/sqlfluffrs_types/src/parser.rs: ParseMode, RootGrammar, SimpleHint, union
+src/sqlfluff/core/linter/common.py: RuleTuple, ParsedString, RenderedFile, violations
+src/sqlfluff/utils/reflow/sequence.py: ReflowSequence, insert, get_fixes, from_around_target
+sqlfluffrs/sqlfluffrs_parser/src/parser/arena_py.rs: PyTree, with_arena, PyHandle, py_children
+sqlfluffrs/sqlfluffrs_parser/src/parser/match_result.rs: start, MatchResult, unparsable, MatchedClass
+sqlfluffrs/sqlfluffrs_types/src/grammar_tables.rs: next, get_string, get_segment_type, hint_can_match
+src/sqlfluff/core/plugin/host.py: get_plugin_manager, _plugin_manager, is_main_process, plugins_loaded
+src/sqlfluff/core/helpers/dict.py: NestedDictRecord, NestedStringDict, nested_combine, iter_records_from_nested_dict
+
+# uses many: where things are put together
+util.py: write, close, find, next
+docsv/scripts/generate-api-docs.py: Parser, Lexer, write, Linter, lower, insert, write_text
+utils/rustify.py: exit, write, dialects, dialect_readout, lower, parse_args
+sqlfluffrs/src/test_harness.rs: Parser, iter, Lexer, push, find, Node, insert, Dialect, get_type, LexInput, as_record, apply_as_root
+src/sqlfluff/core/__init__.py: Parser, FluffConfig, SQLLexError, Lexer, Linter, dialects, SQLLintError, SQLBaseError, TimingSummary, SQLParseError, dialect_readout
+sqlfluffrs/benches/parser_bench.rs: iter, Parser, Lexer, push, Dialect, LexInput
+utils/benchmark_parser.py: PyLexer, FluffConfig, root_parse, exit, _lex, RsLexer, dialects, RsParser, parse_args, ParseContext
+src/sqlfluff/core/parser/rust_parser.py: from_config, MatchResult, FluffConfig, segment_kwargs, next, start, Indent, Dedent, warning, RsToken, Dialect, RsParser, get_segment, get_section, from_kwargs, ParseContext, apply_as_tree, SQLParseError, RsMatchResult, ImplicitIndent, TemplateSegment, BaseFileSegment
+docsv/scripts/generate-cli-docs.py: write, upper, write_text
+utils/benchmark_parsing.py: FluffConfig, exit, Linter, reset_parse_profile, parse_args, parse_string, set_profiling
+src/sqlfluff/rules/layout/LT12.py: is_slice_type, SourceFix, not_, Segments, last, delete, LintFix, BaseRule, LintResult, parent_stack, create_after, NewlineSegment, TemplateSegment, RootOnlyCrawler
+docs/generate-auto-docs.py: write, upper, list_dialects, get_plugin_manager
+sqlfluffrs/sqlfluffrs_types/src/token/construction.rs: block_type, iter, TemplatedFile, PositionMarker, Token, Slice, templated_slice, next_id, block_uuid, class_types, TokenConfig, is_templated, templated_file
+src/sqlfluff/core/linter/runner.py: get_rulepack, sequence_files, FluffConfig, dispatch_file_violations, Linter, warning, LintedFile, render_file, RenderedFile, lint_rendered, get_templater, is_main_process
+sqlfluffrs/benches/baseline_phase1.rs: iter, Parser, Lexer, set_cache_enabled, Dialect, LexInput
+utils/rust_to_python_grammar.py: inst, findall, find, parse_args
+sqlfluffrs/sqlfluffrs_parser/src/parser/mod.rs: Parser, MatchResult, MetaSegment, ParseMode, Node, PyTree, PyNode, RefState, PyParser, PyHandle, MetaType, ParseError, OneOfState, MatchedClass, FrameContext, SequenceState, PyMatchResult, ParseErrorType, DelimitedState, DelimitedPhase, BracketedState, BracketedPhase
+sqlfluffrs/src/python.rs: PyLexer, register, PySQLLexError, PyTree, PyNode, PyToken, PyParser, PyHandle, PyCaseFold, PyMatchResult, PyRawFileSlice
+sqlfluffrs/benches/delimited_performance.rs: iter, Parser, Lexer, call_rule_as_root, Dialect, LexInput
+src/sqlfluff/core/rules/context.py: TemplatedFile, FluffConfig, RawSegment, Dialect, dialects
+sqlfluffrs/sqlfluffrs_types/src/lib.rs: PositionMarker, FluffConfig, TemplatedFileSlice, TemplatedFile, ParseMode, Token, Slice, RawFileSlice, RegexMode, GrammarId, SimpleHint, LexMatcher, TokenConfig, RootGrammar, GrammarInst, GrammarFlags, GrammarTables, SimpleHintData, RegexModeGroup, GrammarVariant, GrammarContext, TerminatorsIter
+src/sqlfluff/rules/references/RF01.py: upper, AliasInfo, reversed, Dialect, next, BaseRule, LintResult, from_segment
+sqlfluffrs/sqlfluffrs_benchmarks/benches/tpc_bench.rs: Parser, iter, Lexer, call_rule_as_root, Token, Dialect, LexInput, tpc_fixture
+utils/compare_parser_metrics.py: FluffConfig, terminators, parse_match_result_with_stats, Linter, _lex, RsLexer, RsParser, parse_args, parse_string, ParserMetrics
+src/sqlfluff/rules/structure/ST05.py: upper, AliasInfo, Segments, get_identifier, next, last, lower, first, insert, LintFix, Dialect, BaseRule, is_keyword, LintResult, get_segment, CodeSegment, from_segment, create_after, SymbolSegment, NewlineSegment, KeywordSegment, EvalResultType
+src/sqlfluff/api/simple.py: FluffConfig, as_records, Linter, lint_string_wrapped, from_root, violations, fix_string, root_variant, parse_string, SQLBaseError
+sqlfluffrs/sqlfluffrs_parser/src/parser/table_driven/sequence.rs: Parser, block_type, skip_start_index_forward_to_code, terminators, iter, inst, empty_at, ParseMode, push, MetaSegment, MatchResult, stack, insert, grammar_id_name, variant, trim_to_terminator, is_empty, Sequence, new_child, meta_type, GrammarId, unparsable, allow_gaps, ParseError, FrameState, buffer_meta, trim_max_idx, grammar_repr, MatchedClass, meta_type_str, max_idx_value, insert_result, child_matches, SequenceState, is_first_match, is_conditional, GrammarVariant, insert_segments, as_sequence_mut, TableParseFrame, take_meta_buffer, TableFrameResult
+src/sqlfluff/rules/jinja/JJ01.py: SourceFix, JinjaTemplater, find, RootOnlyCrawler, LintFix, BaseRule, LintResult
+sqlfluffrs/sqlfluffrs_parser/src/parser/table_driven/bracketed.rs: Parser, skip_start_index_forward_to_code, terminators, MatchResult, iter, inst, ParseMode, push, peek, stack, variant, last_mut, GrammarId, Bracketed, unparsable, from_slice, allow_gaps, ParseError, FrameState, with_context, MatchedClass, FrameContext, child_matches, GrammarVariant, BracketedState, skip_stop_index_backward_to_code, TableParseFrame, bracketed_config, TableFrameResult
+src/sqlfluff/rules/layout/LT13.py: is_slice_type, delete, Segments, RootOnlyCrawler, LintFix, BaseRule, LintResult
+sqlfluffrs/sqlfluffrs_parser/src/parser/table_driven/ref_grammar.rs: Parser, skip_start_index_forward_to_code, terminators, MatchResult, inst, empty_at, rule_name, next, insert, variant, exclude, ref_name, RefState, ref_match, new_child, GrammarId, allow_gaps, ParseError, FrameState, MatchedClass, SegmentKwargs, TableParseFrame
+docsv/scripts/generate-dialects-docs.py: write, dialect_readout, dialects, write_text
+src/sqlfluff/dialects/dialect_hive.py: ParseMode, AnyNumberOf, SegmentGenerator, Dedent, sets, OneOf, Indent, copy_as, Nothing, dialects, Sequence, Matchable, Delimited, Bracketed, RegexLexer, get_grammar, TypedParser, RegexParser, CodeSegment, bracket_sets, StringParser, SymbolSegment, EqualsSegment, LiteralSegment, KeywordSegment

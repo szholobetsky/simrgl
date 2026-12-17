@@ -1,0 +1,12 @@
+sqlfluff: 467 created files in folders that existed, 3 texts together, 3 folders each
+  rules                  reached 320 (69%) | tasks x texts with a hit 93/127 | folders right 96/222
+  found files' folders   reached 127 (27%) | tasks x texts with a hit 53/127 | folders right 53/288
+  rules -> folders: 3 better / 44 worse, p=0.0000
+sonar: 648 created files in folders that existed, 3 texts together, 3 folders each
+  rules                  reached 15 (2%) | tasks x texts with a hit 10/111 | folders right 11/225
+  found files' folders   reached 20 (3%) | tasks x texts with a hit 15/111 | folders right 17/332
+  rules -> folders: 8 better / 2 worse, p=0.1094
+flink: 345 created files in folders that existed, 3 texts together, 3 folders each
+  rules                  reached 20 (6%) | tasks x texts with a hit 12/96 | folders right 15/186
+  found files' folders   reached 16 (5%) | tasks x texts with a hit 14/96 | folders right 14/287
+  rules -> folders: 8 better / 7 worse, p=1.0000

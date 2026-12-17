@@ -1,0 +1,32 @@
+
+### sqlfluff: 99 tasks (queries with a right file | right files | per task against M)
+M                               232 | 149 · 116 · 100  = 365
+M + boyan → F, own weights      237 | 140 · 112 · 95   = 347 | 11 better / 14 worse, p=0.6900
+M + boyan → F, one set          235 | 145 · 112 · 96   = 353 | 15 better / 13 worse, p=0.8506
+M + F, one set                  241 | 148 · 117 · 99   = 364 | 19 better / 11 worse, p=0.2005
+boyan → F alone, own weights    226 | 129 · 106 · 92   = 327 | 22 better / 35 worse, p=0.1112
+boyan → F alone, one set        221 | 138 · 99 · 93    = 330 | 26 better / 36 worse, p=0.2529
+
+### sonar: 72 tasks (queries with a right file | right files | per task against M)
+M                                85 | 76 · 62 · 27     = 165
+M + boyan → F, own weights       95 | 98 · 72 · 32     = 202 | 27 better / 8 worse, p=0.0019
+M + boyan → F, one set           93 | 97 · 69 · 30     = 196 | 27 better / 9 worse, p=0.0039
+M + F, one set                   93 | 98 · 61 · 30     = 189 | 21 better / 9 worse, p=0.0428
+boyan → F alone, own weights     91 | 94 · 90 · 28     = 212 | 30 better / 17 worse, p=0.0789
+boyan → F alone, one set         88 | 94 · 91 · 26     = 211 | 30 better / 15 worse, p=0.0357
+
+### flink: 93 tasks (queries with a right file | right files | per task against M)
+M                                99 | 91 · 55 · 21     = 167
+M + boyan → F, own weights      110 | 113 · 57 · 24    = 194 | 28 better / 7 worse, p=0.0005
+M + boyan → F, one set          108 | 111 · 57 · 23    = 191 | 27 better / 8 worse, p=0.0019
+M + F, one set                  111 | 117 · 54 · 23    = 194 | 30 better / 10 worse, p=0.0022
+boyan → F alone, own weights    115 | 120 · 45 · 18    = 183 | 34 better / 18 worse, p=0.0365
+boyan → F alone, one set        116 | 120 · 50 · 18    = 188 | 40 better / 20 worse, p=0.0135
+
+### All three
+M -> M + boyan → F, own weights: 697 -> 743; 66 better / 29 worse, p=0.0002
+M -> M + boyan → F, one set: 697 -> 740; 69 better / 30 worse, p=0.0001
+M -> M + F, one set: 697 -> 747; 70 better / 30 worse, p=0.0001
+M -> boyan → F alone, own weights: 697 -> 722; 86 better / 70 worse, p=0.2297
+M -> boyan → F alone, one set: 697 -> 729; 96 better / 71 worse, p=0.0630
+own weights -> one set, in magura: 16 better / 18 worse, p=0.8642

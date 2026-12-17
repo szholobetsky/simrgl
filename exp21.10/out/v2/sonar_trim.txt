@@ -1,0 +1,7 @@
+# sonar: 10424 files, 146 tasks; the most used names (files): test 2590, assert_that 2171, name 1991, const 1754, export 1749, extends 1672, implements 1627, under_test 1307, create 1299, default 1275, build 1223, is_empty 1174, get_key 1162, project 1155, props 1138, value 1113, get_uuid 1019, stream 1014, rule 982, builder 957, get_name 935, component 934, db_session 911, class_name 902, when 901, context 867, db_client 831, execute 818, file 788, request 786, catch 772, optional 767, format 761, equals 761, uuid 758, response 749, translate 747, filter 731, has_message 695, length 691
+everything kept              dropped names     0 |   9.6 M characters | queries 148 | right files 273
+used in <= 5 % of files      dropped names    55 |   8.0 M characters | queries 152 | right files 277 | 11 better / 10 worse, p=1.0000
+used in <= 2 % of files      dropped names   155 |   7.0 M characters | queries 139 | right files 265 | 16 better / 24 worse, p=0.2682
+used in <= 1 % of files      dropped names   308 |   6.4 M characters | queries 138 | right files 272 | 26 better / 28 worse, p=0.8919
+used in <= 0.5 % of files    dropped names   574 |   5.8 M characters | queries 138 | right files 270 | 22 better / 26 worse, p=0.6655
+used in <= 0.2 % of files    dropped names  1367 |   5.0 M characters | queries 124 | right files 241 | 17 better / 33 worse, p=0.0328

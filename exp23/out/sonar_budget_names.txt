@@ -1,0 +1,99 @@
+# used by many
+server/sonar-db-dao/src/main/java/org/sonar/db/DbClient.java: db_client
+server/sonar-web/src/main/js/types/types.ts: omit, a11y_skip_link, alm_application, alm_repository, alm_unbound_application, component, navigation_component, component_configuration
+sonar-ws/src/main/java/org/sonarqube/ws/client/DefaultWsClient.java: default_ws_client
+server/sonar-web/src/main/js/helpers/l10n.ts: has_message, translate, translate_with_parameters, get_localized_metric_name, get_localized_category_metric_name, get_localized_metric_domain, get_month_name, get_short_month_name
+server/sonar-telemetry/src/main/java/org/sonar/telemetry/legacy/TelemetryData.java: telemetry_data
+sonar-core/src/main/java/org/sonar/core/issue/DefaultIssue.java: default_issue
+server/sonar-server-common/src/main/java/org/sonar/server/issue/notification/IssuesChangesNotificationBuilder.java: issues_changes_notification_builder
+server/sonar-db-core/src/main/java/org/sonar/db/Database.java: database
+server/sonar-web/design-system/src/sonar-aligned/components/FlagMessage.tsx: variant, props, get_variant_info, flag_message, dismissable_flag_message_props, dismissable_flag_message
+server/sonar-webserver-ws/src/main/java/org/sonar/server/ws/ServletResponse.java: servlet_response
+server/sonar-web/src/main/js/components/common/Link.tsx: original_link_props, link_props, link
+server/sonar-web/design-system/src/components/Spinner.tsx: props, spinner
+server/sonar-web/design-system/src/helpers/theme.ts: get_prop, theme_color, theme_contrast, theme_border, theme_shadow, theme_avatar_color, theme_image, get_color
+sonar-plugin-api-impl/src/main/java/org/sonar/api/batch/sensor/issue/internal/DefaultIssue.java: default_issue
+server/sonar-db-core/src/main/java/org/sonar/db/DatabaseUtils.java: database_utils
+server/sonar-webserver-ws/src/main/java/org/sonar/server/ws/WsUtils.java: ws_utils
+server/sonar-web/design-system/src/sonar-aligned/components/buttons/Button.tsx: allowed_button_attributes, button_props
+server/sonar-web/src/main/js/types/users.ts: current_user, notice, notice_type, logged_in_user, home_page, current_user_setting, current_user_setting_names, user_active
+sonar-core/src/main/java/org/sonar/core/util/Slug.java: slug
+server/sonar-web/src/main/js/apps/quality-gates/components/AddConditionModal.tsx: props, add_condition_modal
+server/sonar-web/src/main/js/apps/quality-gates/components/EditConditionModal.tsx: props, edit_condition_modal
+server/sonar-web/src/main/js/helpers/urls.ts: location, code_scope, code_scope_type, query, get_component_overview_url, get_component_admin_url, get_project_url, get_project_security_hotspots
+server/sonar-webserver/src/main/java/org/sonar/server/platform/platformlevel/PlatformLevel.java: platform_level
+server/sonar-web/src/main/js/sonar-aligned/types/component.ts: component_qualifier, breadcrumb, light_component, visibility, component_base, component_quality_profile
+server/sonar-web/src/main/js/sonar-aligned/types/metrics.ts: metric_key, metric_type
+server/sonar-webserver-es/src/main/java/org/sonar/server/issue/index/IssueQuery.java: issue_query
+sonar-plugin-api-impl/src/main/java/org/sonar/api/config/internal/Settings.java: settings
+server/sonar-web/src/main/js/helpers/doc-links.ts: doc_link, doc_title_key, doc_section_key
+server/sonar-web/design-system/src/components/icons/Icon.tsx: props, icon_props, convert_rem_to_pixel, custom_icon, octicon_hoc
+sonar-core/src/main/java/org/sonar/core/i18n/DefaultI18n.java: default_i18n
+server/sonar-ce-task/src/main/java/org/sonar/ce/task/log/CeTaskMessagesImpl.java: ce_task_messages_impl
+server/sonar-web/src/main/js/types/branch-like.ts: branch, main_branch, pull_request, branch_like, branch_tree, branch_like_tree, branch_with_new_code_period, branch_status_data
+server/sonar-ce-task/src/main/java/org/sonar/ce/task/step/ComputationStep.java: computation_step
+server/sonar-web/src/main/js/types/clean-code-taxonomy.ts: software_impact_severity, clean_code_attribute_category, clean_code_attribute, software_quality, software_impact, software_impact_measure_data
+server/sonar-web/design-system/src/components/Tooltip.tsx: tooltip_props, measurements, own_state, state, is_measured, tooltip, tooltip_inner, tooltip_portal
+server/sonar-web/src/main/js/components/controls/Tooltip.tsx: placement, tooltip_props, measurements, own_state, state, is_measured, tooltip, tooltip_inner
+server/sonar-ce-task-projectanalysis/src/main/java/org/sonar/ce/task/projectanalysis/component/PathAwareVisitor.java: path_aware_visitor
+server/sonar-web/design-system/src/components/modal/Modal.tsx: common_props, children_prop, not_children_prop, sections_props, not_sections_props, props_with_children, props_with_sections, props
+server/sonar-web/design-system/src/sonar-aligned/components/Table.tsx: table_base_props, column_widths_props, grid_template_props, table_props, table, table_row_interactive_props, table_row_interactive_base, cell_component_props
+server/sonar-db-migration/src/main/java/org/sonar/server/platform/db/migration/step/Select.java: select
+sonar-core/src/main/java/org/sonar/core/platform/Module.java: module
+sonar-plugin-api-impl/src/main/java/org/sonar/api/impl/ws/ValidatingRequest.java: validating_request
+server/sonar-web/src/main/js/types/alm-settings.ts: alm_keys, alm_binding_definition, alm_binding_definition_base, azure_binding_definition, bitbucket_server_binding_definition, bitbucket_cloud_binding_definition, github_binding_definition, gitlab_binding_definition
+sonar-core/src/main/java/org/sonar/core/util/UuidFactory.java: uuid_factory
+sonar-ws/src/main/java/org/sonarqube/ws/WsUtils.java: ws_utils
+sonar-scanner-engine/src/main/java/org/sonar/scanner/http/DefaultScannerWsClient.java: default_scanner_ws_client
+server/sonar-web/src/main/js/sonar-aligned/components/hoc/withRouter.tsx: with_router_props, with_router, use_router, use_location
+
+# uses many: where things are put together
+server/sonar-webserver/src/main/java/org/sonar/server/platform/platformlevel/PlatformLevel4.java: platform_level4
+server/sonar-ce-task-projectanalysis/src/main/java/org/sonar/ce/task/projectanalysis/container/ProjectAnalysisTaskContainerPopulator.java: project_analysis_task_container_populator
+sonar-scanner-engine/src/main/java/org/sonar/scanner/bootstrap/SpringScannerContainer.java: spring_scanner_container
+server/sonar-db-dao/src/main/java/org/sonar/db/DaoModule.java: dao_module
+plugins/sonar-xoo-plugin/src/main/java/org/sonar/xoo/XooPlugin.java: xoo_plugin
+server/sonar-webserver-webapi-v2/src/main/java/org/sonar/server/v2/config/PlatformLevel4WebConfig.java: platform_level4_web_config
+sonar-ws/src/main/java/org/sonarqube/ws/client/WsClient.java: ws_client
+server/sonar-web/design-system/src/components/icons/index.ts: 
+server/sonar-webserver/src/main/java/org/sonar/server/platform/platformlevel/PlatformLevel1.java: platform_level1
+server/sonar-webserver-webapi/src/main/java/org/sonar/server/measure/ws/ComponentTreeAction.java: component_tree_action
+server/sonar-webserver-webapi/src/main/java/org/sonar/server/issue/ws/SearchAction.java: search_action
+server/sonar-web/src/main/js/app/utils/startReactApp.tsx: render_component_routes, render_admin_routes, render_redirects, start_react_app
+server/sonar-web/src/main/js/apps/coding-rules/components/CodingRulesApp.tsx: props, state, coding_rules_app, parse_actives, parse_facets
+server/sonar-web/src/main/js/apps/component-measures/components/MeasureContent.tsx: props, state, measure_content
+server/sonar-webserver-core/src/main/java/org/sonar/server/rule/registration/RulesRegistrant.java: rules_registrant
+server/sonar-web/src/main/js/apps/issues/sidebar/Sidebar.tsx: props, sidebar
+server/sonar-webserver-webapi/src/main/java/org/sonar/server/hotspot/ws/SearchAction.java: search_action
+server/sonar-web/src/main/js/apps/component-measures/components/ComponentMeasuresApp.tsx: props, state, component_measures_app, app_with_component_context
+server/sonar-webserver-webapi/src/main/java/org/sonar/server/qualityprofile/builtin/BuiltInQProfileInsertImpl.java: built_in_q_profile_insert_impl
+server/sonar-webserver-webapi/src/main/java/org/sonar/server/ui/ws/ComponentAction.java: component_action
+server/sonar-ce-task-projectanalysis/src/main/java/org/sonar/ce/task/projectanalysis/issue/TrackerRawInputFactory.java: tracker_raw_input_factory
+server/sonar-web/src/main/js/app/components/global-search/GlobalSearch.tsx: props, state, global_search
+server/sonar-web/src/main/js/apps/overview/branches/NewCodeMeasuresPanel.tsx: props, new_code_measures_panel
+server/sonar-webserver/src/main/java/org/sonar/server/platform/platformlevel/PlatformLevel2.java: platform_level2
+server/sonar-webserver-es/src/main/java/org/sonar/server/measure/index/ProjectMeasuresIndex.java: project_measures_index
+server/sonar-web/src/main/js/apps/overview/pullRequests/MeasuresCardPanel.tsx: props, measures_card_panel
+server/sonar-web/src/main/js/apps/security-hotspots/SecurityHotspotsApp.tsx: props, state, security_hotspots_app
+server/sonar-web/src/main/js/components/SourceViewer/SourceViewerHeader.tsx: props, source_viewer_header
+server/sonar-webserver-common/src/main/java/org/sonar/server/common/almsettings/github/GithubProjectCreatorFactory.java: github_project_creator_factory
+server/sonar-webserver-webapi/src/main/java/org/sonar/server/ce/ws/ActivityAction.java: activity_action
+server/sonar-webserver-webapi/src/main/java/org/sonar/server/rule/ws/SearchAction.java: search_action
+server/sonar-web/src/main/js/app/components/ComponentContainer.tsx: component_container, add_qualifier, needs_another_check, is_same_branch, get_current_task, get_report_related_pending_tasks, get_in_progress_tasks, is_report_related_task
+server/sonar-web/src/main/js/apps/overview/branches/BranchOverviewRenderer.tsx: branch_overview_renderer_props, branch_overview_renderer
+server/sonar-webserver-webapi-v2/src/main/java/org/sonar/server/v2/api/user/controller/DefaultUserController.java: default_user_controller
+server/sonar-webserver-webapi/src/main/java/org/sonar/server/ce/queue/ReportSubmitter.java: report_submitter
+server/sonar-webserver-webapi/src/main/java/org/sonar/server/component/ws/TreeAction.java: tree_action
+server/sonar-webserver-webapi/src/main/java/org/sonar/server/permission/ws/template/BulkApplyTemplateAction.java: bulk_apply_template_action
+sonar-scanner-engine/src/main/java/org/sonar/scanner/report/MetadataPublisher.java: metadata_publisher
+server/sonar-ce-task-projectanalysis/src/main/java/org/sonar/ce/task/projectanalysis/step/CoverageMeasuresStep.java: coverage_measures_step
+server/sonar-ce-task-projectanalysis/src/main/java/org/sonar/ce/task/projectanalysis/step/PersistDuplicationDataStep.java: persist_duplication_data_step
+server/sonar-ce-task-projectanalysis/src/main/java/org/sonar/ce/task/projectanalysis/step/PersistIssuesStep.java: persist_issues_step
+server/sonar-ce-task-projectanalysis/src/main/java/org/sonar/ce/task/projectanalysis/step/SendIssueNotificationsStep.java: send_issue_notifications_step
+server/sonar-web/src/main/js/apps/quality-gates/components/Conditions.tsx: props, conditions
+server/sonar-webserver-webapi-v2/src/main/java/org/sonar/server/v2/api/rule/converter/RuleRestResponseGenerator.java: rule_rest_response_generator
+server/sonar-webserver-webapi/src/main/java/org/sonar/server/component/ws/SuggestionsAction.java: suggestions_action
+server/sonar-webserver-webapi/src/main/java/org/sonar/server/measure/ws/ComponentAction.java: component_action
+server/sonar-webserver-webapi/src/main/java/org/sonar/server/project/ws/SearchAction.java: search_action
+server/sonar-webserver-webapi/src/main/java/org/sonar/server/setting/ws/ValuesAction.java: values_action
+server/sonar-ce-task-projectanalysis/src/main/java/org/sonar/ce/task/projectexport/issue/ExportIssuesStep.java: export_issues_step

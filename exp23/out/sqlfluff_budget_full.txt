@@ -1,0 +1,117 @@
+# used by many
+src/sqlfluff/core/rules/base.py
+src/sqlfluff/core/rules/base.py
+: regex, is_main_process, plugins_loaded, fluff_config, dialects, plugin_spec, ignore_mask
+rule_ghost:61
+rules_logger:64
+linter_logger:66
+rule_logging_adapter:69 logger_adapter
+  process:72 msg, any, format
+lint_result:77
+  init:101 source
+  repr:120 source
+  to_linting_error:134 rule, sql_lint_error
+eval_result_type:149
+rule_metaclass:152 flags
+  populate_code_and_description:176 valid_classname_regex.match, sql_fluff_user_error, groups
+  populate_docstring:214 class_dict, warning, get_config_info, format
+  new:324 reversed, groups, populate_docstring, populate_code_and_description, rule_name, valid_rule_name_regex.match, sql_fluff_user_error
+base_rule:374 metaclass, rule_metaclass, base_crawler, groups, split_comma_separated_string, init, logger, rule_logging_adapter, rules_logger, format
+  get_config_ref:454
+  eval:465 context, rule_context, format
+  rust_rules_enabled:491 get_section
+  eval_rust:503 context, rule_context
+  crawl:518 tree, templated_file, fname, sql_lint_error, raw_segment, lint_fix, rust_rules_enabled, eval_rust, logger, segment.pos_marker, pos_marker.source_position, log_critical_errors, rule, raw_stack, adjust_anchors_for_fixes, process_lint_result, eval, format
+  log_critical_errors:705 error, exception
+  process_lint_result:709 templated_file, sql_lint_error, lint_fix, root, discard_unsafe_fixes, to_linting_error, rule, ignore_masked_violations, passes_filter, parent_stack, root.path_to
+  filter_meta:759 elem.is_meta
+  get_parent_of:773
+  discard_unsafe_fixes:800 lint_result, templated_file, has_template_conflicts, get_fix_slices, is_source_only_slice, block_idx
+  adjust_anchors_for_fixes:841 lint_result, choose_anchor_segment, parent_stack
+  choose_anchor_segment:871 child, root_segment.path_to, debug, child.is_meta, children
+rule_manifest:950 groups
+  codes:988
+rule_set:993 init, config_info
+  validate_config_options:1021 get_section, sql_fluff_user_error, format
+  register:1051 format, groups, rule_manifest
+  expand_rule_refs:1099
+  rule_reference_map:1123 warning, groups
+  get_rulepack:1190 validate_config_options, get_section, rule_reference_map, get_config_ref, warning, format, expand_rule_refs
+  rule_config_ref:1303 get_config_ref, get_section, validate_config_options, format
+  copy:1321
+
+src/sqlfluff/core/rules/crawlers.py
+src/sqlfluff/core/rules/crawlers.py
+base_crawler:12 abc
+  init:15 works_on_unparsable, any
+  passes_filter:18 segment.is_type
+  crawl:32 context, rule_context
+root_only_crawler:36 base_crawler, crawl, passes_filter
+segment_seeker_crawler:48 base_crawler, init
+  is_self_match:73 segment.is_type, crawl, passes_filter, raw_stack, segment.raw_segments, raw_segment, segment.descendant_type_set, parent_stack, child
+parent_of_segment_crawler:133 segment_seeker_crawler, is_self_match, direct_descendant_type_set
+
+src/sqlfluff/core/parser/grammar/sequence.py
+src/sqlfluff/core/parser/grammar/sequence.py
+flush_metas:36 meta_segment, indent_val, is_type, template_segment, block_type
+sequence:83 base_grammar, strict, cached_method_for_parse_context
+  simple:94 parse_context, simple_hint_type, opt.is_optional
+  match:117 match_result, insert_segments, meta_segment, child_matches, trim_to_terminator, terminators, conditional, match, indent, allow_gaps, skip_start_index_forward_to_code, elem.is_optional, strict, empty_at, matched_slice, slice, wrap, unparsable_segment, segment_kwargs, deeper_match, matched_class, flush_metas, update_progress, skip_stop_index_backward_to_code
+bracketed:374
+  init:391 matchable, allow_gaps, optional, parse_mode, strict, cached_method_for_parse_context, parse_context, simple_hint_type, get_bracket_from_dialect, start_bracket.simple
+  get_bracket_from_dialect:445 parse_context, matchable, bracket_sets, format, match_result, deeper_match, start_bracket.match, empty_at, matched_slice, allow_gaps, skip_start_index_forward_to_code, child_matches, is_zero_slice, matched_class, slice, segment_kwargs, insert_segments, strict, sql_parse_error, start, end_bracket.match, indent, dedent, result.wrap, bracketed_segment
+
+src/sqlfluff/core/dialects/base.py
+src/sqlfluff/core/dialects/base.py
+: lexer
+dialect:18
+  init:28 lexer_type, dialect_element_type, bracket_pair_tuple
+  repr:50
+  expand:53 copy_as, segment_generator, sets, string_parser, lower, keyword_segment
+  sets:96 label
+  bracket_sets:113 label, bracket_pair_tuple
+  update_keywords_set_from_multiline_string:124 sets, strip, upper
+  copy_as:132 library.copy, lexer_matchers.copy, dialect_element_type
+  replace:185 dialect_element_type, nothing
+  add_update_segments:243 module_dct, matchable, segment_generator
+  get_grammar:253 base_grammar
+  get_segment:268 matchable, segment_generator, format, upper
+  set_lexer_matchers:333 lexer_matchers, lexer_type
+  get_lexer_matchers:343 lexer_type
+  patch_lexer_matchers:350 lexer_patch, lexer_type
+  insert_lexer_matchers:370 lexer_patch, before, lexer_type
+  get_root_segment:397 matchable
+
+src/sqlfluff/core/parser/segments/common.py
+src/sqlfluff/core/parser/segments/common.py
+code_segment:11 raw_segment
+unlexable_segment:20 code_segment
+comment_segment:29 raw_segment
+whitespace_segment:37 raw_segment
+newline_segment:47 raw_segment
+symbol_segment:64 code_segment
+identifier_segment:75 code_segment
+literal_segment:84 code_segment
+binary_operator_segment:93 code_segment
+composite_binary_operator_segment:102
+comparison_operator_segment:111 code_segment
+composite_comparison_operator_segment:120
+word_segment:129 code_segment
+
+
+# uses many: where things are put together
+sqlfluffrs/sqlfluffrs_parser/src/parser/table_driven/sequence.rs
+sqlfluffrs/sqlfluffrs_parser/src/parser/table_driven/sequence.rs
+: frame_context, frame_state, match_result, parse_error, sequence_state, sqlfluffrs_types, grammar_variant
+  handle_sequence_initial:18 table_parse_frame, stack, table_parse_frame_stack, table_frame_result, parse_error, reset_terminators, inst, flags, allow_gaps, terminators, children, elements.is_empty, complete_frame_empty, combine_terminators, calculate_max_idx, some, calculate_sequence_child_start_position, sequence_state, last_child_frame_id, insert_segments, child_matches, buffer_trailing_meta_elements, as_sequence_mut, transition_to_combining, try_terminal_inline, handle_sequence_waiting_for_child, sequence_child_terminators, new_child, push_child_and_wait
+  buffer_trailing_meta_elements:174 frame, table_parse_frame, elements, grammar_id, as_sequence_mut, variant, grammar_id_to_meta_segment, some, buffer_meta, advance_element_idx
+  handle_sequence_waiting_for_child:197 table_parse_frame, match_result, stack, table_parse_frame_stack, table_frame_result, parse_error, as_sequence_mut, inst, allow_gaps, grammar_id, children_ids_slice, grammar_ctx.is_optional, child_match.is_empty, handle_sequence_child_failure, handle_sequence_child_success
+  handle_sequence_child_failure:272 table_parse_frame, grammar_id, parse_mode, allow_gaps, stack, table_parse_frame_stack, table_frame_result, parse_error, as_sequence_mut, advance_element_idx, variant, take_meta_buffer, pending_metas.is_empty, flush_meta_buffer, insert_segments, transition_to_combining, some, buffer_trailing_meta_elements, calculate_sequence_child_start_position, grammar_ctx.is_optional, complete_frame_empty_at_pos, child_matches, iter, grammar_repr, format, match_result, matched_slice, wrap, unparsable, insert_result, try_terminal_inline, handle_sequence_waiting_for_child, sequence_child_terminators, match_sequence_next_element, push, update_sequence_parent_and_push_child, matched_class
+  handle_sequence_child_success:532 table_parse_frame, match_result, allow_gaps, parse_mode, grammar_id, stack, table_parse_frame_stack, table_frame_result, parse_error, as_sequence_mut, matched_idx_value, max_idx_value, take_meta_buffer, is_first_match, pending_metas.is_empty, skip_to_code_if_gaps, flush_meta_buffer, insert_segments, update_matched_idx, mark_first_match_done, iter, format, grammar_id_name, trim_to_terminator, trim_max_idx, matched_class, child_matches, push, advance_element_idx, buffer_trailing_meta_elements, some, grammar_ctx.is_optional, try_terminal_inline, handle_sequence_waiting_for_child, sequence_child_terminators, new_child, update_sequence_parent_and_push_child, complete_frame_empty_at_pos, grammar_repr, matched_slice, wrap, unparsable, insert_result
+  match_sequence_next_element:762 allow_gaps, grammar_id, table_parse_frame, calculate_sequence_child_start_position, new_child, some
+  sequence_child_terminators:791 frame, table_parse_frame, grammar_id, as_sequence_mut
+  handle_sequence_combining:800 table_parse_frame, table_parse_frame_stack, table_frame_result, parse_error, child_matches, insert_segments, inst, child, iter, child_matches.is_empty, insert_segments.is_empty, empty_at, skip_start_index_forward_to_code, skip_stop_index_backward_to_code_or_comment, segment_kwargs, insert, push, match_result, matched_slice, matched_class, some, unparsable
+  flush_meta_buffer:904 meta_segment, iter, dedent, tok.is_type, some, block_type
+  calculate_sequence_child_start_position:986 allow_gaps, grammar_id, inst, variant, skip_start_index_forward_to_code
+  grammar_id_to_meta_segment:1007 grammar_id, meta_segment, inst, is_conditional, flags, meta_type_str, conditional_config, match, some, indent, is_implicit, dedent, meta_type
+

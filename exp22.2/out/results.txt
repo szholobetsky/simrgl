@@ -1,0 +1,97 @@
+
+### sqlfluff: 4141 past tasks, 1306 of them created files in folders that still exist; always the same: ['test/fixtures/dialects/tsql', 'test/fixtures/dialects/snowflake'], lately ['test/fixtures/dialects/tsql', 'test/fixtures/dialects/postgres']
+title+description: 44 tasks create 158 files; share of creating neighbours tells them from the 56 others: AUC 0.70
+  similar (simargl)        tasks with the right folder  37/44 | files in a proposed folder 125 (79%) | folders right 38/87 | module, per task 94%
+  similar (bm25)           tasks with the right folder  36/44 | files in a proposed folder 122 (77%) | folders right 38/88 | module, per task 94%
+  similar (simargl), k 10  tasks with the right folder  34/44 | files in a proposed folder 121 (77%) | folders right 36/78 | module, per task 94%
+  rules                    tasks with the right folder  34/44 | files in a proposed folder 122 (77%) | folders right 35/64 | module, per task 86%
+  same: ever               tasks with the right folder   7/44 | files in a proposed folder  22 (14%) | folders right 7/88 | module, per task 88%
+  same: last               tasks with the right folder   2/44 | files in a proposed folder   4 (3%) | folders right 2/88 | module, per task 88%
+newcomer: 43 tasks create 156 files; share of creating neighbours tells them from the 55 others: AUC 0.67
+  similar (simargl)        tasks with the right folder  38/43 | files in a proposed folder 138 (88%) | folders right 40/84 | module, per task 96%
+  similar (bm25)           tasks with the right folder  35/43 | files in a proposed folder 125 (80%) | folders right 37/86 | module, per task 91%
+  similar (simargl), k 10  tasks with the right folder  34/43 | files in a proposed folder 101 (65%) | folders right 36/76 | module, per task 96%
+  rules                    tasks with the right folder  29/43 | files in a proposed folder  90 (58%) | folders right 30/64 | module, per task 83%
+  same: ever               tasks with the right folder   7/43 | files in a proposed folder  22 (14%) | folders right 7/86 | module, per task 88%
+  same: last               tasks with the right folder   1/43 | files in a proposed folder   2 (1%) | folders right 1/86 | module, per task 88%
+qwen2.5-coder:3b: 43 tasks create 156 files; share of creating neighbours tells them from the 55 others: AUC 0.71
+  similar (simargl)        tasks with the right folder  30/43 | files in a proposed folder  85 (54%) | folders right 30/84 | module, per task 92%
+  similar (bm25)           tasks with the right folder  25/43 | files in a proposed folder  74 (47%) | folders right 25/86 | module, per task 88%
+  similar (simargl), k 10  tasks with the right folder  23/43 | files in a proposed folder  71 (46%) | folders right 23/76 | module, per task 90%
+  rules                    tasks with the right folder  24/43 | files in a proposed folder  72 (46%) | folders right 24/57 | module, per task 78%
+  same: ever               tasks with the right folder   7/43 | files in a proposed folder  22 (14%) | folders right 7/86 | module, per task 88%
+  same: last               tasks with the right folder   1/43 | files in a proposed folder   2 (1%) | folders right 1/86 | module, per task 88%
+
+### sonar: 9579 past tasks, 1551 of them created files in folders that still exist; always the same: ['server/sonar-web/src/main/js/api', 'server/sonar-web/design-system/src/components'], lately ['server/sonar-web/design-system/src/components', 'server/sonar-web/design-system/src/components/__tests__']
+title+description: 42 tasks create 727 files; share of creating neighbours tells them from the 58 others: AUC 0.65
+  similar (simargl)        tasks with the right folder   5/42 | files in a proposed folder   7 (1%) | folders right 5/83 | module, per task 41%
+  similar (bm25)           tasks with the right folder   4/42 | files in a proposed folder   5 (1%) | folders right 5/84 | module, per task 47%
+  similar (simargl), k 10  tasks with the right folder   2/42 | files in a proposed folder   3 (0%) | folders right 2/61 | module, per task 24%
+  rules                    tasks with the right folder   7/42 | files in a proposed folder  13 (2%) | folders right 7/67 | module, per task 38%
+  same: ever               tasks with the right folder   4/42 | files in a proposed folder   7 (1%) | folders right 4/84 | module, per task 45%
+  same: last               tasks with the right folder   0/42 | files in a proposed folder   0 (0%) | folders right 0/84 | module, per task 4%
+general (qwen3.6): 42 tasks create 727 files; share of creating neighbours tells them from the 58 others: AUC 0.76
+  similar (simargl)        tasks with the right folder   2/42 | files in a proposed folder   2 (0%) | folders right 2/82 | module, per task 46%
+  similar (bm25)           tasks with the right folder   4/42 | files in a proposed folder  16 (2%) | folders right 5/84 | module, per task 49%
+  similar (simargl), k 10  tasks with the right folder   2/42 | files in a proposed folder   2 (0%) | folders right 2/69 | module, per task 33%
+  rules                    tasks with the right folder   3/42 | files in a proposed folder   6 (1%) | folders right 4/69 | module, per task 42%
+  same: ever               tasks with the right folder   4/42 | files in a proposed folder   7 (1%) | folders right 4/84 | module, per task 45%
+  same: last               tasks with the right folder   0/42 | files in a proposed folder   0 (0%) | folders right 0/84 | module, per task 4%
+general (ministral3b): 42 tasks create 727 files; share of creating neighbours tells them from the 58 others: AUC 0.65
+  similar (simargl)        tasks with the right folder   4/42 | files in a proposed folder   6 (1%) | folders right 6/82 | module, per task 42%
+  similar (bm25)           tasks with the right folder   1/42 | files in a proposed folder   5 (1%) | folders right 2/84 | module, per task 43%
+  similar (simargl), k 10  tasks with the right folder   3/42 | files in a proposed folder   4 (1%) | folders right 4/66 | module, per task 42%
+  rules                    tasks with the right folder   3/42 | files in a proposed folder   5 (1%) | folders right 3/62 | module, per task 25%
+  same: ever               tasks with the right folder   4/42 | files in a proposed folder   7 (1%) | folders right 4/84 | module, per task 45%
+  same: last               tasks with the right folder   0/42 | files in a proposed folder   0 (0%) | folders right 0/84 | module, per task 4%
+
+### flink: 16868 past tasks, 4038 of them created files in folders that still exist; always the same: ['flink-runtime/src/main/java/org/apache/flink/runtime/state', 'flink-end-to-end-tests/test-scripts'], lately ['flink-table/flink-table-planner/src/test/java/org/apache/flink/table/planner/plan/nodes/exec/stream', 'flink-table/flink-table-runtime/src/main/java/org/apache/flink/table/runtime/functions/scalar']
+title+description: 48 tasks create 631 files; share of creating neighbours tells them from the 52 others: AUC 0.74
+  similar (simargl)        tasks with the right folder   9/48 | files in a proposed folder  22 (3%) | folders right 9/96 | module, per task 62%
+  similar (bm25)           tasks with the right folder   7/48 | files in a proposed folder  19 (3%) | folders right 8/96 | module, per task 54%
+  similar (simargl), k 10  tasks with the right folder   9/48 | files in a proposed folder  35 (6%) | folders right 9/89 | module, per task 51%
+  rules                    tasks with the right folder   5/48 | files in a proposed folder  10 (2%) | folders right 6/70 | module, per task 50%
+  same: ever               tasks with the right folder   0/48 | files in a proposed folder   0 (0%) | folders right 0/96 | module, per task 54%
+  same: last               tasks with the right folder   0/48 | files in a proposed folder   0 (0%) | folders right 0/96 | module, per task 18%
+general (qwen3.6): 48 tasks create 631 files; share of creating neighbours tells them from the 52 others: AUC 0.68
+  similar (simargl)        tasks with the right folder  10/48 | files in a proposed folder  24 (4%) | folders right 11/96 | module, per task 47%
+  similar (bm25)           tasks with the right folder   7/48 | files in a proposed folder  19 (3%) | folders right 9/94 | module, per task 55%
+  similar (simargl), k 10  tasks with the right folder   7/48 | files in a proposed folder  20 (3%) | folders right 7/80 | module, per task 38%
+  rules                    tasks with the right folder   4/48 | files in a proposed folder   5 (1%) | folders right 4/62 | module, per task 43%
+  same: ever               tasks with the right folder   0/48 | files in a proposed folder   0 (0%) | folders right 0/96 | module, per task 54%
+  same: last               tasks with the right folder   0/48 | files in a proposed folder   0 (0%) | folders right 0/96 | module, per task 18%
+general (ministral3b): 48 tasks create 631 files; share of creating neighbours tells them from the 52 others: AUC 0.58
+  similar (simargl)        tasks with the right folder   4/48 | files in a proposed folder   4 (1%) | folders right 4/95 | module, per task 43%
+  similar (bm25)           tasks with the right folder   2/48 | files in a proposed folder   2 (0%) | folders right 2/96 | module, per task 36%
+  similar (simargl), k 10  tasks with the right folder   2/48 | files in a proposed folder   2 (0%) | folders right 2/69 | module, per task 26%
+  rules                    tasks with the right folder   1/48 | files in a proposed folder   1 (0%) | folders right 1/54 | module, per task 25%
+  same: ever               tasks with the right folder   0/48 | files in a proposed folder   0 (0%) | folders right 0/96 | module, per task 54%
+  same: last               tasks with the right folder   0/48 | files in a proposed folder   0 (0%) | folders right 0/96 | module, per task 18%
+
+### SonarQube + Flink, tasks (sign test)
+title+description  rules -> similar (simargl): right folder 12 -> 14 of 90, 8 better / 6 worse, p=0.7905 | module 21 better / 9 worse, p=0.0428
+title+description  same: ever -> similar (simargl): right folder 4 -> 14 of 90, 13 better / 3 worse, p=0.0213 | module 17 better / 12 worse, p=0.4583
+title+description  same: last -> similar (simargl): right folder 0 -> 14 of 90, 14 better / 0 worse, p=0.0001 | module 48 better / 4 worse, p=0.0000
+title+description  rules -> similar (bm25): right folder 12 -> 11 of 90, 6 better / 7 worse, p=1.0000 | module 18 better / 9 worse, p=0.1221
+title+description  same: ever -> similar (bm25): right folder 4 -> 11 of 90, 10 better / 3 worse, p=0.0923 | module 17 better / 15 worse, p=0.8601
+title+description  same: last -> similar (bm25): right folder 0 -> 11 of 90, 11 better / 0 worse, p=0.0010 | module 44 better / 6 worse, p=0.0000
+paraphrases        rules -> similar (simargl): right folder 11 -> 20 of 180, 15 better / 6 worse, p=0.0784 | module 44 better / 15 worse, p=0.0002
+paraphrases        same: ever -> similar (simargl): right folder 8 -> 20 of 180, 18 better / 6 worse, p=0.0227 | module 23 better / 32 worse, p=0.2806
+paraphrases        same: last -> similar (simargl): right folder 0 -> 20 of 180, 20 better / 0 worse, p=0.0000 | module 85 better / 12 worse, p=0.0000
+paraphrases        rules -> similar (bm25): right folder 11 -> 14 of 180, 9 better / 6 worse, p=0.6072 | module 41 better / 17 worse, p=0.0022
+paraphrases        same: ever -> similar (bm25): right folder 8 -> 14 of 180, 11 better / 5 worse, p=0.2101 | module 20 better / 30 worse, p=0.2026
+paraphrases        same: last -> similar (bm25): right folder 0 -> 14 of 180, 14 better / 0 worse, p=0.0001 | module 81 better / 14 worse, p=0.0000
+
+### sqlfluff, tasks (sign test)
+title+description  rules -> similar (simargl): right folder 34 -> 37 of 44, 4 better / 1 worse, p=0.3750 | module 5 better / 1 worse, p=0.2188
+title+description  same: ever -> similar (simargl): right folder 7 -> 37 of 44, 31 better / 1 worse, p=0.0000 | module 4 better / 1 worse, p=0.3750
+title+description  same: last -> similar (simargl): right folder 2 -> 37 of 44, 35 better / 0 worse, p=0.0000 | module 4 better / 1 worse, p=0.3750
+title+description  rules -> similar (bm25): right folder 34 -> 36 of 44, 4 better / 2 worse, p=0.6875 | module 4 better / 0 worse, p=0.1250
+title+description  same: ever -> similar (bm25): right folder 7 -> 36 of 44, 30 better / 1 worse, p=0.0000 | module 3 better / 0 worse, p=0.2500
+title+description  same: last -> similar (bm25): right folder 2 -> 36 of 44, 34 better / 0 worse, p=0.0000 | module 3 better / 0 worse, p=0.2500
+paraphrases        rules -> similar (simargl): right folder 53 -> 68 of 86, 16 better / 1 worse, p=0.0003 | module 12 better / 0 worse, p=0.0005
+paraphrases        same: ever -> similar (simargl): right folder 14 -> 68 of 86, 56 better / 2 worse, p=0.0000 | module 6 better / 0 worse, p=0.0312
+paraphrases        same: last -> similar (simargl): right folder 2 -> 68 of 86, 66 better / 0 worse, p=0.0000 | module 6 better / 0 worse, p=0.0312
+paraphrases        rules -> similar (bm25): right folder 53 -> 60 of 86, 8 better / 1 worse, p=0.0391 | module 8 better / 0 worse, p=0.0078
+paraphrases        same: ever -> similar (bm25): right folder 14 -> 60 of 86, 49 better / 3 worse, p=0.0000 | module 3 better / 1 worse, p=0.6250
+paraphrases        same: last -> similar (bm25): right folder 2 -> 60 of 86, 59 better / 1 worse, p=0.0000 | module 3 better / 1 worse, p=0.6250

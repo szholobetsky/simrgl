@@ -1,0 +1,190 @@
+# used everywhere: PublicEvolving, CompletableFuture, TypeSerializer, RowData, JobID, TypeInformation, DataType, LogicalType, VisibleForTesting, ExecutionConfig
+# used by many (<- by how many files: what they take)
+flink-python/pyflink/table/
+  types.py <-337: DecimalType, ArrayType, TimestampType, LocalZonedTimestampType
+  udf.py <-207: gateway, UserDefinedFunction, FunctionContext, TableFunction
+  expression.py <-243: Expression, cardinality, then, JsonOnNull
+  catalog.py <-133: Catalog, ObjectPath, CatalogPartitionSpec, CatalogBaseTable
+flink-core/src/main/java/org/apache/flink/types/
+  SerializableOptional.java <-335: ofNullable, ifPresent, toOptional
+flink-python/pyflink/datastream/
+  functions.py <-309: KeySelector, ReduceFunction, Partitioner, FlatMapFunction
+flink-table/flink-table-api-java/src/main/java/org/apache/flink/table/api/internal/
+  BaseExpressions.java <-292: base, delimiter, cardinality, then
+flink-table/flink-table-api-java/src/main/java/org/apache/flink/table/catalog/
+  CatalogManager.java <-318: classLoader, executionConfig, qualifyIdentifier, dataTypeFactory
+flink-core/src/main/java/org/apache/flink/configuration/
+  ConfigOption.java <-243: withDescription, withDeprecatedKeys, withFallbackKeys, isList
+flink-table/flink-table-planner/src/main/java/org/apache/calcite/tools/
+  RelBuilder.java <-288: push, Field, hints, groupKey
+flink-table/flink-sql-client/src/main/java/org/apache/flink/table/client/gateway/
+  Executor.java <-225
+flink-table/flink-table-planner/src/main/java/org/apache/flink/table/planner/plan/nodes/exec/
+  InputProperty.java <-226: requiredDistribution, damBehavior, hashDistribution, getRequiredDistribution
+flink-table/flink-table-common/src/main/java/org/apache/flink/table/utils/
+  DateTimeUtils.java <-258: toMillis, Pair, toLocalDate, toLocalTime
+flink-annotations/src/main/java/org/apache/flink/annotation/
+  Experimental.java <-180
+flink-core/src/main/java/org/apache/flink/util/
+  ExceptionUtils.java <-199: rethrow, firstOrSuppressed, findThrowable, stripCompletionException
+  StringUtils.java <-158: isNullOrWhitespaceOnly, arrayAwareToString, hexStringToByte, byteToHexString
+  MutableObjectIterator.java <-103
+  FlinkRuntimeException.java <-148
+  FlinkException.java <-140
+flink-python/pyflink/metrics/
+  metricbase.py <-150: MetricGroup, Meter, Distribution, gauge
+flink-python/pyflink/
+  __init__.py <-139: keyword, wrapper, add_version_doc
+flink-runtime/src/main/java/org/apache/flink/runtime/rest/
+  HttpMethodWrapper.java <-104: getNettyHttpMethod
+flink-python/pyflink/fn_execution/
+  stream_slow.py <-129: InputStream, OutputStream, read_byte, write_byte
+flink-runtime/src/main/java/org/apache/flink/runtime/jobgraph/
+  JobVertexID.java <-143: fromHexString, fromByteBuf, writeTo
+  IntermediateDataSetID.java <-91: fromByteBuf, writeTo
+flink-core/src/main/java/org/apache/flink/api/common/typeutils/
+  TypeSerializerSnapshot.java <-140: readVersionedSnapshot, writeVersionedSnapshot
+  TypeComparator.java <-140
+flink-core/src/main/java/org/apache/flink/core/fs/
+  FileSystem.java <-144: WriteMode, initialize, getUnguardedFileSystem, createRecoverableWriter
+flink-runtime/src/main/java/org/apache/flink/runtime/io/network/buffer/
+  NetworkBuffer.java <-132: order, capacity, arrayOffset, alloc
+  Buffer.java <-119: isBuffer, getDataType, isBlockingUpstream, isPartialRecord
+flink-runtime/src/main/java/org/apache/flink/runtime/clusterframework/types/
+  ResourceID.java <-136: getStringWithMetadata, getResourceIdString, generate
+  ResourceProfile.java <-85: isMatching, allFieldsNoLessThan, fromResourceSpec, getManagedMemory
+flink-core/src/main/java/org/apache/flink/api/common/eventtime/
+  Watermark.java <-112: getTimestamp
+flink-core/src/main/java/org/apache/flink/api/dag/
+  Transformation.java <-189: getTransitivePredecessors, getId, declareManagedMemoryUseCaseAtSlotScope, getOutputType
+flink-table/flink-table-api-java/src/main/java/org/apache/flink/table/functions/
+  DeclarativeAggregateFunction.java <-188: operand, mergeOperand, getKind, getAggBufferNames
+flink-table/flink-table-common/src/main/java/org/apache/flink/table/data/binary/
+  BinaryStringData.java <-196: toLowerCase, toUpperCase, endsWith, fromString
+  BinaryRowData.java <-87: getFixedLengthPartSize, calculateBitSetWidthInBytes, isInFixedLengthPart, calculateFixPartSizeInBytes
+flink-table/flink-table-common/src/main/java/org/apache/flink/table/types/inference/
+  CallContext.java <-102: newValidationError
+flink-table/flink-table-planner/src/main/scala/org/apache/flink/table/planner/codegen/
+  CodeGenUtils.scala <-147: className, newName, primitiveTypeTermForType, boxedTypeTermForType
+flink-formats/flink-orc/src/main/java/org/apache/flink/orc/
+  OrcFilters.java <-144: child, Predicate, children, literalType
+flink-core/src/main/java/org/apache/flink/core/state/
+  StateFutureUtils.java <-133: completedFuture, completedVoidFuture, combineAll
+flink-core/src/main/java/org/apache/flink/core/io/
+  SimpleVersionedSerializer.java <-84
+flink-table/flink-table-planner/src/main/scala/org/apache/flink/table/planner/plan/nodes/logical/
+  FlinkLogicalAggregate.scala <-88: ConverterRule, setPartialFinalType
+flink-runtime/src/main/java/org/apache/flink/runtime/rest/messages/
+  JobVertexBackPressureInfo.java <-87: deprecated, SubtaskBackPressureInfo, getBackPressuredRatio, getEndTimestamp
+  ResponseBody.java <-74
+  MessagePathParameter.java <-42
+flink-runtime/src/main/java/org/apache/flink/runtime/operators/
+  DriverStrategy.java <-74: firstDam, getNumRequiredComparators, secondDam, getDriverClass
+flink-runtime/src/main/java/org/apache/flink/runtime/checkpoint/
+  StateObjectCollection.java <-112: singleton, removeIf, emptyIfNull, getCheckpointedSize
+  MasterState.java <-145: bytes
+flink-runtime/src/main/java/org/apache/flink/runtime/operators/sort/
+  ExternalSorterBuilder.java <-92: memory, memoryFraction, largeRecords, maxNumFileHandles
+flink-core/src/main/java/org/apache/flink/api/common/functions/
+  OpenContext.java <-78
+flink-table/flink-table-common/src/main/java/org/apache/flink/table/types/logical/
+  LogicalType.java <-149: getTypeRoot, withNullability, conversionSet, isNullable
+flink-table/flink-table-common/src/main/java/org/apache/flink/table/catalog/
+  ResolvedSchema.java <-139: getColumnDataTypes, physical, toPhysicalRowDataType, getColumnCount
+  ObjectIdentifier.java <-139: toObjectPath, asSummaryString, getCatalogName, asSerializableString
+flink-runtime/src/main/java/org/apache/flink/runtime/executiongraph/
+  ExecutionAttemptID.java <-97: getAttemptNumber, getExecutionVertexId, getJobVertexId, getSubtaskIndex
+flink-core/src/main/java/org/apache/flink/api/common/
+  JobStatus.java <-94: isGloballyTerminalState, isTerminalState
+flink-table/flink-table-common/src/main/java/org/apache/flink/table/data/
+  ArrayData.java <-105: createElementGetter, ElementGetter
+flink-python/pyflink/common/
+  typeinfo.py <-121: TupleTypeInfo, RowTypeInfo, BasicTypeInfo, ListTypeInfo
+flink-streaming-java/src/main/java/org/apache/flink/streaming/api/operators/
+  Input.java <-53: processRecordAttributes
+flink-python/pyflink/datastream/connectors/
+  file_system.py <-71: BulkFormat, OutputFileConfig, RollingPolicy, BucketAssigner
+flink-table/flink-table-common/src/main/java/org/apache/flink/table/connector/sink/
+  DynamicTableSink.java <-87: SinkRuntimeProvider, DataStructureConverter
+flink-runtime/src/main/java/org/apache/flink/runtime/state/
+  KeyGroupRange.java <-79: getStartKeyGroup, getNumberOfKeyGroups, getEndKeyGroup, prettyPrintInterval
+flink-runtime/src/main/java/org/apache/flink/runtime/dispatcher/
+  Dispatcher.java <-67: dispatcher, validateMaxParallelism, reportJobClientHeartbeat, submitFailedJob
+flink-core/src/main/java/org/apache/flink/api/common/serialization/
+  SerializerConfig.java <-64
+flink-table/flink-table-planner/src/main/scala/org/apache/flink/table/planner/calcite/
+  FlinkTypeFactory.scala <-211: toLogicalRowType, createFieldTypeFromLogicalType, createTypeWithNullability, buildRelNodeRowType
+# put together here (-> how many files it uses)
+flink-table/flink-table-planner/src/main/java/org/apache/flink/table/planner/operations/
+  SqlNodeToOperationConversion.java ->183: AlterCatalogFunctionOperation, DropCatalogOperation, ShowCatalogsOperation, ShowCreateTableOperation
+flink-yarn/src/main/java/org/apache/flink/yarn/
+  YarnClusterDescriptor.java ->91: YarnApplicationClusterEntryPoint, YarnApplicationFileUploader, YarnConfigOptionsInternal, YarnJobClusterEntrypoint
+flink-optimizer/src/main/java/org/apache/flink/optimizer/plantranslate/
+  JobGraphGenerator.java ->88: CoGroupDriver, CoGroupWithSolutionSetFirstDriver, CoGroupWithSolutionSetSecondDriver, DataSourceTask
+flink-table/flink-table-planner/src/main/java/org/apache/flink/table/planner/plan/
+  QueryOperationConverter.java ->89: InternalDataStreamQueryOperation, QueryOperationDefaultVisitor, RichTableSourceQueryOperation, TypedFlinkTableFunction
+flink-table/flink-sql-client/src/main/java/org/apache/flink/table/client/gateway/
+  ExecutorImpl.java ->66: UrlPrefixDecorator, AutoCloseableRegistry, CancelOperationHeaders, CompleteStatementHeaders
+flink-runtime/src/main/java/org/apache/flink/runtime/scheduler/adaptivebatch/
+  AdaptiveBatchSchedulerFactory.java ->65: AllFinishedInputConsumableDecider, DefaultInputConsumableDecider, Factory, FileSystemJobEventStore
+flink-streaming-java/src/main/java/org/apache/flink/streaming/api/datastream/
+  KeyedStream.java ->59: LegacyKeyedProcessOperator, UnsupportedTimeCharacteristicException, CountEvictor, PurgingTrigger
+flink-table/flink-table-planner/src/main/java/org/apache/flink/table/planner/calcite/
+  RelTimeIndicatorConverter.java ->57: FlinkLogicalDistribution, FlinkLogicalScriptTransform, FlinkLogicalWindowTableAggregate, FlinkLogicalExpand
+flink-runtime/src/main/java/org/apache/flink/runtime/io/network/partition/consumer/
+  SingleInputGateFactory.java ->49: LocalRecoveredInputChannel, RemoteRecoveredInputChannel, UnknownTierShuffleDescriptor, BufferDebloatConfiguration
+flink-table/flink-sql-gateway/src/main/java/org/apache/flink/table/gateway/service/materializedtable/
+  MaterializedTableManager.java ->63: AlterMaterializedTableChangeOperation, ContinuousRefreshHandlerSerializer, AlterMaterializedTableRefreshOperation, AlterMaterializedTableResumeOperation
+flink-optimizer/src/main/java/org/apache/flink/optimizer/traversals/
+  GraphCreatingVisitor.java ->54: CoGroupNode, CoGroupRawNode, CrossNode, FilterNode
+flink-table/flink-table-planner/src/main/java/org/apache/flink/table/planner/plan/nodes/exec/batch/
+  BatchExecOverAggregate.java ->50: BufferDataOverWindowOperator, InsensitiveOverFrame, MultiFieldRangeBoundComparatorCodeGenerator, NonBufferOverWindowOperator
+flink-state-backends/flink-statebackend-rocksdb/src/main/java/org/apache/flink/contrib/streaming/state/restore/
+  RocksDBIncrementalRestoreOperation.java ->45: RocksDBIncrementalCheckpointUtils, RocksDBStateDownloader, StateHandleDownloadSpec, IncrementalLocalKeyedStateHandle
+flink-table/flink-table-planner/src/main/scala/org/apache/flink/table/planner/codegen/
+  LookupJoinCodeGenerator.scala ->50: LookupCallContext, GeneratedFilterCondition, TypeTransformations, GeneratedResultFuture
+flink-python/pyflink/table/
+  __init__.py ->53: UserDefinedType, CsvTableSink, GroupWindowedTable, GroupedTable
+flink-table/flink-table-runtime/src/main/java/org/apache/flink/table/runtime/operators/window/groupwindow/operator/
+  WindowOperator.java ->43: GeneralWindowProcessFunction, PanedWindowProcessFunction, PanedWindowAssigner, MergingWindowProcessFunction
+flink-connectors/flink-connector-hive/src/main/java/org/apache/flink/table/planner/delegation/hive/
+  HiveParser.java ->57: FlinkExtendedParser, HiveParserLoadSemanticAnalyzer, HiveASTParseException, HiveCatalogUtils
+flink-python/pyflink/datastream/
+  __init__.py ->46: ExternalizedCheckpointCleanup, JobManagerCheckpointStorage, CoFlatMapFunction, HashMapStateBackend
+  stream_execution_environment.py ->44: BeamFnLoopbackWorkerPoolServicer, RestartStrategies, RestartStrategyConfiguration, PickleSerializer
+flink-table/flink-table-runtime/src/main/java/org/apache/flink/table/runtime/operators/sort/
+  BinaryExternalSorter.java ->38: ExceptionHandler, BinaryExternalMerger, EmptyMutableObjectIterator, IndexedSorter
+flink-streaming-java/src/main/java/org/apache/flink/streaming/runtime/tasks/
+  MultipleInputStreamTask.java ->39: StreamMultipleInputProcessorFactory, MinWatermarkGauge, InputProcessorUtil, StreamTaskSourceInput
+flink-connectors/flink-connector-hive/src/main/java/org/apache/flink/connectors/hive/
+  HiveSource.java ->35: ContinuousHivePendingSplitsCheckpointSerializer, ContinuousHiveSplitEnumerator, DynamicHiveSplitEnumerator, HiveDynamicParallelismInferenceFactory
+flink-table/flink-table-common/src/main/java/org/apache/flink/table/types/inference/strategies/
+  SpecificTypeStrategies.java ->33: AggDecimalPlusTypeStrategy, ArrayAppendPrependTypeStrategy, ArrayElementTypeStrategy, ArrayTypeStrategy
+flink-table/flink-table-planner/src/main/java/org/apache/flink/table/planner/operations/converters/
+  SqlNodeConverters.java ->33: SqlAlterCatalogCommentConverter, SqlAlterCatalogOptionsConverter, SqlAlterCatalogResetConverter, SqlAlterMaterializedTableRefreshConverter
+flink-java/src/main/java/org/apache/flink/api/java/operators/
+  ProjectOperator.java ->35: PlanProjectOperator, Tuple1, Tuple10, Tuple11
+flink-runtime/src/main/java/org/apache/flink/runtime/executiongraph/
+  DefaultExecutionGraphBuilder.java ->48: PartitionGroupReleaseStrategyFactoryLoader, SimpleInitializeOnMasterContext, JobSubmissionException, JobStatusChangedListenerUtils
+flink-rpc/flink-rpc-akka/src/main/java/org/apache/flink/runtime/rpc/pekko/
+  PekkoRpcService.java ->34: HandshakeSuccessMessage, PekkoBasedEndpoint, PekkoInvocationHandler, RemoteHandshakeMessage
+flink-table/flink-table-planner/src/main/java/org/apache/flink/table/planner/expressions/converter/converters/
+  CustomizedConverters.java ->32: ArrayConverter, AsConverter, BetweenConverter, CastConverter
+flink-core/src/main/java/org/apache/flink/api/common/operators/
+  CollectionExecutor.java ->48: RuntimeUDFContext, TypeComparable, TaskInfoImpl, AggregatorWithName
+flink-kubernetes/src/main/java/org/apache/flink/kubernetes/
+  KubernetesResourceManagerDriver.java ->42: KubernetesTaskManagerFactory, AbstractResourceManagerDriver, KubernetesResourceManagerDriverConfiguration, KubernetesTooOldResourceVersionException
+flink-table/flink-table-planner/src/main/java/org/apache/flink/table/planner/plan/nodes/exec/stream/
+  StreamExecRank.java ->45: AppendOnlyFirstNFunction, AppendOnlyTopNFunction, FastTop1Function, RetractableTopNFunction
+flink-connectors/flink-connector-files/src/main/java/org/apache/flink/connector/file/table/
+  FileSystemTableSource.java ->43: BlockSplittingRecursiveAllDirEnumerator, NonSplittingRecursiveAllDirEnumerator, ProjectingBulkFormat, DeserializationSchemaAdapter
+flink-runtime/src/main/java/org/apache/flink/runtime/rest/handler/job/savepoints/
+  SavepointHandlers.java ->35: SavepointInfo, SavepointStatusHeaders, SavepointTriggerHeaders, SavepointTriggerRequestBody
+flink-runtime/src/main/java/org/apache/flink/runtime/io/network/partition/hybrid/
+  HsResultPartition.java ->34: HsFullSpillingStrategy, HsSelectiveSpillingStrategy, HsFileDataManager, HsSubpartitionConsumer
+flink-table/flink-table-api-java-bridge/src/main/java/org/apache/flink/connector/datagen/table/
+  RandomGeneratorVisitor.java ->35: DataGeneratorMapper, DecimalDataRandomGenerator, RandomGenerator, RowDataGenerator
+flink-runtime/src/main/java/org/apache/flink/runtime/state/heap/
+  HeapKeyedStateBackend.java ->32: StateSnapshotTransformers, HeapPriorityQueuesManager, SnapshotExecutionType, SnapshotStrategy
+flink-connectors/flink-connector-hive/src/main/java/org/apache/flink/table/endpoint/hive/
+  HiveServer2Endpoint.java ->51: HiveServer2EndpointVersion, TGetQueryIdReq, TGetQueryIdResp, TSetClientInfoReq

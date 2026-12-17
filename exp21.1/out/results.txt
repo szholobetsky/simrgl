@@ -1,0 +1,80 @@
+## 1. The new map, top 10 (sqlfluff, files on the map before the tasks)
+title             | task                    | tasks 97 | hit@1  35 | hit@10  61 | gold files   71 | MRR 0.461
+title             | find                    | tasks 97 | hit@1  46 | hit@10  81 | gold files  106 | MRR 0.596
+title             | dvozir                  | tasks 97 | hit@1  45 | hit@10  77 | gold files   92 | MRR 0.552
+title             | BM25 text               | tasks 97 | hit@1  30 | hit@10  66 | gold files  116 | MRR 0.412
+title             | BM25 text, names split  | tasks 97 | hit@1  30 | hit@10  72 | gold files  114 | MRR 0.439
+title             | BM25 map, names split   | tasks 97 | hit@1  20 | hit@10  37 | gold files   68 | MRR 0.259
+title             | dvozir + BM25 split     | tasks 97 | hit@1  51 | hit@10  82 | gold files  123 | MRR 0.637
+title+description | task                    | tasks 97 | hit@1  39 | hit@10  74 | gold files   85 | MRR 0.503
+title+description | find                    | tasks 97 | hit@1  33 | hit@10  71 | gold files   94 | MRR 0.435
+title+description | dvozir                  | tasks 97 | hit@1  38 | hit@10  77 | gold files   96 | MRR 0.514
+title+description | BM25 text               | tasks 97 | hit@1  37 | hit@10  65 | gold files  103 | MRR 0.473
+title+description | BM25 text, names split  | tasks 97 | hit@1  47 | hit@10  81 | gold files  134 | MRR 0.591
+title+description | BM25 map, names split   | tasks 97 | hit@1  28 | hit@10  57 | gold files   94 | MRR 0.375
+title+description | dvozir + BM25 split     | tasks 97 | hit@1  49 | hit@10  80 | gold files  110 | MRR 0.614
+newcomer          | task                    | tasks 97 | hit@1  29 | hit@10  63 | gold files   67 | MRR 0.433
+newcomer          | find                    | tasks 97 | hit@1  17 | hit@10  62 | gold files   68 | MRR 0.313
+newcomer          | dvozir                  | tasks 97 | hit@1  32 | hit@10  65 | gold files   70 | MRR 0.442
+newcomer          | BM25 text               | tasks 97 | hit@1  12 | hit@10  44 | gold files   64 | MRR 0.207
+newcomer          | BM25 text, names split  | tasks 97 | hit@1  23 | hit@10  60 | gold files   84 | MRR 0.337
+newcomer          | BM25 map, names split   | tasks 97 | hit@1  11 | hit@10  23 | gold files   32 | MRR 0.138
+newcomer          | dvozir + BM25 split     | tasks 97 | hit@1  39 | hit@10  73 | gold files   87 | MRR 0.515
+qwen              | task                    | tasks 97 | hit@1  24 | hit@10  54 | gold files   60 | MRR 0.342
+qwen              | find                    | tasks 97 | hit@1  17 | hit@10  49 | gold files   57 | MRR 0.274
+qwen              | dvozir                  | tasks 97 | hit@1  28 | hit@10  58 | gold files   66 | MRR 0.382
+qwen              | BM25 text               | tasks 97 | hit@1  19 | hit@10  43 | gold files   63 | MRR 0.268
+qwen              | BM25 text, names split  | tasks 97 | hit@1  20 | hit@10  51 | gold files   76 | MRR 0.316
+qwen              | BM25 map, names split   | tasks 97 | hit@1  12 | hit@10  28 | gold files   42 | MRR 0.167
+qwen              | dvozir + BM25 split     | tasks 97 | hit@1  29 | hit@10  61 | gold files   77 | MRR 0.387
+
+## 2. Steadiness: hit@10 by text, behind the best single row entry
+task                    [61, 74, 63, 54] sum 252 | behind the best [-20, -7, -2, -4]
+find                    [81, 71, 62, 49] sum 263 | behind the best [0, -10, -3, -9]
+dvozir                  [77, 77, 65, 58] sum 277 | behind the best [-4, -4, 0, 0]
+BM25 text               [66, 65, 44, 43] sum 218 | behind the best [-15, -16, -21, -15]
+BM25 text, names split  [72, 81, 60, 51] sum 264 | behind the best [-9, 0, -5, -7]
+BM25 map, names split   [37, 57, 23, 28] sum 145 | behind the best [-44, -24, -42, -30]
+dvozir + BM25 split     [82, 80, 73, 61] sum 296 | behind the best [1, -1, 8, 3]
+
+## 3. Paired sign tests (b against a)
+task -> find | title | task found or not: 23 better / 3 worse, p=0.0001 | gold files: 30 better / 6 worse, p=0.0001
+task -> find | title+description | task found or not: 8 better / 11 worse, p=0.6476 | gold files: 16 better / 12 worse, p=0.5716
+task -> find | newcomer | task found or not: 7 better / 8 worse, p=1.0000 | gold files: 9 better / 10 worse, p=1.0000
+task -> find | qwen | task found or not: 7 better / 12 worse, p=0.3593 | gold files: 10 better / 14 worse, p=0.5413
+task -> find | ALL, one value per task (texts found, 0-4): 29 better / 19 worse, p=0.1934
+task -> dvozir | title | task found or not: 16 better / 0 worse, p=0.0000 | gold files: 20 better / 2 worse, p=0.0001
+task -> dvozir | title+description | task found or not: 4 better / 1 worse, p=0.3750 | gold files: 10 better / 1 worse, p=0.0117
+task -> dvozir | newcomer | task found or not: 6 better / 4 worse, p=0.7539 | gold files: 7 better / 4 worse, p=0.5488
+task -> dvozir | qwen | task found or not: 5 better / 1 worse, p=0.2188 | gold files: 8 better / 2 worse, p=0.1094
+task -> dvozir | ALL, one value per task (texts found, 0-4): 26 better / 5 worse, p=0.0002
+find -> dvozir | title | task found or not: 4 better / 8 worse, p=0.3877 | gold files: 5 better / 16 worse, p=0.0266
+find -> dvozir | title+description | task found or not: 11 better / 5 worse, p=0.2101 | gold files: 12 better / 8 worse, p=0.5034
+find -> dvozir | newcomer | task found or not: 7 better / 4 worse, p=0.5488 | gold files: 10 better / 6 worse, p=0.4545
+find -> dvozir | qwen | task found or not: 14 better / 5 worse, p=0.0636 | gold files: 15 better / 7 worse, p=0.1338
+find -> dvozir | ALL, one value per task (texts found, 0-4): 21 better / 16 worse, p=0.5114
+BM25 text, names split -> dvozir | title | task found or not: 13 better / 8 worse, p=0.3833 | gold files: 18 better / 29 worse, p=0.1439
+BM25 text, names split -> dvozir | title+description | task found or not: 9 better / 13 worse, p=0.5235 | gold files: 11 better / 34 worse, p=0.0008
+BM25 text, names split -> dvozir | newcomer | task found or not: 20 better / 15 worse, p=0.4996 | gold files: 22 better / 25 worse, p=0.7709
+BM25 text, names split -> dvozir | qwen | task found or not: 20 better / 13 worse, p=0.2962 | gold files: 22 better / 23 worse, p=1.0000
+BM25 text, names split -> dvozir | ALL, one value per task (texts found, 0-4): 29 better / 26 worse, p=0.7877
+BM25 text, names split -> dvozir + BM25 split | title | task found or not: 11 better / 1 worse, p=0.0063 | gold files: 24 better / 16 worse, p=0.2682
+BM25 text, names split -> dvozir + BM25 split | title+description | task found or not: 6 better / 7 worse, p=1.0000 | gold files: 8 better / 24 worse, p=0.0070
+BM25 text, names split -> dvozir + BM25 split | newcomer | task found or not: 21 better / 8 worse, p=0.0241 | gold files: 24 better / 17 worse, p=0.3489
+BM25 text, names split -> dvozir + BM25 split | qwen | task found or not: 18 better / 8 worse, p=0.0755 | gold files: 22 better / 14 worse, p=0.2430
+BM25 text, names split -> dvozir + BM25 split | ALL, one value per task (texts found, 0-4): 28 better / 15 worse, p=0.0660
+dvozir -> dvozir + BM25 split | title | task found or not: 7 better / 2 worse, p=0.1797 | gold files: 25 better / 2 worse, p=0.0000
+dvozir -> dvozir + BM25 split | title+description | task found or not: 6 better / 3 worse, p=0.5078 | gold files: 14 better / 4 worse, p=0.0309
+dvozir -> dvozir + BM25 split | newcomer | task found or not: 8 better / 0 worse, p=0.0078 | gold files: 14 better / 0 worse, p=0.0001
+dvozir -> dvozir + BM25 split | qwen | task found or not: 6 better / 3 worse, p=0.5078 | gold files: 11 better / 3 worse, p=0.0574
+dvozir -> dvozir + BM25 split | ALL, one value per task (texts found, 0-4): 21 better / 7 worse, p=0.0125
+
+## 4. Old map (svitovyd 0.1.12) -> new map; files only in the new one: ['src/sqlfluff/dialects/dialect_postgres.py', 'src/sqlfluff/dialects/dialect_snowflake.py', 'src/sqlfluff/dialects/dialect_tsql.py']
+title             | all gold files | tasks 97 | task: hit@10 49 -> 61, 16 better / 0 worse, p=0.0000 | find: hit@10 72 -> 81, 15 better / 4 worse, p=0.0192 | dvozir: hit@10 62 -> 77, 17 better / 1 worse, p=0.0001
+title             | without those files | tasks 95 | task: hit@10 49 -> 49, 0 better / 0 worse, p=1.0000 | find: hit@10 72 -> 69, 1 better / 5 worse, p=0.2188 | dvozir: hit@10 62 -> 63, 1 better / 1 worse, p=1.0000
+title+description | all gold files | tasks 97 | task: hit@10 62 -> 74, 13 better / 2 worse, p=0.0074 | find: hit@10 62 -> 71, 15 better / 6 worse, p=0.0784 | dvozir: hit@10 65 -> 77, 16 better / 2 worse, p=0.0013
+title+description | without those files | tasks 95 | task: hit@10 62 -> 60, 0 better / 4 worse, p=0.1250 | find: hit@10 62 -> 56, 0 better / 7 worse, p=0.0156 | dvozir: hit@10 65 -> 63, 0 better / 2 worse, p=0.5000
+newcomer          | all gold files | tasks 97 | task: hit@10 50 -> 63, 15 better / 2 worse, p=0.0023 | find: hit@10 53 -> 62, 15 better / 7 worse, p=0.1338 | dvozir: hit@10 52 -> 65, 18 better / 5 worse, p=0.0106
+newcomer          | without those files | tasks 95 | task: hit@10 50 -> 49, 0 better / 2 worse, p=0.5000 | find: hit@10 53 -> 46, 0 better / 8 worse, p=0.0078 | dvozir: hit@10 52 -> 50, 2 better / 5 worse, p=0.4531
+qwen              | all gold files | tasks 97 | task: hit@10 39 -> 54, 16 better / 1 worse, p=0.0003 | find: hit@10 41 -> 49, 16 better / 7 worse, p=0.0931 | dvozir: hit@10 45 -> 58, 16 better / 2 worse, p=0.0013
+qwen              | without those files | tasks 95 | task: hit@10 39 -> 41, 2 better / 1 worse, p=1.0000 | find: hit@10 41 -> 35, 0 better / 7 worse, p=0.0156 | dvozir: hit@10 45 -> 44, 0 better / 2 worse, p=0.5000

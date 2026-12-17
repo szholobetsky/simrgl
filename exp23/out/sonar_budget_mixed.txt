@@ -1,0 +1,78 @@
+# used by many
+server/sonar-db-core/src/main/java/org/sonar/db/Database.java: Database
+server/sonar-web/src/main/js/types/types.ts: RuleType, Paging, IdentityProvider, ComponentMeasure, Extension, SourceLine, Serie, MeasureEnhanced, RuleDetails, Permission, Flow, PermissionTemplate, ProjectLink, FlowType, SysStatus, A11ySkipLink, SuggestionLink
+server/sonar-web/src/main/js/components/common/Link.tsx: Link, LinkProps
+sonar-ws/src/main/java/org/sonarqube/ws/client/DefaultWsClient.java: wsConnector, authentication, plugins, permissions, batch, monitoring, qualitygates, hotspots, qualityprofiles, server, sources, system, notifications, duplications, l10n, favorites, roots, emails, webservices, updatecenter, editions, navigation, developers
+server/sonar-web/design-system/src/components/Spinner.tsx: Spinner
+sonar-core/src/main/java/org/sonar/core/util/Slug.java: toLowerCase, replaceAll, slugify
+sonar-core/src/main/java/org/sonar/core/issue/DefaultIssue.java: DefaultIssue, componentKey, changes, assignee, attributes, attribute
+server/sonar-db-dao/src/main/java/org/sonar/db/DbClient.java: branchDao, userDao, projectDao, almSettingDao, ruleDao, propertiesDao, metricDao, componentDao, getMyBatis, almPatDao, ceQueueDao, qualityGateDao, issueDao, groupDao, esQueueDao, fileSourceDao, authorizationDao, qualityProfileDao, snapshotDao, getDatabase
+server/sonar-web/design-system/src/helpers/theme.ts: themeBorder, themeContrast, themeShadow, getProp
+sonar-core/src/main/java/org/sonar/core/platform/Module.java: Module, configure
+server/sonar-web/design-system/src/components/icons/Icon.tsx: IconProps, CustomIcon, OcticonHoc
+server/sonar-web/src/main/js/apps/quality-gates/components/AddConditionModal.tsx: error, AddConditionModal
+server/sonar-web/design-system/src/sonar-aligned/components/buttons/Button.tsx: Button, ButtonProps
+sonar-core/src/main/java/org/sonar/core/util/UuidFactory.java: UuidFactory
+server/sonar-webserver-ws/src/main/java/org/sonar/server/ws/ServletResponse.java: noContent, newJsonWriter, ServletResponse, setHeader
+server/sonar-web/design-system/src/components/Tooltip.tsx: Tooltip
+server/sonar-web/src/main/js/sonar-aligned/types/metrics.ts: MetricKey, MetricType
+server/sonar-ce-task/src/main/java/org/sonar/ce/task/step/ComputationStep.java: ComputationStep, Statistics
+server/sonar-main/src/main/java/org/sonar/application/FileSystem.java: FileSystem
+server/sonar-web/src/main/js/types/users.ts: LoggedInUser, CurrentUser, UserBase, NoticeType
+server/sonar-process/src/main/java/org/sonar/process/MessageException.java: MessageException
+server/sonar-webserver-ws/src/main/java/org/sonar/server/ws/WsAction.java: WsAction
+server/sonar-ce-task/src/main/java/org/sonar/ce/task/log/CeTaskMessagesImpl.java: addAll, CeTaskMessagesImpl
+server/sonar-ce-task-projectanalysis/src/main/java/org/sonar/ce/task/projectanalysis/component/PathAwareVisitor.java: Path, PathAwareVisitor
+sonar-plugin-api-impl/src/main/java/org/sonar/api/config/internal/Settings.java: getBoolean, Settings, getEncryption, getString
+server/sonar-web/src/main/js/helpers/l10n.ts: translateWithParameters, getLocalizedMetricName, getLocalizedMetricDomain, getLocalizedCategoryMetricName
+sonar-ws/src/main/java/org/sonarqube/ws/client/system/SystemService.java: health, logs, upgrades, SystemService
+server/sonar-db-migration/src/main/java/org/sonar/server/platform/db/migration/history/MigrationHistoryImpl.java: done, getLastMigrationNumber, MigrationHistoryImpl
+sonar-duplications/src/main/java/org/sonar/duplications/detector/suffixtree/Search.java: report, Collector, perform
+server/sonar-web/src/main/js/sonar-aligned/types/router.ts: RawQuery, Router
+server/sonar-db-dao/src/main/java/org/sonar/db/Pagination.java: Pagination, andSize, forPage, first
+sonar-core/src/main/java/org/sonar/core/i18n/DefaultI18n.java: formatMessage, formatDate, DefaultI18n, ageFromNow
+server/sonar-web/design-system/src/components/CodeSnippet.tsx: CodeSnippet
+sonar-scanner-engine/src/main/java/org/sonar/scanner/repository/FileData.java: revision, FileData
+server/sonar-webserver-ws/src/main/java/org/sonar/server/ws/WsUtils.java: writeProtobuf, WsUtils, createHtmlExternalLink
+server/sonar-web/src/main/js/sonar-aligned/helpers/error.ts: throwGlobalError
+server/sonar-web/src/main/js/types/plugins.ts: Plugin, PluginType, Update, Release
+sonar-core/src/main/java/org/sonar/core/platform/PriorityBeanFactory.java: Bean, PriorityBeanFactory
+server/sonar-server-common/src/main/java/org/sonar/server/webhook/CeTask.java: CeTask
+server/sonar-process/src/main/java/org/sonar/process/ProcessId.java: ProcessId, getIpcIndex, getHumanReadableName, fromKey
+server/sonar-web/src/main/js/types/features.ts: Feature
+server/sonar-web/src/main/js/helpers/search.tsx: LabelValueSelectOption, highlightTerm
+server/sonar-web/design-system/src/sonar-aligned/components/Table.tsx: Table, ContentCell, NumericalCell, CellComponent
+server/sonar-db-core/src/main/java/org/sonar/db/dialect/Dialect.java: Dialect, getScrollDefaultFetchSize
+sonar-core/src/main/java/org/sonar/core/util/CloseableIterator.java: CloseableIterator, wrap, emptyCloseableIterator
+server/sonar-web/src/main/js/helpers/request.ts: HttpStatus, omitNil, parseError, post
+sonar-ws/src/main/java/org/sonarqube/ws/WsUtils.java: isNullOrEmpty, WsUtils
+server/sonar-web/src/main/js/components/tutorials/types.ts: BuildTools, TutorialConfig, TutorialModes, Arch
+server/sonar-db-core/src/main/java/org/sonar/db/DatabaseUtils.java: executeLargeInputs, DatabaseUtils, closeQuietly, executeLargeUpdates, getDriver
+server/sonar-web/src/main/js/types/appstate.ts: AppState
+server/sonar-webserver-auth/src/main/java/org/sonar/server/authentication/OAuth2AuthenticationParametersImpl.java: fromJson, getReturnTo
+server/sonar-web/src/main/js/types/branch-like.ts: BranchLike, PullRequest, BranchLikeTree, MainBranch
+server/sonar-server-common/src/main/java/org/sonar/server/es/Index.java: Index, acceptsRelations, withRelations, simple
+
+# uses many: where things are put together
+server/sonar-web/src/main/js/helpers/testMocks.ts: IssueSeverity, Notification, RuleDetails, AppState, MetricType, IssueScope, RuleActivation, Router, Paging, IdentityProvider, RawIssue, Exporter, DumpTask, MetricKey, LogsLevels, EditionKey, DumpStatus, SysInfoBase, IssueStatus, HealthTypes, CurrentUser, UserSelected, TaskStatuses, LoggedInUser, FlowLocation, RuleParameter, SysInfoLogging, SysInfoCluster, AlmApplication, UserGroupMember, SoftwareQuality, RestRuleDetails, MeasureEnhanced, GroupMembership, CompareResponse
+server/sonar-web/src/main/js/apps/marketplace/App.tsx: installed, getPluginUpdates, plugins, DocLink, uniqBy, Router, Plugin, Spinner, withRouter, ListFooter, EditionKey, SettingsKey, RiskConsent, PluginsList, FlagMessage, EditionBoxes, filterPlugins
+server/sonar-web/src/main/js/app/utils/startReactApp.tsx: getBaseUrl, PluginRiskConsent, MigrationContainer, AppState, Landing, Feature, NotFound, CurrentUser, GlobalStyles, ResetPassword, ProjectKeyApp, PortfolioPage, PortfoliosPage, FormattingHelp, AdminContainer, SimpleContainer, ProjectLinksApp, GlobalContainer
+server/sonar-web/src/main/js/helpers/testReactTestingUtils.tsx: AppState, toHaveATooltipWithContent, Extension, error, instead, Feature, SysStatus, useLocation, CurrentUser, mockAppState, mockComponent, mockCurrentUser
+sonar-application/src/main/java/org/sonar/application/App.java: error, exit, startWatching, stopWatching, getRuntime, SystemExit, AppLogging, AppSettings, nonNullValue, CLUSTER_NAME, SchedulerImpl, AppFileSystem, CommandFactory, AppStateFactory, AppReloaderImpl
+server/sonar-web/src/main/js/apps/account/notifications/Projects.tsx: ProjectNotifications, Notification, removed, state, uniqBy, Button, toLowerCase, InputSearch, ProjectModal, notifications
+server/sonar-web/src/main/js/apps/projectsManagement/Search.tsx: Visibility, AppState, LabelValueSelectOption, DeleteModal, Spinner, Checkbox, DatePicker, InputSelect, InputSearch, HelpTooltip, HelperHintIcon
+server/sonar-web/src/main/js/apps/coding-rules/components/RuleDetailsIssues.tsx: getFacet, MetricType, RuleDetails, Tooltip, Link, Table, formatMeasure, Spinner, Feature, FacetName, ContentCell, getIssuesUrl
+server/sonar-web/src/main/js/apps/projects/components/project-card/ProjectCard.tsx: Tooltip, MetricType, Tags, formatMeasure, Link, Card, Badge, Favorite, MetricKey, themeBorder, DateFromNow, CurrentUser, getProjectUrl
+server/sonar-web/src/main/js/apps/overview/pullRequests/MeasuresCardPanel.tsx: getLeakValue, PullRequest, MetricType, Tooltip, Card, formatMeasure, TextError, MetricKey, findMeasure, formatMessage, MeasurementType, MeasureEnhanced, SnoozeCircleIcon, FailedConditions
+server/sonar-web/src/main/js/apps/users/components/TokensForm.tsx: InputField, TokenType, Permissions, LabelValueSelectOption, Table, Spinner, InputSelect, CurrentUser, ContentCell, TokensFormItem, TokenExpiration
+sonar-scanner-engine/src/main/java/org/sonar/scm/git/CompositeBlameCommand.java: interrupt, getBlameAlgorithm, wrap, stopDebug, revision, startDebug, getTree, baseDir, Profiler, addUnique, getRuntime, filesToBlame, BlameStrategy, checkIfEnabled, buildRepository
+server/sonar-web/src/main/js/components/SourceViewer/SourceViewerHeader.tsx: getBaseUrl, DrilldownLink, MetricType, PopupPlacement, formatMeasure, omitNil, ItemLink, Dropdown, MetricKey, getCodeUrl, ItemButton, BranchLike, themeBorder, PopupZLevel, fileFromPath, formatMessage, QualifierIcon
+sonar-scanner-engine/src/main/java/org/sonar/scanner/cpd/CpdExecutor.java: Block, getResourceId, setEndLine, error, getWriter, setStartLine, componentKey, detect, blocks, getMinimumTokens, scannerId, Duplicate, ClonePart, resourceId, CloneGroup, getOriginPart, getCloneParts, noIndexedFiles, ResourceBlocks, ProgressReport, ReportPublisher
+server/sonar-web/src/main/js/apps/account/projects/ProjectCard.tsx: MetricType, Tooltip, formatMeasure, orderLinks, link, Card, MetaLink, MyProject, ProjectLink, DateFromNow, DiscreetLink, getProjectUrl, UnorderedList
+server/sonar-web/src/main/js/apps/issues/sidebar/Sidebar.tsx: SoftwareQualityFacet, TagFacet, AttributeCategoryFacet, SeverityFacet, TypeFacet, Link, isView, Feature, UserBase, RuleFacet, FileFacet, ScopeFacet, BranchLike, useAppState, FlagMessage, AuthorFacet, VariantFacet, ProjectFacet, PeriodFilter, isApplication, StandardFacet, AssigneeFacet, ReferencedRule, DirectoryFacet, isPortfolioLike, IssueStatusFacet
+server/sonar-web/src/main/js/apps/overview/branches/NewCodeMeasuresPanel.tsx: getLeakValue, MetricType, formatRating, formatMeasure, newIssues, TextError, MetricKey, CodeScope, NoDataIcon, CaycStatus, findMeasure, IssueStatus, isDiffMetric, isApplication, getTabPanelId, formatMessage, LeakPeriodInfo, MeasurementType, MeasureEnhanced, SnoozeCircleIcon, QualityGatePanel
+server/sonar-webserver-webapi/src/main/java/org/sonar/server/branch/ws/ListAction.java: setIsMain, WsUtils, addBranches, BranchType, Common, Change, branchDao, snapshotDao, SnapshotDto, writeProtobuf, liveMeasureDao, LiveMeasureDto, getDataAsString, addProjectParam, ProjectBranches, ComponentFinder
+server/sonar-web/src/main/js/apps/overview/branches/BranchMetaTopBar.tsx: MetricType, Tooltip, formatMeasure, Button, HomePage, MetricKey, findMeasure, formatMessage, getCurrentPage, HomePageSelect, MeasureEnhanced
+sonar-scanner-engine/src/main/java/org/sonar/scanner/qualitygate/QualityGateCheck.java: parseFrom, WsResponse, interrupt, getCeTaskId, getTask, parser, analysisId, TaskStatus, MediaTypes, isMediumTest, getCeTaskUrl, getAnalysisId, HttpException, ScanProperties, getDashboardUrl
+server/sonar-web/src/main/js/apps/overview/pullRequests/BranchQualityGateConditions.tsx: error, MetricType, componentKey, formatMeasure, Badge, BranchLike, toLowerCase, themeBorder, isDiffMetric, getShortType, formatMessage, isIssueMeasure
+server/sonar-web/src/main/js/apps/users/components/UserForm.tsx: InputField, error, scmAccounts, addGlobalErrorMessage, Modal, Spinner, FormField, FlagMessage

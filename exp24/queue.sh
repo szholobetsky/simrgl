@@ -1,0 +1,3 @@
+#!/bin/bash
+# one machine, its models one after another: bash queue.sh host model model ...
+h=$1; shift; for m in "$@"; do python run.py $h $m > "out/log_$(echo $m | tr ':/' '__').txt" 2>&1 || echo "FAILED $m"; done; echo "QUEUE DONE $h"

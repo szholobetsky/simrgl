@@ -1,0 +1,21 @@
+# sonar
+## Indexing
+svitovyd index: the map from the code                         64.72 s
+BM25: read the same files + index, names split                15.81 s
+
+## Once per start (a command line pays it every time)
+svitovyd search: load the map                                  0.00 s
+svitovyd search: split every name of the map into words        0.96 s
+svitovyd find: read the map                                    3.79 s
+
+## One query, median of 40, everything loaded
+title             svitovyd search: keyword extraction only                 0.2 ms
+title             svitovyd search: whole                                   0.5 ms
+title             svitovyd find: as shipped                             1651.7 ms
+title             svitovyd find: with an inverted index (fast.py)         65.8 ms
+title             BM25: names split                                       27.3 ms
+title + 60 words  svitovyd search: keyword extraction only                 2.0 ms
+title + 60 words  svitovyd search: whole                                   2.0 ms
+title + 60 words  svitovyd find: as shipped                             8190.9 ms
+title + 60 words  svitovyd find: with an inverted index (fast.py)        325.3 ms
+title + 60 words  BM25: names split                                      114.7 ms

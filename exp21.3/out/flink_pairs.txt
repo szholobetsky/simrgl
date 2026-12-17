@@ -1,0 +1,11 @@
+# flink: 185 tasks; hit@10 for title | title+description | general (qwen3.6) | general (ministral3b)
+find                 [88, 84, 34, 28] sum 234 | gold files 406 | MRR 0.185 | against BM25: 26 better / 85 worse, p=0.0000
+BM25 split           [115, 129, 50, 34] sum 328 | gold files 649 | MRR 0.267
+BM25 + find          [107, 121, 47, 32] sum 307 | gold files 593 | MRR 0.241 | against BM25: 24 better / 43 worse, p=0.0271
+BM25 + search        [110, 118, 41, 27] sum 296 | gold files 512 | MRR 0.228 | against BM25: 18 better / 47 worse, p=0.0004
+map + text (frozen)  [102, 106, 33, 26] sum 267 | gold files 485 | MRR 0.221 | against BM25: 21 better / 64 worse, p=0.0000
+   BM25 -> BM25 + find | title: found or not 10 better / 18 worse, p=0.1849; gold files 27 better / 42 worse, p=0.0912
+   BM25 -> BM25 + find | title+description: found or not 11 better / 19 worse, p=0.2005; gold files 27 better / 48 worse, p=0.0203
+   BM25 -> BM25 + find | general (qwen3.6): found or not 9 better / 12 worse, p=0.6636; gold files 13 better / 19 worse, p=0.3771
+   BM25 -> BM25 + find | general (ministral3b): found or not 8 better / 10 worse, p=0.8145; gold files 11 better / 14 worse, p=0.6900
+frozen -> BM25 + find: 42 better / 13 worse, p=0.0001

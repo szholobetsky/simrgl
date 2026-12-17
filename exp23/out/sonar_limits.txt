@@ -1,0 +1,5 @@
+<= 5 files, no 2 % rule | 21.47 M characters | 146260 pairs | tasks of 146: [52, 33, 28, 11] sum 124 | gold files 201 | against the first: 0 better / 0 worse, p=1.0000
+<= 5 files, 2 % rule | 16.29 M characters | 101778 pairs | tasks of 146: [54, 35, 29, 11] sum 129 | gold files 205 | against the first: 11 better / 6 worse, p=0.3323
+<= 2 files, no 2 % rule | 13.29 M characters | 80244 pairs | tasks of 146: [52, 34, 29, 11] sum 126 | gold files 203 | against the first: 5 better / 4 worse, p=1.0000
+<= 2 files, 2 % rule | 10.88 M characters | 59714 pairs | tasks of 146: [53, 36, 29, 11] sum 129 | gold files 206 | against the first: 12 better / 8 worse, p=0.5034
+<= 1 files, 2 % rule | 8.58 M characters | 41553 pairs | tasks of 146: [55, 36, 29, 12] sum 132 | gold files 207 | against the first: 13 better / 6 worse, p=0.1671

@@ -1,0 +1,16 @@
+
+rules4: 16.23 MB, 10424 files, 66767 definitions, 104243 linked pairs, 137478 names in them
+  search | tasks with a file in the top 10 [20, 29, 18, 13] sum 80 | gold files 118
+  find   | tasks with a file in the top 10 [54, 32, 28, 10] sum 124 | gold files 205
+  both   | tasks with a file in the top 10 [48, 39, 26, 10] sum 123 | gold files 183
+rules5: built in 51 s
+
+rules5: 10.95 MB, 10424 files, 63883 definitions, 59069 linked pairs, 82367 names in them
+  search | tasks with a file in the top 10 [20, 30, 17, 15] sum 82 | gold files 130
+  find   | tasks with a file in the top 10 [53, 35, 28, 11] sum 127 | gold files 207
+  both   | tasks with a file in the top 10 [50, 41, 21, 12] sum 124 | gold files 190
+
+146 tasks; rules4 -> rules5, gold files per task over the four texts:
+  search 12 better / 2 worse, p=0.0129
+  find   16 better / 14 worse, p=0.8555
+  both   11 better / 9 worse, p=0.8238

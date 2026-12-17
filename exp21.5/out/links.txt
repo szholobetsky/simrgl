@@ -1,0 +1,25 @@
+code 22.7 M characters
+a name of <= 5 files links, with expr | map  10.8 M, built in 28 s
+    find        hit@10 [81, 71, 62, 49] sum 263 | gold files 325 | against <= 5 with expr: 0/0 p=1.000
+    dvozir      hit@10 [77, 77, 65, 58] sum 277 | gold files 324 | against <= 5 with expr: 0/0 p=1.000
+    map + text  hit@10 [82, 80, 73, 61] sum 296 | gold files 397 | against <= 5 with expr: 0/0 p=1.000
+a name of <= 5 files links, without expr | map   2.7 M, built in 28 s
+    find        hit@10 [81, 71, 62, 49] sum 263 | gold files 325 | against <= 5 with expr: 0/0 p=1.000
+    dvozir      hit@10 [77, 77, 65, 58] sum 277 | gold files 324 | against <= 5 with expr: 0/0 p=1.000
+    map + text  hit@10 [82, 80, 73, 61] sum 296 | gold files 397 | against <= 5 with expr: 0/0 p=1.000
+a name of <= 2 files links, with expr | map   5.0 M, built in 26 s
+    find        hit@10 [82, 71, 60, 50] sum 263 | gold files 323 | against <= 5 with expr: 3/5 p=0.727
+    dvozir      hit@10 [77, 77, 67, 59] sum 280 | gold files 327 | against <= 5 with expr: 4/1 p=0.375
+    map + text  hit@10 [82, 81, 72, 61] sum 296 | gold files 398 | against <= 5 with expr: 4/3 p=1.000
+a name of <= 2 files links, without expr | map   1.6 M, built in 26 s
+    find        hit@10 [82, 71, 60, 50] sum 263 | gold files 323 | against <= 5 with expr: 3/5 p=0.727
+    dvozir      hit@10 [77, 77, 67, 59] sum 280 | gold files 327 | against <= 5 with expr: 4/1 p=0.375
+    map + text  hit@10 [82, 81, 72, 61] sum 296 | gold files 398 | against <= 5 with expr: 4/3 p=1.000
+a name of <= 1 files links, with expr | map   2.9 M, built in 24 s
+    find        hit@10 [83, 72, 60, 51] sum 266 | gold files 326 | against <= 5 with expr: 11/8 p=0.648
+    dvozir      hit@10 [77, 76, 66, 57] sum 276 | gold files 322 | against <= 5 with expr: 4/6 p=0.754
+    map + text  hit@10 [82, 81, 72, 61] sum 296 | gold files 396 | against <= 5 with expr: 5/6 p=1.000
+a name of <= 1 files links, without expr | map   1.3 M, built in 24 s
+    find        hit@10 [83, 72, 60, 51] sum 266 | gold files 326 | against <= 5 with expr: 11/8 p=0.648
+    dvozir      hit@10 [77, 76, 66, 57] sum 276 | gold files 322 | against <= 5 with expr: 4/6 p=0.754
+    map + text  hit@10 [82, 81, 72, 61] sum 296 | gold files 396 | against <= 5 with expr: 5/6 p=1.000

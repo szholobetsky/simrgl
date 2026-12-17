@@ -1,0 +1,8 @@
+# sonar: 10424 files
+size, M characters: whole text 44.5 | digest 10.1 (23 %) | today's map 16.2 | comments 9.4
+top 10, 146 tasks; texts: title · title+description · general (qwen3.6) · general (ministral3b)   (queries with a right file | right files | right files per task against the whole text)
+whole text                   63 · 81 · 60 · 27 = 231 | 122 · 180 · 112 · 42 = 456
+digest                       54 · 54 · 33 · 12 = 153 | 103 · 120 · 66 · 12 = 301 | 19 better / 68 worse, p=0.0000
+digest + comments            56 · 73 · 44 · 16 = 189 | 98 · 149 · 76 · 21 = 344 | 21 better / 54 worse, p=0.0002
+digest + comments + strings  65 · 79 · 62 · 24 = 230 | 120 · 171 · 108 · 35 = 434 | 32 better / 32 worse, p=1.0000
+today's map, names           50 · 53 · 33 · 7 = 143 | 83 · 107 · 56 · 7 = 253 | 24 better / 74 worse, p=0.0000

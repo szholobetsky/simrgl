@@ -1,0 +1,144 @@
+flink: 17143 files on the map, 9693 program files without tests; compact: all 18032929, these 8073670 characters
+
+## plain: the foundation
+ 1 flink-rpc/flink-rpc-akka/src/main/java/org/apache/flink/runtime/rpc/pekko/PekkoUtils.java                 used by 8603 |   2223 | sum 2223
+ 2 flink-annotations/src/main/java/org/apache/flink/annotation/Internal.java                                 used by 2424 |    101 | sum 2324
+ 3 flink-annotations/src/main/java/org/apache/flink/annotation/PublicEvolving.java                           used by 1126 |    114 | sum 2438
+ 4 flink-table/flink-table-planner/src/main/java/org/apache/calcite/sql/validate/SqlValidatorImpl.java       used by  300 |  32125 | sum 34563
+ 5 flink-table/flink-table-planner/src/main/java/org/apache/calcite/sql2rel/SqlToRelConverter.java           used by  159 |  25759 | sum 60322
+ 6 e-planner/src/main/java/org/apache/flink/table/planner/plan/nodes/exec/processor/utils/TopologyGraph.java used by 1377 |    845 | sum 61167
+ 7 flink-core/src/main/java/org/apache/flink/configuration/description/LinkElement.java                      used by 1375 |    243 | sum 61410
+ 8 flink-core/src/main/java/org/apache/flink/util/Preconditions.java                                         used by 1880 |    350 | sum 61760
+ 9 flink-table/flink-sql-jdbc-driver/src/main/java/org/apache/flink/table/jdbc/utils/DriverUtils.java        used by 1689 |    341 | sum 62101
+10 flink-python/pyflink/util/exceptions.py                                                                   used by  409 |   1423 | sum 63524
+11 tor-hive/src/main/java/org/apache/flink/table/planner/delegation/hive/HiveParserTypeCheckProcFactory.java used by  474 |   7347 | sum 70871
+12 flink-python/pyflink/datastream/functions.py                                                              used by 1023 |   5450 | sum 76321
+13 flink-python/pyflink/java_gateway.py                                                                      used by  142 |    631 | sum 76952
+14 flink-runtime/src/main/java/org/apache/flink/runtime/rest/handler/router/RouteResult.java                 used by  496 |    225 | sum 77177
+15 flink-core/src/main/java/org/apache/flink/core/classloading/ComponentClassLoader.java                     used by  878 |   1918 | sum 79095
+16 flink-python/pyflink/common/completable_future.py                                                         used by  507 |    317 | sum 79412
+17 flink-optimizer/src/main/java/org/apache/flink/optimizer/traversals/GraphCreatingVisitor.java             used by 1115 |   2340 | sum 81752
+18 flink-python/src/main/java/org/apache/flink/python/metric/process/FlinkMetricContainer.java               used by 1024 |   1675 | sum 83427
+19 flink-runtime/src/main/java/org/apache/flink/runtime/state/TaskExecutorStateChangelogStoragesManager.java used by  863 |   1322 | sum 84749
+20 flink-python/pyflink/table/types.py                                                                       used by  695 |  12253 | sum 97002
+21 flink-annotations/src/main/java/org/apache/flink/annotation/VisibleForTesting.java                        used by  601 |    121 | sum 97123
+22 flink-rpc/flink-rpc-core/src/main/java/org/apache/flink/runtime/rpc/RpcSystem.java                        used by   12 |    749 | sum 97872
+23 flink-runtime/src/main/java/org/apache/flink/runtime/operators/sort/ExternalSorterBuilder.java            used by  835 |   1760 | sum 99632
+24 flink-table/flink-table-api-java/src/main/java/org/apache/flink/table/api/internal/BaseExpressions.java   used by  393 |  15878 | sum 115510
+25 flink-python/src/main/java/org/apache/flink/client/python/PythonEnvUtils.java                             used by   25 |   1993 | sum 117503
+   first 20: 97002 characters; 8925/9673 other files use it directly
+   first 50: 193510 characters; 8967/9643 other files use it directly
+   first 100: 290708 characters; 8984/9593 other files use it directly
+## plain: the assembly (used by <= 2)
+   -table/flink-table-planner/src/main/java/org/apache/flink/table/planner/plan/QueryOperationConverter.java uses  109 | used by 2 | 7705
+   flink-optimizer/src/main/java/org/apache/flink/optimizer/plantranslate/JobGraphGenerator.java             uses  106 | used by 2 | 16439
+   eway/src/main/java/org/apache/flink/table/gateway/service/materializedtable/MaterializedTableManager.java uses   92 | used by 2 | 11228
+   flink-table/flink-sql-client/src/main/java/org/apache/flink/table/client/gateway/ExecutorImpl.java        uses   87 | used by 1 | 4969
+   nectors/flink-connector-hive/src/main/java/org/apache/flink/table/planner/delegation/hive/HiveParser.java uses   83 | used by 2 | 3655
+   runtime/src/main/java/org/apache/flink/runtime/scheduler/adaptivebatch/AdaptiveBatchSchedulerFactory.java uses   76 | used by 2 | 3292
+   db/src/main/java/org/apache/flink/contrib/streaming/state/restore/RocksDBIncrementalRestoreOperation.java uses   76 | used by 1 | 5606
+   nnectors/flink-connector-hive/src/main/java/org/apache/flink/table/endpoint/hive/HiveServer2Endpoint.java uses   73 | used by 1 | 6855
+   nk-table-planner/src/main/java/org/apache/flink/table/planner/plan/nodes/exec/common/CommonExecMatch.java uses   68 | used by 2 | 3370
+   flink-yarn/src/main/java/org/apache/flink/yarn/YarnResourceManagerDriver.java                             uses   66 | used by 2 | 6144
+   lanner/src/main/java/org/apache/flink/table/planner/plan/nodes/exec/stream/StreamExecWindowAggregate.java uses   66 | used by 2 | 2341
+   le-planner/src/main/java/org/apache/flink/table/planner/plan/nodes/exec/batch/BatchExecOverAggregate.java uses   65 | used by 1 | 4032
+   flink-python/src/main/java/org/apache/flink/table/utils/python/PythonTableUtils.java                      uses   64 | used by 2 | 1677
+   r/src/main/java/org/apache/flink/table/planner/plan/nodes/exec/stream/StreamExecLocalWindowAggregate.java uses   64 | used by 2 | 2085
+   flink-connector-hive/src/main/java/org/apache/flink/table/endpoint/hive/util/ThriftObjectConversions.java uses   64 | used by 1 | 3043
+   names that link most to the first 20: flink 8603, checkNotNull 3314, link 2748, Internal 2424, Optional 1724, PublicEvolving 1126, ArrayList 1021, time 736, HashMap 603, nodes 547, checkState 513, CompletableFuture 506, param 489, given 434, TableException 378, RowType 359, DataTypes 176, SqlNode 148, KeySelector 105, DecimalType 81, Java 77, ArrayType 72, TimestampType 69, get_gateway 67, ReduceFunction 65
+
+## compound: the foundation
+ 1 flink-annotations/src/main/java/org/apache/flink/annotation/PublicEvolving.java                           used by 1126 |    114 | sum 114
+ 2 flink-python/pyflink/util/exceptions.py                                                                   used by  409 |   1423 | sum 1537
+ 3 flink-python/pyflink/common/completable_future.py                                                         used by  506 |    317 | sum 1854
+ 4 flink-core/src/main/java/org/apache/flink/util/Preconditions.java                                         used by 1880 |    350 | sum 2204
+ 5 flink-table/flink-sql-jdbc-driver/src/main/java/org/apache/flink/table/jdbc/utils/DriverUtils.java        used by 1689 |    341 | sum 2545
+ 6 flink-python/pyflink/java_gateway.py                                                                      used by   68 |    631 | sum 3176
+ 7 flink-python/src/main/java/org/apache/flink/client/python/PythonEnvUtils.java                             used by    8 |   1993 | sum 5169
+ 8 flink-optimizer/src/main/java/org/apache/flink/optimizer/traversals/GraphCreatingVisitor.java             used by  604 |   2340 | sum 7509
+ 9 flink-python/src/main/java/org/apache/flink/python/metric/process/FlinkMetricContainer.java               used by 1024 |   1675 | sum 9184
+10 flink-core/src/main/java/org/apache/flink/types/StringValue.java                                          used by   87 |   1034 | sum 10218
+11 flink-core/src/main/java/org/apache/flink/configuration/ConfigOptions.java                                used by  450 |    890 | sum 11108
+12 flink-core/src/main/java/org/apache/flink/core/memory/MemorySegment.java                                  used by  265 |   2479 | sum 13587
+13 flink-python/pyflink/table/types.py                                                                       used by  657 |  12253 | sum 25840
+14 flink-streaming-java/src/main/java/org/apache/flink/streaming/runtime/io/PushingAsyncDataInput.java       used by   19 |    373 | sum 26213
+15 flink-core/src/main/java/org/apache/flink/util/StringUtils.java                                           used by  160 |    746 | sum 26959
+16 flink-annotations/src/main/java/org/apache/flink/annotation/VisibleForTesting.java                        used by  601 |    121 | sum 27080
+17 flink-core/src/main/java/org/apache/flink/core/memory/DataInputView.java                                  used by  285 |    126 | sum 27206
+18 flink-core/src/main/java/org/apache/flink/types/SerializableOptional.java                                 used by  609 |    210 | sum 27416
+19 flink-core/src/main/java/org/apache/flink/core/classloading/ComponentClassLoader.java                     used by   18 |   1918 | sum 29334
+20 flink-core/src/main/java/org/apache/flink/core/memory/DataOutputView.java                                 used by  257 |    136 | sum 29470
+21 flink-table/flink-table-common/src/main/java/org/apache/flink/table/data/RowData.java                     used by  646 |   1017 | sum 30487
+22 flink-core/src/main/java/org/apache/flink/util/ChildFirstClassLoader.java                                 used by    7 |    507 | sum 30994
+23 connector-hive/src/main/java/org/apache/flink/table/planner/delegation/hive/HiveParserCalcitePlanner.java used by  525 |  14812 | sum 45806
+24 flink-table/flink-table-common/src/main/java/org/apache/flink/table/catalog/ObjectIdentifier.java         used by  551 |    762 | sum 46568
+25 flink-core/src/main/java/org/apache/flink/configuration/ConfigOption.java                                 used by  248 |    901 | sum 47469
+   first 20: 29470 characters; 5120/9673 other files use it directly
+   first 50: 124427 characters; 6222/9643 other files use it directly
+   first 100: 226527 characters; 6759/9593 other files use it directly
+## compound: the assembly (used by <= 2)
+   k-table-planner/src/main/java/org/apache/flink/table/planner/operations/SqlNodeToOperationConversion.java uses  189 | used by 2 | 16271
+   -table/flink-table-planner/src/main/java/org/apache/flink/table/planner/plan/QueryOperationConverter.java uses   97 | used by 2 | 7705
+   flink-yarn/src/main/java/org/apache/flink/yarn/YarnClusterDescriptor.java                                 uses   96 | used by 2 | 9973
+   flink-optimizer/src/main/java/org/apache/flink/optimizer/plantranslate/JobGraphGenerator.java             uses   92 | used by 2 | 16439
+   flink-connectors/flink-connector-hive/src/main/java/org/apache/flink/connectors/hive/HiveTableSink.java   uses   88 | used by 2 | 6850
+   eway/src/main/java/org/apache/flink/table/gateway/service/materializedtable/MaterializedTableManager.java uses   78 | used by 2 | 11228
+   flink-table/flink-sql-client/src/main/java/org/apache/flink/table/client/gateway/ExecutorImpl.java        uses   73 | used by 1 | 4969
+   runtime/src/main/java/org/apache/flink/runtime/scheduler/adaptivebatch/AdaptiveBatchSchedulerFactory.java uses   68 | used by 2 | 3292
+   ectors/flink-connector-files/src/main/java/org/apache/flink/connector/file/table/FileSystemTableSink.java uses   65 | used by 2 | 5285
+   nectors/flink-connector-hive/src/main/java/org/apache/flink/table/planner/delegation/hive/HiveParser.java uses   60 | used by 2 | 3655
+   nnectors/flink-connector-hive/src/main/java/org/apache/flink/table/endpoint/hive/HiveServer2Endpoint.java uses   57 | used by 1 | 6855
+   le-planner/src/main/java/org/apache/flink/table/planner/plan/nodes/exec/batch/BatchExecOverAggregate.java uses   57 | used by 1 | 4032
+   nk-table-planner/src/main/java/org/apache/flink/table/planner/plan/nodes/exec/common/CommonExecMatch.java uses   57 | used by 2 | 3370
+   lanner/src/main/java/org/apache/flink/table/planner/plan/nodes/exec/stream/StreamExecWindowAggregate.java uses   56 | used by 2 | 2341
+   e/flink-table-planner/src/main/scala/org/apache/flink/table/planner/codegen/LookupJoinCodeGenerator.scala uses   55 | used by 1 | 3965
+   names that link most to the first 20: checkNotNull 3314, PublicEvolving 1126, ArrayList 1021, Optional 862, HashMap 603, VisibleForTesting 601, nodes 547, checkState 513, CompletableFuture 506, TableException 378, RowType 359, isPresent 357, asList 325, DataInputView 285, DataOutputView 257, MemorySegment 236, ofNullable 231, DataTypes 176, ifPresent 131, StringUtils 131, ConfigOptions 128, isNullOrWhitespaceOnly 124, stringType 90, noDefaultValue 82, DecimalType 81
+
+## types: the foundation
+ 1 flink-annotations/src/main/java/org/apache/flink/annotation/PublicEvolving.java                           used by 1126 |    114 | sum 114
+ 2 flink-python/src/main/java/org/apache/flink/python/metric/process/FlinkMetricContainer.java               used by 1024 |   1675 | sum 1789
+ 3 flink-table/flink-table-common/src/main/java/org/apache/flink/table/data/RowData.java                     used by  646 |   1017 | sum 2806
+ 4 flink-python/pyflink/table/types.py                                                                       used by  640 |  12253 | sum 15059
+ 5 flink-optimizer/src/main/java/org/apache/flink/optimizer/traversals/GraphCreatingVisitor.java             used by  604 |   2340 | sum 17399
+ 6 flink-annotations/src/main/java/org/apache/flink/annotation/VisibleForTesting.java                        used by  601 |    121 | sum 17520
+ 7 connector-hive/src/main/java/org/apache/flink/table/planner/delegation/hive/HiveParserCalcitePlanner.java used by  522 |  14812 | sum 32332
+ 8 flink-python/pyflink/common/completable_future.py                                                         used by  506 |    317 | sum 32649
+ 9 le-planner/src/main/scala/org/apache/flink/table/planner/plan/optimize/CommonSubGraphBasedOptimizer.scala used by  412 |   1023 | sum 33672
+10 flink-python/pyflink/util/exceptions.py                                                                   used by  407 |   1423 | sum 35095
+11 flink-core/src/main/java/org/apache/flink/api/common/JobID.java                                           used by  394 |    229 | sum 35324
+12 flink-python/pyflink/common/job_id.py                                                                     used by  394 |     83 | sum 35407
+13 flink-table/flink-table-common/src/main/java/org/apache/flink/table/api/TableException.java               used by  378 |    111 | sum 35518
+14 flink-table/flink-table-common/src/main/java/org/apache/flink/table/types/logical/RowType.java            used by  359 |   1023 | sum 36541
+15 flink-core/src/main/java/org/apache/flink/configuration/ReadableConfig.java                               used by  328 |    139 | sum 36680
+16 flink-core/src/main/java/org/apache/flink/api/common/ExecutionConfig.java                                 used by  295 |   5121 | sum 41801
+17 flink-python/pyflink/common/execution_config.py                                                           used by  295 |   3775 | sum 45576
+18 flink-python/pyflink/datastream/functions.py                                                              used by  292 |   5450 | sum 51026
+19 e/flink-table-planner/src/main/java/org/apache/flink/table/planner/calcite/RelTimeIndicatorConverter.java used by  287 |   6869 | sum 57895
+20 flink-core/src/main/java/org/apache/flink/core/memory/DataInputView.java                                  used by  285 |    126 | sum 58021
+21 flink-core/src/main/java/org/apache/flink/core/memory/DataOutputView.java                                 used by  257 |    136 | sum 58157
+22 flink-core/src/main/java/org/apache/flink/core/memory/MemorySegment.java                                  used by  236 |   2479 | sum 60636
+23 flink-streaming-java/src/main/java/org/apache/flink/streaming/runtime/streamrecord/StreamRecord.java      used by  223 |    494 | sum 61130
+24 flink-python/pyflink/common/config_options.py                                                             used by  222 |    769 | sum 61899
+25 flink-table/flink-table-common/src/main/java/org/apache/flink/table/api/ValidationException.java          used by  211 |    121 | sum 62020
+   first 20: 58021 characters; 4974/9673 other files use it directly
+   first 50: 122311 characters; 5896/9643 other files use it directly
+   first 100: 190016 characters; 6331/9593 other files use it directly
+## types: the assembly (used by <= 2)
+   k-table-planner/src/main/java/org/apache/flink/table/planner/operations/SqlNodeToOperationConversion.java uses  162 | used by 1 | 16271
+   flink-runtime/src/main/java/org/apache/flink/runtime/scheduler/SchedulerBase.java                         uses  104 | used by 2 | 12212
+   flink-runtime/src/main/java/org/apache/flink/runtime/dispatcher/Dispatcher.java                           uses   91 | used by 0 | 16355
+   flink-runtime/src/main/java/org/apache/flink/runtime/taskmanager/Task.java                                uses   84 | used by 0 | 8821
+   flink-streaming-java/src/main/java/org/apache/flink/streaming/api/graph/StreamingJobGraphGenerator.java   uses   79 | used by 0 | 20122
+   flink-streaming-java/src/main/java/org/apache/flink/streaming/api/datastream/DataStream.java              uses   79 | used by 0 | 5485
+   flink-python/src/main/java/org/apache/flink/table/runtime/arrow/ArrowUtils.java                           uses   77 | used by 2 | 6003
+   -table/flink-table-planner/src/main/java/org/apache/flink/table/planner/plan/QueryOperationConverter.java uses   77 | used by 1 | 7705
+   flink-connectors/flink-connector-hive/src/main/java/org/apache/flink/connectors/hive/HiveTableSink.java   uses   73 | used by 1 | 6850
+   flink-optimizer/src/main/java/org/apache/flink/optimizer/plantranslate/JobGraphGenerator.java             uses   70 | used by 1 | 16439
+   flink-connectors/flink-connector-hive/src/main/java/org/apache/flink/table/catalog/hive/HiveCatalog.java  uses   67 | used by 0 | 17015
+   ble-planner/src/main/java/org/apache/flink/table/planner/plan/nodes/exec/common/CommonExecLookupJoin.java uses   64 | used by 2 | 5267
+   flink-java/src/main/java/org/apache/flink/api/java/DataSet.java                                           uses   64 | used by 0 | 5050
+   flink-table/flink-sql-client/src/main/java/org/apache/flink/table/client/gateway/ExecutorImpl.java        uses   64 | used by 1 | 4969
+   eway/src/main/java/org/apache/flink/table/gateway/service/materializedtable/MaterializedTableManager.java uses   64 | used by 1 | 11228
+   names that link most to the first 20: PublicEvolving 1126, ArrayList 1021, RelNode 824, JobID 788, TableException 756, time 736, RowType 718, RowData 646, HashMap 603, VisibleForTesting 601, ExecutionConfig 590, nodes 547, CompletableFuture 506, ReadableConfig 328, RexNode 286, DataInputView 285, DataTypes 176, SqlOperator 125, KeySelector 105, DecimalType 81, ArrayType 72, TimestampType 69, ReduceFunction 65, FIELD 64, LocalZonedTimestampType 63
+
+plain and compound: 10 of the first 20 in common; 11 s

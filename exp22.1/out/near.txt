@@ -1,0 +1,33 @@
+
+### sqlfluff; always the same: ['test/fixtures/rules/std_rule_cases', 'test/fixtures/dialects/ansi']; modules: 38
+title+description      proposed         files 158: exact 77%, beside 94%, module 92%, common folder holds 7.4% of the project | per task, mean: beside 86%, module 86%
+title+description      always the same  files 158: exact 1%, beside 97%, module 93%, common folder holds 76.8% of the project | per task, mean: beside 93%, module 88%
+                       always the same -> proposed, module, per task: 0 better / 1 worse, p=1.0000; beside: 0 better / 4 worse, p=0.1250
+newcomer               proposed         files 156: exact 58%, beside 91%, module 91%, common folder holds 7.4% of the project | per task, mean: beside 81%, module 83%
+newcomer               always the same  files 156: exact 1%, beside 97%, module 93%, common folder holds 76.8% of the project | per task, mean: beside 93%, module 88%
+                       always the same -> proposed, module, per task: 0 better / 2 worse, p=0.5000; beside: 0 better / 6 worse, p=0.0312
+qwen2.5-coder:3b       proposed         files 156: exact 46%, beside 85%, module 83%, common folder holds 76.8% of the project | per task, mean: beside 79%, module 78%
+qwen2.5-coder:3b       always the same  files 156: exact 1%, beside 97%, module 93%, common folder holds 76.8% of the project | per task, mean: beside 93%, module 88%
+                       always the same -> proposed, module, per task: 0 better / 4 worse, p=0.1250; beside: 0 better / 6 worse, p=0.0312
+
+### sonar; always the same: ['server/sonar-web/src/main/webapp/WEB-INF/db/migrate', 'server/sonar-web/src/main/js/types']; modules: 67
+title+description      proposed         files 727: exact 2%, beside 60%, module 73%, common folder holds 16.5% of the project | per task, mean: beside 20%, module 38%
+title+description      always the same  files 727: exact 1%, beside 58%, module 75%, common folder holds 16.5% of the project | per task, mean: beside 9%, module 41%
+                       always the same -> proposed, module, per task: 4 better / 7 worse, p=0.5488; beside: 9 better / 4 worse, p=0.2668
+general (qwen3.6)      proposed         files 727: exact 1%, beside 7%, module 13%, common folder holds 79.9% of the project | per task, mean: beside 15%, module 42%
+general (qwen3.6)      always the same  files 727: exact 1%, beside 58%, module 75%, common folder holds 16.5% of the project | per task, mean: beside 9%, module 41%
+                       always the same -> proposed, module, per task: 5 better / 4 worse, p=1.0000; beside: 8 better / 1 worse, p=0.0391
+general (ministral3b)  proposed         files 727: exact 1%, beside 3%, module 8%, common folder holds 100.0% of the project | per task, mean: beside 9%, module 25%
+general (ministral3b)  always the same  files 727: exact 1%, beside 58%, module 75%, common folder holds 16.5% of the project | per task, mean: beside 9%, module 41%
+                       always the same -> proposed, module, per task: 2 better / 9 worse, p=0.0654; beside: 4 better / 3 worse, p=1.0000
+
+### flink; always the same: ['flink-runtime/src/main/java/org/apache/flink/runtime/state', 'flink-table/flink-table-runtime/src/main/java/org/apache/flink/table/runtime/typeutils']; modules: 212
+title+description      proposed         files 631: exact 2%, beside 21%, module 43%, common folder holds 20.5% of the project | per task, mean: beside 23%, module 50%
+title+description      always the same  files 631: exact 0%, beside 35%, module 57%, common folder holds 16.6% of the project | per task, mean: beside 29%, module 54%
+                       always the same -> proposed, module, per task: 10 better / 13 worse, p=0.6776; beside: 10 better / 13 worse, p=0.6776
+general (qwen3.6)      proposed         files 631: exact 1%, beside 22%, module 38%, common folder holds 100.0% of the project | per task, mean: beside 21%, module 43%
+general (qwen3.6)      always the same  files 631: exact 0%, beside 35%, module 57%, common folder holds 16.6% of the project | per task, mean: beside 29%, module 54%
+                       always the same -> proposed, module, per task: 8 better / 14 worse, p=0.2863; beside: 6 better / 11 worse, p=0.3323
+general (ministral3b)  proposed         files 631: exact 0%, beside 19%, module 32%, common folder holds 100.0% of the project | per task, mean: beside 14%, module 25%
+general (ministral3b)  always the same  files 631: exact 0%, beside 35%, module 57%, common folder holds 16.6% of the project | per task, mean: beside 29%, module 54%
+                       always the same -> proposed, module, per task: 3 better / 19 worse, p=0.0009; beside: 2 better / 15 worse, p=0.0023

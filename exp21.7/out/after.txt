@@ -1,0 +1,13 @@
+own against plain, SonarQube + Flink only: 66 better / 58 worse, p=0.5298
+
+one for all, chosen on the older tasks of all three: path 10, definitions 10, callers 0, b 0.75
+  sqlfluff: AP plain 0.3687, one for all 0.4526, own 0.4823 | one against plain 75 better / 16 worse, p=0.0000 | own against one 48 better / 32 worse, p=0.0929
+  sonar: AP plain 0.1332, one for all 0.1459, own 0.1378 | one against plain 33 better / 26 worse, p=0.4350 | own against one 32 better / 27 worse, p=0.6029
+  flink: AP plain 0.2788, one for all 0.2921, own 0.3018 | one against plain 36 better / 33 worse, p=0.8099 | own against one 39 better / 34 worse, p=0.6400
+  all: one against plain 144 better / 75 worse, p=0.0000 | own against one 119 better / 93 worse, p=0.0857
+
+what each step alone gives on the newer tasks, AP (plain -> )
+  path 10         sqlfluff 0.369 -> 0.423 (59 better / 26 worse, p=0.0004) | sonar 0.133 -> 0.138 (28 better / 26 worse, p=0.8919) | flink 0.279 -> 0.300 (39 better / 23 worse, p=0.0559)
+  definitions 10  sqlfluff 0.369 -> 0.417 (60 better / 27 worse, p=0.0005) | sonar 0.133 -> 0.144 (27 better / 31 worse, p=0.6940) | flink 0.279 -> 0.283 (28 better / 38 worse, p=0.2678)
+  b 0.4           sqlfluff 0.369 -> 0.421 (66 better / 26 worse, p=0.0000) | sonar 0.133 -> 0.145 (32 better / 26 worse, p=0.5118) | flink 0.279 -> 0.287 (36 better / 33 worse, p=0.8099)
+  callers 0.3     sqlfluff 0.369 -> 0.364 (27 better / 56 worse, p=0.0019) | sonar 0.133 -> 0.123 (19 better / 38 worse, p=0.0163) | flink 0.279 -> 0.279 (30 better / 31 worse, p=1.0000)

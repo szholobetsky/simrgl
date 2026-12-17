@@ -1,0 +1,38 @@
+
+### sqlfluff: 5 tasks; texts: title+description   (tasks with a right file in the top 10 | right files | MRR | right files per task against M)
+M                        4               =   4 | 5               =   5 | 0.650
+M + F                    4               =   4 | 5               =   5 | 0.650 | 0 better / 0 worse, p=1.0000
+M + boyan → F            4               =   4 | 5               =   5 | 0.650 | 0 better / 0 worse, p=1.0000
+M + boyan → keyword → F  4               =   4 | 5               =   5 | 0.667 | 0 better / 0 worse, p=1.0000
+M + magura → F           4               =   4 | 5               =   5 | 0.650 | 0 better / 0 worse, p=1.0000
+F                        5               =   5 | 6               =   6 | 0.722 | 1 better / 0 worse, p=1.0000
+boyan → F                4               =   4 | 5               =   5 | 0.800 | 0 better / 0 worse, p=1.0000
+boyan → keyword → F      4               =   4 | 5               =   5 | 0.650 | 0 better / 0 worse, p=1.0000
+magura → F               4               =   4 | 5               =   5 | 0.800 | 0 better / 0 worse, p=1.0000
+   the chain in magura, M + F -> M + boyan → F: 0 better / 0 worse, p=1.0000; BM25F alone, F -> boyan → F: 0 better / 1 worse, p=1.0000
+
+### sonar: 4 tasks; texts: title+description   (tasks with a right file in the top 10 | right files | MRR | right files per task against M)
+M                        1               =   1 | 2               =   2 | 0.250
+M + F                    2               =   2 | 3               =   3 | 0.188 | 1 better / 0 worse, p=1.0000
+M + boyan → F            2               =   2 | 4               =   4 | 0.175 | 2 better / 0 worse, p=0.5000
+M + boyan → keyword → F  2               =   2 | 3               =   3 | 0.175 | 1 better / 0 worse, p=1.0000
+M + magura → F           2               =   2 | 3               =   3 | 0.167 | 1 better / 0 worse, p=1.0000
+F                        2               =   2 | 2               =   2 | 0.500 | 1 better / 1 worse, p=1.0000
+boyan → F                2               =   2 | 4               =   4 | 0.375 | 2 better / 0 worse, p=0.5000
+boyan → keyword → F      2               =   2 | 3               =   3 | 0.286 | 1 better / 0 worse, p=1.0000
+magura → F               1               =   1 | 1               =   1 | 0.250 | 0 better / 1 worse, p=1.0000
+   the chain in magura, M + F -> M + boyan → F: 1 better / 0 worse, p=1.0000; BM25F alone, F -> boyan → F: 1 better / 0 worse, p=1.0000
+
+### All projects, one number per task
+M -> M + F: 7 -> 8 files; 1 better / 0 worse, p=1.0000
+M -> M + boyan → F: 7 -> 9 files; 2 better / 0 worse, p=0.5000
+M -> M + boyan → keyword → F: 7 -> 8 files; 1 better / 0 worse, p=1.0000
+M -> M + magura → F: 7 -> 8 files; 1 better / 0 worse, p=1.0000
+M + F -> M + boyan → F: 8 -> 9 files; 1 better / 0 worse, p=1.0000
+M + F -> M + boyan → keyword → F: 8 -> 8 files; 0 better / 0 worse, p=1.0000
+M + F -> M + magura → F: 8 -> 8 files; 0 better / 0 worse, p=1.0000
+F -> boyan → F: 8 -> 9 files; 1 better / 1 worse, p=1.0000
+F -> boyan → keyword → F: 8 -> 8 files; 1 better / 1 worse, p=1.0000
+F -> magura → F: 8 -> 6 files; 0 better / 2 worse, p=0.5000
+M -> F: 7 -> 8 files; 2 better / 1 worse, p=1.0000
+M -> boyan → F: 7 -> 9 files; 2 better / 0 worse, p=0.5000
